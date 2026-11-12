@@ -1,0 +1,9 @@
+# Integration 5.0.0.
+# Written by tools/rebuild/edition-folders.mjs (Edition layout: folders).
+schemaVersion: 1
+docSpace: integration
+id: 5.0.0
+name: Integrator 5.0.0
+variables:
+  productName: WSO2 Integrator
+  displayName: WSO2 Integrator {version}

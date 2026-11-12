@@ -1,0 +1,26 @@
+# Doc space manifest (schemas/docspace.schema.json in wso2/docs-platform).
+# The recipe's (tools/rebuild/integration/tree/), for the Sub Doc space converted
+# from wso2/docs-integrator@choreo-agent-builder; model decisions 3, 5, 13
+# (.scratch/integration-platform-model/map.md). Its own Doc space, not a Sub Doc
+# space of integration, and named Agent Builder (user, 2026-11-16): its pages
+# show its own sidebar, at /agent-builder/<version>/.
+schemaVersion: 1
+slug: agent-builder
+displayName: Agent Builder
+home: integration
+owners:
+  team: integration-docs
+repo: hevayo/docs-integrator
+editLinks: true
+issues:
+  repo: wso2/docs-integrator
+latest: 1.0.0
+editions:
+  - id: 1.0.0
+# The beta notice is back (user, 2026-12-04, first as a cl007 hand edit; kept from
+# cl008 on, 2026-12-07). Its red Beta pill in the products menu has no Platform
+# feature yet (choreolabs-docs#131): tools/rebuild/hand-edits/agent-builder-beta.mjs
+# adds it to each run's built bundle.
+notices:
+  - text: Agent Builder is in beta.
+    level: info

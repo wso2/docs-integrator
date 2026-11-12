@@ -1,0 +1,5 @@
+label: Get Started
+position: 2
+customProps:
+  divider: true
+  icon: octicons/rocket-16

@@ -1,0 +1,4 @@
+label: Migrate
+position: 8
+customProps:
+  icon: octicons/arrow-switch-16

@@ -1,0 +1,4 @@
+label: Observe
+position: 7
+customProps:
+  icon: octicons/pulse-16

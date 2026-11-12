@@ -1,0 +1,6 @@
+# The site's Glossary of contract terms, at this product's section; last in
+# the sidebar, in this released version too (.scratch/glossary-model decision 22).
+label: Glossary
+href: docs:/glossary/#integration
+position: 999
+divider: true

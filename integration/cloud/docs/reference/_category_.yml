@@ -1,0 +1,5 @@
+label: Reference
+position: 10
+customProps:
+  divider: true
+  icon: octicons/list-unordered-16

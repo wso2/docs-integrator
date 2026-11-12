@@ -1,0 +1,4 @@
+label: Manage
+position: 6
+customProps:
+  icon: octicons/sliders-16

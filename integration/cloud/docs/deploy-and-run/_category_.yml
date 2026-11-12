@@ -1,0 +1,5 @@
+label: Deploy and Run
+position: 5
+customProps:
+  divider: true
+  icon: octicons/server-16

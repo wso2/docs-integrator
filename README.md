@@ -1,175 +1,75 @@
 # docs-integrator
 
-Documentation source for the WSO2 Integration Platform, built with
-Docusaurus. This repo publishes several product branches as one merged
-multi-product site:
+The Integration (Cloud and Integrator), Agent Builder and Integration Platform Cloud documentation for Choreo Labs Docs, published at https://choreolabs.com/documentation.
 
-| Branch | Product | Path |
+## Write on `docs-v2`
+
+Write on `docs-v2`, and open your pull requests to it. That is the content Choreo Labs Docs is built from.
+
+The legacy branches keep the old site until it goes offline. Nothing converts them any more: a change made on a legacy branch after its cutover tag does not reach Choreo Labs Docs. Make that change on `docs-v2` too.
+
+| Legacy branch | Converted up to the tag |
+|---|---|
+| `main` | `docs-v2-cutover/main` |
+| `saas` | `docs-v2-cutover/saas` |
+| `choreo-cloud` | `docs-v2-cutover/choreo-cloud` |
+| `wso2-integrator` | `docs-v2-cutover/wso2-integrator` |
+| `choreo-agent-builder` | `docs-v2-cutover/choreo-agent-builder` |
+
+To list the changes made on a legacy branch after its cutover tag:
+
+```bash
+git fetch origin --tags
+git log --oneline docs-v2-cutover/main..origin/main
+git log --oneline docs-v2-cutover/saas..origin/saas
+git log --oneline docs-v2-cutover/choreo-cloud..origin/choreo-cloud
+git log --oneline docs-v2-cutover/wso2-integrator..origin/wso2-integrator
+git log --oneline docs-v2-cutover/choreo-agent-builder..origin/choreo-agent-builder
+```
+
+## Layout
+
+| Branch | Doc space folder | Edition folders |
 |---|---|---|
-| `saas` | WSO2 Cloud | `/saas/` |
-| `wso2-integrator` | WSO2 Integrator (self-hosted) | `/integrator/` |
-| `wso2-connectors` | Connectors catalog | `/connectors/` |
+| `docs-v2` | `agent-builder/` | `1.0.0/` (Agent Builder 1.0.0), `next/` (Agent Builder next) |
+| `docs-v2` | `devant/` (unlisted) | `cloud/` (Integration Platform Cloud) |
+| `docs-v2` | `integration/` | `5.0.0/` (Integrator 5.0.0), `5.1.0/` (Integrator 5.1.0), `cloud/` (Integration Cloud) |
 
-**You are on `main`.** This branch carries no real product content —
-it's the shared-theme/governance source of truth every product branch
-forks from and syncs shared pieces out of, plus a placeholder `docs/`
-scaffold that demonstrates every doc-authoring convention this repo
-uses. See [MAINTENANCE.md](MAINTENANCE.md) for the full branch model
-(what `main` is for, in detail, is its own section there).
+Each Doc space folder holds:
 
-## Repository Layout
+- `docspace.yaml`, the Doc space manifest: its Editions, their order and its menus.
+- One Edition folder per Edition, each with:
+  - `edition.yaml`: which Edition the folder is (Doc space, id, name, variables). The tools read this file, not the folder's name or the branch's name.
+  - `docs/`: the pages. The folders are the menu.
+  - `assets/`: images and downloads.
+  - `redirects.yaml`: pages that moved.
 
-- `en/` — Docusaurus site source (docs, theme, components, config)
-- `en/docs/` — on `main`, a placeholder scaffold (see `en/docs/homepage/`,
-  `en/docs/workflows/`, and the rest) rather than real product docs
-- `en/src/theme-shared/`, `en/src/theme/`, `en/src/components/*` — the
-  shared theme (see "Theme & shared governance" below)
-- `scripts/preview-all-sites.mjs` — local multi-branch preview (see
-  "Local testing" below)
-- `MAINTENANCE.md` — branch/release model, what's shared vs. per-branch
-- `CONTRIBUTING.md` — Golden Rules, doc structure conventions, PR scenarios
-- `AGENTS.md` — pre-flight checklist for AI-assisted doc changes
-- `HOW_TO_WRITE_A_GUIDE.md` — frontmatter checklist for `guides/` content
-- `issue_template.md`, `pull_request_template.md` — issue/PR templates
+A `next/` folder is the next version, not published yet.
 
-## Prerequisites
+## Preview your change
 
-- Node.js `>= 20`
-- npm `>= 10`
-
-## Quick Start
+You need Node.js 22 or later. No login is needed: the tools are the public npm package `@choreolabs/docs`.
 
 ```bash
-npm install        # once, from the repo root
-cd en
-npm run start -- --host localhost
+npx @choreolabs/docs preview <doc space>/<edition folder>
 ```
 
-Open the local URL Docusaurus prints (usually `http://localhost:3000`).
+For example, `npx @choreolabs/docs preview agent-builder/1.0.0`. It serves the Edition at http://localhost:3000, in the menus of the published site, and reloads when you save.
 
-## Common Commands
-
-Run these from `en/`:
+## Check your change
 
 ```bash
-npm run start      # local dev server (hot reload)
-npm run build      # production build in en/build
-npm run serve      # serve that build locally
-npm run typecheck  # TypeScript checks
-npm run clear      # clear the Docusaurus cache
+npx @choreolabs/docs check <doc space>/<edition folder> --base origin/docs-v2
 ```
 
-## Local testing
+It runs the checks a pull request runs. The last line says `Result: pass` or `Result: fail`. Pull requests have no automatic checks yet; they come with the next Platform release.
 
-A single branch's `npm run start`/`npm run build` only shows that one
-branch in isolation — no product switcher, no cross-product links, no
-version pill. To check something the way it actually publishes (all
-product branches merged into one site), run from the repo root:
+## Notes for this repo
 
-```bash
-npm run preview:all              # build + merge + serve saas, wso2-integrator, wso2-connectors
-npm run preview:all -- --dev     # faster: separate dev servers, no merge/cross-links
-npm run preview:all saas         # only specific branches
-```
+- The pages say "WSO2 Integrator" and "WSO2 Cloud", the products' names. "Integration" is the Doc space's name on Choreo Labs Docs.
 
-This spins up a dedicated git worktree per branch under the OS temp
-directory (never touches whichever branch you currently have checked
-out) — see `scripts/preview-all-sites.mjs`'s own header comment for
-the full mechanics, including a Windows/Git-Bash `BASE_URL`
-path-mangling bug it specifically works around.
+## Help
 
-## Theme & shared governance
+`npx @choreolabs/docs help` lists the tasks and the commands; `npx @choreolabs/docs help write-a-page` is the place to start. Agents: see `AGENTS.md`.
 
-`main` is the canonical source for everything that should look and
-behave the same across every product branch: the visual theme
-(`en/src/theme-shared/`, `en/src/theme/`), shared reusable components
-(`PaletteCard`, `PaletteIcon`, `IconGallery`, `SearchBar`,
-`SidebarProductHeader`, `GuidesCatalog`, and more — see
-`en/src/components/`), and governance docs (this file's siblings:
-`MAINTENANCE.md`, `CONTRIBUTING.md`, `AGENTS.md`,
-`HOW_TO_WRITE_A_GUIDE.md`, `UI_UX_GUIDELINES.md`).
-
-A push to `main` touching any of these triggers
-`.github/workflows/sync-theme.yaml`, which opens a PR against every
-product branch in its matrix with the change. The exact file list is
-`sync-theme.yaml`'s own `SHARED_PATHS` — see MAINTENANCE.md's "Shared
-theme & shared governance" section for the model this fits into, and
-why `main` (not any one product branch) is the source.
-
-**Not shared, deliberately per-branch:** `en/docusaurus.config.ts`
-(navbar/footer content, plugins), `en/src/pages/index.tsx` +
-`index.module.css` (the homepage), `en/docs/` itself (real content),
-and this README.
-
-## Adding a new product
-
-Short version — see MAINTENANCE.md's "Onboarding a new product" table
-for the authoritative checklist, and
-[`docs/workflows/workflows.md`](en/docs/workflows/workflows.md) (or
-`/workflows` on a running build) for a full worked example and the
-deep dive on path/workflow configuration:
-
-1. **New branch:** `git checkout main && git checkout -b wso2-<product>`, push it.
-2. **New docs content:** replace `en/docs/`'s placeholder scaffold
-   with the product's real sections — each new top-level folder needs
-   `sidebar_position`, an explicit `_category_.json`, and (if it has
-   2+ docs) its own `<folder>/<folder>.md` index page. See
-   `CONTRIBUTING.md`'s "Doc structure conventions" and this branch's
-   own scaffold (`en/docs/section-1/`, `en/docs/section-2/`, etc.) for
-   worked examples of every convention.
-3. **Path setup** (`.github/workflows/staging_sync.yaml`, edited on
-   `main`): add the branch to `on.push.branches`, add a case to the
-   `BASE_URL` `case` statement giving it its own subpath (e.g.
-   `/integration-platform/docs/<product>/` — no product owns the bare
-   family root), and a matching `Deploy ... (staging/<subpath>)` step.
-4. **Workflow edits, elsewhere:**
-   - `scripts/preview-all-sites.mjs`'s `SITES` map — add an entry so
-     local multi-branch preview includes it.
-   - `en/src/components/SidebarProductHeader`'s `PRODUCTS` map — add
-     label/description/icon/path so it appears in the product switcher.
-   - `en/src/theme/DocSidebar/Desktop/icons.tsx`'s `ICONS_BY_LABEL` —
-     add an entry per real top-level category label, so the sidebar's
-     icon rail doesn't fall back to a generic dot.
-   - `.github/workflows/sync-theme.yaml`'s matrix — add the branch so
-     it starts receiving the shared theme.
-   - This file's branch table above, and `MAINTENANCE.md`'s /
-     `CONTRIBUTING.md`'s branch tables.
-5. **Homepage:** replace the placeholder `sections`/`quickLinks`
-   arrays in `en/src/pages/index.tsx` with the product's own —
-   see `docs/homepage/homepage.md` for what lives where.
-6. **Versioning**, if the product needs release-versioned docs: see
-   MAINTENANCE.md's Versioning row and CONTRIBUTING.md's "I'm cutting
-   a new wso2-integrator release version" for the step-by-step.
-
-## Content conventions
-
-Before touching `en/docs/`, read `CONTRIBUTING.md`'s "Golden Rules"
-and "Doc structure conventions", and `AGENTS.md`'s pre-flight
-checklist if you're making the change with AI assistance. In short:
-every doc needs an explicit `slug:`; every folder with 2+ docs needs
-an index page and an explicit `_category_.json`; verify with a real
-`npx docusaurus build` (from `en/`), not a visual skim.
-
-## Working with AI Agents
-
-AI-assisted contributions are welcome — `AGENTS.md`'s checklist is the
-starting point for any AI-assisted change to `en/docs/`. When opening
-a PR with AI-assisted changes, treat the output as a draft (a human
-reviewer verifies technical accuracy against source code and official
-docs, and confirms nothing secret was committed), and note in the PR
-description roughly what was AI-assisted and what you manually
-verified.
-
-## Troubleshooting
-
-- `npm run dev` fails: this project uses `npm run start`, not `dev`.
-- Dependency issues: delete `node_modules` and `package-lock.json`,
-  then run `npm install` again.
-- Node version mismatch: run `nvm use 20`.
-- `npm run preview:all` fails on a fresh clone: it needs each branch's
-  own `npm install` inside its worktree, which it does automatically
-  unless you pass `--skip-install`.
-
-## License
-
-Apache 2.0. See `LICENSE`.
+Licensed under the Apache License 2.0 (`LICENSE`).

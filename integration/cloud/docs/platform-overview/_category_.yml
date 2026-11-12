@@ -1,0 +1,5 @@
+label: Platform Overview
+position: 1
+customProps:
+  divider: true
+  icon: octicons/apps-16

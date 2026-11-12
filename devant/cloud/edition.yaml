@@ -1,0 +1,9 @@
+# Integration Platform: cloud.
+# Written by tools/rebuild/edition-folders.mjs (Edition layout: folders).
+schemaVersion: 1
+docSpace: devant
+id: cloud
+name: Integration Platform Cloud
+variables:
+  productName: WSO2 Integrator
+  displayName: Integration Platform

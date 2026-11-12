@@ -1,0 +1,5 @@
+label: Manage
+position: 6
+customProps:
+  divider: true
+  icon: octicons/sliders-16

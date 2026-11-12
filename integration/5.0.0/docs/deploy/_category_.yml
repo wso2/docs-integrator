@@ -1,0 +1,4 @@
+label: Deploy
+position: 6
+customProps:
+  icon: octicons/server-16

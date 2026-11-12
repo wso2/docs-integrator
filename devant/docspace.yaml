@@ -1,0 +1,24 @@
+# Doc space manifest (schemas/docspace.schema.json in the Platform).
+# The Other Clouds Doc space Integration Platform, formerly Devant (.scratch/new-cloud-model decisions 5, 14
+# and 25): the old Cloud of Integration, WSO2 Cloud's Integration Platform
+# (wso2/docs-integrator saas, live at wso2.com/integration-platform/docs/saas/),
+# as the Doc space integration held it until Choreo Integration replaced it.
+schemaVersion: 1
+slug: devant
+displayName: Integration Platform
+# Unlisted: in no products menu or Docs section, out of every wider search,
+# noindex and out of the sitemap; reached from the Landing page's Other Clouds bar.
+# Named as its console names it, with no old brand shown (decision 25).
+listed: false
+owners:
+  team: integration-docs
+repo: hevayo/docs-integrator
+editLinks: true
+issues:
+  repo: wso2/docs-integrator
+# No team notice (decision 25 drops decision 11's): the Landing bar presents it as a
+# cloud of its own, not as an older one.
+# The old console (decision 17): the Action button Integration's Cloud had.
+cta: { icon: oxygen/bolt, label: Try it, url: "https://console.devant.dev/signup" }
+editions:
+  - id: cloud
