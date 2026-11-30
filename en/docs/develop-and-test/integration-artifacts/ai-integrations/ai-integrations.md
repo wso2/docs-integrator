@@ -40,11 +40,6 @@ Choreo Integrator lets you build AI-powered integrations, including direct LLM c
   <p class="palette-card-desc">Experimental. Write the function body in plain English. The LLM returns a value that conforms to your declared return type.</p>
 </PaletteCard>
 
-<PaletteCard icon="ai-building-blocks" href="/develop-and-test/integration-artifacts/ai-integrations/ai-building-blocks">
-  <h3 class="palette-card-title">AI Building Blocks</h3>
-  <p class="palette-card-desc">The shared connections every AI feature is built from, starting with model providers.</p>
-</PaletteCard>
-
 </PaletteGrid>
 
 ## Getting started
