@@ -39,12 +39,11 @@ A new library with no artifacts shows the Copilot composer instead. Describe wha
 
 Click the **+ Add Artifacts** button at the top right of the canvas to add a new component to your library. This opens the **Library Artifacts** view, which lists all available artifact types that can be created in a library:
 
+- **Agent Definition**
+- **Agent Tool**
 - **Function**
 - **Data Mapper**
 - **Type**
-- **Connection**
-- **Agent**
-- **Agent Definition**
 - **Configuration**
 
 <ThemedImage
