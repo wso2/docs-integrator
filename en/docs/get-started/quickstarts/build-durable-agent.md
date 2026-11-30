@@ -73,10 +73,10 @@ Creating the agent is also where you describe it: the model it thinks with, its 
 
 1. The project opens on the new `ClaimHandler` integration. Under **Or start from scratch**, click **Add Agent**.
 
-2. In the **Add Agent** dialog, select **Create Durable Agent**.
+2. In the **Add Agent** dialog, under **Create New Agent**, select **Durable Agent**.
 
    <ThemedImage
-      alt="The Add Agent dialog with Create Agent, Create Durable Agent, and Create Agent Definition under Create New, with Create Durable Agent highlighted."
+      alt="The Add Agent dialog with Agent and Durable Agent under Create New Agent, with Durable Agent highlighted."
       sources={{
          light: useBaseUrl('/img/get-started/build-durable-agent/add-agent-dialog-v1.0.png'),
          dark: useBaseUrl('/img/get-started/build-durable-agent/add-agent-dialog-v1.0.png'),
@@ -103,7 +103,7 @@ Creating the agent is also where you describe it: the model it thinks with, its 
       }}
    />
 
-7. **Input Data Type** is the structured payload each run starts with. Create the claim record here: click the field, select **Create New Type**, and on the **Create from scratch** tab keep **Kind** as **Record**, set **Name** to `ExpenseClaim`, then click **+** next to **Fields** and add:
+7. **Input Data Type** is the structured payload each run starts with, so create the claim record it will hold: in the Explorer, next to **Types**, click **Add Type**. On the **Create from scratch** tab, keep **Kind** as **Record**, set **Name** to `ExpenseClaim`, then click **+** next to **Fields** and add:
 
    | Field     | Type      |
    |-----------|-----------|
@@ -120,7 +120,9 @@ Creating the agent is also where you describe it: the model it thinks with, its 
       }}
    />
 
-9. Click **Create Agent**.
+9. Back on the **Create Durable Agent** form, click the **Input Data Type** field and select the `ExpenseClaim` type from the suggestions.
+
+10. Click **Create Agent**.
 
    <ThemedImage
       alt="The Create Durable Agent form with Input Data Type set to ExpenseClaim and the Create Agent button highlighted."
