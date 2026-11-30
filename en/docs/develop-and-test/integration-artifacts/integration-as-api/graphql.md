@@ -25,6 +25,15 @@ GraphQL service support is currently in beta.
 
 1. Select the **+** **Add Artifacts** button in the canvas or select **+** next to **Entry Points** in the sidebar.
 2. In the **Artifacts** panel, select **GraphQL Service** under **Integration as API**.
+
+   <ThemedImage
+       alt="Artifacts panel with GraphQL Service highlighted under Integration as API"
+       sources={{
+           light: useBaseUrl('/img/develop/integration-artifacts/service/graphql-service/select-graphql-service.png'),
+           dark: useBaseUrl('/img/develop/integration-artifacts/service/graphql-service/select-graphql-service.png'),
+       }}
+   />
+
 3. In the **Create GraphQL Service** form, fill in the following fields:
 
    <ThemedImage

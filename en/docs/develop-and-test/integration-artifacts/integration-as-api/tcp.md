@@ -25,6 +25,15 @@ TCP service support is currently in beta.
 
 1. In the design view, select **Add Artifact**.
 2. Select **TCP Service** under **Integration as API**.
+
+<ThemedImage
+    alt="Artifacts page with TCP Service highlighted under Integration as API"
+    sources={{
+        light: useBaseUrl('/img/develop/integration-artifacts/service/tcp-service/select-tcp-service.png'),
+        dark: useBaseUrl('/img/develop/integration-artifacts/service/tcp-service/select-tcp-service.png'),
+    }}
+/>
+
 3. Fill in the creation form fields and select **Create**.
 
 <ThemedImage
