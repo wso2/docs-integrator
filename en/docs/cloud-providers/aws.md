@@ -175,6 +175,7 @@ Use AI models hosted on AWS, so your data stays in your AWS account.
     <p class="palette-card-desc">Let AI answer from your documents using retrieval-augmented generation, with your source documents in S3.</p>
     <div class="palette-chip-row">
       <PaletteChip href="/develop-and-test/integration-artifacts/ai-integrations/ai-building-blocks/knowledge-bases#aws-bedrock">Bedrock knowledge bases</PaletteChip>
+      <PaletteChip href="/develop-and-test/integration-artifacts/ai-integrations/ai-building-blocks/vector-stores#amazon-opensearch">OpenSearch</PaletteChip>
       <PaletteChip href="/develop-and-test/integration-artifacts/ai-integrations/ai-building-blocks/vector-stores#amazon-s3-vectors">S3 Vectors</PaletteChip>
       <PaletteChip href="/develop-and-test/integration-artifacts/ai-integrations/ai-building-blocks/data-loaders#aws-s3-text-data-loader">S3 data loader</PaletteChip>
     </div>
