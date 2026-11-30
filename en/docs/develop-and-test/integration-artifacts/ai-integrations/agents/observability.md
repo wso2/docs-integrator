@@ -1,5 +1,6 @@
 ---
-sidebar_position: 5
+sidebar_position: 7
+sidebar_custom_props: { separatorBefore: "Visibility & Control" }
 title: Observe Agent Behavior
 description: Use the built-in dev-time trace server in the Choreo Integrator to observe LLM and tool calls as your agent runs.
 keywords: [choreo integrator, observability, tracing, ai agents, dev-time trace, traces]
@@ -32,7 +33,7 @@ If your agent is built with the [AI Chat Agent wizard](create-an-agent.md), the 
 Click the toggle to turn it on. The label changes to **Tracing: On** and a confirmation notification appears in the bottom-right.
 
 <ThemedImage
-    alt="AI Chat Agent canvas with the toggle now showing 'Tracing: On' and a 'Tracing enabled.' notification at the bottom-right."
+    alt="AI Chat Agent canvas with the toggle now showing 'Tracing: On'."
     sources={{
         light: useBaseUrl('/img/genai/develop/agents/observability/02-tracing-toggle-on.png'),
         dark: useBaseUrl('/img/genai/develop/agents/observability/02-tracing-toggle-on.png'),
@@ -268,7 +269,7 @@ The detail pane has a **Search all sections...** field that filters within the c
 Traces are useful beyond the editor, in bug reports, regression baselines, or evaluation runs. The trace viewer can export in two formats:
 
 - **JSON.** The full trace as structured data. Best for archiving, sharing in a bug report, or comparing two runs.
-- **Evalset.** The trace converted into an evaluation set you can run later through the testing framework. See [Evaluations](evaluations/evaluations.md) for the full workflow.
+- **Evalset.** The trace converted into an evaluation set you can run later through the testing framework. See [Evaluations](../../../test/evaluations/evaluations.md) for the full workflow.
 
 You can export a single trace or every trace in a chat session.
 
@@ -374,6 +375,6 @@ To switch back to the dev-time viewer from either provider, change the import to
 
 ## What's next
 
-- **[Evaluations](evaluations/evaluations.md)** — turn observed behavior into automated regression checks.
+- **[Evaluations](../../../test/evaluations/evaluations.md)** — turn observed behavior into automated regression checks.
 - **[Tools](tools.md)** — clear tool descriptions are the biggest lever on what shows up in traces.
 - **[Memory](memory.md)** — every turn's memory contents appear in the LLM call spans.

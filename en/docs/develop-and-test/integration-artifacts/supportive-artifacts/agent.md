@@ -88,7 +88,7 @@ public function main() returns error? {
 After generation, you can configure the following aspects of the agent the same way as for a Chat Agent Service:
 
 - [Agent behavior, including role, instructions, query, and input/output bindings](../ai-integrations/agents/create-an-agent.md#configure-agent-behavior)
-- [Model provider](../ai-integrations/ai-building-blocks/model-providers.md)
+- [Model provider](../ai-integrations/model-providers.md)
 - [Tool integration](../ai-integrations/agents/tools.md)
 - [Memory configuration](../ai-integrations/agents/memory.md)
 - [Observability and tracing](../ai-integrations/agents/observability.md)

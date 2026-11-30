@@ -418,7 +418,7 @@ When you add a Model Provider, the picker lists the supported provider implement
     }}
 />
 
-For provider-specific configuration, model selection, and usage patterns, see [Model providers](../../../develop-and-test/integration-artifacts/ai-integrations/ai-building-blocks/model-providers.md).
+For provider-specific configuration, model selection, and usage patterns, see [Model providers](../../../develop-and-test/integration-artifacts/ai-integrations/model-providers.md).
 
 ### Agent
 

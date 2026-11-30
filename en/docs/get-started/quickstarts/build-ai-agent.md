@@ -112,7 +112,7 @@ The cloud editor creates a default integration for you, so you don't need to nam
 
 :::tip Default model provider
 
-By default, the agent is configured to use the **Default Choreo Model Provider**. If you want to use a different LLM, see [Model providers](../../develop-and-test/integration-artifacts/ai-integrations/ai-building-blocks/model-providers.md) for the full list of supported providers (OpenAI, Azure OpenAI, Anthropic, and others).
+By default, the agent is configured to use the **Default Choreo Model Provider**. If you want to use a different LLM, see [Model providers](../../develop-and-test/integration-artifacts/ai-integrations/model-providers.md) for the full list of supported providers (OpenAI, Azure OpenAI, Anthropic, and others).
 
 If you are using the Default Choreo Model Provider, the access token is obtained through [Choreo Integrator Copilot](../../editor/copilot/copilot.md). If you have not already signed in, you will be prompted to do so.
 :::

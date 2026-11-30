@@ -18,10 +18,10 @@ This page describes the supported tool types, how to add them to an agent, and h
 
 ## Add a tool
 
-To add a tool to an agent, click the **+** button on the **AI Agent** node in the agent canvas.
+To add a tool to an agent, click **Add Tool** on the **AI Agent** node in the agent canvas.
 
 <ThemedImage
-    alt="The + button on the AI Agent node in the agent canvas, used to open the Add Tool panel."
+    alt="The Add Tool button on the AI Agent node in the agent canvas, used to open the Add Tool panel."
     sources={{
         light: useBaseUrl('/img/genai/develop/agents-v5.1/tools/01-add-tool-trigger-v5.1.png'),
         dark: useBaseUrl('/img/genai/develop/agents-v5.1/tools/01-add-tool-trigger-v5.1.png'),
@@ -31,7 +31,7 @@ To add a tool to an agent, click the **+** button on the **AI Agent** node in th
 This opens the **Add Tool** panel, where you can choose how to add capabilities to the agent.
 
 <ThemedImage
-    alt="The Add Tool panel listing Use Connection, Use Function, Use Agent, Use MCP Server, and Create Custom Tool, each with a one-line description."
+    alt="The Add Tool panel listing Use Connector, Use Function, Use Agent, Use MCP Server, Use Knowledge Base, and Create Custom Tool, each with a one-line description."
     sources={{
         light: useBaseUrl('/img/genai/develop/agents-v5.1/tools/02-add-tool-panel-v5.1.png'),
         dark: useBaseUrl('/img/genai/develop/agents-v5.1/tools/02-add-tool-panel-v5.1.png'),
@@ -42,20 +42,21 @@ The following tool integration options are available:
 
 | Option | Description |
 |---|---|
-| **Use Connection** | Use an existing Choreo Integrator connector such as Salesforce, Gmail, MySQL, or GitHub. Each connector operation becomes available as an agent tool. |
+| **Use Connector** | Use an existing Choreo Integrator connector such as Salesforce, Gmail, MySQL, or GitHub. Each connector operation becomes available as an agent tool. |
 | **Use Function** | Expose an existing project function or standard library function as an agent tool. |
 | **Use Agent** | Delegate to another agent, wrapped as a tool, so this agent can hand off requests and use the response. |
 | **Use MCP Server** | Connect to tools hosted on a remote MCP server, including custom, community, or SaaS MCP endpoints. |
+| **Use Knowledge Base** | Search or add documents to a knowledge base in your integration, wrapped as a retrieve or ingest tool. |
 | **Create Custom Tool** | Define a new tool by specifying its name, description, parameters, and return type directly from the UI. |
 
 Each option opens a dedicated configuration panel for setting up the selected tool type.
 
 ## 1. Use connection
 
-Selecting **Use Connection** opens the **Add Tool - Use Connection** panel, listing connectors to pick an existing connection or browse a connector's actions.
+Selecting **Use Connector** opens the **Add Tool - Use Connector** panel, listing connectors to pick an existing connection or browse a connector's actions.
 
 <ThemedImage
-    alt="The Add Tool - Use Connection panel with a Search connectors box, an All Categories dropdown, and a Popular category (12) listing HTTP, Salesforce, SAP, Snowflake, PostgreSQL, MySQL, MS SQL, Kafka Producer, AWS S3, GitHub, Slack, and Google Sheets."
+    alt="The Add Tool - Use Connector panel with a Search connectors box, an All Categories dropdown, and a Popular category (12) listing HTTP, Salesforce, SAP, Snowflake, PostgreSQL, MySQL, MS SQL, Kafka Producer, AWS S3, GitHub, Slack, and Google Sheets."
     sources={{
         light: useBaseUrl('/img/genai/develop/agents-v5.1/tools/03-use-connection-popular-v5.1.png'),
         dark: useBaseUrl('/img/genai/develop/agents-v5.1/tools/03-use-connection-popular-v5.1.png'),
@@ -73,7 +74,7 @@ The panel provides the following options for finding a connector:
 Choosing a category from the **All Categories** dropdown filters the list to show only the connectors in that category.
 
 <ThemedImage
-    alt="The Add Tool - Use Connection panel filtered to the Network category (9), listing HTTP, GraphQL, WebSocket, MCP Streamable HTTP, FTP, TCP, UDP, SOAP 1.1, and SOAP 1.2."
+    alt="The Add Tool - Use Connector panel filtered to the Network category (9), listing HTTP, GraphQL, WebSocket, MCP Streamable HTTP, FTP, TCP, UDP, SOAP 1.1, and SOAP 1.2."
     sources={{
         light: useBaseUrl('/img/genai/develop/agents-v5.1/tools/04-use-all-connection-v5.1.png'),
         dark: useBaseUrl('/img/genai/develop/agents-v5.1/tools/04-use-all-connection-v5.1.png'),
@@ -87,7 +88,7 @@ Select a connector from the **Popular** list, a category such as **AI & Machine 
 After selecting a connector, Choreo Integrator lists its available operations, searchable by name:
 
 <ThemedImage
-    alt="The Add Tool - Use Connection panel showing the HTTP connector's operations, with a Search 22 actions box and a list including Delete, Execute, Forward, Get, Get next promise, Get promised response, Get response, and Has promise, each with a short description."
+    alt="The Add Tool - Use Connector panel showing the HTTP connector's operations, with a Search 22 actions box and a list including Delete, Execute, Forward, Get, Get next promise, Get promised response, Get response, and Has promise, each with a short description."
     sources={{
         light: useBaseUrl('/img/genai/develop/agents-v5.1/tools/05-use-connection-actions-v5.1.png'),
         dark: useBaseUrl('/img/genai/develop/agents-v5.1/tools/05-use-connection-actions-v5.1.png'),
@@ -121,7 +122,7 @@ Use this option when a suitable pre-built or generated connector already exists,
 Selecting **Use Function** opens the **Add Tool - Use Function** panel, with a **Search functions** box at the top and the available functions grouped into collapsible sections.
 
 <ThemedImage
-    alt="The Add Tool - Use Function panel with a Search functions box. Sections: Within Project, showing the current integration (ai_applications) and a + Create Function action, collapsed Standard Library, and Extended Library expanded showing functions grouped by module, such as client.config (constructHTTPClientConfig), azure_eventhub (createRandomUUIDWithoutHyphens), and others grouped by the connector module name."
+    alt="The Add Tool - Use Function panel with a Search functions box. Sections: Current Integration with a + Create Function action, collapsed Standard Library, and Extended Library expanded showing functions grouped by module, such as azure_eventhub (createRandomUUIDWithoutHyphens), client.config (constructHTTPClientConfig), and others grouped by the connector module name."
     sources={{
         light: useBaseUrl('/img/genai/develop/agents-v5.1/tools/07-use-function-panel-v5.1.png'),
         dark: useBaseUrl('/img/genai/develop/agents-v5.1/tools/07-use-function-panel-v5.1.png'),
@@ -131,7 +132,7 @@ Selecting **Use Function** opens the **Add Tool - Use Function** panel, with a *
 Expanding **Standard Library** lists Ballerina standard library functions grouped by module.
 
 <ThemedImage
-    alt="The Add Tool - Use Function panel with Standard Library expanded, showing modules regex, data.yaml, yaml, and auth, each listing their functions."
+    alt="The Add Tool - Use Function panel with Standard Library expanded, showing modules regex, yaml, np, and test, each listing their functions."
     sources={{
         light: useBaseUrl('/img/genai/develop/agents-v5.1/tools/08-use-function-stdlib-v5.1.png'),
         dark: useBaseUrl('/img/genai/develop/agents-v5.1/tools/08-use-function-stdlib-v5.1.png'),
@@ -142,8 +143,8 @@ The panel provides the following sections for selecting a function:
 
 | Section | Description |
 |---|---|
-| **Within Project** | Functions defined within your own project, including [natural functions](../natural-functions/natural-functions.md). Click **+ Create Function** to author a new one inline. |
-| **Standard Library** | Ballerina standard library functions, grouped by module (for example `regex`, `data.yaml`, `yaml`, `auth`). |
+| **Current Integration** | Functions defined within your own integration, including [natural functions](../natural-functions/natural-functions.md). Click **+ Create Function** to author a new one inline. |
+| **Standard Library** | Ballerina standard library functions, grouped by module (for example `regex`, `yaml`, `np`, `test`). |
 | **Extended Library** | Functions from connector modules available to the project (for example a configured connector's helper functions), grouped by module name. |
 
 Use **Search functions** to find a specific function by name across all three sections instead of browsing each one. Selecting a function opens its tool configuration:
@@ -227,7 +228,7 @@ The panel provides the following fields for creating a tool:
 | **Requires Approval** | No | Pauses the tool before it runs and waits for a person to approve the call. See [Gated Tools](gated-tools.md). |
 | **Advanced Configurations** | No | Additional settings such as visibility and Agent Identity client configuration. |
 
-After clicking **Create**, Choreo Integrator generates a stub function annotated with `@ai:AgentTool`. You can then implement the tool logic inside the generated function.
+After clicking **Create Tool**, Choreo Integrator generates a stub function annotated with `@ai:AgentTool`. You can then implement the tool logic inside the generated function.
 
 ## After adding a tool
 
@@ -376,4 +377,4 @@ Selecting **View** (or clicking the node) opens the tool's own flow view: for a 
 
 - **[Memory](memory.md)** — Make the agent’s tool calls remember earlier turns.
 - **[Observability](observability.md)** — See which tools the agent actually selects.
-- **[Evaluations](evaluations/evaluations.md)** — Learn how to prevent regressions in AI agent quality.
+- **[Evaluations](../../../test/evaluations/evaluations.md)** — Learn how to prevent regressions in AI agent quality.

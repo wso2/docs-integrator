@@ -18,7 +18,7 @@ This page describes how to attach an agent as a tool and how to configure the re
 Tools are attached from the agent node, so start by creating an agent or opening an existing one. Select the agent under **Agents** in the project tree to open its canvas.
 
 <ThemedImage
-    alt="The agent node canvas for aiAgent, showing the AI Agent node with an Add Memory button and the agent's role and instructions, and a + button on the edge of the node."
+    alt="The agent node canvas for blogReviewer, showing the AI Agent node with an Add Memory button and the agent's role and instructions, and an Add Tool button on the edge of the node."
     sources={{
         light: useBaseUrl('/img/genai/develop/agents/multi-agent/01-agent-node-canvas.png'),
         dark: useBaseUrl('/img/genai/develop/agents/multi-agent/01-agent-node-canvas.png'),
@@ -29,7 +29,7 @@ Tools are attached from the agent node, so start by creating an agent or opening
 If the canvas shows an `agent:run` node, you are looking at the integration flow that *uses* the agent, not the agent node itself. Click **Open Agent** on the to get there.
 
 <ThemedImage
-    alt="The Chat Agent Service flow showing Start, an agent:run node for aiAgent with an Open Agent button, and Return."
+    alt="The Chat Agent Service flow showing Start, an agent:run node for blogReviewer with an Open Agent button, and Return."
     sources={{
         light: useBaseUrl('/img/genai/develop/agents/multi-agent/02-integration-flow-open-agent.png'),
         dark: useBaseUrl('/img/genai/develop/agents/multi-agent/02-integration-flow-open-agent.png'),
@@ -39,10 +39,10 @@ If the canvas shows an `agent:run` node, you are looking at the integration flow
 
 ## Attach an agent as a tool
 
-1. Click the **+** button on the **AI Agent** node. The **Add Tool** panel opens with the available tool types.
+1. Click **Add Tool** on the **AI Agent** node. The **Add Tool** panel opens with the available tool types.
 
 <ThemedImage
-    alt="The Add Tool panel listing Use Connection, Use Function, Use Agent, Use MCP Server, and Create Custom Tool."
+    alt="The Add Tool panel listing Use Connector, Use Function, Use Agent, Use MCP Server, Use Knowledge Base, and Create Custom Tool."
     sources={{
         light: useBaseUrl('/img/genai/develop/agents/multi-agent/03-add-tool-panel.png'),
         dark: useBaseUrl('/img/genai/develop/agents/multi-agent/03-add-tool-panel.png'),
@@ -52,7 +52,7 @@ If the canvas shows an `agent:run` node, you are looking at the integration flow
 2. Select **Use Agent**, which delegates to another agent in your integration by wrapping it as a tool. For the other tool types, see [Tools](../tools.md).
 
 <ThemedImage
-    alt={"The Add Tool - Use Agent panel, headed \"Pick an agent from your integration to hand off requests to\", with a search box and an Agent section containing an Add Agent button."}
+    alt={"The Add Tool - Use Agent panel, headed \"Pick an agent from your integration to hand off requests to\", with a Search agents box and an Agent section listing taskSummarizer, with a + button to add a new agent."}
     sources={{
         light: useBaseUrl('/img/genai/develop/agents/multi-agent/04-use-agent-panel.png'),
         dark: useBaseUrl('/img/genai/develop/agents/multi-agent/04-use-agent-panel.png'),
@@ -61,10 +61,10 @@ If the canvas shows an `agent:run` node, you are looking at the integration flow
 
 Agents already instantiated in the integration are listed here and can be attached directly.
 
-3. If the agent you want doesn't exist yet, click **+ Add Agent** and choose where the new agent comes from.
+3. If the agent you want doesn't exist yet, click **+** next to **Agent** and choose where the new agent comes from.
 
 <ThemedImage
-    alt="The Add Agent dialog showing Create Agent, Create Agent Definition, and a Pre-built Agents section containing ReturnsPolicyAgent and customer_support_agent."
+    alt="The Add Agent dialog with the Agent option under Create New Agent and the Browse Agent Definitions option under Start from a Definition."
     sources={{
         light: useBaseUrl('/img/genai/develop/agents/multi-agent/05-add-agent-dialog.png'),
         dark: useBaseUrl('/img/genai/develop/agents/multi-agent/05-add-agent-dialog.png'),
@@ -75,9 +75,8 @@ The options are the same as when adding an agent as an artifact:
 
 | Option | Result |
 |---|---|
-| **Create Agent** | An agent instance created for this integration and used only here. |
-| **Create Agent Definition** | A reusable definition, and an instance of it attached as the tool. |
-| **Pre-built Agents** | An instance of a definition that already exists in this project or your organization. |
+| **Agent** (under **Create New Agent**) | An agent instance created for this integration and used only here. |
+| **Browse Agent Definitions** (under **Start from a Definition**) | An instance of a definition that already exists in this project or your organization. |
 
 For the fields in each path, see [Create an agent definition](../definitions/definitions.md#create-an-agent-definition).
 
@@ -99,7 +98,7 @@ Reuse is the simpler default. Create a new instance when the callers must not se
 Once an agent is selected, configure how the calling agent sees and invokes it.
 
 <ThemedImage
-    alt="The Use Agent configuration form for returnsPolicyAgent, with Tool Name, Description, the Requires Approval and Pass Agent Context checkboxes, and collapsed OAuth Client Configuration and Result Type sections."
+    alt="The Use Agent configuration form for taskSummarizer, with Tool Name, Description, the Requires Approval and Pass Agent Context checkboxes, and collapsed OAuth Client Configuration and Result Type sections."
     sources={{
         light: useBaseUrl('/img/genai/develop/agents/multi-agent/06-configure-tool.png'),
         dark: useBaseUrl('/img/genai/develop/agents/multi-agent/06-configure-tool.png'),

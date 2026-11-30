@@ -15,19 +15,14 @@ Choreo Integrator lets you build AI-powered integrations, including direct LLM c
 
 <PaletteGrid>
 
-<PaletteCard icon="ai-building-blocks" href="/develop-and-test/integration-artifacts/ai-integrations/ai-building-blocks">
-  <h3 class="palette-card-title">AI Building Blocks</h3>
-  <p class="palette-card-desc">The shared connections every AI feature is built from, starting with model providers.</p>
-</PaletteCard>
-
-<PaletteCard icon="quickstart" href="/develop-and-test/integration-artifacts/ai-integrations/direct-llm">
-  <h3 class="palette-card-title">Direct LLMs</h3>
-  <p class="palette-card-desc">The simplest AI block. Add a generate node to a flow, write a prompt, and bind the response to a typed value in a single round-trip.</p>
-</PaletteCard>
-
 <PaletteCard icon="agents" href="/develop-and-test/integration-artifacts/ai-integrations/agents">
   <h3 class="palette-card-title">AI Agents</h3>
   <p class="palette-card-desc">Autonomous LLM-driven agents that reason over a system prompt, call tools, and keep memory across turns. Covers reusable definitions, multi-agent systems, gated tools, observability, and evaluations.</p>
+</PaletteCard>
+
+<PaletteCard icon="agents" href="/develop-and-test/integration-artifacts/ai-integrations/voice-agent">
+  <h3 class="palette-card-title">Voice Agent</h3>
+  <p class="palette-card-desc">Expose an AI agent over a voice channel. Choreo Cloud handles speech-to-text and text-to-speech, so your service works only with text.</p>
 </PaletteCard>
 
 <PaletteCard icon="mcp" href="/develop-and-test/integration-artifacts/ai-integrations/mcp">
@@ -35,14 +30,19 @@ Choreo Integrator lets you build AI-powered integrations, including direct LLM c
   <p class="palette-card-desc">Expose a service as MCP tools for AI assistants, or use tools from external MCP servers in your agents.</p>
 </PaletteCard>
 
+<PaletteCard icon="quickstart" href="/develop-and-test/integration-artifacts/ai-integrations/direct-llm">
+  <h3 class="palette-card-title">Direct LLMs</h3>
+  <p class="palette-card-desc">The simplest AI block. Add a generate node to a flow, write a prompt, and bind the response to a typed value in a single round-trip.</p>
+</PaletteCard>
+
 <PaletteCard icon="natural-functions" href="/develop-and-test/integration-artifacts/ai-integrations/natural-functions">
   <h3 class="palette-card-title">Natural Functions</h3>
   <p class="palette-card-desc">Experimental. Write the function body in plain English. The LLM returns a value that conforms to your declared return type.</p>
 </PaletteCard>
 
-<PaletteCard icon="agents" href="/develop-and-test/integration-artifacts/ai-integrations/voice-agent">
-  <h3 class="palette-card-title">Voice Agent</h3>
-  <p class="palette-card-desc">Expose an AI agent over a voice channel. Choreo Cloud handles speech-to-text and text-to-speech, so your service works only with text.</p>
+<PaletteCard icon="ai-building-blocks" href="/develop-and-test/integration-artifacts/ai-integrations/ai-building-blocks">
+  <h3 class="palette-card-title">AI Building Blocks</h3>
+  <p class="palette-card-desc">The shared connections every AI feature is built from, starting with model providers.</p>
 </PaletteCard>
 
 </PaletteGrid>

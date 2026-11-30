@@ -1,5 +1,5 @@
 ---
-sidebar_position: 3
+sidebar_position: 4
 title: Generate Tests with AI
 description: Use Choreo Integrator Copilot to generate, review, and improve test cases during development.
 keywords: [choreo integrator, ai test generation, copilot, generate tests, ballerina test]

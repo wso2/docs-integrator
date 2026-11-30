@@ -1,5 +1,5 @@
 ---
-sidebar_position: 2.5
+sidebar_position: 6
 title: Gate Tools for Approval
 description: Gate a tool so a Choreo Integrator AI agent pauses for approval before it runs, then approve or reject and resume the run.
 keywords: [choreo integrator, gated tools, tool approval, approval gate, ai agents, tools]
@@ -41,7 +41,7 @@ Rejection is not simply a failure. The agent receives the rejection, along with 
 Gating is configured on the tool, not on the agent.
 
 1. Select the **AI Agent** node in the agent canvas.
-2. Click the **+** button to open the **Add Tool** panel.
+2. Click **Add Tool** to open the **Add Tool** panel.
 3. Choose how you want to add the tool. For details on each option, see [Tools](tools.md).
 
 <ThemedImage
@@ -98,16 +98,16 @@ Tools discovered from an MCP server are generated from the remote server's tool 
 Gating every call to a tool is often stricter than you need. A refund of 5 USD and a refund of 5000 USD are the same tool call, but only one of them needs a person's attention. **Approval Function** lets you decide for each call, based on the arguments the agent proposes.
 
 1. Tick **Requires Approval**.
-2. Set **Approval Function**, either by picking one of your project's own functions, or by typing a new name.
+2. Set **Approval Function**, either by picking one of your project's own functions, or by clicking **+ Add Approval Function** to create a new one.
 
 :::caution[The picker isn't filtered by signature]
 The function you pick for **Approval Function** must take the same parameters as the tool it gates and return `boolean`. The picker lists every function in your project, not just ones that match.
 :::
 
-Typing a new name has Choreo Integrator generate a function next to the tool with the correct signature and a placeholder body. Generating a function this way is only available while you are creating the tool. If you edit a tool that already exists, **Approval Function** offers only your project's functions to pick from, so create the function first, then select it.
+Clicking **+ Add Approval Function** opens the **New Approval Function** form. Keep or change the generated **Function Name**, then click **Add**. Choreo Integrator generates a function next to the tool with the correct signature (the tool's parameters, returning `boolean`) and a placeholder body. Generating a function this way is only available while you are creating the tool. If you edit a tool that already exists, **Approval Function** offers only your project's functions to pick from, so create the function first, then select it.
 
 <ThemedImage
-    alt="Approval Function field with a new function name typed in"
+    alt="Approval Function field set to the new function name refundNeedsReview, with the note Created when you save the tool"
     sources={{
         light: useBaseUrl('/img/genai/develop/agents/gated-tools/approval-function-field.png'),
         dark: useBaseUrl('/img/genai/develop/agents/gated-tools/approval-function-field.png'),

@@ -81,7 +81,7 @@ The integration opens on the **Design** tab with the Choreo Integrator Copilot. 
 
 By default, the agent is created with the WSO2 model provider. If you have not [signed in to Choreo Integrator Copilot](../../editor/copilot/copilot.md) yet, sign in when prompted. No third-party API key is required.
 
-To use a different LLM instead, see [Model providers](../../develop-and-test/integration-artifacts/ai-integrations/ai-building-blocks/model-providers.md) for the full list of supported providers (OpenAI, Anthropic, Azure OpenAI, and others).
+To use a different LLM instead, see [Model providers](../../develop-and-test/integration-artifacts/ai-integrations/model-providers.md) for the full list of supported providers (OpenAI, Anthropic, Azure OpenAI, and others).
 
 :::
 

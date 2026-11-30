@@ -59,10 +59,10 @@ Under **AI Integration**, select **Chat Agent Service**.
         }}
     />
 
-2. Fill in **Role**, **Instructions**, and leave **Model** as the **Default WSO2 Model Provider**.
+2. Fill in **Role**, **Instructions**, and leave **Model** as the **Default Choreo Model Provider**.
 
     <ThemedImage
-        alt="The Create Chat Agent Service form filled in with Role set to Blog Reviewer, Instructions filled in, and Model set to Default WSO2 Model Provider."
+        alt="The Create Chat Agent Service form filled in with Role set to Blog Reviewer, Instructions filled in, and Model set to Default Choreo Model Provider."
         sources={{
             light: useBaseUrl('/img/genai/develop/agents-v5.1/creating-an-agent/03-chat-agent-service-form-filled-v5.1.png'),
             dark: useBaseUrl('/img/genai/develop/agents-v5.1/creating-an-agent/03-chat-agent-service-form-filled-v5.1.png'),
@@ -201,26 +201,25 @@ You can add an inline agent within integration flows, such as automations, REST 
         }}
     />
 
-5. Select **+** to open the **Add Agent** dialog. It offers three ways to add an agent:
+5. Select **+** to open the **Add Agent** dialog. It offers two ways to add an agent:
 
-    | Option | Description |
-    |---|---|
-    | **Create Agent** | Create a one-off agent instance for this integration only. |
-    | **Create Agent Definition** | Create a reusable agent definition that can be shared and used to create agent instances with the same configuration across projects. |
-    | **Pre-built Agents** | Select from pre-built agents available at the project or organization level. |
+    | Section | Option | Description |
+    |---|---|---|
+    | **Create New Agent** | **Agent** | Create an agent for this integration that uses an LLM to understand a request, reason about it, and call tools. |
+    | **Start from a Definition** | **Browse Agent Definitions** | Reuse an agent definition published in this project or your organization. |
 
     <ThemedImage
-        alt="The Add Agent dialog with Create Agent, Create Agent Definition, and an empty Pre-built Agents section."
+        alt="The Add Agent dialog with the Agent option under Create New Agent and the Browse Agent Definitions option under Start from a Definition."
         sources={{
             light: useBaseUrl('/img/genai/develop/agents-v5.1/creating-an-agent/10-add-agent-modal-v5.1.png'),
             dark: useBaseUrl('/img/genai/develop/agents-v5.1/creating-an-agent/10-add-agent-modal-v5.1.png'),
         }}
     />
 
-6. Select **Create Agent**. This opens the same **Role**, **Instructions**, **Model**, and advanced configuration fields as the Chat Agent Service form (see [Create a chat agent](#create-a-chat-agent) above), ending with an **Agent Name** field instead of a service base path.
+6. Under **Create New Agent**, select **Agent**. This opens the **Create Agent** form with the same **Model**, **Role**, **Instructions**, and advanced configuration fields as the Chat Agent Service form (see [Create a chat agent](#create-a-chat-agent) above), starting with an **Agent Name** field and without a service base path.
 
     <ThemedImage
-        alt="The empty Create Agent form with Role, Instructions, Model, and Maximum Iterations fields."
+        alt="The empty Create Agent form with Agent Name, Model, Role, and Instructions fields and the Create Agent button."
         sources={{
             light: useBaseUrl('/img/genai/develop/agents-v5.1/creating-an-agent/11-create-agent-form-empty-v5.1.png'),
             dark: useBaseUrl('/img/genai/develop/agents-v5.1/creating-an-agent/11-create-agent-form-empty-v5.1.png'),
@@ -230,7 +229,7 @@ You can add an inline agent within integration flows, such as automations, REST 
 7. Fill in **Role**, **Instructions**, and **Agent Name**, then select **Create Agent**.
 
     <ThemedImage
-        alt="The Create Agent form scrolled down to Verbose, Tool Loading Strategy, Execute Tool Calls In Parallel, and the Agent Name field."
+        alt="The Create Agent form with Advanced Configurations expanded, showing Maximum Iterations, Verbose, Tool Loading Strategy, and Execute Tool Calls In Parallel."
         sources={{
             light: useBaseUrl('/img/genai/develop/agents-v5.1/creating-an-agent/12-create-agent-form-name-v5.1.png'),
             dark: useBaseUrl('/img/genai/develop/agents-v5.1/creating-an-agent/12-create-agent-form-name-v5.1.png'),
@@ -246,7 +245,7 @@ You can add an inline agent within integration flows, such as automations, REST 
     | **Context** | No | Additional context that can be used during agent tool execution. Defaults to `new()`. |
     | **Result** | Yes | Name of the result variable. |
 
-8. Set **Query**. If there's no existing input variable to bind, leave **Query** in **Prompt** mode and type a literal string, for example `Summarize this: WSO2 Integrator is a low-code platform for building APIs, integrations, and AI agents.` Leave **Result** at its default and select **Save**.
+8. Set **Query**. If there's no existing input variable to bind, leave **Query** in **Prompt** mode and type a literal string, for example `Summarize this: Choreo Integrator is a low-code platform for building APIs, integrations, and AI agents.` Leave **Result** at its default and select **Save**.
 
     <ThemedImage
         alt="The AI Agent node panel with Query set to a literal prompt string and Result set to stringResult."
@@ -302,7 +301,7 @@ final ai:Agent taskSummarizerAgent = check new (
 
 public function main() returns error? {
     string stringResult = check taskSummarizerAgent.run(
-        "Summarize this: WSO2 Integrator is a low-code " +
+        "Summarize this: Choreo Integrator is a low-code " +
         "platform for building APIs, integrations, and AI agents."
     );
 }
@@ -314,7 +313,7 @@ public function main() returns error? {
 After creating either kind of agent, you can configure:
 
 - [Agent behavior, including role, instructions, query, and input/output bindings](create-an-agent.md#configure-agent-behavior)
-- [Model provider](../ai-building-blocks/model-providers.md)
+- [Model provider](../model-providers.md)
 - [Tools](./tools.md)
 - [Memory](./memory.md)
 - [Identity & access management](./identity-and-access-management.md)
@@ -349,4 +348,4 @@ Click the `AI Agent` node to open the configuration panel and update the followi
 - **[Tools](tools.md)** - Add tools and integrations to the agent.
 - **[Memory](memory.md)** - Configure conversational and persistent memory.
 - **[Observability](observability.md)** - Monitor traces, logs, and execution details.
-- **[Evaluations](evaluations/evaluations.md)** - Test and evaluate agent behavior and response quality.
+- **[Evaluations](../../../test/evaluations/evaluations.md)** - Test and evaluate agent behavior and response quality.
