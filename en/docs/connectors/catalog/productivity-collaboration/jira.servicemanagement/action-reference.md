@@ -7,7 +7,7 @@ title: "Actions"
 
 # Actions
 
-The Jira Servicemanagement connector exposes the following clients:
+The Jira Service Management connector exposes the following clients:
 
 | Client | Purpose |
 |--------|---------|

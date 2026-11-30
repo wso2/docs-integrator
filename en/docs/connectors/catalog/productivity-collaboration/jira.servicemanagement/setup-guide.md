@@ -7,7 +7,7 @@ description: "How to set up and configure the ballerinax/jira.servicemanagement 
 
 # Setup Guide
 
-The Jira Servicemanagement connector authenticates to Jira Service Management Cloud with either an Atlassian API token (HTTP basic authentication) or an OAuth 2.0 access token. An API token is the quickest way to start.
+The Jira Service Management connector authenticates to Jira Service Management Cloud with either an Atlassian API token (HTTP basic authentication) or an OAuth 2.0 access token. An API token is the quickest way to start.
 
 ## Prerequisites
 

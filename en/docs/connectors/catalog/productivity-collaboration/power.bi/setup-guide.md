@@ -29,8 +29,8 @@ The screenshots in this guide are for illustration only. The Microsoft Entra adm
    <ThemedImage
        alt="App registrations"
        sources={{
-           light: useBaseUrl('/img/connectors/catalog/productivity-collaboration/power.bi/setup/setup-guide-1.jpg'),
-           dark: useBaseUrl('/img/connectors/catalog/productivity-collaboration/power.bi/setup/setup-guide-1.jpg'),
+           light: useBaseUrl('/img/connectors/catalog/productivity-collaboration/power.bi/setup/setup-guide-1.png'),
+           dark: useBaseUrl('/img/connectors/catalog/productivity-collaboration/power.bi/setup/setup-guide-1.png'),
        }}
    />
 
@@ -39,8 +39,8 @@ The screenshots in this guide are for illustration only. The Microsoft Entra adm
    <ThemedImage
        alt="Register an application"
        sources={{
-           light: useBaseUrl('/img/connectors/catalog/productivity-collaboration/power.bi/setup/setup-guide-2.jpeg'),
-           dark: useBaseUrl('/img/connectors/catalog/productivity-collaboration/power.bi/setup/setup-guide-2.jpeg'),
+           light: useBaseUrl('/img/connectors/catalog/productivity-collaboration/power.bi/setup/setup-guide-2.png'),
+           dark: useBaseUrl('/img/connectors/catalog/productivity-collaboration/power.bi/setup/setup-guide-2.png'),
        }}
    />
 
@@ -49,8 +49,8 @@ The screenshots in this guide are for illustration only. The Microsoft Entra adm
    <ThemedImage
        alt="Overview of application"
        sources={{
-           light: useBaseUrl('/img/connectors/catalog/productivity-collaboration/power.bi/setup/setup-guide-3.jpeg'),
-           dark: useBaseUrl('/img/connectors/catalog/productivity-collaboration/power.bi/setup/setup-guide-3.jpeg'),
+           light: useBaseUrl('/img/connectors/catalog/productivity-collaboration/power.bi/setup/setup-guide-3.png'),
+           dark: useBaseUrl('/img/connectors/catalog/productivity-collaboration/power.bi/setup/setup-guide-3.png'),
        }}
    />
 
@@ -92,8 +92,8 @@ Don't add Power BI permissions to the app registration. A service principal's ac
    <ThemedImage
        alt="Add a client secret"
        sources={{
-           light: useBaseUrl('/img/connectors/catalog/productivity-collaboration/power.bi/setup/setup-guide-8.jpeg'),
-           dark: useBaseUrl('/img/connectors/catalog/productivity-collaboration/power.bi/setup/setup-guide-8.jpeg'),
+           light: useBaseUrl('/img/connectors/catalog/productivity-collaboration/power.bi/setup/setup-guide-4.png'),
+           dark: useBaseUrl('/img/connectors/catalog/productivity-collaboration/power.bi/setup/setup-guide-4.png'),
        }}
    />
 
@@ -102,8 +102,8 @@ Don't add Power BI permissions to the app registration. A service principal's ac
    <ThemedImage
        alt="Certificates & secrets"
        sources={{
-           light: useBaseUrl('/img/connectors/catalog/productivity-collaboration/power.bi/setup/setup-guide-7.jpeg'),
-           dark: useBaseUrl('/img/connectors/catalog/productivity-collaboration/power.bi/setup/setup-guide-7.jpeg'),
+           light: useBaseUrl('/img/connectors/catalog/productivity-collaboration/power.bi/setup/setup-guide-5.png'),
+           dark: useBaseUrl('/img/connectors/catalog/productivity-collaboration/power.bi/setup/setup-guide-5.png'),
        }}
    />
 

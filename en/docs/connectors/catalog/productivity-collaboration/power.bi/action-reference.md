@@ -7,7 +7,7 @@ title: "Actions"
 
 # Actions
 
-The Power Bi connector exposes the following clients:
+The Power BI connector exposes the following clients:
 
 | Client | Purpose |
 |--------|---------|

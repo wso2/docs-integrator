@@ -1,7 +1,7 @@
 ---
 connector: true
 connector_name: "power.bi"
-title: "Power Bi"
+title: "Power BI"
 description: "Overview of the ballerinax/power.bi connector for WSO2 Integrator."
 ---
 
@@ -36,7 +36,7 @@ See the **[Action Reference](action-reference.md)** for the full list of operati
 
 * **[Action Reference](action-reference.md)**: Full reference for all clients, with operations, parameters, return types, and sample code.
 
-* **[Example](example.md)**: Learn how to build and configure an integration using the **Power Bi** connector, including connection setup, operation configuration, and execution flow.
+* **[Example](example.md)**: Learn how to build and configure an integration using the **Power BI** connector, including connection setup, operation configuration, and execution flow.
 
 ## How to contribute
 
@@ -44,6 +44,6 @@ As an open source project, WSO2 welcomes contributions from the community.
 
 To contribute to the code for this connector, please create a pull request in the following repository.
 
-* [Power Bi Connector GitHub repository](https://github.com/ballerina-platform/module-ballerinax-power.bi)
+* [Power BI Connector GitHub repository](https://github.com/ballerina-platform/module-ballerinax-power.bi)
 
 Check the issue tracker for open issues that interest you. We look forward to receiving your contributions.

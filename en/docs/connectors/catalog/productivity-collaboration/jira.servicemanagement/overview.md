@@ -1,13 +1,13 @@
 ---
 connector: true
 connector_name: "jira.servicemanagement"
-title: "Jira Servicemanagement"
+title: "Jira Service Management"
 description: "Overview of the ballerinax/jira.servicemanagement connector for WSO2 Integrator."
 ---
 
-# Jira Servicemanagement
+# Jira Service Management
 
-The Jira Servicemanagement connector integrates with [Jira Service Management Cloud](https://www.atlassian.com/software/jira/service-management), Atlassian's IT service management platform where customers raise requests through a help-center portal and agents triage those requests through queues, SLAs, and approvals. It wraps the Jira Service Management Cloud REST API (`servicedeskapi`) so applications can programmatically manage every aspect of a service desk operation. Authentication is supported via either an Atlassian API token (HTTP basic) or an OAuth 2.0 access token.
+The Jira Service Management connector integrates with [Jira Service Management Cloud](https://www.atlassian.com/software/jira/service-management), Atlassian's IT service management platform where customers raise requests through a help-center portal and agents triage those requests through queues, SLAs, and approvals. It wraps the Jira Service Management Cloud REST API (`servicedeskapi`) so applications can programmatically manage every aspect of a service desk operation. Authentication is supported via either an Atlassian API token (HTTP basic) or an OAuth 2.0 access token.
 
 ## Key Features
 
@@ -36,7 +36,7 @@ See the **[Action Reference](action-reference.md)** for the full list of operati
 
 * **[Action Reference](action-reference.md)**: Full reference for all clients, with operations, parameters, return types, and sample code.
 
-* **[Example](example.md)**: Learn how to build and configure an integration using the **Jira Servicemanagement** connector, including connection setup, operation configuration, and execution flow.
+* **[Example](example.md)**: Learn how to build and configure an integration using the **Jira Service Management** connector, including connection setup, operation configuration, and execution flow.
 
 ## How to contribute
 
@@ -44,6 +44,6 @@ As an open source project, WSO2 welcomes contributions from the community.
 
 To contribute to the code for this connector, please create a pull request in the following repository.
 
-* [Jira Servicemanagement Connector GitHub repository](https://github.com/ballerina-platform/module-ballerinax-jira.servicemanagement)
+* [Jira Service Management Connector GitHub repository](https://github.com/ballerina-platform/module-ballerinax-jira.servicemanagement)
 
 Check the issue tracker for open issues that interest you. We look forward to receiving your contributions.

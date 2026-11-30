@@ -1,13 +1,13 @@
 ---
 connector: true
 connector_name: "xero.appstore"
-title: "Xero Appstore"
+title: "Xero App Store"
 description: "Overview of the ballerinax/xero.appstore connector for WSO2 Integrator."
 ---
 
-# Xero Appstore
+# Xero App Store
 
-The Xero Appstore connector integrates with the Xero App Store Billing API, enabling partners to manage subscriptions and report metered usage for apps published on the Xero App Store. It supports reading customer subscriptions, listing usage records, and submitting or correcting metered usage against subscription items using the OAuth 2.0 client credentials flow.
+The Xero App Store connector integrates with the Xero App Store Billing API, enabling partners to manage subscriptions and report metered usage for apps published on the Xero App Store. It supports reading customer subscriptions, listing usage records, and submitting or correcting metered usage against subscription items using the OAuth 2.0 client credentials flow.
 
 > **Note:** The Xero App Store Subscription (XASS) billing platform is retired. This connector is intended for partners who previously billed through XASS and need to read, reconcile, or complete usage reporting while migrating subscribers to their own billing system.
 
@@ -21,7 +21,7 @@ The Xero Appstore connector integrates with the Xero App Store Billing API, enab
 
 ## Actions
 
-The Xero Appstore connector exposes a single client for interacting with the Xero App Store Billing API.
+The Xero App Store connector exposes a single client for interacting with the Xero App Store Billing API.
 
 | Client | Actions |
 |--------|---------|
@@ -35,7 +35,7 @@ See the **[Action Reference](action-reference.md)** for the full list of operati
 
 * **[Action Reference](action-reference.md)**: Full reference for all clients, with operations, parameters, return types, and sample code.
 
-* **[Example](example.md)**: Learn how to build and configure an integration using the **Xero Appstore** connector, including connection setup, operation configuration, and execution flow.
+* **[Example](example.md)**: Learn how to build and configure an integration using the **Xero App Store** connector, including connection setup, operation configuration, and execution flow.
 
 ## How to contribute
 
@@ -43,6 +43,6 @@ As an open source project, WSO2 welcomes contributions from the community.
 
 To contribute to the code for this connector, please create a pull request in the following repository.
 
-* [Xero Appstore Connector GitHub repository](https://github.com/ballerina-platform/module-ballerinax-xero.appstore)
+* [Xero App Store Connector GitHub repository](https://github.com/ballerina-platform/module-ballerinax-xero.appstore)
 
 Check the issue tracker for open issues that interest you. We look forward to receiving your contributions.
