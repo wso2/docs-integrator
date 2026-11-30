@@ -25,7 +25,7 @@ Choreo Integrator MCP services run over the **Streamable HTTP** transport. The g
 2. Under the **AI Integration** category, select **MCP Service**.
 
    <ThemedImage
-       alt="Artifacts page showing the AI Integration category with Chat Agent Service, Durable Agentic Workflow, Voice Agent Service, and MCP Service. Above are Automation and Durable Workflow; below is Integration as API."
+       alt="Artifacts page showing the AI Integration category with Chat Agent Service, Durable Agentic Workflow, Voice Chat Service, MCP Service, Microsoft Foundry, Choreo Agent Manager, and Amazon Bedrock AgentCore. Above are Automation and Durable Workflow; below is Integration as API."
        sources={{
            light: useBaseUrl('/img/genai/develop/mcp-v5.1/exposing-as-mcp/01-mcp-add-artifact-v5.1.png'),
            dark: useBaseUrl('/img/genai/develop/mcp-v5.1/exposing-as-mcp/01-mcp-add-artifact-v5.1.png'),
@@ -115,7 +115,7 @@ In the **MCP Service Editor**, click **Configure** in the header to open the **M
 The same form also shows the configuration of the attached listener. See [Listener configuration](#listener-configuration).
 
 <ThemedImage
-    alt="Record Configuration editor for StreamableHttpServiceConfiguration showing the info field (with version and name), httpConfig, sessionMode (auto), and the optional options field."
+    alt="Record Configuration editor for StreamableHttpServiceConfiguration showing the info field (with version and name), protocolMode (auto), httpConfig, sessionMode (auto), and cacheHints."
     sources={{
         light: useBaseUrl('/img/genai/develop/mcp-v5.1/exposing-as-mcp/03-mcp-service-configuration-v5.1.png'),
         dark: useBaseUrl('/img/genai/develop/mcp-v5.1/exposing-as-mcp/03-mcp-service-configuration-v5.1.png'),
@@ -424,7 +424,7 @@ These parameters are excluded from the tool's input schema, so MCP clients never
 In the **New Tool Configuration** panel, expand **Advanced Configurations**.
 
 <ThemedImage
-    alt="The Advanced Configurations section of the New Tool Configuration panel showing the Meta checkbox, Transport Parameters with HTTP Headers and a + Header button, and Request Access with Request and Headers checkboxes."
+    alt="The Advanced Configurations section of the New Tool Configuration panel showing Tool Settings (Structured Output, Output Schema, Required Scopes), MCP Context (Request Metadata, Input Responses, Caller Identity), and HTTP Request (Request)."
     sources={{
         light: useBaseUrl('/img/genai/develop/mcp-v5.1/exposing-as-mcp/06-mcp-tool-advanced-configurations-v5.1.png'),
         dark: useBaseUrl('/img/genai/develop/mcp-v5.1/exposing-as-mcp/06-mcp-tool-advanced-configurations-v5.1.png'),
@@ -433,10 +433,10 @@ In the **New Tool Configuration** panel, expand **Advanced Configurations**.
 
 | Field | Generated parameter | Description |
 |---|---|---|
-| **Meta** | `mcp:Meta? meta` | Binds the MCP request metadata (for example, a progress token) attached to the tool call. |
-| **HTTP Headers** > **+ Header** | `@http:Header <type> <name>` | Binds an individual HTTP header as a typed parameter. Set the parameter name, its type (`string`, `int`, `boolean`, `decimal`, `float`, their nilable forms, or `string[]`), an optional default value and description, and the **Header Name** if the wire header name differs from the parameter name (for example, `X-Request-Id`). |
+| **Request Metadata** | `mcp:Meta? meta` | Binds the MCP request metadata (for example, a progress token) attached to the tool call. |
+| **Specific Headers** > **+ Header** | `@http:Header <type> <name>` | Binds an individual HTTP header as a typed parameter. Set the parameter name, its type (`string`, `int`, `boolean`, `decimal`, `float`, their nilable forms, or `string[]`), an optional default value and description, and the **Header Name** if the wire header name differs from the parameter name (for example, `X-Request-Id`). |
 | **Request** | `http:Request request` | Binds the underlying HTTP request that carried the tool call. |
-| **Headers** | `http:Headers headers` | Binds all the HTTP headers of the request that carried the tool call. |
+| **All Headers** | `http:Headers headers` | Binds all the HTTP headers of the request that carried the tool call. |
 
 </TabItem>
 <TabItem value="code" label="Ballerina Code">

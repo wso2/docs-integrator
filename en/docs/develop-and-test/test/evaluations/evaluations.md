@@ -1,5 +1,5 @@
 ---
-sidebar_position: 4
+sidebar_position: 0
 title: Evaluate Agent Behavior
 description: Reference for AI agent evaluations in Choreo Integrator. Capture session traces into evalsets, build evaluations in the visual designer, and review run reports and history.
 keywords: [choreo integrator, ai agent, evaluations, evalset, golden dataset, llm-as-judge, regression]
@@ -29,7 +29,7 @@ The feature is built around three stages.
 | Use evaluations when... | Look elsewhere when... |
 |---|---|
 | You're about to change instructions, tools, or the model and want a regression check. | You need a single deterministic unit test for a pure function. |
-| You want a baseline of agent quality you can track across runs and commits. | You're debugging one specific failed run. Use [Observability](../observability.md). |
+| You want a baseline of agent quality you can track across runs and commits. | You're debugging one specific failed run. Use [Observability](../../integration-artifacts/ai-integrations/agents/observability.md). |
 | You need to verify safety and refusal behaviour before shipping. | You're still prototyping and haven't picked the agent's tools yet. |
 
 ## What's next

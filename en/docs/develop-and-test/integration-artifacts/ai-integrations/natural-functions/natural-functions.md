@@ -166,7 +166,7 @@ When you create a natural function, Choreo Integrator automatically binds it to 
 
 If a provider already exists in the project, pick it from the dropdown and click **Save**. If not, click **+ Create New Model Provider** and pick from the catalogue (OpenAI, Anthropic, Azure OpenAI, Default WSO2, …).
 
-Adding a provider, the per-provider form fields, the supported models, and the advanced HTTP knobs are all documented in **[AI Connections and Stores: Model Providers](../ai-building-blocks/model-providers.md)**. Every natural function, direct LLM call, and AI Agent in the project shares the same provider connections.
+Adding a provider, the per-provider form fields, the supported models, and the advanced HTTP knobs are all documented in **[AI Connections and Stores: Model Providers](../model-providers.md)**. Every natural function, direct LLM call, and AI Agent in the project shares the same provider connections.
 
 ---
 
@@ -310,6 +310,6 @@ A natural function can also be wired up as an [agent tool](../agents/tools.md): 
 ## What's Next
 
 - **[Customer Review Analyzer with Natural Function (Tutorial)](../../../../guides/business-use-cases/review-summarizer-natural-function.md)** — end-to-end tutorial that builds a `POST /api/v1/analyze` service using everything on this page.
-- **[Model Providers](../ai-building-blocks/model-providers.md)** — switch providers, tune temperature, max tokens, and retries for the Prompt node's connection.
+- **[Model Providers](../model-providers.md)** — switch providers, tune temperature, max tokens, and retries for the Prompt node's connection.
 - **[Direct LLM Calls](../direct-llm/direct-llm.md)** — when you only need a single in-flow call without packaging it as a function.
 - **[AI Agents](../agents/agents.md)** — when natural functions become tools an agent can choose to call.

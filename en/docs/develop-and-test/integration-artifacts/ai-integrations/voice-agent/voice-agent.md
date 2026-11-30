@@ -31,14 +31,14 @@ Both expose the same [`ai:Agent`](../agents/agents.md#components-of-an-ai-agent)
 2. Open the **Artifacts** page: on the **Design** tab, select **Add Artifact manually** below the Choreo Integrator Copilot's quick-start cards, or select **+ Add Artifact** in the top-right corner if your project already has artifacts.
 
 <ThemedImage
-    alt="Artifacts page in Choreo Integrator showing artifact categories Automation, Durable Workflow, AI Integration with Chat Agent Service, Durable Agentic Workflow, Voice Agent Service, and MCP Service, Integration as API with HTTP Service, GraphQL Service Beta, and TCP Service Beta, and Event Integration."
+    alt="Artifacts page in Choreo Integrator showing artifact categories Automation, Durable Workflow, AI Integration with Chat Agent Service, Durable Agentic Workflow, Voice Chat Service, MCP Service, Microsoft Foundry, Choreo Agent Manager, and Amazon Bedrock AgentCore, Integration as API with HTTP Service, GraphQL Service Beta, and TCP Service Beta, and Event Integration."
     sources={{
         light: useBaseUrl('/img/genai/develop/voice-agent-v5.1/01-artifacts-page-voice-agent-service-v5.1.png'),
         dark: useBaseUrl('/img/genai/develop/voice-agent-v5.1/01-artifacts-page-voice-agent-service-v5.1.png'),
     }}
 />
 
-3. Under **AI Integration**, select **Voice Agent Service**.
+3. Under **AI Integration**, select **Voice Chat Service**.
 4. Attach the service to a new or existing cloud voice listener.
 
 <ThemedImage
@@ -75,7 +75,7 @@ This example uses `customerSupportAgent`, a customer support agent that's alread
 1. On the `onChatMessage` flow, open the node panel and select **Agent** under the **AI** section.
 
 <ThemedImage
-    alt="Node panel on the onChatMessage flow with the AI section expanded, showing Direct LLM (Model Provider, Call Natural Function) and Agent, with a tooltip reading Create or reuse an Agent."
+    alt="Node panel on the onChatMessage flow with the AI section expanded, showing Direct LLM (Model Provider), RAG (Knowledge Base, Data Loader, Augment Query), and Agent."
     sources={{
         light: useBaseUrl('/img/genai/develop/voice-agent-v5.1/04-node-panel-agent-v5.1.png'),
         dark: useBaseUrl('/img/genai/develop/voice-agent-v5.1/04-node-panel-agent-v5.1.png'),
@@ -85,7 +85,7 @@ This example uses `customerSupportAgent`, a customer support agent that's alread
 2. Select an existing agent from the list, or create a new one. You can reuse an agent you already expose through a Chat Agent Service. The steps for configuring the system prompt, [tools](../agents/tools.md), and [memory](../agents/memory.md) are the same for voice agents. See [Creating an Agent](../agents/create-an-agent.md) for instructions. For end-to-end examples, see the [Build a Hotel Finder Agent](../../../../guides/how-to-guides/build-a-hotel-finder-agent.md) and [Build a Customer Care Agent with MCP](../../../../guides/business-use-cases/building-a-customer-care-agent-mcp.md) guides.
 
 <ThemedImage
-    alt="Agents picker listing one existing agent, customerSupportAgent, under an Agent section with a plus button to create a new one."
+    alt="Agents picker listing the existing agents blogReviewer and taskSummarizer under an Agent section, with a plus button to create a new one."
     sources={{
         light: useBaseUrl('/img/genai/develop/voice-agent-v5.1/05-agents-picker-v5.1.png'),
         dark: useBaseUrl('/img/genai/develop/voice-agent-v5.1/05-agents-picker-v5.1.png'),
@@ -105,7 +105,7 @@ This example uses `customerSupportAgent`, a customer support agent that's alread
 4. Return the Result from the flow instead of the placeholder error.
 
 <ThemedImage
-    alt="onChatMessage flow showing Start connected to an agent colon run node calling customerSupportAgent and producing response, connected to a Return node that returns response."
+    alt="onChatMessage flow showing Start connected to an agent colon run node calling blogReviewer and producing response, connected to a Return node that returns response."
     sources={{
         light: useBaseUrl('/img/genai/develop/voice-agent-v5.1/07-onchatmessage-wired-v5.1.png'),
         dark: useBaseUrl('/img/genai/develop/voice-agent-v5.1/07-onchatmessage-wired-v5.1.png'),
@@ -131,17 +131,17 @@ Pass `message.sessionId` as the session key so the agent's memory tracks each ca
 
 ## Deploy to Choreo Cloud
 
-The voice listener only accepts calls once it's deployed. From the project overview, under **Deployment Options**, the wired integration shows `voiceListener` connected to the Voice Service, which is connected to the agent's model provider:
+The voice listener only accepts calls once it's deployed. From the project overview, the wired integration shows `voiceListener` connected to the Voice Service:
 
 <ThemedImage
-    alt="Project overview canvas showing voiceListener connected to the Voice Service onChatMessage handler, which is connected to a supportModel model provider, with a Deployment Options panel on the right offering Deploy to Choreo Cloud, Deploy with Docker, and Deploy on a VM."
+    alt="Project overview canvas showing voiceListener connected to the Voice Service onChatMessage handler, with a Deploy to Choreo Cloud panel on the right and a Save and Deploy button."
     sources={{
         light: useBaseUrl('/img/genai/develop/voice-agent-v5.1/08-design-canvas-deploy-v5.1.png'),
         dark: useBaseUrl('/img/genai/develop/voice-agent-v5.1/08-design-canvas-deploy-v5.1.png'),
     }}
 />
 
-Click **Deploy** under **Deploy to Choreo Cloud**, pick the organization and project, and connect a Git remote if the project doesn't have one yet. This flow is identical for every artifact type — see [Deploy to Choreo Cloud from Choreo Integrator](../../../../deploy-and-run/deploy-to-wso2-cloud/deploy-to-wso2-cloud.md) for the full walkthrough.
+Click **Save and Deploy** under **Deploy to Choreo Cloud**, pick the organization and project, and connect a Git remote if the project doesn't have one yet. This flow is identical for every artifact type — see [Deploy to Choreo Cloud from Choreo Integrator](../../../../deploy-and-run/deploy-to-wso2-cloud/deploy-to-wso2-cloud.md) for the full walkthrough.
 
 Once deployed, enable voice for the integration in Choreo Cloud. Choreo Cloud runs the voice pipeline for you: callers connect over WebRTC, their speech is transcribed and sent to `onChatMessage`, and the reply is converted back to speech. You choose the speech-to-text and text-to-speech providers when you set it up. See [Voice Agents](https://wso2.com/integration-platform/docs/saas/manage/voice-agents) in the Choreo Cloud documentation to configure and test the voice pipeline.
 

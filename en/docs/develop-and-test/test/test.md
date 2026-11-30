@@ -16,6 +16,7 @@ Choreo Integrator provides a full testing toolkit built into the editor. You do 
 | Approach | What it does | When to use |
 |---|---|---|
 | **[Try-It tool](try-it-tool/try-it-tool.md)** | Sends live requests to a running integration and shows the response instantly. No test code required. Supports HTTP services, GraphQL services, chat agents, and MCP servers. | While building. Verify behavior after every change before writing formal tests. |
+| **[Agent evaluations](evaluations/evaluations.md)** | Capture agent session traces into evalsets, then score agent responses against expected behavior with LLM-as-judge and regression checks. | When testing AI agents. Validate response quality and tool use, and catch regressions over time. |
 | **[Test Explorer](test-explorer/test-explorer.md)** | Runs automated test cases written with the Ballerina test framework. Provides a visual view of pass/fail results, lets you re-run failures, and generates HTML and coverage reports. | When a feature is stable. Write repeatable tests that run in CI and catch regressions. |
 | **[Generate tests with AI](ai-generated-cases.md)** | Uses [Choreo Integrator Copilot](../../editor/copilot/capabilities.md) to analyze your integration code and generate Ballerina test functions automatically, including mocks and edge cases. | When you need test coverage fast. Generate a first draft of the test suite and refine from there. |
 

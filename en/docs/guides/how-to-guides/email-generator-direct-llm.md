@@ -20,7 +20,7 @@ By the end you will have a `POST /emails/generate` endpoint that takes recipient
 ## What you'll build
 
 1. **Create the HTTP service** with typed request and response payloads.
-2. **Add a [model provider](../../develop-and-test/integration-artifacts/ai-integrations/ai-building-blocks/model-providers.md)** as the connection to the LLM.
+2. **Add a [model provider](../../develop-and-test/integration-artifacts/ai-integrations/model-providers.md)** as the connection to the LLM.
 3. **Add a `generate` node** with a prompt that writes the email.
 4. **Bind the response** to the structured response type.
 5. **Run and test** the service end to end.
@@ -151,7 +151,7 @@ The provider is added under **Connections** as `emailGenerator`. It doesn't appe
     }}
 />
 
-> **Tip:** The Default WSO2 Model Provider does not require an API key. For a different provider see [AI Connections and Stores → Model Providers](../../develop-and-test/integration-artifacts/ai-integrations/ai-building-blocks/model-providers.md).
+> **Tip:** The Default WSO2 Model Provider does not require an API key. For a different provider see [AI Connections and Stores → Model Providers](../../develop-and-test/integration-artifacts/ai-integrations/model-providers.md).
 
 ---
 
@@ -298,4 +298,4 @@ The LLM produced a complete, professionally written email, subject and body, exa
 ## What's next
 
 - **[Direct LLM Calls reference](../../develop-and-test/integration-artifacts/ai-integrations/direct-llm/direct-llm.md)** — the single-page feature reference covering the `generate` node, prompt editor, and typed responses.
-- **[Model Providers](../../develop-and-test/integration-artifacts/ai-integrations/ai-building-blocks/model-providers.md)** — switch the LLM provider for production (init params, supported models, advanced HTTP configs for OpenAI, Azure, Anthropic, Vertex, Mistral, DeepSeek, Ollama, OpenRouter).
+- **[Model Providers](../../develop-and-test/integration-artifacts/ai-integrations/model-providers.md)** — switch the LLM provider for production (init params, supported models, advanced HTTP configs for OpenAI, Azure, Anthropic, Vertex, Mistral, DeepSeek, Ollama, OpenRouter).

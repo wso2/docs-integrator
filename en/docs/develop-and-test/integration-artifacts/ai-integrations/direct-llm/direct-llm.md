@@ -32,7 +32,7 @@ See the **[Email Generator with Direct LLM](../../../../guides/how-to-guides/ema
 A typical flow with a direct LLM call has a `generate` node sitting between your inputs and the next step, with a small wire to the model-provider connection on the right.
 
 <ThemedImage
-    alt="A Choreo Integrator flow on the canvas showing Start, an ai:generate node bound to an aiWso2modelprovider connection on the right, then log:printInfo with template `string ${summary}`, then Return, then Error Handler."
+    alt="A Choreo Integrator resource flow on the canvas showing Start, an ai:generate node bound to an aiWso2modelprovider connection on the right, then Error Handler."
     sources={{
         light: useBaseUrl('/img/genai/develop/direct-llm-v5.1/direct-llm/01-complete-flow-with-direct-llm-v5.1.png'),
         dark: useBaseUrl('/img/genai/develop/direct-llm-v5.1/direct-llm/01-complete-flow-with-direct-llm-v5.1.png'),
@@ -73,10 +73,10 @@ A model provider is the connection that the `generate` node uses to reach the LL
         }}
     />
 
-3. Select a provider from the list. The simplest option is **Default Model Provider (WSO2)**, which needs no API key, only a one-time WSO2 sign-in. To use OpenAI, Anthropic, Azure OpenAI, or another provider, see [Model Providers](../ai-building-blocks/model-providers.md).
+3. Select a provider from the list. The simplest option is **Default Model Provider (Choreo)**, which needs no API key, only a one-time WSO2 sign-in. To use OpenAI, Anthropic, Azure OpenAI, or another provider, see [Model Providers](../model-providers.md).
 
     <ThemedImage
-        alt="The Model Providers list showing Default Model Provider (WSO2) highlighted, followed by Anthropic, Azure OpenAI, Deepseek, Google Vertex, Mistral, Ollama, and OpenAI model providers."
+        alt="The Model Providers list showing Choreo Agent Manager, then Default Model Provider (Choreo) highlighted, followed by Anthropic, Bedrock, Azure OpenAI, Deepseek, and Generic model providers."
         sources={{
             light: useBaseUrl('/img/genai/develop/direct-llm-v5.1/direct-llm/07-select-default-model-provider-v5.1.png'),
             dark: useBaseUrl('/img/genai/develop/direct-llm-v5.1/direct-llm/07-select-default-model-provider-v5.1.png'),
@@ -106,7 +106,7 @@ The `generate` node is the workhorse of direct LLM calls. It sends a single prom
 The `generate` action lives **on the model-provider connection itself**, not as a standalone node under AI. In the node panel, under **AI** > **Direct LLM**, select **Model Provider** to open the **Model Providers** panel. Expand the connection, and select **Generate**.
 
 <ThemedImage
-    alt="The Model Providers panel with aiWso2modelprovider expanded, showing two actions: Chat and Generate. The Generate tooltip says that it sends a chat request to the model and generates a value that belongs to the type corresponding to the type descriptor argument."
+    alt="The Model Providers panel with aiWso2modelprovider expanded, showing two actions: Chat and Generate."
     sources={{
         light: useBaseUrl('/img/genai/develop/direct-llm-v5.1/direct-llm/09-pick-generate-action-v5.1.png'),
         dark: useBaseUrl('/img/genai/develop/direct-llm-v5.1/direct-llm/09-pick-generate-action-v5.1.png'),
@@ -118,7 +118,7 @@ The `generate` action lives **on the model-provider connection itself**, not as 
 When the form opens, three fields are all you need: the **Prompt**, the **Result** variable, and the **Expected Type**. Add the prompt that describes the work, pick the type you want the response in for your use case, and select **Save**.
 
 <ThemedImage
-    alt="The aiWso2modelprovider generate form with the Prompt field set to Summarize the payload, where payload is an inserted variable, the Result field set to td, the Expected Type field set to string, and a Save button."
+    alt="The aiWso2modelprovider generate form with the Prompt field set to Summarize the payload, the Result field set to td, the Expected Type field set to string, and a Save button."
     sources={{
         light: useBaseUrl('/img/genai/develop/direct-llm-v5.1/direct-llm/10-generate-action-configure-v5.1.png'),
         dark: useBaseUrl('/img/genai/develop/direct-llm-v5.1/direct-llm/10-generate-action-configure-v5.1.png'),
@@ -133,7 +133,7 @@ When the form opens, three fields are all you need: the **Prompt**, the **Result
 
 The **Expected Type** field is what makes the response come back as a typed value. A `string`, an `int`, a record, an array. Not a blob of text you have to parse yourself. The runtime derives a JSON schema from the type, asks the model to fill it, parses the response back, and hands the typed value to the next node. **You don't need to write any schema instructions in the prompt.** The type drives that automatically.
 
-There are no per-call overrides on the `generate` node. Anything you'd tune (temperature, max tokens, and so on) lives on the model provider connection and applies to every call that uses it. See [Model Providers](../ai-building-blocks/model-providers.md) for the full list of advanced configurations per provider.
+There are no per-call overrides on the `generate` node. Anything you'd tune (temperature, max tokens, and so on) lives on the model provider connection and applies to every call that uses it. See [Model Providers](../model-providers.md) for the full list of advanced configurations per provider.
 
 ### After saving
 
@@ -168,6 +168,6 @@ The **Insert** menu is the bridge between the prompt and the rest of your projec
 ## What's next
 
 - **[Email Generator with Direct LLM (Tutorial)](../../../../guides/how-to-guides/email-generator-direct-llm.md)** — build a complete `POST /emails/generate` service from scratch using everything on this page.
-- **[Model Providers](../ai-building-blocks/model-providers.md)** — switch the LLM provider for production; tune temperature, max tokens, retries.
+- **[Model Providers](../model-providers.md)** — switch the LLM provider for production; tune temperature, max tokens, retries.
 - **[Natural Functions](../natural-functions/natural-functions.md)** — when the same prompt is used in many places, package it as a typed function.
 - **[AI Agents](../agents/agents.md)** — if the task needs tools or multi-turn reasoning.

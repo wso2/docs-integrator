@@ -86,20 +86,10 @@ Configure the following settings and save the configuration.
 Selecting **MSSQL Short Term Memory Store** opens a configuration form for creating an MSSQL-backed memory store.
 
 <ThemedImage
-    alt="Create Memory Store form for MSSQL. Fields: MS SQL Client* (default `new ('', (), (), (), 0, '', (), ())`), Max Messages Per Key (Default: 20), Cache Config (Default: {}), Table Name (Default: 'ChatMessages'), Checkpoint Table Name (Default: 'Checkpoints')."
+    alt="Create Memory Store form for MSSQL. Fields: MS SQL Client* (default `new ('', (), (), (), 0, '', (), ())`), Max Messages Per Key (Default: 20), Cache Config (Default: {}), Table Name (Default: 'ChatMessages'), Checkpoint Table Name (Default: 'Checkpoints'), Memory Store Name* (default 'mssqlShorttermmemorystore'), Result Type* (default 'mssql:ShortTermMemoryStore', locked), and the Save button."
     sources={{
         light: useBaseUrl('/img/genai/develop/agents-v5.1/memory/04-create-mssql-memory-store-v5.1.png'),
         dark: useBaseUrl('/img/genai/develop/agents-v5.1/memory/04-create-mssql-memory-store-v5.1.png'),
-    }}
-/>
-
-Scrolling further shows **Memory Store Name**, **Result Type**, and the **Save** button:
-
-<ThemedImage
-    alt="Bottom of the Create Memory Store form for MSSQL showing the end of Table Name, Checkpoint Table Name, Memory Store Name* (default 'mssqlShorttermmemorystore'), Result Type* (default 'mssql:ShortTermMemoryStore', locked), and the Save button."
-    sources={{
-        light: useBaseUrl('/img/genai/develop/agents-v5.1/memory/05-mssql-memory-scrolled-v5.1.png'),
-        dark: useBaseUrl('/img/genai/develop/agents-v5.1/memory/05-mssql-memory-scrolled-v5.1.png'),
     }}
 />
 
@@ -145,20 +135,10 @@ Whether the conversation history survives a restart depends on your Redis persis
 Selecting **PostgreSQL Short Term Memory Store** opens a configuration form for creating a PostgreSQL-backed memory store.
 
 <ThemedImage
-    alt="Create Memory Store form for PostgreSQL. Fields: Database Connection* (default empty database name), Max Messages Per Key (Default: 20), Table Name (Default: 'chat_messages'), Checkpoint Table Name (Default: 'checkpoints')."
+    alt="Create Memory Store form for PostgreSQL. Fields: Database Connection* (default empty database name), Max Messages Per Key (Default: 20), Table Name (Default: 'chat_messages'), Checkpoint Table Name (Default: 'checkpoints'), Memory Store Name* (default 'postgresqlShorttermmemorystore'), Result Type* (default 'postgresql:ShortTermMemoryStore', locked), and the Save button."
     sources={{
         light: useBaseUrl('/img/genai/develop/agents-v5.1/memory/07-create-postgresql-memory-store-v5.1.png'),
         dark: useBaseUrl('/img/genai/develop/agents-v5.1/memory/07-create-postgresql-memory-store-v5.1.png'),
-    }}
-/>
-
-Scrolling further shows the end of **Checkpoint Table Name**, **Memory Store Name**, **Result Type**, and the **Save** button:
-
-<ThemedImage
-    alt="Bottom of the Create Memory Store form for PostgreSQL showing Memory Store Name* (default 'postgresqlShorttermmemorystore'), Result Type* (default 'postgresql:ShortTermMemoryStore', locked), and the Save button."
-    sources={{
-        light: useBaseUrl('/img/genai/develop/agents-v5.1/memory/08-postgresql-memory-scrolled-v5.1.png'),
-        dark: useBaseUrl('/img/genai/develop/agents-v5.1/memory/08-postgresql-memory-scrolled-v5.1.png'),
     }}
 />
 
@@ -176,20 +156,10 @@ Scrolling further shows the end of **Checkpoint Table Name**, **Memory Store Nam
 Selecting **SQLite Short Term Memory Store** opens a configuration form for creating a SQLite-backed memory store. SQLite provides durable, file-backed memory without running a separate database server.
 
 <ThemedImage
-    alt="Create Memory Store form for SQLite. Fields: Database Connection* (default empty URL), Maximum Messages Per Key (Default: 20), Table Name (Default: 'chat_messages'), Checkpoint Table Name (Default: 'checkpoints'), and the start of Memory Store Name*."
+    alt="Create Memory Store form for SQLite. Fields: Database Connection* (default empty URL), Maximum Messages Per Key (Default: 20), Table Name (Default: 'chat_messages'), Checkpoint Table Name (Default: 'checkpoints'), Memory Store Name* (default 'sqliteShorttermmemorystore'), Result Type* (default 'sqlite:ShortTermMemoryStore', locked), and the Save button."
     sources={{
         light: useBaseUrl('/img/genai/develop/agents-v5.1/memory/09-create-sqlite-memory-store-v5.1.png'),
         dark: useBaseUrl('/img/genai/develop/agents-v5.1/memory/09-create-sqlite-memory-store-v5.1.png'),
-    }}
-/>
-
-Scrolling further shows the end of **Checkpoint Table Name**, **Memory Store Name**, **Result Type**, and the **Save** button:
-
-<ThemedImage
-    alt="Bottom of the Create Memory Store form for SQLite showing Memory Store Name* (default 'sqliteShorttermmemorystore'), Result Type* (default 'sqlite:ShortTermMemoryStore', locked), and the Save button."
-    sources={{
-        light: useBaseUrl('/img/genai/develop/agents-v5.1/memory/10-sqlite-memory-scrolled-v5.1.png'),
-        dark: useBaseUrl('/img/genai/develop/agents-v5.1/memory/10-sqlite-memory-scrolled-v5.1.png'),
     }}
 />
 
@@ -364,4 +334,4 @@ The following table provides general recommendations for choosing a memory setup
 - **[Identity & Access Management](identity-and-access-management.md)** — Secure agents, tools, and integrations with identity and access control.
 - **[Gated Tools](gated-tools.md)** — Pause the agent for approval before it runs a sensitive tool.
 - **[Observability](observability.md)** — See which tools the agent actually selects.
-- **[Evaluations](evaluations/evaluations.md)** — Learn how to prevent regressions in AI agent quality.
+- **[Evaluations](../../../test/evaluations/evaluations.md)** — Learn how to prevent regressions in AI agent quality.

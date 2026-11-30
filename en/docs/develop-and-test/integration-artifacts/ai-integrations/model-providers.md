@@ -1,5 +1,6 @@
 ---
-sidebar_position: 2
+sidebar_position: 4
+sidebar_custom_props: { separatorBefore: "Agent Resources" }
 title: Model Providers for LLMs
 description: Reference for every model provider for LLM in Choreo Integrator, covering create form fields, advanced configurations, defaults, and supported models for the Default WSO2 provider, OpenAI, Azure OpenAI, Anthropic, AWS Bedrock, Google Vertex, Mistral, DeepSeek, Ollama, and OpenRouter.
 keywords: [choreo integrator, model provider, llm, large language model, ai, anthropic, aws bedrock, openai, azure openai, google vertex, mistral, deepseek, ollama, openrouter, gpt-5, responses api, reasoning effort]
@@ -45,7 +46,7 @@ Per-call overrides are not exposed in the form. Anything that varies per request
 - Click **+ Add Model Provider** and the **Select Model Provider** picker opens with a card for each provider type:
 
 <ThemedImage
-    alt="Select Model Provider picker listing Default Model Provider (WSO2), Anthropic Model Provider, Bedrock Model Providers (a group marked 8 options, available in ballerinax/ai.aws.bedrock), Azure OpenAI, Deepseek, Google Vertex, Mistral, and Ollama Model Provider, with one-line descriptions for each."
+    alt="Select Model Provider picker listing Choreo Agent Manager, Default Model Provider (Choreo), Anthropic Model Provider, Bedrock Model Providers (a group marked 8 options, available in ballerinax/ai.aws.bedrock), Azure OpenAI, Deepseek, and Generic Model Provider (OpenAI-compatible), with one-line descriptions for each."
     sources={{
         light: useBaseUrl('/img/genai/develop/components-v5.1/model-providers/02-select-list-top-v5.1.png'),
         dark: useBaseUrl('/img/genai/develop/components-v5.1/model-providers/02-select-list-top-v5.1.png'),
@@ -55,7 +56,7 @@ Per-call overrides are not exposed in the form. Anything that varies per request
 Scroll to see the remaining options:
 
 <ThemedImage
-    alt="Select Model Provider picker scrolled to show Bedrock Model Providers (8 options), Azure OpenAI, Deepseek, Google Vertex, Mistral, Ollama, and OpenRouter Model Provider entries."
+    alt="Select Model Provider picker scrolled to show Azure OpenAI, Deepseek, Generic Model Provider (OpenAI-compatible), Gemini, Google Vertex, Mistral, Ollama, OpenAI, and OpenRouter Model Provider entries."
     sources={{
         light: useBaseUrl('/img/genai/develop/components-v5.1/model-providers/03-select-list-bottom-v5.1.png'),
         dark: useBaseUrl('/img/genai/develop/components-v5.1/model-providers/03-select-list-bottom-v5.1.png'),
@@ -158,10 +159,10 @@ Official website: [anthropic.com](https://www.anthropic.com/).
 
 ### Create form
 
-The form opens with **API Key** and **Model Type**, followed directly by the standard inline fields (Service URL defaulting to `https://api.anthropic.com/v1`, Maximum Tokens, Temperature, HTTP Version, Timeout, Forwarded, Compression, Payload Validation. No need to expand anything to see these):
+The form opens with **Authentication** and **Model Type**, followed directly by the standard inline fields (Service URL defaulting to `https://api.anthropic.com/v1`, Maximum Tokens, Temperature, HTTP Version, Timeout, Forwarded, Compression, Payload Validation. No need to expand anything to see these):
 
 <ThemedImage
-    alt="Create Model Provider form for Anthropic showing API Key, Model Type (No Selection), Service URL (default https://api.anthropic.com/v1), Maximum Tokens (default 512), Temperature (default 0.7), HTTP Version (default HTTP_2_0), and the start of Timeout."
+    alt="Create Model Provider form for Anthropic showing Authentication (record with apiKey), Model Type (No Selection), Service URL (default https://api.anthropic.com/v1), Maximum Tokens (default 4096), and the start of Temperature."
     sources={{
         light: useBaseUrl('/img/genai/develop/components-v5.1/model-providers/07-anthropic-basic-v5.1.png'),
         dark: useBaseUrl('/img/genai/develop/components-v5.1/model-providers/07-anthropic-basic-v5.1.png'),
@@ -170,7 +171,7 @@ The form opens with **API Key** and **Model Type**, followed directly by the sta
 
 | Field | Required | Default | Available values |
 |---|---|---|---|
-| **API Key** | Yes | - | Anthropic API key. |
+| **Authentication** | Yes | - | A record with your Anthropic API key, for example `{apiKey: "..."}`. |
 | **Model Type** | Yes | - | `claude-sonnet-4-5`, `claude-sonnet-4-5-20250929`, `claude-haiku-4-5`, `claude-haiku-4-5-20251001`, `claude-opus-4-5`, `claude-opus-4-5-20251101`, `claude-opus-4-6`, `claude-sonnet-4-6`, `claude-opus-4-1-20250805`, `claude-opus-4-20250514`, `claude-sonnet-4-20250514`, `claude-3-7-sonnet-20250219`, `claude-3-5-haiku-20241022`, `claude-3-5-sonnet-20241022`, `claude-3-5-sonnet-20240620`, `claude-3-opus-20240229`, `claude-3-sonnet-20240229`, `claude-3-haiku-20240307`. |
 
 Scrolling further shows Forwarded, Compression, and Payload Validation, then the collapsed **Advanced Configurations** toggle, and finally **Model Provider Name** and **Result Type**:
@@ -316,10 +317,10 @@ Official website: [Azure OpenAI Service](https://azure.microsoft.com/services/co
 
 ### Create form
 
-The form opens with **Service URL**, **API Key**, **Deployment ID**, and **API Version**:
+The form opens with **Service URL**, **Authentication**, **Deployment ID**, and **API Version**:
 
 <ThemedImage
-    alt="Create Model Provider form for Azure OpenAI showing four required fields: Service URL, API Key, Deployment ID, and API Version, with the start of Maximum Tokens below."
+    alt="Create Model Provider form for Azure OpenAI showing Service URL, Authentication, Deployment ID, and API Version, with the start of Maximum Tokens below."
     sources={{
         light: useBaseUrl('/img/genai/develop/components-v5.1/model-providers/09-azure-openai-basic-v5.1.png'),
         dark: useBaseUrl('/img/genai/develop/components-v5.1/model-providers/09-azure-openai-basic-v5.1.png'),
@@ -329,14 +330,14 @@ The form opens with **Service URL**, **API Key**, **Deployment ID**, and **API V
 | Field | Required | Default | Available values |
 |---|---|---|---|
 | **Service URL** | Yes | - | Base URL of your Azure OpenAI resource. Use the v1 URL (ends with `/v1`, e.g. `https://your-resource.services.ai.azure.com/openai/v1`) or the legacy URL (e.g. `https://your-resource.openai.azure.com`). See the [Azure OpenAI API version lifecycle documentation](https://learn.microsoft.com/azure/ai-services/openai/api-version-lifecycle). |
-| **API Key** | Yes | - | Azure OpenAI API key. |
+| **Authentication** | Yes | - | The Azure OpenAI API key, or a Microsoft Entra ID credential for keyless authentication. |
 | **Deployment ID** | Yes | - | The deployment identifier you created in the Azure portal (the model name is implicit in the deployment). |
 | **API Version** | No | `()` | **Required for legacy (non-`/v1`) service URLs**: a date-based version, e.g. `2024-10-21`. Optional on `/v1` URLs and normally omitted; pass `preview` or `v1` to opt into a specific v1 surface (date-based values are ignored on `/v1` URLs, with a warning). |
 
 Continuing the scroll, **Maximum Tokens**, **Temperature**, **Reasoning Effort**, **API Type**, **HTTP Version**, and the start of **Timeout** are all shown directly on the form (not behind the Advanced Configurations toggle):
 
 <ThemedImage
-    alt="Azure OpenAI Create Model Provider form showing Maximum Tokens (default 4096), Temperature with its tooltip about GPT-5/o-series reasoning models, Reasoning Effort (No Selection), API Type (default CHAT_COMPLETIONS), HTTP Version (default HTTP_2_0), and the start of Timeout."
+    alt="Azure OpenAI Create Model Provider form showing Maximum Tokens (default 4096), Temperature, Reasoning Effort (No Selection), API Type (default CHAT_COMPLETIONS), HTTP Version, and the start of Timeout."
     sources={{
         light: useBaseUrl('/img/genai/develop/components-v5.1/model-providers/10-azure-openai-inline-mid-v5.1.png'),
         dark: useBaseUrl('/img/genai/develop/components-v5.1/model-providers/10-azure-openai-inline-mid-v5.1.png'),
@@ -353,7 +354,7 @@ Continuing the scroll, **Maximum Tokens**, **Temperature**, **Reasoning Effort**
 Scrolling further shows Timeout, Forwarded, Compression, Payload Validation, then the collapsed **Advanced Configurations** toggle, and finally **Model Provider Name** and **Result Type**:
 
 <ThemedImage
-    alt="Bottom of the Azure OpenAI Create Model Provider form showing Timeout, Forwarded, Compression, Payload Validation, the collapsed Advanced Configurations toggle, Model Provider Name set to azureOpenaimodelprovider, and Result Type locked to azure:OpenAiModelProvider."
+    alt="Bottom of the Azure OpenAI Create Model Provider form showing Timeout, Forwarded, Compression, Validation, the collapsed Advanced Configurations toggle, and Model Provider Name set to azureOpenaimodelprovider."
     sources={{
         light: useBaseUrl('/img/genai/develop/components-v5.1/model-providers/11-azure-openai-inline-bottom-v5.1.png'),
         dark: useBaseUrl('/img/genai/develop/components-v5.1/model-providers/11-azure-openai-inline-bottom-v5.1.png'),
@@ -412,7 +413,7 @@ Official website: [Vertex AI](https://cloud.google.com/vertex-ai).
 The form opens with **Auth**, **Project ID**, and **Model**:
 
 <ThemedImage
-    alt="Create Model Provider form for Google Vertex showing three required fields: Auth (record/expression toggle, with hint 'OAuth2RefreshConfig for OAuth2 refresh token flow, or ServiceAccountConfig for automatic token refresh via service account'), Project ID, Model (with hint 'The model in publisher/model-name format, e.g., google/gemini-2.0-flash'), and the start of Location."
+    alt="Create Model Provider form for Google Vertex showing three required fields: Auth (record/expression toggle, with hint 'OAuth2RefreshConfig for OAuth2 refresh token flow, or ServiceAccountConfig for automatic token refresh via service account'), Project ID, Model (with hint 'The model in publisher/model-name format'), Location (default global), and Service URL."
     sources={{
         light: useBaseUrl('/img/genai/develop/components-v5.1/model-providers/14-vertex-basic-v5.1.png'),
         dark: useBaseUrl('/img/genai/develop/components-v5.1/model-providers/14-vertex-basic-v5.1.png'),
@@ -428,7 +429,7 @@ The form opens with **Auth**, **Project ID**, and **Model**:
 Scrolling further shows Maximum Tokens, Temperature, HTTP Version, and the start of Timeout:
 
 <ThemedImage
-    alt="Google Vertex Create Model Provider form showing Maximum Tokens (default 512), Temperature (omitted by default, with tooltip about models that don't accept it), HTTP Version (default HTTP_2_0), and the start of Timeout."
+    alt="Google Vertex Create Model Provider form showing Maximum Tokens (default 512), Temperature (omitted by default), HTTP Version (default HTTP_2_0), Timeout, Forwarded, and the start of Compression."
     sources={{
         light: useBaseUrl('/img/genai/develop/components-v5.1/model-providers/15-vertex-inline-v5.1.png'),
         dark: useBaseUrl('/img/genai/develop/components-v5.1/model-providers/15-vertex-inline-v5.1.png'),
@@ -445,7 +446,7 @@ Scrolling further shows Maximum Tokens, Temperature, HTTP Version, and the start
 Scrolling further shows Timeout, Forwarded, Compression, Payload Validation, then the collapsed **Advanced Configurations** toggle, and finally **Model Provider Name** and **Result Type**:
 
 <ThemedImage
-    alt="Bottom of the Google Vertex Create Model Provider form showing Timeout, Forwarded, Compression, Payload Validation, the collapsed Advanced Configurations toggle, Model Provider Name set to vertexModelprovider, and Result Type locked to vertex:ModelProvider."
+    alt="Bottom of the Google Vertex Create Model Provider form showing Timeout, Forwarded, Compression, Payload Validation, the collapsed Advanced Configurations toggle, and Model Provider Name set to vertexModelprovider."
     sources={{
         light: useBaseUrl('/img/genai/develop/components-v5.1/model-providers/16-vertex-inline-bottom-v5.1.png'),
         dark: useBaseUrl('/img/genai/develop/components-v5.1/model-providers/16-vertex-inline-bottom-v5.1.png'),
@@ -475,7 +476,7 @@ Official website: [mistral.ai](https://www.mistral.ai/).
 The form opens with **API Key** and **Model Type**, followed directly by the standard inline fields (Service URL defaulting to `https://api.mistral.ai/v1`, Maximum Tokens, Temperature, HTTP Version, Timeout. No need to expand anything to see these):
 
 <ThemedImage
-    alt="Create Model Provider form for Mistral showing API Key, Model Type (No Selection), Service URL (default https://api.mistral.ai/v1), Maximum Tokens (default 512), Temperature (default 0.7), and the start of HTTP Version."
+    alt="Create Model Provider form for Mistral showing API Key, Model Type (No Selection), Service URL (default https://api.mistral.ai/v1), and Maximum Tokens (default 512)."
     sources={{
         light: useBaseUrl('/img/genai/develop/components-v5.1/model-providers/17-mistral-basic-v5.1.png'),
         dark: useBaseUrl('/img/genai/develop/components-v5.1/model-providers/17-mistral-basic-v5.1.png'),
@@ -488,7 +489,7 @@ The form opens with **API Key** and **Model Type**, followed directly by the sta
 | **Model Type** | Yes | - | `mistral-large-latest`, `mistral-medium-latest`, `mistral-small-latest`, `codestral-latest`, `ministral-8b-latest`, `ministral-3b-latest`, `pixtral-large-latest`, `devstral-small-latest`, `mistral-saba-latest`, `open-mistral-7b`, `open-mistral-nemo`, `open-mixtral-8x7b`, `open-mixtral-8x22b`, `pixtral-12b-2409`, `open-codestral-mamba`, `codestral-mamba-2407`. Date-pinned variants (e.g. `mistral-large-2411`, `mistral-medium-2505`, `mistral-small-2501`, `ministral-3b-2410`, `ministral-8b-2410`, `codestral-2405`, `codestral-2501`, `mistral-saba-2502`) are also available. |
 
 <ThemedImage
-    alt="Mistral Model Type dropdown open, listing MISTRAL_SMALL_LATEST, MISTRAL_MEDIUM_LATEST, MISTRAL_LARGE_LATEST, DEVSTRAL_SMALL_LATEST, PIXTRAL_LARGE_LATEST, MINISTRAL_3B_LATEST, MINISTRAL_8B_LATEST, MISTRAL_SABA_LATEST, CODESTRAL_LATEST, and date-pinned MISTRAL_SMALL_2402 and MISTRAL_SMALL_2409 options."
+    alt="Mistral Model Type dropdown open, scrolled to the end of the list, showing options such as CODESTRAL_2501, DEVSTRAL_SMALL_2505, OPEN_MISTRAL_7B, OPEN_MIXTRAL_8X22B, PIXTRAL_LARGE_2411, and OPEN_CODESTRAL_MAMBA."
     sources={{
         light: useBaseUrl('/img/genai/develop/components-v5.1/model-providers/18-mistral-model-types-v5.1.png'),
         dark: useBaseUrl('/img/genai/develop/components-v5.1/model-providers/18-mistral-model-types-v5.1.png'),
@@ -498,7 +499,7 @@ The form opens with **API Key** and **Model Type**, followed directly by the sta
 Scrolling further shows Timeout, Forwarded, Compression, Payload Validation, then the collapsed **Advanced Configurations** toggle, and finally **Model Provider Name** and **Result Type**:
 
 <ThemedImage
-    alt="Bottom of the Mistral Create Model Provider form showing Timeout, Forwarded, Compression, Payload Validation, the collapsed Advanced Configurations toggle, Model Provider Name set to mistralModelprovider, and Result Type locked to mistral:ModelProvider."
+    alt="Bottom of the Mistral Create Model Provider form showing Timeout, Forwarded, Compression, Payload Validation, the collapsed Advanced Configurations toggle, and Model Provider Name set to mistralModelprovider."
     sources={{
         light: useBaseUrl('/img/genai/develop/components-v5.1/model-providers/19-mistral-inline-bottom-v5.1.png'),
         dark: useBaseUrl('/img/genai/develop/components-v5.1/model-providers/19-mistral-inline-bottom-v5.1.png'),
@@ -567,7 +568,7 @@ Scrolling further shows Seed, Number Of Tokens To Predict, Top K, Top P, and Min
 Scrolling further shows the standard inline fields (HTTP Version, Timeout, Forwarded, Compression, Payload Validation), then the collapsed **Advanced Configurations** toggle, and finally **Model Provider Name** and **Result Type**:
 
 <ThemedImage
-    alt="Bottom of the Ollama Create Model Provider form showing HTTP Version, Timeout, Forwarded, Compression, Payload Validation, the collapsed Advanced Configurations toggle, Model Provider Name set to ollamaModelprovider, and Result Type locked to ollama:ModelProvider."
+    alt="Bottom of the Ollama Create Model Provider form showing Forwarded, Compression, Payload Validation, the collapsed Advanced Configurations toggle, Model Provider Name set to ollamaModelprovider, and Result Type locked to ollama:ModelProvider."
     sources={{
         light: useBaseUrl('/img/genai/develop/components-v5.1/model-providers/23-ollama-inline-bottom-v5.1.png'),
         dark: useBaseUrl('/img/genai/develop/components-v5.1/model-providers/23-ollama-inline-bottom-v5.1.png'),
@@ -591,7 +592,7 @@ Official website: [platform.openai.com](https://platform.openai.com/).
 ### Create form
 
 <ThemedImage
-    alt="Create Model Provider form for OpenAI showing API Key, Model Type with its dropdown open listing GPT_4_0613, O1, O1_2024_12_17, O1_PRO_2025_03_19, O1_PRO, O1_MINI, O3, O3_MINI, O3_PRO, O4_MINI, and GPT_3_5_TURBO, followed by Temperature and the start of Reasoning Effort."
+    alt="Create Model Provider form for OpenAI with the Model Type dropdown open, listing options such as GPT_4O, GPT_4O_MINI, O3, O3_PRO, GPT_4_1, and GPT_4_1_MINI, followed by Service URL and Maximum Tokens."
     sources={{
         light: useBaseUrl('/img/genai/develop/components-v5.1/model-providers/24-openai-basic-v5.1.png'),
         dark: useBaseUrl('/img/genai/develop/components-v5.1/model-providers/24-openai-basic-v5.1.png'),
@@ -600,7 +601,7 @@ Official website: [platform.openai.com](https://platform.openai.com/).
 
 | Field | Required | Default | Available values |
 |---|---|---|---|
-| **API Key** | Yes | - | Your OpenAI API key (starts with `sk-…`). Reference a `configurable` in production. |
+| **Authentication** | Yes | - | A record with your OpenAI API key (starts with `sk-…`), for example `{apiKey: "..."}`. Reference a `configurable` in production. |
 | **Model Type** | Yes | - | `gpt-5`, `gpt-5-mini`, `gpt-5-nano`, `gpt-5-pro`, `gpt-5.1`, `gpt-5.2`, `gpt-5.2-pro`, `gpt-5.4`, `gpt-5.4-mini`, `gpt-5.4-nano`, `gpt-5.4-pro`, `gpt-5.5`, `gpt-5.5-pro`, `gpt-5.6`, `gpt-4.1`, `gpt-4.1-mini`, `gpt-4.1-nano`, `gpt-3.5-turbo`, `o1`, `o1-pro`, `o3`, `o3-mini`, `o3-pro`, `o4-mini`, `gpt-4-0613`, `chatgpt-4o-latest`, `gpt-4o-audio-preview`, `computer-use-preview`. Chat-tuned (`gpt-5-chat`, `gpt-5.1-chat`, `gpt-5.2-chat`), Codex (`gpt-5-codex`, `gpt-5.1-codex`, `gpt-5.1-codex-mini`, `gpt-5.1-codex-max`, `gpt-5.2-codex`, `gpt-5.3-codex`, `codex-mini-latest`), and date-pinned variants (e.g. `o1-2024-12-17`, `o1-pro-2025-03-19`, `gpt-4.1-2025-04-14`, `gpt-4.1-mini-2025-04-14`, `gpt-4.1-nano-2025-04-14`, `gpt-3.5-turbo-16k`, `gpt-3.5-turbo-1106`, `gpt-3.5-turbo-0125`) are also available. `gpt-5.6` is an alias that always routes to the latest `gpt-5.6-sol` snapshot; `gpt-5.6-sol`, `gpt-5.6-terra`, and `gpt-5.6-luna` pin a specific snapshot. |
 
 :::info
@@ -663,7 +664,7 @@ Official website: [openrouter.ai](https://openrouter.ai/).
 The form opens with **API Key** and **Model Type**, followed directly by the standard and provider-specific inline fields (Service URL defaulting to `https://openrouter.ai/api/v1`, Site URL, Site Name, Maximum Tokens, Temperature. No need to expand anything to see these):
 
 <ThemedImage
-    alt="Create Model Provider form for OpenRouter showing API Key (with link to https://openrouter.ai/keys), Model Type (with example values 'openai/gpt-4o', 'anthropic/claude-3.5-sonnet'), Service URL (default https://openrouter.ai/api/v1), Site URL, Site Name, and the start of Maximum Tokens."
+    alt="Create Model Provider form for OpenRouter showing API Key (with link to https://openrouter.ai/keys), Model Type (with example value 'openai/gpt-4o'), Service URL (default https://openrouter.ai/api/v1), Site URL, and Site Name."
     sources={{
         light: useBaseUrl('/img/genai/develop/components-v5.1/model-providers/25-openrouter-basic-v5.1.png'),
         dark: useBaseUrl('/img/genai/develop/components-v5.1/model-providers/25-openrouter-basic-v5.1.png'),
@@ -680,7 +681,7 @@ The form opens with **API Key** and **Model Type**, followed directly by the sta
 Scrolling further shows Temperature, HTTP Version, Timeout, Forwarded, Compression, and Payload Validation:
 
 <ThemedImage
-    alt="OpenRouter Create Model Provider form showing Temperature (omitted by default), HTTP Version (default HTTP_2_0), Timeout (default 60), Forwarded, Compression, and Payload Validation."
+    alt="OpenRouter Create Model Provider form showing Maximum Tokens (default 512), Temperature (omitted by default), HTTP Version (default HTTP_2_0), Timeout (default 60), Forwarded, and the start of Compression."
     sources={{
         light: useBaseUrl('/img/genai/develop/components-v5.1/model-providers/26-openrouter-inline-mid-v5.1.png'),
         dark: useBaseUrl('/img/genai/develop/components-v5.1/model-providers/26-openrouter-inline-mid-v5.1.png'),
@@ -690,7 +691,7 @@ Scrolling further shows Temperature, HTTP Version, Timeout, Forwarded, Compressi
 Scrolling further shows Timeout, Forwarded, Compression, Payload Validation, then the collapsed **Advanced Configurations** toggle, and finally **Model Provider Name** and **Result Type**:
 
 <ThemedImage
-    alt="Bottom of the OpenRouter Create Model Provider form showing Timeout, Forwarded, Compression, Payload Validation, the collapsed Advanced Configurations toggle, Model Provider Name set to openrouterModelprovider, and Result Type locked to openrouter:ModelProvider."
+    alt="Bottom of the OpenRouter Create Model Provider form showing Forwarded, Compression, Payload Validation, the collapsed Advanced Configurations toggle, Model Provider Name set to openrouterModelprovider, and Result Type locked to openrouter:ModelProvider."
     sources={{
         light: useBaseUrl('/img/genai/develop/components-v5.1/model-providers/27-openrouter-inline-bottom-v5.1.png'),
         dark: useBaseUrl('/img/genai/develop/components-v5.1/model-providers/27-openrouter-inline-bottom-v5.1.png'),
@@ -712,7 +713,7 @@ The saved model provider appears in multiple places:
 - The integration project's **Design** view wires each artifact to the provider it depends on:
 
 <ThemedImage
-    alt="The integration project Design overview with the left sidebar Connections tree populated with three model-provider connections (anthropicModelprovider, azureOpenaimodelprovider, openaiModelprovider), and the main canvas wiring an Automation, an AI Agent Service, an MCP Service action, and a Voice Agent Integration action to their respective model-provider nodes on the right with provider logos."
+    alt="The integration project Design overview with the left sidebar Connections tree populated with three model-provider connections (anthropicModelprovider, azureOpenaimodelprovider, openaiModelprovider), and the main canvas wiring an Automation, an MCP Service action, and a Voice Agent Integration action to their respective model-provider nodes on the right with provider logos, alongside an AI Agent Service."
     sources={{
         light: useBaseUrl('/img/genai/develop/components-v5.1/model-providers/28-project-design-multi-providers-v5.1.png'),
         dark: useBaseUrl('/img/genai/develop/components-v5.1/model-providers/28-project-design-multi-providers-v5.1.png'),
@@ -722,7 +723,7 @@ The saved model provider appears in multiple places:
 - The **Model Providers** panel lists every model provider connection available in the project. Use the **+** button to add a new provider connection, or expand a provider to view its available actions.
 
 <ThemedImage
-    alt="The Model Providers right-side panel listing four model-provider connections - anthropicModelprovider, azureOpenaimodelprovider, openaiModelprovider, wso2ModelProvider - each with a chevron and provider logo."
+    alt="The Model Providers right-side panel listing four model-provider connections - anthropicModelprovider, azureOpenaimodelprovider, choreoModelProvider, openaiModelprovider - each with a chevron and provider logo."
     sources={{
         light: useBaseUrl('/img/genai/develop/components/model-providers/21-model-providers-panel-multi.png'),
         dark: useBaseUrl('/img/genai/develop/components/model-providers/21-model-providers-panel-multi.png'),
@@ -731,10 +732,10 @@ The saved model provider appears in multiple places:
 
 ## Editing or replacing a model provider
 
-To change a provider's API key, model name, or any other field after it's been created, click the provider name in the left **Connections** tree. The **Edit Connection** modal opens pre-filled with that connection's own fields - here, an Anthropic connection showing API Key, Model Type, Service URL, and Maximum Tokens:
+To change a provider's API key, model name, or any other field after it's been created, click the provider name in the left **Connections** tree. The **Edit Model Provider** modal opens pre-filled with that connection's own fields - here, an Anthropic connection showing Authentication, Model Type, Service URL, and Maximum Tokens:
 
 <ThemedImage
-    alt="Edit Connection modal for an Anthropic connection showing Api Key (sk-ant-xxx), Model Type set to an expression 'claude-sonnet-4-20250514', Service URL (default DEFAULT_ANTHROPIC_SERVICE_URL), Maximum Tokens (default DEFAULT_MAX_TOKEN_COUNT), and the Update Connection button at the bottom."
+    alt="Edit Model Provider modal for an Anthropic connection showing Authentication (apiKey sk-ant-xxx), Model Type set to CLAUDE_SONNET_4_5_20250929, Service URL (default https://api.anthropic.com/v1), Maximum Tokens (default 4096), and the Update Model Provider button at the bottom."
     sources={{
         light: useBaseUrl('/img/genai/develop/components-v5.1/model-providers/29-edit-connection-anthropic-v5.1.png'),
         dark: useBaseUrl('/img/genai/develop/components-v5.1/model-providers/29-edit-connection-anthropic-v5.1.png'),
@@ -745,7 +746,7 @@ To change a provider's API key, model name, or any other field after it's been c
 |---|---|
 | **Connection fields** | The same fields shown on the Create form for that provider (API Key, Model Type, Service URL, and so on), pre-filled with the connection's current values. Any field can be switched to an expression. |
 | **Advanced Configurations** | Expand to edit the HTTP-level and provider-specific advanced parameters. |
-| **Update Connection** | Save the change. Existing nodes that referenced the connection continue to work. |
+| **Update Model Provider** | Save the change. Existing nodes that referenced the connection continue to work. |
 
 :::tip
 Editing a connection follows the same pattern for every component type, using the same Edit Connection modal.
@@ -753,5 +754,5 @@ Editing a connection follows the same pattern for every component type, using th
 
 ## What's next
 
-- [AI Agents](../agents/agents.md) — Use a model provider to power an agent's reasoning.
-- [Direct LLMs](../direct-llm/direct-llm.md) — Use a model provider directly, with no agent loop.
+- [AI Agents](agents/agents.md) — Use a model provider to power an agent's reasoning.
+- [Direct LLMs](direct-llm/direct-llm.md) — Use a model provider directly, with no agent loop.

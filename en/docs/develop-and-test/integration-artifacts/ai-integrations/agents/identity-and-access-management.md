@@ -1,5 +1,5 @@
 ---
-sidebar_position: 6
+sidebar_position: 8
 title: Identity & Access Management
 description: Learn how to secure AI agents, tools, and integrations using identity and access control in Choreo Integrator.
 keywords: [choreo integrator, ai agent, identity, access control, oauth2, authorization, authentication, agent security]
@@ -49,17 +49,17 @@ If you plan to use [WSO2 Asgardeo](https://wso2.com/asgardeo/docs/get-started/cr
 1. In the visual designer, click the **Agent** node to open the configuration panel. Then, expand **Advanced configuration**.
 
 <ThemedImage
-    alt="Advanced Configuration panel expanded on the Agent configuration form."
+    alt="Edit Agent panel with Advanced Configurations expanded, showing Maximum Iterations, Verbose, Tool Loading Strategy, Execute Tool Calls In Parallel, and the Agent Credential field."
     sources={{
         light: useBaseUrl('/img/genai/develop/agents/41-advence-configuration.png'),
         dark: useBaseUrl('/img/genai/develop/agents/41-advence-configuration.png'),
     }}
 />
 
-2. Provide the **Agent ID** and **Agent Secret** obtained from the authorization server.
+2. In **Agent Credential**, provide the agent ID (`id`) and agent secret (`secret`) obtained from the authorization server.
 
 <ThemedImage
-    alt="Credential input fields showing Agent ID and Agent Secret fields."
+    alt="Agent Credential field with the id and secret values filled in."
     sources={{
         light: useBaseUrl('/img/genai/develop/agents/42-add-credential.png'),
         dark: useBaseUrl('/img/genai/develop/agents/42-add-credential.png'),
@@ -141,4 +141,4 @@ If you plan to use [WSO2 Asgardeo](https://wso2.com/asgardeo/docs/get-started/cr
 ## What's next
 
 - **[Observability](observability.md)** - Monitor traces, logs, and execution details.
-- **[Evaluations](evaluations/evaluations.md)** - Test and evaluate agent behavior and response quality.
+- **[Evaluations](../../../test/evaluations/evaluations.md)** - Test and evaluate agent behavior and response quality.
