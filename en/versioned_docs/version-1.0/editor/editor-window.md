@@ -121,7 +121,7 @@ In the [Project view](views/project-view.md), the toolbar adds **Open Copilot**:
     }}
 />
 
-On an agentic integration's overview, in the [Integration view](views/integration-view.md), only the base set of actions appears:
+On an agentic integration's overview, in the [Integration view](views/integration-view.md), the toolbar shows only the base set of actions. Open [Choreo Agent Builder Copilot](copilot/copilot.md) instead from the Copilot orb in the bottom-right corner of the canvas.
 
 <ThemedImage
     alt="Editor toolbar on an agentic integration's overview, with Run, Debug, Split editor, and More actions highlighted"
