@@ -15,7 +15,27 @@ The Try-It tool for MCP servers opens the MCP Inspector, an interactive interfac
 
 ## Open the MCP Inspector
 
-In the Service Designer, select the button next to the **Configure** button in the service header toolbar, then select **Try It**. The **MCP Inspector** tab opens automatically.
+In the Service Designer, select **Try It** in the service header toolbar.
+
+<ThemedImage
+    alt="Try It button in the MCP service header"
+    sources={{
+        light: useBaseUrl('/img/develop/test/try-it/mcp-try-it-button.png'),
+        dark: useBaseUrl('/img/develop/test/try-it/mcp-try-it-button.png'),
+    }}
+/>
+
+If the integration is not running, select **Run Integration** in the prompt to start it.
+
+<ThemedImage
+    alt="Prompt to run the integration before opening the MCP Inspector"
+    sources={{
+        light: useBaseUrl('/img/develop/test/try-it/mcp-run-integration.png'),
+        dark: useBaseUrl('/img/develop/test/try-it/mcp-run-integration.png'),
+    }}
+/>
+
+After the integration starts, the **MCP Inspector** tab opens automatically.
 
 <ThemedImage
     alt="MCP Inspector showing connection panel, tool list, and tool detail panels"

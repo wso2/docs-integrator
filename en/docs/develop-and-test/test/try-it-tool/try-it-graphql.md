@@ -11,24 +11,59 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 
 # Test GraphQL Service
 
-The Try-It tool for GraphQL services opens a built-in GraphiQL editor where you can browse your schema, write queries and mutations, and execute them against your running service. Use it during development to verify your GraphQL operations before writing automated tests.
+The Try-It tool for GraphQL services opens a built-in GraphiQL editor where you can browse your schema, write queries and mutations, and execute them against your running service. The Choreo cloud editor supports Query and Mutation operations.
 
-## Open the GraphiQL editor
+## Open GraphiQL editor
 
-1. Run the integration by selecting the play button.
-2. After the integration starts, open the GraphiQL editor in one of the following ways:
-    - Select **Try it** above the `service` declaration in the code editor.
-    - Open the Command Palette (`Cmd+Shift+P` on macOS, `Ctrl+Shift+P` on Windows/Linux), type **Try It**, and select **Ballerina: Open Try It**. If the integration has more than one service, select the service from the **Available Services** list, and then select the port of that service.
+1. Select **Run** in the integration header to start the integration.
+
+<ThemedImage
+    alt="Run button in the integration header"
+    sources={{
+        light: useBaseUrl('/img/develop/test/try-it/graphql-run-integration.png'),
+        dark: useBaseUrl('/img/develop/test/try-it/graphql-run-integration.png'),
+    }}
+/>
+
+2. When the integration starts, select **Test** in the notification to open the Try-It tool.
+
+<ThemedImage
+    alt="Integration started notification with the Test button"
+    sources={{
+        light: useBaseUrl('/img/develop/test/try-it/graphql-server-started.png'),
+        dark: useBaseUrl('/img/develop/test/try-it/graphql-server-started.png'),
+    }}
+/>
+
+3. If the integration has multiple services, select the GraphQL service from the **Available Services** list.
+
+<ThemedImage
+    alt="Available Services list with the GraphQL service selected"
+    sources={{
+        light: useBaseUrl('/img/develop/test/try-it/graphql-select-service.png'),
+        dark: useBaseUrl('/img/develop/test/try-it/graphql-select-service.png'),
+    }}
+/>
+
+4. If the GraphQL service has multiple ports, select the port configured for its listener. For example, select **Port 9090** when the GraphQL listener uses port `9090`.
+
+<ThemedImage
+    alt="Select Port dialog with Port 9090 selected for the GraphQL service"
+    sources={{
+        light: useBaseUrl('/img/develop/test/try-it/graphql-select-port.png'),
+        dark: useBaseUrl('/img/develop/test/try-it/graphql-select-port.png'),
+    }}
+/>
 
 :::note
 If you select a port that the service does not run on, the Explorer shows **No Schema Available** and queries fail with a `404 Not Found` error. Close the editor and open it again with the correct port.
 :::
 
 <ThemedImage
-    alt="GraphQL Try-It showing the full flow from opening the editor to executing a query"
+    alt="GraphiQL editor opened for a GraphQL service in the cloud editor"
     sources={{
-        light: useBaseUrl('/img/develop/test/try-it/graphql-try-it.gif'),
-        dark: useBaseUrl('/img/develop/test/try-it/graphql-try-it.gif'),
+        light: useBaseUrl('/img/develop/test/try-it/graphql-try-it-cloud.png'),
+        dark: useBaseUrl('/img/develop/test/try-it/graphql-try-it-cloud.png'),
     }}
 />
 
@@ -37,20 +72,20 @@ If you select a port that the service does not run on, the Explorer shows **No S
 <ThemedImage
     alt="GraphiQL editor with Explorer, query editor, Variables and Headers tabs"
     sources={{
-        light: useBaseUrl('/img/develop/test/try-it/graphql-try-it.png'),
-        dark: useBaseUrl('/img/develop/test/try-it/graphql-try-it.png'),
+        light: useBaseUrl('/img/develop/test/try-it/graphql-tryit-panel.png'),
+        dark: useBaseUrl('/img/develop/test/try-it/graphql-tryit-panel.png'),
     }}
 />
 
 The editor is divided into the following areas:
 
-### Explorer
+### 1. Explorer
 
 The **Explorer** panel on the left lists the fields of your service's schema. By default, it shows the query fields. Expand a node to see its fields and select fields to automatically add them to the query editor. This is the fastest way to discover what your service exposes without reading the schema manually.
 
-At the bottom of the Explorer, choose an operation type (**Query**, **Mutation**, or **Subscription**) next to **Add new** and select **+** to scaffold a new operation in the editor. The fields of that operation type then appear in the Explorer. Only the operation types that your schema defines are listed.
+At the bottom of the Explorer, choose **Query** or **Mutation** next to **Add new**, then select **+** to scaffold an operation in the editor. The fields for that operation type then appear in the Explorer. The cloud editor supports these two operation types.
 
-### Query editor
+### 2. Query editor
 
 The center editor is where you write or review your GraphQL operations. Three action icons appear on the right side of the editor:
 
@@ -60,11 +95,7 @@ The center editor is where you write or review your GraphQL operations. Three ac
 | Merge | Merges query fragments into a single operation. |
 | Copy | Copies the current query to the clipboard. |
 
-Select the pink **play** button at the top right of the editor, or press `Ctrl+Enter`, to execute the query against the running service. The response appears in the panel on the right.
-
-Use the **+** above the editor to open a new query tab, so you can keep several operations open at the same time.
-
-### Variables and headers
+### 3. Variables and headers
 
 The bottom panel has two tabs:
 
@@ -78,6 +109,20 @@ The **Headers** tab must contain a valid JSON object. If it is empty, queries fa
 :::note
 The Explorer shows **No Schema Available** if schema introspection is disabled in your service configuration. You can still write and execute queries manually in the query editor. If you change the introspection setting while the editor is open, close and reopen the GraphiQL editor to load the schema again.
 :::
+
+## Run GraphiQL query
+
+When your query and variables are ready, select the pink **play** button or press `Ctrl+Enter`. GraphiQL runs the query or mutation against the running service and displays the response in the panel on the right.
+
+<ThemedImage
+    alt="Executed GraphQL query and its response in the results panel"
+    sources={{
+        light: useBaseUrl('/img/develop/test/try-it/graphql-results.png'),
+        dark: useBaseUrl('/img/develop/test/try-it/graphql-results.png'),
+    }}
+/>
+
+You can use the **+** above the editor to open a new query tab, so you can keep several operations open at the same time.
 
 ## What's next
 

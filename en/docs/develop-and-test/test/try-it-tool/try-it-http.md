@@ -11,59 +11,113 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 
 # Test HTTP Service
 
-The Try-It tool lets you test your HTTP REST API endpoints without leaving Choreo Integrator. You can interact with the request form directly to explore and verify each endpoint, or describe what you want to test in natural language and let [Choreo Integrator Copilot](../../../editor/copilot/capabilities.md) handle the execution for you.
+The Try-It tool lets you test your HTTP REST API endpoints without leaving Choreo cloud editor. You can interact with the request form directly to explore and verify each endpoint, or describe what you want to test in natural language and let [Choreo Integrator Copilot](../../../editor/copilot/capabilities.md) handle the execution for you.
 
 ## Open the Try-It tool
 
 Access the Try-It tool from any of the following entry points:
 
 - **Service Designer**: select the dropdown arrow next to the **Configure** button in the service header toolbar, then select **Try It**.
-- **Flow diagram**: open a specific resource in the flow diagram, then select the dropdown arrow next to the **Configure** button and select **Try It**.
-- **Code editor (CodeLens)**: a CodeLens action bar appears above the service declaration in source code showing **Run | Debug | Visualize | Try it**. Select **Try it** to open the panel without leaving the editor.
+- **Flow canvas**: open a specific resource in the flow canvas, then select the dropdown arrow next to the **Configure** button and select **Try It**.
 
 ## Try it with the UI
 
-The UI Try-It panel lists all resources defined in your service. Each resource appears as a collapsible section showing its HTTP method and path, with a request form you can fill in before sending.
+The Try-It panel lists the resources defined in your HTTP service. Expand a resource to view its request details.
 
 <ThemedImage
-    alt="HTTP service Try-It panel showing request form and response"
+    alt="Try-It panel displaying POST and GET HTTP resources"
     sources={{
-        light: useBaseUrl('/img/develop/test/try-it/http-try-it.gif'),
-        dark: useBaseUrl('/img/develop/test/try-it/http-try-it.gif'),
+        light: useBaseUrl('/img/develop/test/try-it/tryit-side-pane.png'),
+        dark: useBaseUrl('/img/develop/test/try-it/tryit-side-pane.png'),
     }}
 />
 
 ### Compose a request
 
-| Field | Description |
-|---|---|
-| **URL** | The endpoint URL with the method shown. Edit the URL directly to set path parameters and query parameters, for example change `/orders/{id}` to `/orders/42` or append `?status=pending`. |
-| **Headers** | Add `Authorization`, `Content-Type`, or any custom header your service requires. |
-| **Request body** | Available for `POST`, `PUT`, and `PATCH` resources. A sample payload is auto-generated based on your resource's parameter types. Edit it to match your test scenario. |
-
-Select the run icon next to the endpoint to dispatch the request.
-
-### Read the response
-
-| Field | Description |
-|---|---|
-| **Status code** | The HTTP status code returned, for example `200 OK` or `404 Not Found`. |
-| **Response body** | Formatted JSON, XML, or plain text with syntax highlighting. |
-| **Elapsed time** | How long the request took in milliseconds. |
-
-## Try it with AI
-
-Choreo Integrator Copilot can test your HTTP service for you. Open the Copilot panel and describe the endpoint you want to test in natural language. For example, tell Copilot which method you want to try and it compiles the service, sends the request, and presents the response directly in the chat.
+1. Expand the resource that you want to test. For example, expand **POST /patients/register**.
+2. Replace the sample request body with the payload for your test scenario.
+3. Select the run icon next to the request.
 
 <ThemedImage
-    alt="Copilot testing a bookstore GET endpoint and displaying results in the chat"
+    alt="POST patient registration request with a payload and run icon"
     sources={{
-        light: useBaseUrl('/img/develop/test/try-it/http-ai-try-it.png'),
-        dark: useBaseUrl('/img/develop/test/try-it/http-ai-try-it.png'),
+        light: useBaseUrl('/img/develop/test/try-it/add-payload-and-click-run-button.png'),
+        dark: useBaseUrl('/img/develop/test/try-it/add-payload-and-click-run-button.png'),
     }}
 />
 
-Copilot runs the service in the background as part of the test. To stop the running service after testing, select the **play** button in the input bar at the bottom of the Copilot chat panel.
+1. For a path parameter, replace the placeholder in the path with the value that you want to send. For example, replace `PAT-1` in `/patients/PAT-1`.
+
+<ThemedImage
+    alt="GET patient request with a path parameter and 200 OK response"
+    sources={{
+        light: useBaseUrl('/img/develop/test/try-it/path-param.png'),
+        dark: useBaseUrl('/img/develop/test/try-it/path-param.png'),
+    }}
+/>
+
+2. For a query parameter, enter the value in the **Query Parameters** section. The request URL updates to include the parameter.
+
+<ThemedImage
+    alt="GET doctor list request with a hospitalName query parameter and 200 OK response"
+    sources={{
+        light: useBaseUrl('/img/develop/test/try-it/query-param.png'),
+        dark: useBaseUrl('/img/develop/test/try-it/query-param.png'),
+    }}
+/>
+
+### Read the response
+
+After the request completes, review the response in the Try-It panel:
+
+- The **status** shows the HTTP response code, such as `201 Created` or `404 Not Found`.
+- The **response body** shows the data returned by the service.
+- The elapsed time indicates how long the request took.
+
+<ThemedImage
+    alt="Successful POST response showing status 201 Created and the registered patient"
+    sources={{
+        light: useBaseUrl('/img/develop/test/try-it/run-result.png'),
+        dark: useBaseUrl('/img/develop/test/try-it/run-result.png'),
+    }}
+/>
+
+### Stop the server
+
+After you finish testing, stop the running integration by selecting the stop icon in the editor toolbar.
+
+<ThemedImage
+    alt="Stop server toolbar control after testing an HTTP service"
+    sources={{
+        light: useBaseUrl('/img/develop/test/try-it/stop-server-after-test.png'),
+        dark: useBaseUrl('/img/develop/test/try-it/stop-server-after-test.png'),
+    }}
+/>
+
+## Try it with AI
+
+Choreo Integrator Copilot can test your HTTP service for you.
+
+<ThemedImage
+    alt="Try It with AI menu option in the HTTP service header"
+    sources={{
+        light: useBaseUrl('/img/develop/test/try-it/tryit-with-ai.png'),
+        dark: useBaseUrl('/img/develop/test/try-it/tryit-with-ai.png'),
+    }}
+/>
+
+1. Select the dropdown arrow next to **Try It**.
+2. Select **Try It with AI**.
+3. Enter a natural-language description of the scenario that you want to test in the Copilot chat panel.
+4. Send the prompt. Copilot starts the service, sends the requested HTTP calls, and presents the results in the chat and finally stops the server.
+
+<ThemedImage
+    alt="Copilot testing HTTP requests and showing request responses"
+    sources={{
+        light: useBaseUrl('/img/develop/test/try-it/trywithai-results.png'),
+        dark: useBaseUrl('/img/develop/test/try-it/trywithai-results.png'),
+    }}
+/>
 
 ## What's next
 
