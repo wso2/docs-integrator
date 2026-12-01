@@ -7,9 +7,7 @@
  * `--ifm-navbar-height`, which left the sidebar's own content starting
  * too high and scrolling out from under that row instead of staying
  * put beside it. `.theme-doc-sidebar-container`'s negative margin-top
- * (custom.css) carries the matching other half of this fix. The
- * Content's `.menu` already has `flex-grow: 1`, which pushes
- * ProductDocsLinks (added in index.tsx) to the bottom of the sidebar.
+ * (custom.css) carries the matching other half of this fix.
  */
 @media (min-width: 997px) {
   .sidebar {

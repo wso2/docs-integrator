@@ -2,10 +2,7 @@
  * Swizzled from @docusaurus/theme-classic -- two additions on top of the
  * original:
  *
- * 1. `<ProductDocsLinks />` between `<Content>` and the collapse button
- *    (unchanged from before, text-style external links to WSO2 MI/SI docs).
- *
- * 2. A collapse button overlaid on the first sidebar row (no separate
+ * 1. A collapse button overlaid on the first sidebar row (no separate
  *    title row above Content -- see `.sidebarContentWrap` in
  *    styles.module.css) + a real icon rail for the collapsed state,
  *    instead of stock Docusaurus's fully-hidden sidebar with a tiny
@@ -16,7 +13,7 @@
  *    Clicking a category icon opens that section's first page (its
  *    overview, when it has one) and re-expands the sidebar on it.
  *
- * 3. `<SidebarSearch />` above the nav tree, and a search icon on the
+ * 2. `<SidebarSearch />` above the nav tree, and a search icon on the
  *    collapsed rail, first in the icon list below the divider. Both open
  *    the search dialog owned by theme/SearchBar (see its docstring).
  *
@@ -33,7 +30,6 @@ import type { Props } from '@theme/DocSidebar';
 import { useHistory } from '@docusaurus/router';
 import isInternalUrl from '@docusaurus/isInternalUrl';
 
-import ProductDocsLinks from '@site/src/components/ProductDocsLinks';
 import { openDocsSearch } from '@site/src/theme/SearchBar';
 import SidebarSearch from './SidebarSearch';
 import { railIconFor } from './icons';
@@ -270,7 +266,6 @@ function DocSidebarDesktop({ path, sidebar, onCollapse, isHidden }: Props): Reac
         )}
         <Content path={path} sidebar={sidebar} />
       </div>
-      <ProductDocsLinks />
     </div>
   );
 }
