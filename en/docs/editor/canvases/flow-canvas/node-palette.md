@@ -590,7 +590,7 @@ A vector store holds the embeddings of your chunks so a knowledge base can retri
     }}
 />
 
-Select **Add Vector Store** to open the picker with the supported vector stores: **In Memory Vector Store**, **Amazon S3 Vectors Vector Store**, **Milvus Vector Store**, **Pgvector Vector Store**, **Pinecone Vector Store**, and **Weaviate Vector Store**.
+Select **Add Vector Store** to open the picker with the supported vector stores: **In Memory Vector Store**, **OpenSearch Managed Vector Store**, **OpenSearch Serverless Vector Store**, **Amazon S3 Vectors Vector Store**, **Milvus Vector Store**, **Pgvector Vector Store**, **Pinecone Vector Store**, and **Weaviate Vector Store**.
 
 <ThemedImage
     alt="Vector stores list with In Memory, Amazon S3 Vectors, Milvus, Pgvector, Pinecone, and Weaviate vector stores"

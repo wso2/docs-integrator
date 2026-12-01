@@ -1,8 +1,8 @@
 ---
 sidebar_position: 7
 title: Vector Stores
-description: Reference for every vector store in Choreo Agent Builder, covering create form fields, advanced configurations, query modes, and metadata filter support for In-Memory, Amazon S3 Vectors, Pinecone, pgvector, Weaviate, and Milvus.
-keywords: [choreo agent builder, vector store, embeddings, knowledge base, in-memory, amazon s3 vectors, aws, milvus, pgvector, pinecone, weaviate]
+description: Reference for every vector store in Choreo Agent Builder, covering create form fields, advanced configurations, query modes, and metadata filter support for In-Memory, Amazon OpenSearch, Amazon S3 Vectors, Pinecone, pgvector, Weaviate, and Milvus.
+keywords: [choreo agent builder, vector store, embeddings, knowledge base, in-memory, amazon opensearch, opensearch serverless, amazon s3 vectors, aws, milvus, pgvector, pinecone, weaviate]
 slug: /develop-and-test/integration-artifacts/knowledge-bases/vector-stores
 ---
 
@@ -23,7 +23,7 @@ Every vector store exposes the same three actions. You don't usually call them d
 
 | Action | What it does | Required parameters |
 |---|---|---|
-| **Add** | Persists vector entries (embeddings + their source chunks). Replaces existing entries with the same id. | **Entries** (the vectors to add). |
+| **Add** | Persists vector entries (embeddings + their source chunks). Replaces existing entries with the same id, except on Amazon OpenSearch Serverless Classic, which adds a copy. | **Entries** (the vectors to add). |
 | **Query** | Returns the most similar entries for a given query embedding and/or metadata filter. | **Query** (an embedding and/or filters, plus `topK`). |
 | **Delete** | Deletes entries by id. | **IDs** (a single id or list). |
 
@@ -49,7 +49,7 @@ Most stores support filtering vectors by their metadata using standard operators
 | `in` | Value is in the given list |
 | `nin` | Value is not in the given list |
 
-Multiple filters can be combined with `AND` or `OR`. Each connector handles the exact wire-format mapping (Pinecone and Amazon S3 Vectors use `$eq`, pgvector compiles to JSONB, Weaviate uses GraphQL `Equal`, and Milvus has its own filter syntax). You write filters the same way regardless of store.
+Multiple filters can be combined with `AND` or `OR`. Each connector handles the exact wire-format mapping (Pinecone and Amazon S3 Vectors use `$eq`, Amazon OpenSearch compiles to `bool` queries, pgvector compiles to JSONB, Weaviate uses GraphQL `Equal`, and Milvus has its own filter syntax). You write filters the same way regardless of store.
 
 ### Query modes
 
@@ -58,12 +58,12 @@ Some stores support more than just dense vector search. The mode you pick when y
 | Mode | When to use | Supported by |
 |---|---|---|
 | `DENSE` | Standard semantic search using dense vectors. The default everywhere. | All stores |
-| `SPARSE` | Keyword/lexical-style search using sparse vectors. | Pinecone, pgvector |
-| `HYBRID` | Combine dense and sparse vectors. | Pinecone |
+| `SPARSE` | Keyword/lexical-style search using sparse vectors. | Amazon OpenSearch, Pinecone, pgvector |
+| `HYBRID` | Combine dense and sparse vectors. | Amazon OpenSearch, Pinecone |
 
 ### Similarity metrics
 
-Local stores let you choose the metric. Hosted stores manage it themselves (you pick when you create the index/collection in their UI).
+Local stores let you choose the metric. Hosted stores manage it themselves (you pick when you create the index/collection in their UI). Amazon OpenSearch lets you choose it too, because the store can create the index.
 
 | Metric | Measures |
 |---|---|
@@ -92,6 +92,7 @@ Local stores let you choose the metric. Hosted stores manage it themselves (you 
 | Store | Module | Modes supported | Hosted/local |
 |---|---|---|---|
 | **In-Memory** | `ballerina/ai` | DENSE | Local (process memory) |
+| **Amazon OpenSearch** | [`ballerinax/ai.aws.opensearch`](https://central.ballerina.io/ballerinax/ai.aws.opensearch/latest) | DENSE, SPARSE, HYBRID | Hosted (AWS managed domain or Serverless) |
 | **Amazon S3 Vectors** | [`ballerinax/ai.aws.s3`](https://central.ballerina.io/ballerinax/ai.aws.s3/latest) | DENSE | Hosted (AWS) |
 | **Milvus** | [`ballerinax/ai.milvus`](https://central.ballerina.io/ballerinax/ai.milvus/latest) | DENSE | Hosted or self-hosted |
 | **pgvector** | [`ballerinax/ai.pgvector`](https://central.ballerina.io/ballerinax/ai.pgvector/latest) | DENSE, SPARSE | Self-hosted PostgreSQL |
@@ -121,6 +122,105 @@ No required fields. **Similarity Metric** is shown directly on the form:
 :::warning
 Supports dense vectors only. Adding sparse or hybrid vectors raises an error.
 :::
+
+## Amazon OpenSearch
+
+Amazon OpenSearch Service runs OpenSearch in two ways: as a managed domain, a cluster you size yourself, or as OpenSearch Serverless, a collection that scales on its own. Each has its own store: **OpenSearch Managed Vector Store** for a domain, and **OpenSearch Serverless Vector Store** for a Serverless vector search collection of either generation, Classic or NextGen. Both support dense, sparse, and hybrid search, though sparse and hybrid search on Serverless haven't been tested against a real collection yet.
+
+Official website: [Amazon OpenSearch Service](https://aws.amazon.com/opensearch-service/).
+
+### Before you start
+
+**Create the domain or collection first.** The store creates the index when it is missing, with the mapping its search mode needs, unless you turn off **Create Index If Missing**. An index you create yourself must declare the store's vector fields with the same type, dimension, and space type, and map string metadata as `keyword`, or `==` and `in` filters match nothing.
+
+**Check the OpenSearch version of a managed domain.** The store reads it when it is created and fails if the domain is too old for the settings you chose. If it can't read the version, it logs a warning and skips the check.
+
+| Feature | Minimum version |
+|---|---|
+| `SPARSE` and `HYBRID` search | 2.14 |
+| **twoPhaseAcceleration** | 2.15 |
+| **efSearch** | 2.16 |
+| RRF fusion | 2.19 |
+| Creating an index with the default `FAISS` engine and `COSINE` metric | 2.19. Set **engine** to `LUCENE` for an older domain. |
+| Creating an index with `LUCENE` and `DOT_PRODUCT` | 2.13 |
+
+Serverless doesn't report a version. On Serverless, sparse and hybrid search are available only in some AWS regions. See [Configure neural search and hybrid search on OpenSearch Serverless](https://docs.aws.amazon.com/opensearch-service/latest/developerguide/serverless-configure-neural-search.html).
+
+**Grant access.** On a managed domain, add a statement like this to the domain access policy's `Statement` list:
+
+```json
+{
+  "Effect": "Allow",
+  "Principal": {"AWS": "arn:aws:iam::111122223333:role/my-integration-role"},
+  "Action": "es:ESHttp*",
+  "Resource": "arn:aws:es:us-east-1:111122223333:domain/my-domain/*"
+}
+```
+
+On a domain with fine-grained access control, also map the IAM role to an OpenSearch role that can read and write the index, or use an internal user through `BasicAuth`. On Serverless, add a [data access policy](https://docs.aws.amazon.com/opensearch-service/latest/developerguide/serverless-data-access.html) rule for the index with `aoss:CreateIndex`, `aoss:DescribeIndex`, `aoss:WriteDocument`, and `aoss:ReadDocument`, and leave out `aoss:CreateIndex` if **Create Index If Missing** is off. The identity's IAM policy also needs `aoss:APIAccessAll` on the collection; without it, every request fails with `403` even when the data access policy allows it.
+
+### Create form
+
+In the **Select Vector Store** picker, the two stores are listed as **OpenSearch Managed Vector Store** and **OpenSearch Serverless Vector Store**. Their forms share every field except **Collection Configuration**, which only the Serverless store has:
+
+| Field | Required | Default | Available values |
+|---|---|---|---|
+| **Service URL** | Yes | N/A | The endpoint. A domain looks like `https://search-my-domain-abc123.us-east-1.es.amazonaws.com`. A Classic collection looks like `https://abc123.us-east-1.aoss.amazonaws.com`, and a NextGen collection like `https://abc123.aoss.us-east-1.on.aws`. |
+| **Region** | Yes | N/A | The region of the domain or collection. |
+| **Index Name** | Yes | N/A | One index or alias. A pattern such as `logs-*` or a list such as `a,b` is rejected. |
+| **Authentication** | Yes | N/A | AWS credentials: `DEFAULT_CREDENTIALS`, or one of the credential records in [AWS credential options](../model-providers.md#aws-credential-options) except **Bedrock API key**. The managed store also accepts `BasicAuth`, `{username, password}`, for a fine-grained access control user, over an `https://` URL only. |
+| **Collection Configuration** | Yes (Serverless only) | N/A | `{generation: CLASSIC}`, or `{generation: NEXTGEN}` with two optional fields: **collection**, `{name: "..."}` or `{id: "..."}`, needed only on a per-account NextGen endpoint, and **compressionLevel**: `COMPRESSION_1X`, `COMPRESSION_2X`, `COMPRESSION_8X`, `COMPRESSION_16X`, or `COMPRESSION_32X`. Unset keeps NextGen's default of `32x`, which is lossy. It can't be set with `SPARSE`. |
+| **Create Index If Missing** | No | `true` | Turn off to fail on a missing or mistyped index name instead of creating an empty index. |
+| **Search Mode** | No | Dense search over 1536-dimensional vectors | See [Search mode](#opensearch-search-mode). |
+| **Store Configuration** | No | `{}` | See [Store configuration](#opensearch-store-config). |
+| **HTTP Configuration** | No | `{}` | The [Standard HTTP advanced configurations](../model-providers.md#standard-http-advanced-configurations), with four exceptions. The store always uses HTTP/1.1 without chunked request bodies, which request signing needs. It ignores **Retry Configuration** (`retryConfig`), because it retries on its own, and `auth`, because credentials come only from **Authentication**. |
+
+:::tip
+The **Authentication** Type dropdown lists the credential records only. To use the default AWS credential chain, which is the safest choice when the integration runs on AWS, switch the field to **Expression** and enter `"DEFAULT_CREDENTIALS"`.
+:::
+
+#### Search mode {#opensearch-search-mode}
+
+**Search Mode** takes one of three records, each starting with **queryMode** (`DENSE`, `SPARSE`, or `HYBRID`), for example `{queryMode: "DENSE", indexConfig: {dimension: 768}}`. The mode decides the index mapping and which embeddings **Add** and **Query** accept.
+
+| Mode | Field | Default | Description |
+|---|---|---|---|
+| `DenseSearch` | **indexConfig** | N/A | Required. The default **Search Mode** uses `{dimension: 1536}`. **dimension** (1 to 16,000) must match the embedding provider's output. **similarityMetric** is `COSINE` (default), `EUCLIDEAN`, or `DOT_PRODUCT`. **efConstruction** and **m** tune the HNSW graph, and are left to OpenSearch when unset. Used only when the store creates the index. |
+| | **vectorFieldName** | `"embedding"` | The field that holds the dense vector. |
+| | **normalizeCosineScore** | `true` | Returns cosine scores as a cosine similarity from -1 to 1, instead of OpenSearch's raw score from 0 to 1. |
+| | **efSearch** | unset | The HNSW search depth for each query. Unset uses the index setting. |
+| `SparseSearch` | **sparseVectorFieldName** | `"sparse_embedding"` | The field that holds the sparse vector. |
+| | **maxQueryTokens** | `1024` | The most non-zero terms a query vector may have. |
+| | **twoPhaseAcceleration** | unset | Speeds up sparse search: the high-weight terms pick candidates and the rest rescore them. **pruneRatio**, at least 0 and below 1, sets the split; unset uses OpenSearch's default. A query for more than 2,000 results runs without it. |
+| `HybridSearch` | **indexConfig**, **vectorFieldName**, **sparseVectorFieldName**, **maxQueryTokens**, **efSearch** | As above | The dense and sparse settings combined. |
+| | **fusion** | `{}` | How the two scores are combined. `{}` uses OpenSearch's defaults: min-max normalization and an arithmetic mean with equal weights. Set **normalization**, **combination**, or both **denseWeight** and **sparseWeight**, summing to 1.0, to change them. `{technique: RRF}` fuses by rank instead (2.19 or later), and `{name: "..."}` uses a search pipeline that already exists on the cluster. |
+
+:::info
+`SPARSE` and `HYBRID` take sparse vectors that you compute yourself, for example with a SPLADE encoder. The built-in [Embedding Providers](embedding-providers.md) return dense vectors only, so these modes need an embedding provider that returns sparse or hybrid vectors.
+:::
+
+#### Store configuration {#opensearch-store-config}
+
+| Field | Type | Default | Description |
+|---|---|---|---|
+| **contentFieldName** | `string` | `"content"` | The field that holds the chunk text. |
+| **idFieldName** | `string` | `"doc_id"` | The field that holds each entry's id. |
+| **metadataFieldName** | `string` | `"metadata"` | The field metadata is nested under. `""` stores metadata at the top level, for an existing index with a flat schema. |
+| **includeEmbeddingsInResults** | `boolean` | `false` | Whether **Query** returns each match's vectors. |
+| **maxBulkSize** | `int` | `500` | The most entries per request. Larger **Add** and **Delete** calls are split. It counts entries, not bytes, so lower it if large entries exceed the endpoint's request size limit. |
+| **maxResultWindow** | `int` | `10000` | The number of results a **Query** with **Top K** `-1` asks for, and the largest **Top K** allowed. At least 2 on Serverless Classic. |
+| **retryConfig** | `RetryConfig` | 3 retries, 0.5 s initial delay doubling up to 8 s | Retries `429`, `408`, `500`, `502`, `503`, and `504` responses and connection failures, and re-sends **Add** entries rejected with `429`. |
+| **engine** | `Engine` | `FAISS` | Managed store only. `FAISS` or `LUCENE`, used when the store creates the index. |
+| **refreshOnWrite** | `boolean` | `false` | Managed store only. Makes **Add** wait until new entries are searchable. |
+
+### Behavior and limits {#opensearch-behavior-and-limits}
+
+- **The index is checked when the store is created.** A vector field that is missing, or has the wrong type, dimension, or space type, fails creation. If the identity can't read the cluster version or the index mapping, the store logs a warning and skips that check. A field without a declared space type gets a warning, since its space is set elsewhere.
+- **New entries aren't searchable right away.** A managed domain needs about a second, unless **refreshOnWrite** is on. Serverless Classic needs about a minute and NextGen about ten seconds, and neither can be forced. On Classic, an index the store has just created also can't be searched for about ten seconds, though writes work at once.
+- **On Serverless Classic, Add appends.** Classic doesn't accept a custom document id, so adding an entry with an existing id creates a second copy. **Delete** finds the copies by **idFieldName** first, so an entry added within the last minute may not be deleted. A failed **Add** request isn't retried on Classic, because a retry could add copies, but entries the collection rejects as overloaded are re-sent.
+- **`similarityScore` depends on the mode.** Dense cosine scores are from -1 to 1 by default. Sparse scores are unbounded. Hybrid scores are from 0 to 1, or much smaller with RRF. A query without an embedding scores every match `0.0`.
+- **Top K `-1` returns at most `maxResultWindow` entries,** and a dense query at most the nearest 10,000. A dense or hybrid query with an embedding rejects a **Top K** above 10,000, and a hybrid one needs a positive **Top K**.
+- **Large adds and deletes aren't atomic.** If a request fails, the earlier requests are already applied.
 
 ## Amazon S3 Vectors
 
@@ -367,12 +467,13 @@ This connector supports dense vectors only. Weaviate maps the `certainty` score 
 |---|---|
 | Prototyping; tiny dataset; tests | **In-Memory.** No infrastructure required. |
 | Already on AWS; don't want to run a vector database | **Amazon S3 Vectors.** |
+| Need sparse or hybrid search on AWS, or already run OpenSearch | **Amazon OpenSearch.** Managed domain or Serverless. |
 | Already running PostgreSQL | **pgvector.** Keeps vectors next to your existing data. |
 | Want hosted, multi-tenant by default | **Pinecone**. |
 | Want open-source plus rich filtering & GraphQL | **Weaviate**. |
 | Very large datasets, k8s-native | **Milvus**. |
 
-Selection is based on operational concerns (where your data already lives, what your team already runs). All six satisfy the same Vector Store contract. The rest of the project does not change when you swap.
+Selection is based on operational concerns (where your data already lives, what your team already runs). All seven satisfy the same Vector Store contract. The rest of the project does not change when you swap.
 
 ## What's next
 
