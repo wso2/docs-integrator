@@ -43,7 +43,7 @@ A working Choreo Agent Builder environment.
 
 1. Open Choreo Agent Builder. The **Get Started** view opens.
 
-   If you're not signed in, a welcome screen asks you to sign in first. Click **Sign in with Choreo Integration Platform**, or click **Skip for now** and sign in later. The default Choreo model provider used in this quick start needs you to be signed in before you run the agent.
+   If you're not signed in, a welcome screen asks you to sign in first. Click **Sign In**, or click **Skip for now** and sign in later. The default Choreo model provider used in this quick start needs you to be signed in before you run the agent.
 
    :::note
    If Agent Builder opens a project you worked on before, open a new window (**Cmd+Shift+N** on macOS, **Ctrl+Shift+N** on Windows and Linux) to get to **Get Started**.
@@ -92,17 +92,17 @@ A working Choreo Agent Builder environment.
    You can also describe what your agent should do in the **Choreo Agent Builder Copilot** prompt and let Copilot build it. This quick start builds the agent by hand.
    :::
 
-2. In the **Add Agent** dialog, select **Create Agent**.
+2. In the **Add Agent** dialog, under **Create New Agent**, select **Agent**.
 
    <ThemedImage
-      alt="The Add Agent dialog with Create Agent, Create Durable Agent, and Create Agent Definition under Create New, and a Pre-built Agents section."
+      alt="The Add Agent dialog with Agent and Durable Agent under Create New Agent, and Browse Agent Definitions under Start from a Definition."
       sources={{
          light: useBaseUrl('/img/get-started/build-ai-agent/add-agent-dialog-v1.0.png'),
          dark: useBaseUrl('/img/get-started/build-ai-agent/add-agent-dialog-v1.0.png'),
       }}
    />
 
-3. Set **Role** to `Wso2IntegratorAssistant`.
+3. Set **Role** to `ChoreoIntegratorAssistant`.
 
 4. Set **Instructions** to:
 
@@ -112,12 +112,12 @@ A working Choreo Agent Builder environment.
 
 5. Leave **Model** set to **Default Choreo Model Provider**, and leave **Advanced Configurations** at their default values.
 
-6. Set **Agent Name** to `wso2IntegratorAssistant`.
+6. Set **Agent Name** to `choreoIntegratorAssistant`.
 
 7. Click **Create Agent**.
 
    <ThemedImage
-      alt="The Create Agent form with Role set to Wso2IntegratorAssistant, the Instructions filled in, Model set to Default Choreo Model Provider, and Agent Name set to wso2IntegratorAssistant."
+      alt="The Create Agent form with Role set to ChoreoIntegratorAssistant, the Instructions filled in, Model set to Default Choreo Model Provider, and Agent Name set to choreoIntegratorAssistant."
       sources={{
          light: useBaseUrl('/img/get-started/build-ai-agent/create-agent-form-v1.0.png'),
          dark: useBaseUrl('/img/get-started/build-ai-agent/create-agent-form-v1.0.png'),
@@ -127,7 +127,7 @@ A working Choreo Agent Builder environment.
 The agent's canvas opens. It shows the agent with its role and instructions, the model provider it uses, and **Add Trigger**, **Add Memory**, and **Add Tool** for extending it.
 
 <ThemedImage
-   alt="The wso2IntegratorAssistant agent canvas with Add Trigger on the left, the AI Agent node with Add Memory and its role and instructions, the Default Choreo Model Provider on the right, and Add Tool below."
+   alt="The choreoIntegratorAssistant agent canvas with Add Trigger on the left, the AI Agent node with Add Memory and its role and instructions, the Default Choreo Model Provider on the right, and Add Tool below."
    sources={{
       light: useBaseUrl('/img/get-started/build-ai-agent/agent-canvas-v1.0.png'),
       dark: useBaseUrl('/img/get-started/build-ai-agent/agent-canvas-v1.0.png'),
@@ -149,7 +149,7 @@ An agent only runs when a trigger calls it. Connect the agent to a chat endpoint
 1. On the agent canvas, click **Add Trigger**.
 
    <ThemedImage
-      alt="The Add Trigger dialog for wso2IntegratorAssistant, listing Chat Channels (Agent Chat, Google Chat, Telegram, WhatsApp Business), API Endpoints (HTTP), and Event Sources."
+      alt="The Add Trigger dialog for choreoIntegratorAssistant, listing Chat Channels (Agent Chat, Voice Chat, Google Chat, Telegram, WhatsApp Business), API Endpoints (HTTP), Agent-to-Agent (A2A), AI Platforms, and Event Sources."
       sources={{
          light: useBaseUrl('/img/get-started/build-ai-agent/add-trigger-v1.0.png'),
          dark: useBaseUrl('/img/get-started/build-ai-agent/add-trigger-v1.0.png'),
@@ -161,7 +161,7 @@ An agent only runs when a trigger calls it. Connect the agent to a chat endpoint
 3. Keep the generated **Service Path** and click **Create**.
 
    <ThemedImage
-      alt="The Agent Chat trigger form with Service Path set to /wso-2-integrator-assistant and a Create button."
+      alt="The Agent Chat trigger form with Service Path set to /choreo-integrator-assistant and a Create button."
       sources={{
          light: useBaseUrl('/img/get-started/build-ai-agent/agent-chat-trigger-v1.0.png'),
          dark: useBaseUrl('/img/get-started/build-ai-agent/agent-chat-trigger-v1.0.png'),
@@ -171,7 +171,7 @@ An agent only runs when a trigger calls it. Connect the agent to a chat endpoint
 The trigger appears on the canvas, connected to the agent.
 
 <ThemedImage
-   alt="The wso2IntegratorAssistant agent canvas with an Agent Chat trigger for /wso-2-integrator-assistant connected to the AI Agent node."
+   alt="The choreoIntegratorAssistant agent canvas with an Agent Chat trigger for /choreo-integrator-assistant connected to the AI Agent node."
    sources={{
       light: useBaseUrl('/img/get-started/build-ai-agent/agent-canvas-with-trigger-v1.0.png'),
       dark: useBaseUrl('/img/get-started/build-ai-agent/agent-canvas-with-trigger-v1.0.png'),
@@ -236,9 +236,9 @@ The steps above generate the following complete, runnable Ballerina program. It 
 ```ballerina
 import ballerina/ai;
 
-final ai:Agent wso2IntegratorAssistant = check new (
+final ai:Agent choreoIntegratorAssistant = check new (
     systemPrompt = {
-        role: string `Wso2IntegratorAssistant`,
+        role: string `ChoreoIntegratorAssistant`,
         instructions: string `You are a highly skilled Choreo Integration Architect. Your goal is to assist developers in building, debugging, and optimizing integration flows.`
     },
     model = check ai:getDefaultModelProvider()
@@ -253,10 +253,10 @@ import ballerina/http;
 
 listener ai:Listener agentChatListener = new (listenOn = check http:getDefaultListener());
 
-service /wso\-2\-integrator\-assistant on agentChatListener {
+service /choreo\-integrator\-assistant on agentChatListener {
     resource function post chat(@http:Payload ai:ChatReqMessage request)
             returns ai:ChatRespMessage|error {
-        string stringResult = check wso2IntegratorAssistant.run(request.message, sessionId = request.sessionId);
+        string stringResult = check choreoIntegratorAssistant.run(request.message, sessionId = request.sessionId);
         return {message: stringResult};
     }
 }

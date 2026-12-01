@@ -9,6 +9,8 @@ slug: /get-started/setup
 
 import ThemedImage from '@theme/ThemedImage';
 import useBaseUrl from '@docusaurus/useBaseUrl';
+import Tabs from '@theme/Tabs';
+import TabItem from '@theme/TabItem';
 
 # Setup
 
@@ -50,15 +52,24 @@ If your network restricts internet access, see [Work in a Restricted Network](..
 
 ### Step 2: Install Choreo Agent Builder
 
-**Windows**
-- Run the `.msi` installer and follow the installation wizard.
+<Tabs>
+<TabItem value="windows" label="Windows" default>
 
-**macOS**
-- Run the `.dmg` installer and drag the application to the **Applications** folder.
+Run the `.msi` installer and follow the installation wizard.
 
-**Linux**
+</TabItem>
+<TabItem value="macos" label="macOS">
+
+Run the `.dmg` installer and drag the application to the **Applications** folder.
+
+</TabItem>
+<TabItem value="linux" label="Linux">
+
 - Ubuntu or Debian: install the `.deb` package.
 - RHEL or Fedora: install the `.rpm` package.
+
+</TabItem>
+</Tabs>
 
 ### Step 3: Launch Choreo Agent Builder
 
@@ -69,7 +80,7 @@ After installation, launch Choreo Agent Builder:
 - **Linux**: Launch **Choreo Agent Builder** from your applications menu.
 
 <ThemedImage
-    alt="Welcome to Choreo Agent Builder screen with the Sign in with Choreo Integration Platform and Skip for now buttons"
+    alt="Welcome to Choreo Agent Builder screen with the Sign In and Skip for now buttons"
     sources={{
         light: useBaseUrl('/img/get-started/setup/01-welcome-sign-in-v1.0.png'),
         dark: useBaseUrl('/img/get-started/setup/01-welcome-sign-in-v1.0.png'),
@@ -80,19 +91,39 @@ After installation, launch Choreo Agent Builder:
 
 Sign in with your Choreo Cloud account to use the Default Choreo Model Provider, deploy to Choreo Cloud, and use [Choreo Agent Builder Copilot](../editor/copilot/copilot.md).
 
-1. On the **Welcome to Choreo Agent Builder** screen that appears when you first launch Choreo Agent Builder, click **Sign in with Choreo Integration Platform**.
+1. On the **Welcome to Choreo Agent Builder** screen that appears when you first launch Choreo Agent Builder, click **Sign In**.
 
+   :::note
    If you click **Skip for now**, you can sign in later by clicking **Sign In** in the top-right corner of the **Choreo Agent Builder** welcome page.
+   :::
 
-2. The sign-in page opens in your default browser. Sign in using your preferred method.
-3. When the browser prompts you, click **Open Choreo Agent Builder** to return to Choreo Agent Builder.
-4. Choreo Agent Builder shows a **Successfully signed into Choreo Integration Platform** notification, and your account avatar appears in the top-right corner of the welcome page.
+2. Select the region where you want to create and deploy your integrations. This guide uses **United States**.
 
    <ThemedImage
-       alt="Choreo Agent Builder welcome page after sign-in showing the account avatar in the top-right corner"
+       alt="Sign In to Choreo Cloud region picker with United States and Europe options"
        sources={{
-           light: useBaseUrl('/img/get-started/setup/02-signed-in-v1.0.png'),
-           dark: useBaseUrl('/img/get-started/setup/02-signed-in-v1.0.png'),
+           light: useBaseUrl('/img/get-started/setup/02-select-region-v1.0.png'),
+           dark: useBaseUrl('/img/get-started/setup/02-select-region-v1.0.png'),
+       }}
+   />
+
+3. The sign-in page opens in your default browser. Sign in using your preferred method. When it completes, the browser shows **You are signed in** — you can close the tab and return to Choreo Agent Builder.
+
+   <ThemedImage
+       alt="Browser confirmation page reading You are signed in, Choreo Agent Builder can now work with Choreo Cloud for you"
+       sources={{
+           light: useBaseUrl('/img/get-started/setup/03-browser-signed-in-v1.0.png'),
+           dark: useBaseUrl('/img/get-started/setup/03-browser-signed-in-v1.0.png'),
+       }}
+   />
+
+4. Choreo Agent Builder shows a **Signed in to Choreo Cloud** notification, and your account avatar appears in the top-right corner of the welcome page.
+
+   <ThemedImage
+       alt="Choreo Agent Builder welcome page after sign-in showing the Signed in to Choreo Cloud notification and the account avatar in the top-right corner"
+       sources={{
+           light: useBaseUrl('/img/get-started/setup/04-signed-in-v1.0.png'),
+           dark: useBaseUrl('/img/get-started/setup/04-signed-in-v1.0.png'),
        }}
    />
 
