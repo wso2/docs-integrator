@@ -245,6 +245,16 @@ const sidebars: SidebarsConfig = {
         },
         {
           type: 'category',
+          label: 'Azure Datalake',
+          link: { type: 'doc', id: 'catalog/storage-file/azure.datalake/overview' },
+          items: [
+            'catalog/storage-file/azure.datalake/setup-guide',
+            'catalog/storage-file/azure.datalake/action-reference',
+            'catalog/storage-file/azure.datalake/example',
+          ],
+        },
+        {
+          type: 'category',
           label: 'Azure Files',
           link: { type: 'doc', id: 'catalog/storage-file/azure.storage.files/overview' },
           items: [
@@ -287,6 +297,16 @@ const sidebars: SidebarsConfig = {
         },
         {
           type: 'category',
+          label: 'Azure Textanalytics',
+          link: { type: 'doc', id: 'catalog/ai-ml/azure.textanalytics/overview' },
+          items: [
+            'catalog/ai-ml/azure.textanalytics/setup-guide',
+            'catalog/ai-ml/azure.textanalytics/action-reference',
+            'catalog/ai-ml/azure.textanalytics/example',
+          ],
+        },
+        {
+          type: 'category',
           label: 'Candid',
           link: { type: 'doc', id: 'catalog/productivity-collaboration/candid/connector-overview' },
           items: [
@@ -324,6 +344,15 @@ const sidebars: SidebarsConfig = {
         },
         {
           type: 'category',
+          label: 'Constantcontact',
+          link: { type: 'doc', id: 'catalog/marketing-social/constantcontact/overview' },
+          items: [
+            'catalog/marketing-social/constantcontact/setup-guide',
+            'catalog/marketing-social/constantcontact/action-reference',
+          ],
+        },
+        {
+          type: 'category',
           label: 'Copybook',
           link: { type: 'doc', id: 'catalog/developer-tools/copybook/connector-overview' },
           items: [
@@ -350,6 +379,33 @@ const sidebars: SidebarsConfig = {
             'catalog/productivity-collaboration/docusign.dsadmin/setup-guide',
             'catalog/productivity-collaboration/docusign.dsadmin/action-reference',
             'catalog/productivity-collaboration/docusign.dsadmin/example',
+          ],
+        },
+        {
+          type: 'category',
+          label: 'Docusign eSignature',
+          link: { type: 'doc', id: 'catalog/productivity-collaboration/docusign.dsesign/overview' },
+          items: [
+            'catalog/productivity-collaboration/docusign.dsesign/setup-guide',
+            'catalog/productivity-collaboration/docusign.dsesign/action-reference',
+          ],
+        },
+        {
+          type: 'category',
+          label: 'Ebay Browse',
+          link: { type: 'doc', id: 'catalog/ecommerce/ebay.browse/overview' },
+          items: [
+            'catalog/ecommerce/ebay.browse/setup-guide',
+            'catalog/ecommerce/ebay.browse/action-reference',
+          ],
+        },
+        {
+          type: 'category',
+          label: 'Ebay Listing',
+          link: { type: 'doc', id: 'catalog/ecommerce/ebay.listing/overview' },
+          items: [
+            'catalog/ecommerce/ebay.listing/setup-guide',
+            'catalog/ecommerce/ebay.listing/action-reference',
           ],
         },
         {
@@ -1015,6 +1071,15 @@ const sidebars: SidebarsConfig = {
         },
         {
           type: 'category',
+          label: 'Microsoft Onenote',
+          link: { type: 'doc', id: 'catalog/productivity-collaboration/microsoft.onenote/overview' },
+          items: [
+            'catalog/productivity-collaboration/microsoft.onenote/setup-guide',
+            'catalog/productivity-collaboration/microsoft.onenote/action-reference',
+          ],
+        },
+        {
+          type: 'category',
           label: 'Microsoft Outlook Mail',
           link: { type: 'doc', id: 'catalog/communication/microsoft.outlook.mail/overview' },
           items: [
@@ -1191,6 +1256,15 @@ const sidebars: SidebarsConfig = {
         },
         {
           type: 'category',
+          label: 'Pandadoc',
+          link: { type: 'doc', id: 'catalog/productivity-collaboration/pandadoc/overview' },
+          items: [
+            'catalog/productivity-collaboration/pandadoc/setup-guide',
+            'catalog/productivity-collaboration/pandadoc/action-reference',
+          ],
+        },
+        {
+          type: 'category',
           label: 'PayPal Payments',
           link: { type: 'doc', id: 'catalog/finance-accounting/paypal.payments/paypal-payments-connector-overview' },
           items: [
@@ -1217,6 +1291,15 @@ const sidebars: SidebarsConfig = {
             'catalog/hrms/peoplehr/setup-guide',
             'catalog/hrms/peoplehr/actions',
             'catalog/hrms/peoplehr/example',
+          ],
+        },
+        {
+          type: 'category',
+          label: 'Pipedrive',
+          link: { type: 'doc', id: 'catalog/crm-sales/pipedrive/overview' },
+          items: [
+            'catalog/crm-sales/pipedrive/setup-guide',
+            'catalog/crm-sales/pipedrive/action-reference',
           ],
         },
         {
@@ -1260,6 +1343,15 @@ const sidebars: SidebarsConfig = {
             'catalog/messaging/rabbitmq/actions',
             'catalog/messaging/rabbitmq/triggers',
             'catalog/messaging/rabbitmq/example',
+          ],
+        },
+        {
+          type: 'category',
+          label: 'Recurly',
+          link: { type: 'doc', id: 'catalog/finance-accounting/recurly/overview' },
+          items: [
+            'catalog/finance-accounting/recurly/setup-guide',
+            'catalog/finance-accounting/recurly/action-reference',
           ],
         },
         {
@@ -2112,6 +2204,16 @@ const sidebars: SidebarsConfig = {
         },
         {
           type: 'category',
+          label: 'Square',
+          link: { type: 'doc', id: 'catalog/finance-accounting/square/overview' },
+          items: [
+            'catalog/finance-accounting/square/setup-guide',
+            'catalog/finance-accounting/square/action-reference',
+            'catalog/finance-accounting/square/example',
+          ],
+        },
+        {
+          type: 'category',
           label: 'Stripe',
           link: { type: 'doc', id: 'catalog/finance-accounting/stripe/connector-overview' },
           items: [
@@ -2182,6 +2284,15 @@ const sidebars: SidebarsConfig = {
             'catalog/network-protocols/udp/action-reference',
             'catalog/network-protocols/udp/trigger-reference',
             'catalog/network-protocols/udp/example',
+          ],
+        },
+        {
+          type: 'category',
+          label: 'Weaviate',
+          link: { type: 'doc', id: 'catalog/ai-ml/weaviate/overview' },
+          items: [
+            'catalog/ai-ml/weaviate/setup-guide',
+            'catalog/ai-ml/weaviate/action-reference',
           ],
         },
         {
@@ -2258,6 +2369,15 @@ const sidebars: SidebarsConfig = {
         },
         {
           type: 'category',
+          label: 'Xero Projects',
+          link: { type: 'doc', id: 'catalog/finance-accounting/xero.projects/overview' },
+          items: [
+            'catalog/finance-accounting/xero.projects/setup-guide',
+            'catalog/finance-accounting/xero.projects/action-reference',
+          ],
+        },
+        {
+          type: 'category',
           label: 'Zoom Meetings',
           link: { type: 'doc', id: 'catalog/communication/zoom.meetings/overview' },
           items: [
@@ -2276,7 +2396,17 @@ const sidebars: SidebarsConfig = {
             'catalog/communication/zoom.scheduler/example',
           ],
         },
-      ],
+      
+        {
+          type: 'category',
+          label: 'Zuora Revenue',
+          link: { type: 'doc', id: 'catalog/finance-accounting/zuora.revenue/overview' },
+          items: [
+            'catalog/finance-accounting/zuora.revenue/setup-guide',
+            'catalog/finance-accounting/zuora.revenue/action-reference',
+          ],
+        },
+],
     },
     { type: 'doc', id: 'overview', label: 'Overview', customProps: { separatorBefore: 'WSO2 Connectors' } },
     { type: 'doc', id: 'using-connectors', label: 'Using Connectors' },
