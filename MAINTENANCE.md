@@ -58,7 +58,7 @@ One authored spot (`main`), physically duplicated into every product
 branch — but only via automation, never by hand:
 
 - Theme/chrome (`en/src/theme`, `en/src/theme-shared`, `en/src/css/custom.css`,
-  `en/static/img`, `SiteNav`/`TabAwareToc`/`ProductDocsLinks`/`SidebarProductHeader`/
+  `en/static/img`, `SiteNav`/`TabAwareToc`/`SidebarProductHeader`/
   `ExploreDropdown`, the shared component library (`PaletteCard`/`PaletteIcon`,
   `GuidesCatalog` + `guidesCatalogPlugin.js`, `AiAssistantPanel`, `AIAssistantSidePanel`, `ArtifactPicker`,
   `QuickstartHeader`/`Prerequisites`/`Steps` (globally registered on every doc via

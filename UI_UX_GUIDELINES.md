@@ -369,8 +369,6 @@ plus [`en/src/theme/DocRoot/Layout/Sidebar/index.tsx`](en/src/theme/DocRoot/Layo
   the accent text color. This keeps the top-level category "visually in
   charge" of the peach fill; only one level gets it. Selector:
   `.menu__list .menu__list .menu__link--active:not(.menu__link--sublist)`.
-- Bottom-pinned `<ProductDocsLinks />` (external links to sibling product
-  docs — MI/SI).
 
 **Collapsed state — a real 64px icon rail**, not stock Docusaurus's 30px
 "sliver + tiny re-expand tab": an expand button (bordered, card-styled,
@@ -560,7 +558,6 @@ distinct, brand-independent categorical colors.
 | Homepage (hero, cards) | `en/src/pages/index.tsx`, `index.module.css` |
 | AI Assistant panel | `en/src/components/AiAssistantPanel/` |
 | Connector catalog page | `en/src/components/ConnectorCatalog/` |
-| Product-docs sidebar footer links | `en/src/components/ProductDocsLinks/` |
 | Brand mark assets | `en/static/img/logo.svg`, `logo-dark.svg` |
 
 ---
@@ -582,8 +579,7 @@ branchA:path` vs `git show branchB:path` before copying):
   has an improved `ClipboardItem`-based clipboard-write implementation —
   preserve that when syncing this file, apply the same logical edit
   surgically rather than overwriting)
-- `components/SidebarProductHeader/`, `components/AiAssistantPanel/`,
-  `components/ProductDocsLinks/`
+- `components/SidebarProductHeader/`, `components/AiAssistantPanel/`
 
 **Per-branch content** (same pattern, different data):
 - `docusaurus.config.ts`'s navbar `items` array — `wso2-connectors` has no
