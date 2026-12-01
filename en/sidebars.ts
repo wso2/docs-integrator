@@ -16,7 +16,7 @@ const sidebars: SidebarsConfig = {
       type: 'category',
       label: 'Connector Catalog',
       className: 'catalog-pinned-row',
-      customProps: { badge: '192', collapseOwnPage: true },
+      customProps: { badge: '233', collapseOwnPage: true },
       collapsed: true,
       link: { type: 'doc', id: 'catalog/index' },
       items: [
