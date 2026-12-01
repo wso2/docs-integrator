@@ -18,7 +18,7 @@ This integration connects to Azure Text Analytics and detects the language of a 
 ```mermaid
 flowchart LR
     A((User)) --> B[Detect Language]
-    B --> C[Azure Textanalytics Connector]
+    B --> C[Azure Text Analytics Connector]
     C --> D[(Azure Text Analytics API)]
 ```
 
@@ -27,11 +27,11 @@ flowchart LR
 - An Azure Cognitive Services Language (Text Analytics) resource.
 - The subscription key and the endpoint of the resource. Follow the [Setup Guide](setup-guide.md) to get them.
 
-## Setting up the Azure Textanalytics integration
+## Setting up the Azure Text Analytics integration
 
 > **New to WSO2 Integrator?** Follow the [Create a New Integration](../../../../develop/create-integrations/create-a-new-integration.md) guide to set up your integration first, then return here to add the connector.
 
-## Adding the Azure Textanalytics connector
+## Adding the Azure Text Analytics connector
 
 ### Step 1: Open the connector palette
 
@@ -39,12 +39,12 @@ Hover over **Connections** in the project tree and select **Add Connection** (**
 
 ![Azure Textanalytics connector palette open before selection](/img/connectors/catalog/ai-ml/azure.textanalytics/ballerinax_azure_textanalytics_screenshot_01_palette.png)
 
-### Step 2: Select the Azure Textanalytics connector
+### Step 2: Select the Azure Text Analytics connector
 
 1. Enter `azure.textanalytics` in the search field.
-2. Select the **Azure Textanalytics** connector card.
+2. Select the **Azure Text Analytics** connector card.
 
-## Configuring the Azure Textanalytics connection
+## Configuring the Azure Text Analytics connection
 
 ### Step 3: Bind the connection parameters to configurable variables
 
@@ -69,7 +69,7 @@ Select **Save Connection** and verify that **textAnalyticsClient** appears under
 - **textAnalyticsServiceUrl** (`string`) : The Text Analytics endpoint of your Language resource followed by `/text/analytics/v3.1`, for example `https://<resource-name>.cognitiveservices.azure.com/text/analytics/v3.1`.
 - **textAnalyticsSubscriptionKey** (`string`) : One of the subscription keys of the Language resource.
 
-## Configuring the Azure Textanalytics Detect Language operation
+## Configuring the Azure Text Analytics Detect Language operation
 
 ### Step 6: Add an automation entry point
 

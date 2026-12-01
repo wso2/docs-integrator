@@ -91,8 +91,8 @@ The screenshots in this guide are for illustration only. The Microsoft Entra adm
    <ThemedImage
        alt="Add a client secret"
        sources={{
-           light: useBaseUrl('/img/connectors/catalog/storage-file/azure.datalake/setup/setup-guide-8.jpeg'),
-           dark: useBaseUrl('/img/connectors/catalog/storage-file/azure.datalake/setup/setup-guide-8.jpeg'),
+           light: useBaseUrl('/img/connectors/catalog/storage-file/azure.datalake/setup/setup-guide-5.jpeg'),
+           dark: useBaseUrl('/img/connectors/catalog/storage-file/azure.datalake/setup/setup-guide-5.jpeg'),
        }}
    />
 
@@ -101,8 +101,8 @@ The screenshots in this guide are for illustration only. The Microsoft Entra adm
    <ThemedImage
        alt="Certificates & secrets"
        sources={{
-           light: useBaseUrl('/img/connectors/catalog/storage-file/azure.datalake/setup/setup-guide-7.jpeg'),
-           dark: useBaseUrl('/img/connectors/catalog/storage-file/azure.datalake/setup/setup-guide-7.jpeg'),
+           light: useBaseUrl('/img/connectors/catalog/storage-file/azure.datalake/setup/setup-guide-4.jpeg'),
+           dark: useBaseUrl('/img/connectors/catalog/storage-file/azure.datalake/setup/setup-guide-4.jpeg'),
        }}
    />
 

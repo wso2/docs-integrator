@@ -1,13 +1,13 @@
 ---
 connector: true
 connector_name: "azure.textanalytics"
-title: "Azure Textanalytics"
+title: "Azure Text Analytics"
 description: "Overview of the ballerinax/azure.textanalytics connector for WSO2 Integrator."
 ---
 
-# Azure Textanalytics
+# Azure Text Analytics
 
-The Azure Textanalytics connector lets applications call the Azure Text Analytics REST API (version 3.1), a suite of natural language processing (NLP) services built on Microsoft machine learning algorithms. It supports a wide range of text analysis tasks including sentiment analysis, key phrase extraction, language detection, named entity recognition, and healthcare-specific text analysis. The connector provides both synchronous and long-running asynchronous job capabilities for large-scale document processing.
+The Azure Text Analytics connector lets applications call the Azure Text Analytics REST API (version 3.1), a suite of natural language processing (NLP) services built on Microsoft machine learning algorithms. It supports a wide range of text analysis tasks including sentiment analysis, key phrase extraction, language detection, named entity recognition, and healthcare-specific text analysis. The connector provides both synchronous and long-running asynchronous job capabilities for large-scale document processing.
 
 ## Key Features
 
@@ -36,7 +36,7 @@ See the **[Action Reference](action-reference.md)** for the full list of operati
 
 * **[Action Reference](action-reference.md)**: Full reference for all clients, with operations, parameters, return types, and sample code.
 
-* **[Example](example.md)**: Learn how to build and configure an integration using the **Azure Textanalytics** connector, including connection setup, operation configuration, and execution flow.
+* **[Example](example.md)**: Learn how to build and configure an integration using the **Azure Text Analytics** connector, including connection setup, operation configuration, and execution flow.
 
 ## How to contribute
 
@@ -44,6 +44,6 @@ As an open source project, WSO2 welcomes contributions from the community.
 
 To contribute to the code for this connector, please create a pull request in the following repository.
 
-* [Azure Textanalytics Connector GitHub repository](https://github.com/ballerina-platform/module-ballerinax-azure.textanalytics)
+* [Azure Text Analytics Connector GitHub repository](https://github.com/ballerina-platform/module-ballerinax-azure.textanalytics)
 
 Check the issue tracker for open issues that interest you. We look forward to receiving your contributions.
