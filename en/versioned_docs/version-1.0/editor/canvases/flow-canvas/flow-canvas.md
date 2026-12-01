@@ -34,6 +34,38 @@ To add a step to the flow, select **+** between two nodes (or below **Start**) t
     }}
 />
 
+#### Flow view and Sequence view
+
+**Flow** is the default view. It shows the logic as a flowchart: branches, loops, variable declarations, and error handling, in the order they execute.
+
+<ThemedImage
+    alt="Flow view of the reviewOrder function, with an If node checking whether the order has no items, a Return node for that case, and a Declare Variable node followed by a Foreach node"
+    sources={{
+        light: useBaseUrl('/img/editor/canvases/flow-canvas/flow-view-v1.0.png'),
+        dark: useBaseUrl('/img/editor/canvases/flow-canvas/flow-view-v1.0.png'),
+    }}
+/>
+
+**Sequence** shows the same logic as a sequence diagram instead: a lane for the function itself and a lane for every connection or agent it calls, with arrows for each call and its response, in the order they happen.
+
+:::note Sequence view is experimental
+The canvas labels this view **Experimental**. It's still evolving, so its behavior and appearance may change.
+:::
+
+<ThemedImage
+    alt="Sequence view of the reviewOrder function, marked Experimental, with lanes for reviewOrder and inventoryClient showing a get call and its response"
+    sources={{
+        light: useBaseUrl('/img/editor/canvases/flow-canvas/sequence-view-v1.0.png'),
+        dark: useBaseUrl('/img/editor/canvases/flow-canvas/sequence-view-v1.0.png'),
+    }}
+/>
+
+| | Flow view | Sequence view |
+|---|---|---|
+| **Purpose** | Shows the logic: what happens, in what order, and under which conditions. | Shows the interactions: who talks to whom, and when. |
+| **What you see** | Branches (for example, an `if` for an empty order), loops (a `foreach` over items), conditional branches (such as checking stock availability), and error handling (`do` / `on fail`). | A lane per participant, such as the function, a connection it calls, and an agent it calls, with arrows for each call and the response that comes back. |
+| **Best for** | Understanding and editing branching, loops, and error paths. | Understanding which external systems and agents are called, and in what order. |
+
 ### Node palette
 
 The node palette on the right lists every node you can add to the flow, organized into categories such as **Connections**, **Statement**, **Control**, **AI**, **Error Handling**, **Concurrency**, and **Logging**, plus a **Show More Functions** action at the bottom that opens the full functions picker.
