@@ -255,6 +255,16 @@ const sidebars: SidebarsConfig = {
         },
         {
           type: 'category',
+          label: 'Azure Datalake',
+          link: { type: 'doc', id: 'catalog/storage-file/azure.datalake/overview' },
+          items: [
+            'catalog/storage-file/azure.datalake/setup-guide',
+            'catalog/storage-file/azure.datalake/action-reference',
+            'catalog/storage-file/azure.datalake/example',
+          ],
+        },
+        {
+          type: 'category',
           label: 'Azure Files',
           link: { type: 'doc', id: 'catalog/storage-file/azure.storage.files/overview' },
           items: [
@@ -296,6 +306,16 @@ const sidebars: SidebarsConfig = {
           ],
         },
         {
+          type: 'category',
+          label: 'Azure Text Analytics',
+          link: { type: 'doc', id: 'catalog/ai-ml/azure.textanalytics/overview' },
+          items: [
+            'catalog/ai-ml/azure.textanalytics/setup-guide',
+            'catalog/ai-ml/azure.textanalytics/action-reference',
+            'catalog/ai-ml/azure.textanalytics/example',
+          ],
+        },
+        { 
           type: 'category',
           label: 'Bitbucket',
           link: { type: 'doc', id: 'catalog/developer-tools/bitbucket/overview' },
@@ -2188,6 +2208,16 @@ const sidebars: SidebarsConfig = {
             'catalog/messaging/solace.jms/actions',
             'catalog/messaging/solace.jms/triggers',
             'catalog/messaging/solace.jms/example',
+          ],
+        },
+        {
+          type: 'category',
+          label: 'Square',
+          link: { type: 'doc', id: 'catalog/finance-accounting/square/overview' },
+          items: [
+            'catalog/finance-accounting/square/setup-guide',
+            'catalog/finance-accounting/square/action-reference',
+            'catalog/finance-accounting/square/example',
           ],
         },
         {
