@@ -163,7 +163,7 @@ service / on pqcListener {
 - **Restrict the listener to TLS 1.3.** The protocol version configuration on the listener guarantees PQC-capable clients can't be pushed down to TLS 1.2.
 - **Keep the legacy leg short and private.** Put the integrator and the legacy server in the same trusted network segment, and consider mutual TLS on that hop. This leg remains exposed to harvest-now-decrypt-later attacks until the server is changed to PQC.
 
-## Pattern 3: Orchestrate PQC and legacy services exposed over PQC TLS
+## Pattern 3: Orchestration of PQC services and legacy services, exposed over PQC TLS
 
 Client → PQC TLS → Integrator → PQC TLS → PQC backend, and → non-PQC TLS → legacy backend
 
@@ -219,7 +219,7 @@ service /orders on orchestrationListener {
 }
 ```
 
-## Pattern 4: Orchestrate PQC and legacy services exposed over non-PQC TLS
+## Pattern 4: Orchestration of PQC services and legacy services, exposed over non-PQC TLS
 
 Client → non-PQC TLS → Integrator → PQC TLS → PQC backend, and → non-PQC TLS → legacy backend
 
