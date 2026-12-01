@@ -27,7 +27,7 @@ The canvas shows the flow as a sequence of nodes connected from a **Start** node
 To add a step to the flow, select **+** between two nodes (or below **Start**) to open the node palette.
 
 <ThemedImage
-    alt="Canvas for a new function with a Start node, a + button, and an end terminator"
+    alt="Canvas for a new function with a Start node, a + button, and an end terminator, with the Flow and Sequence toggle at the top right highlighted"
     sources={{
         light: useBaseUrl('/img/editor/canvases/flow-canvas/canvas-v1.0.png'),
         dark: useBaseUrl('/img/editor/canvases/flow-canvas/canvas-v1.0.png'),
