@@ -21,6 +21,15 @@ HTTP services expose your integration logic as REST endpoints that clients can c
 
 1. Select **+ Add Artifact** in the design view, or **+** next to **Entry Points** in the sidebar.
 2. Select **HTTP Service** under **Integration as API**.
+
+    <ThemedImage
+        alt="Artifacts page with HTTP Service highlighted under Integration as API"
+        sources={{
+            light: useBaseUrl('/img/develop/integration-artifacts/service/http-service/select-http-service.png'),
+            dark: useBaseUrl('/img/develop/integration-artifacts/service/http-service/select-http-service.png'),
+        }}
+    />
+
 3. Fill in the creation form fields and select **Create**.
 
 <ThemedImage
