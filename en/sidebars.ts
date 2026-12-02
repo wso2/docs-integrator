@@ -349,6 +349,7 @@ const sidebars: SidebarsConfig = {
           items: [
             'catalog/marketing-social/constantcontact/setup-guide',
             'catalog/marketing-social/constantcontact/action-reference',
+            'catalog/marketing-social/constantcontact/example',
           ],
         },
         {
@@ -1300,6 +1301,7 @@ const sidebars: SidebarsConfig = {
           items: [
             'catalog/crm-sales/pipedrive/setup-guide',
             'catalog/crm-sales/pipedrive/action-reference',
+            'catalog/crm-sales/pipedrive/example',
           ],
         },
         {
@@ -1352,6 +1354,7 @@ const sidebars: SidebarsConfig = {
           items: [
             'catalog/finance-accounting/recurly/setup-guide',
             'catalog/finance-accounting/recurly/action-reference',
+            'catalog/finance-accounting/recurly/example',
           ],
         },
         {
@@ -2374,6 +2377,7 @@ const sidebars: SidebarsConfig = {
           items: [
             'catalog/finance-accounting/xero.projects/setup-guide',
             'catalog/finance-accounting/xero.projects/action-reference',
+            'catalog/finance-accounting/xero.projects/example',
           ],
         },
         {
@@ -2404,6 +2408,7 @@ const sidebars: SidebarsConfig = {
           items: [
             'catalog/finance-accounting/zuora.revenue/setup-guide',
             'catalog/finance-accounting/zuora.revenue/action-reference',
+            'catalog/finance-accounting/zuora.revenue/example',
           ],
         },
 ],
