@@ -29,6 +29,15 @@ After starting the integration, configure the webhook URL in the **Twilio Consol
 
 1. Click **+ Add Artifact** in the canvas or click **+** next to **Entry Points** in the sidebar.
 2. In the **Artifacts** panel, select **Twilio** under **Event Integration**.
+
+   <ThemedImage
+       alt="Artifacts page with Twilio highlighted under Event Integration"
+       sources={{
+           light: useBaseUrl('/img/develop/integration-artifacts/event/twilio/select-twilio.png'),
+           dark: useBaseUrl('/img/develop/integration-artifacts/event/twilio/select-twilio.png'),
+       }}
+   />
+
 3. In the creation form, fill in the following fields:
 
    <ThemedImage
@@ -41,8 +50,8 @@ After starting the integration, configure the webhook URL in the **Twilio Consol
 
    | Field | Description | Default |
    |---|---|---|
+   | **Listen On** | The port on which the webhook listener accepts incoming requests from Twilio. | `8090` |
    | **Event Channel** | The Twilio event channel to subscribe to. Select **CallStatusService** to handle call status events or **SmsStatusService** to handle SMS status events. | Required |
-   | **Webhook Listener Port** | The port on which the webhook listener accepts incoming requests from Twilio. | `8090` |
 
    Expand **Advanced Configurations** to set the listener name.
 
@@ -137,9 +146,9 @@ The configuration panel has two sections. The top section configures the service
 
 | Field | Description |
 |---|---|
-| **Event Channel** | The Twilio event channel this service handles. Select **CallStatusService** or **SmsStatusService**. |
+| **Call Status** | The Twilio event channel this service handles (for example, `CallStatusService`). The channel is set when you create the service and is read-only here. |
 
-**Listener configuration** (under **Configuration for twilioListener**):
+**Listener configuration** (under **twilioListener**):
 
 | Field | Description | Default |
 |---|---|---|

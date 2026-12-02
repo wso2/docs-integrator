@@ -26,6 +26,15 @@ CDC must be enabled on the SQL Server database and on each table you want to tra
 
 1. Click **+ Add Artifact** in the canvas or click **+** next to **Entry Points** in the sidebar.
 2. In the **Artifacts** panel, select **CDC for Microsoft SQL Server** under **Event Integration**.
+
+   <ThemedImage
+       alt="Artifacts page with CDC for Microsoft SQL Server highlighted under Event Integration"
+       sources={{
+           light: useBaseUrl('/img/develop/integration-artifacts/event/cdc-mssql/select-cdc-mssql.png'),
+           dark: useBaseUrl('/img/develop/integration-artifacts/event/cdc-mssql/select-cdc-mssql.png'),
+       }}
+   />
+
 3. In the creation form, select **Create new** to configure a new listener.
 
    <ThemedImage
@@ -40,13 +49,16 @@ CDC must be enabled on the SQL Server database and on each table you want to tra
 
    | Field | Description | Default |
    |---|---|---|
-   | **Listener Name** | Identifier for the listener created with this service. | `mssqlCdcListener` |
+   | **Listener Name** | Identifier for the listener created with this service. | `mssqlListener` |
    | **Host** | Hostname of the Microsoft SQL Server. | `localhost` |
    | **Port** | Port number of the Microsoft SQL Server. | `1433` |
    | **Username** | Username for the SQL Server connection. | Required |
    | **Password** | Password for the SQL Server connection. | Required |
    | **Databases** | List of databases to capture changes from. Click **+ Add Item** to add each database name. | Required |
    | **Schemas** | Regular expressions matching schema names to capture changes from. Click **+ Add Item** to add each pattern. | — |
+   | **Insert Events** | When enabled, the listener captures `INSERT` events. | Enabled |
+   | **Update Events** | When enabled, the listener captures `UPDATE` events. | Enabled |
+   | **Delete Events** | When enabled, the listener captures `DELETE` events. | Enabled |
 
    Expand **Advanced Configurations** for additional settings:
 
@@ -87,7 +99,7 @@ configurable string dbName = "mydb";
 configurable string dbTable = "mydb.dbo.customers";
 
 // CDC listener that connects to SQL Server and streams row-level changes.
-listener mssql:CdcListener mssqlCdcListener = new (database = {
+listener mssql:CdcListener mssqlListener = new (database = {
     hostname: "localhost",
     port: 1433,
     username,
@@ -110,7 +122,7 @@ type Customer record {|
 @cdc:ServiceConfig {
     tables: dbTable
 }
-service cdc:Service on mssqlCdcListener {
+service cdc:Service on mssqlListener {
 
     // Fires when a new row is inserted. The inserted row is bound to `after` as a `Customer`.
     remote function onCreate(Customer after) returns error? {
@@ -145,7 +157,7 @@ To accept any row shape without defining a record type, declare handler paramete
 
 ## Service configuration
 
-In the **Service Designer**, click the **Configure** icon in the header to open the **CDC for Microsoft SQL Server Configuration** panel. Select **CDC for Microsoft SQL Server** in the left panel.
+In the **Service Designer**, click the **Configure** icon in the header to open the **Microsoft SQL Server CDC Configuration** panel. Select **Microsoft SQL Server CDC** in the left panel.
 
 <Tabs>
 <TabItem value="ui" label="Visual Designer" default>
@@ -172,7 +184,7 @@ The `tables` field accepts either a single table name as a string or multiple ta
 @cdc:ServiceConfig {
     tables: "mydb.dbo.customers"
 }
-service cdc:Service on mssqlCdcListener {
+service cdc:Service on mssqlListener {
     remote function onCreate(record {} after) returns error? {
         log:printInfo("Row inserted", data = after.toString());
     }
@@ -185,7 +197,7 @@ service cdc:Service on mssqlCdcListener {
 @cdc:ServiceConfig {
     tables: ["mydb.dbo.customers", "mydb.dbo.orders"]
 }
-service cdc:Service on mssqlCdcListener {
+service cdc:Service on mssqlListener {
     remote function onCreate(record {} after) returns error? {
         log:printInfo("Row inserted", data = after.toString());
     }
@@ -197,7 +209,7 @@ service cdc:Service on mssqlCdcListener {
 
 ## Listener configuration
 
-In the **CDC for Microsoft SQL Server Configuration** panel, select **mssqlCdcListener** under **Attached Listeners** to configure the listener.
+In the **Microsoft SQL Server CDC Configuration** panel, select **mssqlListener** under **Attached Listeners** to configure the listener.
 
 A CDC service can be attached to only one listener.
 
@@ -214,7 +226,7 @@ A CDC service can be attached to only one listener.
 
 | Field | Description | Default |
 |---|---|---|
-| **Name** | Identifier for the listener. | `mssqlCdcListener` |
+| **Name** | Identifier for the listener. | `mssqlListener` |
 | **Database** | Database connection configuration as a record expression with `hostname`, `port`, `username`, `password`, and `databaseNames` fields. | Required |
 | **Engine Name** | Debezium engine instance name. | `ballerina-cdc-connector` |
 | **Internal Schema Storage** | Schema history storage configuration. | `{fileName: "tmp/dbhistory.dat"}` |
@@ -234,7 +246,7 @@ The Debezium SQL Server connector reads changes from CDC change tables on a poll
 ```ballerina
 // Listener configuration: connection details for the SQL Server instance
 // and the databases and schemas to track.
-listener mssql:CdcListener mssqlCdcListener = new (database = {
+listener mssql:CdcListener mssqlListener = new (database = {
     hostname: "localhost",
     port: 1433,
     username,
@@ -287,10 +299,10 @@ For the full set of fields (including `messageKeyColumns`, `includedColumns`, `e
 
 In the **Service Designer**, click **+ Add Handler**. The **Select Handler to Add** panel lists `onRead`, `onCreate`, `onUpdate`, `onDelete`, and `onError`.
 
-`onRead`, `onCreate`, `onUpdate`, and `onDelete` each open a **Message Handler Configuration** panel for the row payload. `onError` is added directly without additional configuration.
+`onRead`, `onCreate`, `onUpdate`, and `onDelete` each open a configuration panel for the row payload, named after the handler (for example, **Configure onCreate Handler**). `onError` is added directly without additional configuration.
 
 <ThemedImage
-    alt="Message Handler Configuration panel with Define Database Entry and Advanced Parameters TableName checkbox"
+    alt="Configure onCreate Handler panel with Define Database Entry and the Table Name checkbox under Advanced Configurations"
     sources={{
         light: useBaseUrl('/img/develop/integration-artifacts/event/cdc-mssql/step-add-handler.png'),
         dark: useBaseUrl('/img/develop/integration-artifacts/event/cdc-mssql/step-add-handler.png'),
@@ -302,7 +314,7 @@ The configuration panel exposes the following fields:
 | Field | Description |
 |---|---|
 | **+ Define Database Entry** | Defines the record type representing one row of the tracked table. The handler receives this record at runtime with values from the change event. |
-| **Advanced Parameters > TableName** | Adds a `string` parameter to the handler that receives the name of the table the change event came from. It does not filter events. |
+| **Advanced Configurations > Table Name** | Adds a `string` parameter to the handler that receives the name of the table the change event came from. It does not filter events. |
 
 Click **Save** to add the handler. Added handlers appear in the **Event Handlers** list on the Service Designer, where you can edit or remove each one.
 
@@ -330,7 +342,7 @@ type Customer record {|
 @cdc:ServiceConfig {
     tables: "mydb.dbo.customers"
 }
-service cdc:Service on mssqlCdcListener {
+service cdc:Service on mssqlListener {
 
     // Insert handler: the newly inserted row arrives as `after`.
     remote function onCreate(Customer after) returns error? {

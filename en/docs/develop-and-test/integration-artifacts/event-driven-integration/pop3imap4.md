@@ -36,10 +36,10 @@ Creating a POP3 listener requires Ballerina code. Once the listener exists, it a
     }}
 />
 
-Click the service node (or the service name in the sidebar) to open the **Email Listener Designer**, which lists the event handlers.
+Click the service node (or the service name in the sidebar) to open the **EMAIL Service** designer, which lists the event handlers.
 
 <ThemedImage
-    alt="Email Listener Designer showing onMessage, onError, and onClose handlers"
+    alt="EMAIL Service designer showing onMessage, onError, and onClose handlers"
     sources={{
         light: useBaseUrl('/img/develop/integration-artifacts/event/pop3-imap4/step-service.png'),
         dark: useBaseUrl('/img/develop/integration-artifacts/event/pop3-imap4/step-service.png'),
@@ -107,10 +107,10 @@ Creating an IMAP4 listener requires Ballerina code. Once the listener exists, it
     }}
 />
 
-Click the service node (or the service name in the sidebar) to open the **Email Listener Designer**, which lists the event handlers.
+Click the service node (or the service name in the sidebar) to open the **EMAIL Service** designer, which lists the event handlers.
 
 <ThemedImage
-    alt="Email Listener Designer showing onMessage, onError, and onClose handlers"
+    alt="EMAIL Service designer showing onMessage, onError, and onClose handlers"
     sources={{
         light: useBaseUrl('/img/develop/integration-artifacts/event/pop3-imap4/step-service.png'),
         dark: useBaseUrl('/img/develop/integration-artifacts/event/pop3-imap4/step-service.png'),

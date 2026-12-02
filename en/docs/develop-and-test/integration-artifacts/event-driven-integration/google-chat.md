@@ -27,6 +27,15 @@ After starting the integration, configure your Chat app in the **Google Cloud Co
 
 1. Click **+ Add Artifact** in the canvas or click **+** next to **Entry Points** in the sidebar.
 2. In the **Artifacts** panel, select **Google Chat** under **Event Integration**.
+
+   <ThemedImage
+       alt="Artifacts page with Google Chat highlighted under Event Integration"
+       sources={{
+           light: useBaseUrl('/img/develop/integration-artifacts/event/google-chat/select-google-chat.png'),
+           dark: useBaseUrl('/img/develop/integration-artifacts/event/google-chat/select-google-chat.png'),
+       }}
+   />
+
 3. In the creation form, fill in the following fields:
 
    <ThemedImage

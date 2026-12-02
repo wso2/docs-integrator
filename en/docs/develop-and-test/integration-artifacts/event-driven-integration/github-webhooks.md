@@ -25,6 +25,15 @@ GitHub event integrations receive webhook callbacks from GitHub and trigger hand
 
 1. Click **+ Add Artifact** in the canvas or click **+** next to **Entry Points** in the sidebar.
 2. In the **Artifacts** panel, select **GitHub** under **Event Integration**.
+
+   <ThemedImage
+       alt="Artifacts page with GitHub highlighted under Event Integration"
+       sources={{
+           light: useBaseUrl('/img/develop/integration-artifacts/event/github-webhooks/select-github.png'),
+           dark: useBaseUrl('/img/develop/integration-artifacts/event/github-webhooks/select-github.png'),
+       }}
+   />
+
 3. In the creation form, fill in the following fields:
 
    <ThemedImage
@@ -35,17 +44,19 @@ GitHub event integrations receive webhook callbacks from GitHub and trigger hand
        }}
    />
 
-   | Field | Description | Default |
-   |---|---|---|
-   | **Event Channel** | The type of GitHub event to listen for. Select a service type from the dropdown (for example, **IssuesService**, **PullRequestService**). See [Event channels](#event-channels) for all options. | Required |
-   | **Webhook Secret** | Secret used to validate incoming GitHub webhook requests. Configure the same value in your GitHub repository webhook settings. | — |
-   | **Webhook Listener Port** | The port on which the webhook listener accepts incoming HTTP requests. | `8090` |
-
-   Expand **Advanced Configurations** to set the listener name.
+   Select **Create New Listener** to create a new listener, or **Use existing** to attach the service to an existing GitHub webhook listener. Under **Listener Configurations**, fill in the following fields:
 
    | Field | Description | Default |
    |---|---|---|
    | **Listener Name** | Identifier for the listener created with this service. | `githubListener` |
+   | **Webhook Listener Port** | The port on which the webhook listener accepts incoming HTTP requests. | `8090` |
+   | **Webhook Secret** | Secret used to validate incoming GitHub webhook requests. Configure the same value in your GitHub repository webhook settings. | Required |
+
+   Then select the **Event Channel**:
+
+   | Field | Description | Default |
+   |---|---|---|
+   | **Event Channel** | The type of GitHub event to listen for. Select a channel from the dropdown (for example, **Issues**). See [Event channels](#event-channels) for all options. | Required |
 
 4. Click **Create**.
 

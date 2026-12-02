@@ -20,6 +20,15 @@ MQTT event integrations subscribe to one or more MQTT topics and trigger an `onM
 
 1. Click **+ Add Artifact** in the canvas or click **+** next to **Entry Points** in the sidebar.
 2. In the **Artifacts** panel, select **MQTT** under **Event Integration**.
+
+   <ThemedImage
+       alt="Artifacts page with MQTT highlighted under Event Integration"
+       sources={{
+           light: useBaseUrl('/img/develop/integration-artifacts/event/mqtt/select-mqtt.png'),
+           dark: useBaseUrl('/img/develop/integration-artifacts/event/mqtt/select-mqtt.png'),
+       }}
+   />
+
 3. In the creation form, fill in the following fields:
 
    <ThemedImage
@@ -32,7 +41,7 @@ MQTT event integrations subscribe to one or more MQTT topics and trigger an `onM
 
    | Field | Description | Default |
    |---|---|---|
-   | **Service URI** | URI of the MQTT broker (e.g., `tcp://localhost:1883`). | Required |
+   | **Server URI** | URI of the MQTT broker (e.g., `tcp://localhost:1883`). | Required |
    | **Client ID** | Unique identifier for this client as recognised by the MQTT broker. | Required |
    | **Subscriptions** | Topic or topics to subscribe to. | Required |
 
@@ -143,7 +152,7 @@ MQTT services support a single handler type — `onMessage` — which is called 
 <Tabs>
 <TabItem value="ui" label="Visual Designer" default>
 
-In the **Service Designer**, click **+ Add Handler**. The **Select Handler to Add** panel lists `onMessage`. Click it to add the handler directly — no additional configuration is required.
+In the **Service Designer**, click **+ Add Handler**. The **Select Handler to Add** panel lists **On Message**. Click it to add the handler directly — no additional configuration is required.
 
 </TabItem>
 <TabItem value="code" label="Ballerina Code">

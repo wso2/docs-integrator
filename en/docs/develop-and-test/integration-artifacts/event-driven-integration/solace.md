@@ -20,6 +20,15 @@ Solace event integrations consume messages from a Solace PubSub+ queue or topic 
 
 1. Click **+ Add Artifact** in the canvas or click **+** next to **Entry Points** in the sidebar.
 2. In the **Artifacts** panel, select **Solace** under **Event Integration**.
+
+   <ThemedImage
+       alt="Artifacts page with Solace highlighted under Event Integration"
+       sources={{
+           light: useBaseUrl('/img/develop/integration-artifacts/event/solace/select-solace.png'),
+           dark: useBaseUrl('/img/develop/integration-artifacts/event/solace/select-solace.png'),
+       }}
+   />
+
 3. In the creation form, fill in the following fields:
 
    <ThemedImage
@@ -27,6 +36,14 @@ Solace event integrations consume messages from a Solace PubSub+ queue or topic 
        sources={{
            light: useBaseUrl('/img/develop/integration-artifacts/event/solace/step-creation-form.png'),
            dark: useBaseUrl('/img/develop/integration-artifacts/event/solace/step-creation-form.png'),
+       }}
+   />
+
+   <ThemedImage
+       alt="Solace Event Integration creation form showing the destination, Queue Name, and Acknowledgement Mode fields"
+       sources={{
+           light: useBaseUrl('/img/develop/integration-artifacts/event/solace/step-creation-form-destination.png'),
+           dark: useBaseUrl('/img/develop/integration-artifacts/event/solace/step-creation-form-destination.png'),
        }}
    />
 
@@ -299,7 +316,7 @@ In the **Service Designer**, click **+ Add Handler**. The **Select Handler to Ad
 
 | Option | Description |
 |---|---|
-| **Define Value** | Define the expected payload type of the incoming message, either by creating a new type schema or reusing an existing one. |
+| **+ Define Message Configuration** | Define the expected payload type of the incoming message, either by creating a new type schema or reusing an existing one. |
 
 Click **Save** to add the handler.
 

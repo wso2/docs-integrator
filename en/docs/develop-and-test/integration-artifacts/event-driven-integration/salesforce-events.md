@@ -20,6 +20,15 @@ Salesforce event integrations subscribe to Change Data Capture (CDC) channels an
 
 1. Click **+ Add Artifact** in the canvas or click **+** next to **Entry Points** in the sidebar.
 2. In the **Artifacts** panel, select **Salesforce** under **Event Integration**.
+
+   <ThemedImage
+       alt="Artifacts page with Salesforce highlighted under Event Integration"
+       sources={{
+           light: useBaseUrl('/img/develop/integration-artifacts/event/salesforce-events/select-salesforce.png'),
+           dark: useBaseUrl('/img/develop/integration-artifacts/event/salesforce-events/select-salesforce.png'),
+       }}
+   />
+
 3. In the creation form, fill in the following fields:
 
    <ThemedImage
@@ -30,15 +39,24 @@ Salesforce event integrations subscribe to Change Data Capture (CDC) channels an
        }}
    />
 
-   | Field | Description |
-   |---|---|
-   | **Auth** | Credentials for connecting to Salesforce. Accepts a record expression with `username` and `password` fields. Required. By default, the listener uses SOAP-based authentication. You can change the auth type after creation under [Listener Configuration](#listener-configuration). |
-
-   Expand **Advanced Configurations** to set the listener name.
+   Select **Create New Listener** to create a new listener, or **Use existing** to attach the service to an existing Salesforce listener. Under **Listener Configurations**, fill in the following fields:
 
    | Field | Description | Default |
    |---|---|---|
-   | **Listener Name** | Identifier for the listener created with this service. | `salesforceListener` |
+   | **Listener Name** | Identifier for the listener created with this service. Required. | `salesforceListener` |
+   | **Authentication mode** | **OAuth2 (REST API)** or **Username & Password (SOAP API)**. | **OAuth2 (REST API)** |
+   | **Base URL** | The base URL of the Salesforce instance (for example, `https://mydomain.my.salesforce.com`). Shown for **OAuth2 (REST API)**. Required. | — |
+   | **OAuth2 Configuration** | OAuth2 credentials used to authenticate with Salesforce: bearer token, password grant, refresh-token grant, or client-credentials grant. Shown for **OAuth2 (REST API)**. Required. | — |
+   | **Username** | Salesforce login username. Shown for **Username & Password (SOAP API)**. Required. | — |
+   | **Password** | Salesforce login password appended with the security token (`<password><security token>`). Shown for **Username & Password (SOAP API)**. Required. | — |
+   | **Sandbox Environment** | Whether the target Salesforce environment is a sandbox. Shown for **Username & Password (SOAP API)**. | Cleared |
+
+   Then fill in the event fields:
+
+   | Field | Description | Default |
+   |---|---|---|
+   | **Event Type** | The type of Salesforce event to listen for: **Change Data Capture** or **Platform Events**. Required. | **Change Data Capture** |
+   | **Event Channel** | The Salesforce channel path to subscribe to. Use a CDC channel (for example, `/data/ChangeEvents`) for a CDC service, or a platform event channel (for example, `/event/MyEvent__e`) for a Platform Events service. Required. | — |
 
 4. Click **Create**.
 

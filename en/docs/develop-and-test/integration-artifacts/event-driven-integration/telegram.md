@@ -27,6 +27,15 @@ Create a bot and get a token by messaging [@BotFather](https://t.me/BotFather) o
 
 1. Click **+ Add Artifact** in the canvas or click **+** next to **Entry Points** in the sidebar.
 2. In the **Artifacts** panel, select **Telegram** under **Event Integration**.
+
+   <ThemedImage
+       alt="Artifacts page with Telegram highlighted under Event Integration"
+       sources={{
+           light: useBaseUrl('/img/develop/integration-artifacts/event/telegram/select-telegram.png'),
+           dark: useBaseUrl('/img/develop/integration-artifacts/event/telegram/select-telegram.png'),
+       }}
+   />
+
 3. In the creation form, fill in the following fields:
 
    <ThemedImage

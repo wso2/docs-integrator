@@ -20,6 +20,15 @@ RabbitMQ event integrations consume messages from a RabbitMQ queue and trigger e
 
 1. Click **+ Add Artifact** in the canvas or click **+** next to **Entry Points** in the sidebar.
 2. In the **Artifacts** panel, select **RabbitMQ** under **Event Integration**.
+
+   <ThemedImage
+       alt="Artifacts page with RabbitMQ highlighted under Event Integration"
+       sources={{
+           light: useBaseUrl('/img/develop/integration-artifacts/event/rabbitmq/select-rabbitmq.png'),
+           dark: useBaseUrl('/img/develop/integration-artifacts/event/rabbitmq/select-rabbitmq.png'),
+       }}
+   />
+
 3. In the creation form, fill in the following fields:
 
    <ThemedImage
@@ -219,8 +228,9 @@ In the **Service Designer**, click **+ Add Handler**. A **Select Handler to Add*
 
 | Field | Description |
 |---|---|
-| **+ Define Content** | Define the expected content type of the incoming message (e.g., a typed record). |
-| **Caller** | When selected, includes `rabbitmq:Caller` as a parameter in the handler, enabling manual acknowledgment (`basicAck`) or rejection (`basicNack`) of messages. |
+| **Format** | The handler format to add, for example **On Message**. |
+| **+ Define Message Configuration** | Define the expected content type of the incoming message (e.g., a typed record). |
+| **Advanced Configurations > Caller** | When selected, includes `rabbitmq:Caller` as a parameter in the handler, enabling manual acknowledgment (`basicAck`) or rejection (`basicNack`) of messages. |
 
 Click **Save** to add the handler.
 

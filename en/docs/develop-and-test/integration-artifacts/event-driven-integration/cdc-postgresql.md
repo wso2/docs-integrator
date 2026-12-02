@@ -26,6 +26,15 @@ Logical replication must be enabled on the PostgreSQL server (`wal_level = logic
 
 1. Click **+ Add Artifact** in the canvas or click **+** next to **Entry Points** in the sidebar.
 2. In the **Artifacts** panel, select **CDC for PostgreSQL** under **Event Integration**.
+
+   <ThemedImage
+       alt="Artifacts page with CDC for PostgreSQL highlighted under Event Integration"
+       sources={{
+           light: useBaseUrl('/img/develop/integration-artifacts/event/cdc-postgresql/select-cdc-postgresql.png'),
+           dark: useBaseUrl('/img/develop/integration-artifacts/event/cdc-postgresql/select-cdc-postgresql.png'),
+       }}
+   />
+
 3. In the creation form, select **Create new** to configure a new listener.
 
    <ThemedImage
@@ -40,7 +49,7 @@ Logical replication must be enabled on the PostgreSQL server (`wal_level = logic
 
    | Field | Description | Default |
    |---|---|---|
-   | **Listener Name** | Identifier for the listener created with this service. | `postgresqlCdcListener` |
+   | **Listener Name** | Identifier for the listener created with this service. | `postgresqlListener` |
    | **Host** | Hostname of the PostgreSQL server. | `localhost` |
    | **Port** | Port number of the PostgreSQL server. | `5432` |
    | **Username** | Username for the PostgreSQL connection. | Required |
@@ -86,7 +95,7 @@ configurable string database = ?;
 configurable string tableName = ?;
 
 // CDC listener that connects to PostgreSQL and streams row-level changes.
-listener postgresql:CdcListener postgresqlCdcListener = new (database = {
+listener postgresql:CdcListener postgresqlListener = new (database = {
     hostname: "localhost",
     port: 5432,
     username,
@@ -109,7 +118,7 @@ type Customer record {|
 @cdc:ServiceConfig {
     tables: tableName
 }
-service cdc:Service on postgresqlCdcListener {
+service cdc:Service on postgresqlListener {
 
     // Fires when a new row is inserted. The inserted row is bound to `after` as a `Customer`.
     remote function onCreate(Customer after) returns error? {
@@ -144,7 +153,7 @@ To accept any row shape without defining a record type, declare handler paramete
 
 ## Service configuration
 
-In the **Service Designer**, click the **Configure** icon in the header to open the **CDC for PostgreSQL Configuration** panel. Select **CDC for PostgreSQL** in the left panel.
+In the **Service Designer**, click the **Configure** icon in the header to open the **PostgreSQL CDC Integration Configuration** panel. Select **PostgreSQL CDC Integration** in the left panel.
 
 <Tabs>
 <TabItem value="ui" label="Visual Designer" default>
@@ -171,7 +180,7 @@ The `tables` field accepts either a single table name as a string or multiple ta
 @cdc:ServiceConfig {
     tables: "mydb.public.customers"
 }
-service cdc:Service on postgresqlCdcListener {
+service cdc:Service on postgresqlListener {
     remote function onCreate(record {} after) returns error? {
         log:printInfo("Row inserted", data = after.toString());
     }
@@ -184,7 +193,7 @@ service cdc:Service on postgresqlCdcListener {
 @cdc:ServiceConfig {
     tables: ["mydb.public.customers", "mydb.public.orders"]
 }
-service cdc:Service on postgresqlCdcListener {
+service cdc:Service on postgresqlListener {
     remote function onCreate(record {} after) returns error? {
         log:printInfo("Row inserted", data = after.toString());
     }
@@ -196,7 +205,7 @@ service cdc:Service on postgresqlCdcListener {
 
 ## Listener configuration
 
-In the **CDC for PostgreSQL Configuration** panel, select **postgresqlCdcListener** under **Attached Listeners** to configure the listener.
+In the **PostgreSQL CDC Integration Configuration** panel, select **postgresqlListener** under **Attached Listeners** to configure the listener.
 
 A CDC service can be attached to only one listener.
 
@@ -213,7 +222,7 @@ A CDC service can be attached to only one listener.
 
 | Field | Description | Default |
 |---|---|---|
-| **Name** | Identifier for the listener. | `postgresqlCdcListener` |
+| **Name** | Identifier for the listener. | `postgresqlListener` |
 | **Database** | Database connection configuration as a record expression with `hostname`, `port`, `username`, `password`, and `databaseName` fields. | Required |
 | **Engine Name** | Debezium engine instance name. | `ballerina-cdc-connector` |
 | **Internal Schema Storage** | Schema history storage configuration. | `{fileName: "tmp/dbhistory.dat"}` |
@@ -233,7 +242,7 @@ The connector uses a logical replication slot and a publication on the source da
 ```ballerina
 // Listener configuration: connection details for the PostgreSQL instance
 // and the database and schemas to track.
-listener postgresql:CdcListener postgresqlCdcListener = new (database = {
+listener postgresql:CdcListener postgresqlListener = new (database = {
     hostname: "localhost",
     port: 5432,
     username,
@@ -287,10 +296,10 @@ For the full set of fields (including `messageKeyColumns`, `includedColumns`, `e
 
 In the **Service Designer**, click **+ Add Handler**. The **Select Handler to Add** panel lists `onRead`, `onCreate`, `onUpdate`, `onDelete`, `onTruncate`, and `onError`.
 
-`onRead`, `onCreate`, `onUpdate`, and `onDelete` each open a **Message Handler Configuration** panel for the row payload. `onTruncate` and `onError` are added directly without additional configuration.
+`onRead`, `onCreate`, `onUpdate`, and `onDelete` each open a configuration panel for the row payload, named after the handler (for example, **Configure onCreate Handler**). `onTruncate` and `onError` are added directly without additional configuration.
 
 <ThemedImage
-    alt="Message Handler Configuration panel with Define Database Entry and Advanced Parameters TableName checkbox"
+    alt="Configure onCreate Handler panel with Define Database Entry and the Table Name checkbox under Advanced Configurations"
     sources={{
         light: useBaseUrl('/img/develop/integration-artifacts/event/cdc-postgresql/step-add-handler.png'),
         dark: useBaseUrl('/img/develop/integration-artifacts/event/cdc-postgresql/step-add-handler.png'),
@@ -302,7 +311,7 @@ The configuration panel exposes the following fields:
 | Field | Description |
 |---|---|
 | **+ Define Database Entry** | Defines the record type representing one row of the tracked table. The handler receives this record at runtime with values from the change event. |
-| **Advanced Parameters > TableName** | Adds a `string` parameter to the handler that receives the name of the table the change event came from. It does not filter events. |
+| **Advanced Configurations > Table Name** | Adds a `string` parameter to the handler that receives the name of the table the change event came from. It does not filter events. |
 
 Click **Save** to add the handler.
 
@@ -326,7 +335,7 @@ type Customer record {|
 @cdc:ServiceConfig {
     tables: "mydb.public.customers"
 }
-service cdc:Service on postgresqlCdcListener {
+service cdc:Service on postgresqlListener {
 
     // Snapshot read handler: fires once per row during the initial snapshot.
     remote function onRead(Customer after) returns error? {
