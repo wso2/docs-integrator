@@ -404,6 +404,16 @@ const sidebars: SidebarsConfig = {
         },
         {
           type: 'category',
+          label: 'DocuSign eSign',
+          link: { type: 'doc', id: 'catalog/productivity-collaboration/docusign.dsesign/overview' },
+          items: [
+            'catalog/productivity-collaboration/docusign.dsesign/setup-guide',
+            'catalog/productivity-collaboration/docusign.dsesign/action-reference',
+            'catalog/productivity-collaboration/docusign.dsesign/example',
+          ],
+        },
+        {
+          type: 'category',
           label: 'DocuSign Monitor',
           link: { type: 'doc', id: 'catalog/productivity-collaboration/docusign.monitor/overview' },
           items: [
