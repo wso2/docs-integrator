@@ -2346,6 +2346,16 @@ const sidebars: SidebarsConfig = {
         },
         {
           type: 'category',
+          label: 'Weaviate',
+          link: { type: 'doc', id: 'catalog/ai-ml/weaviate/overview' },
+          items: [
+            'catalog/ai-ml/weaviate/setup-guide',
+            'catalog/ai-ml/weaviate/action-reference',
+            'catalog/ai-ml/weaviate/example',
+          ],
+        },
+        {
+          type: 'category',
           label: 'WSO2 APIM Catalog',
           link: { type: 'doc', id: 'catalog/developer-tools/wso2.apim.catalog/apim-catalog-connector-overview' },
           items: [
