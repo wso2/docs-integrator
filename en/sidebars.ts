@@ -1281,6 +1281,16 @@ const sidebars: SidebarsConfig = {
         },
         {
           type: 'category',
+          label: 'PandaDoc',
+          link: { type: 'doc', id: 'catalog/productivity-collaboration/pandadoc/overview' },
+          items: [
+            'catalog/productivity-collaboration/pandadoc/setup-guide',
+            'catalog/productivity-collaboration/pandadoc/action-reference',
+            'catalog/productivity-collaboration/pandadoc/example',
+          ],
+        },
+        {
+          type: 'category',
           label: 'PayPal Invoices',
           link: { type: 'doc', id: 'catalog/finance-accounting/paypal.invoices/paypal-invoices-connector-overview' },
           items: [
