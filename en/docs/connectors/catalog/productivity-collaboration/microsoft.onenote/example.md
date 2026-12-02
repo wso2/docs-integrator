@@ -141,3 +141,19 @@ Select **Save Connection** and verify that the connection appears in the **Conne
         dark: useBaseUrl('/img/connectors/catalog/productivity-collaboration/microsoft.onenote/ballerinax_microsoft_onenote_screenshot_06_completed_flow.png'),
     }}
 />
+
+## Try it yourself
+
+Try this sample in WSO2 Integration Platform.
+
+[![Deploy to Devant](https://openindevant.choreoapps.dev/images/DeployDevant-White.svg)](https://console.devant.dev/new?gh=wso2/integration-samples/tree/main/integrator-default-profile/connectors/microsoft.onenote_connector_sample)
+
+[View source on GitHub](https://github.com/wso2/integration-samples/tree/main/integrator-default-profile/connectors/microsoft.onenote_connector_sample)
+
+## More code examples
+
+The Microsoft OneNote connector provides practical examples illustrating usage in various scenarios. Explore these [examples](https://github.com/ballerina-platform/module-ballerinax-microsoft.onenote/tree/main/examples/), covering the following use cases:
+
+1. [Notebook workspace setup](https://github.com/ballerina-platform/module-ballerinax-microsoft.onenote/tree/main/examples/notebook_workspace_setup) - Find or create a notebook, then add a section group with a section inside it and list the section group's sections.
+
+2. [Page content export](https://github.com/ballerina-platform/module-ballerinax-microsoft.onenote/tree/main/examples/page_content_export) - Walk a section page by page, report each page's HTML content and optionally copy the pages into another section.

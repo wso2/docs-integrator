@@ -90,6 +90,7 @@ jobs:
             wso2-connectors)
               echo "base_url=${family_base}connectors/" >> "$GITHUB_OUTPUT"
               echo "product_dir=connectors" >> "$GITHUB_OUTPUT"
+              echo "node_options=--max-old-space-size=8192" >> "$GITHUB_OUTPUT"
               ;;
             wso2-agent-builder)
               echo "base_url=${family_base}agent-builder/" >> "$GITHUB_OUTPUT"

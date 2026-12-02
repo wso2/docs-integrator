@@ -18,22 +18,22 @@ interface Props {
  * brand-colored badge, not page chrome, so it stays vibrant either way.
  */
 const CATEGORY_TINTS: Record<string, [string, string]> = {
-  'AI & ML': ['#EDE9FE', '#5B3FBF'],
+  'AI & Machine Learning': ['#EDE9FE', '#5B3FBF'],
   'Cloud & Infrastructure': ['#E4F0FF', '#1D5FA8'],
   Communication: ['#E7F6EF', '#1B7A52'],
   'CRM & Sales': ['#FDE7EF', '#A81B54'],
   Database: ['#E9EEF7', '#2C4373'],
   'Developer Tools': ['#EDEFF3', '#3C4657'],
   'E-Commerce': ['#FFF1DC', '#8A5A12'],
-  'ERP & Business': ['#E6F1F1', '#146060'],
+  'ERP & Business Operations': ['#E6F1F1', '#146060'],
   'Finance & Accounting': ['#E8F4E5', '#3A6B24'],
   HRMS: ['#F3E9FB', '#6B2E8F'],
-  'Marketing & Social': ['#FFE9E3', '#B23A16'],
+  'Marketing & Social Media': ['#FFE9E3', '#B23A16'],
   Messaging: ['#E5F1FB', '#175E8C'],
   'Network & Protocols': ['#FDE3D9', '#D63B12'],
   'Productivity & Collaboration': ['#EAF0FE', '#2B4BAF'],
   'Security & Identity': ['#FDEEE7', '#9A4415'],
-  'Storage & Files': ['#E9F3EE', '#26694C'],
+  'Storage & File Management': ['#E9F3EE', '#26694C'],
 };
 const DEFAULT_TINT: [string, string] = ['#EDEFF3', '#3C4657'];
 
