@@ -130,7 +130,7 @@ Selecting a connection in the node panel adds a step bound to that connection.
     }}
 />
 
-To create a new connection, select **+** next to **Connections**, or **Add Connection** when the project has no connections yet. For details on connection types, scopes, and credential management, see the [Connections](product://integrator/develop-and-test/integration-artifacts/supportive-artifacts/connections) reference.
+To create a new connection, select **+** next to **Connections**, or **Add Connection** when the project has no connections yet. Also you can use Choreo cloud connections you have created. For details on connection types, scopes, and credential management, see the [Connections](product://integrator/develop-and-test/integration-artifacts/supportive-artifacts/connections) reference.
 
 ### Connection actions
 
@@ -148,7 +148,15 @@ Each action opens its own configuration form when selected. Action forms typical
 
 ## Statement
 
-The **Statement** section of the node panel covers the workhorse operations of an integration flow: declaring and updating variables, calling functions, and transforming records. It sits at the top of the categories list, just below the project's **Connections**.
+The **Statement** section of the node panel covers the workhorse operations of an integration flow: declaring and updating variables, calling functions, and transforming records.
+
+<ThemedImage
+    alt="Statement section"
+    sources={{
+        light: useBaseUrl('/img/editor/canvases/flow-canvas/statement-v1.0.png'),
+        dark: useBaseUrl('/img/editor/canvases/flow-canvas/statement-v1.0.png'),
+    }}
+/>
 
 ### Declare Variable
 
@@ -252,6 +260,14 @@ For mapping capabilities, array handling, and sub mappings, see the [Data Mapper
 ## Control
 
 The **Control** section of the node panel shapes the path the flow takes. Use it to branch on a condition, dispatch on a pattern, repeat steps, iterate over a collection, or return a value to the caller. Every form in this section accepts Ballerina expressions; author them with assistance from the [Expression Panel](../../panels/expression-panel.md).
+
+<ThemedImage
+    alt="If button in the Control section"
+    sources={{
+        light: useBaseUrl('/img/editor/canvases/flow-canvas/control-v1.0.png'),
+        dark: useBaseUrl('/img/editor/canvases/flow-canvas/control-v1.0.png'),
+    }}
+/>
 
 ### If
 
@@ -384,6 +400,14 @@ Ends the current function or service flow and produces a value to the caller. Th
 
 The **AI** section of the node panel lets you build AI-powered integrations directly in the flow. It is split into three sub-sections that map to the GenAI building blocks.
 
+<ThemedImage
+    alt="Model Provider button under Direct LLM"
+    sources={{
+        light: useBaseUrl('/img/editor/canvases/flow-canvas/ai-v1.0.png'),
+        dark: useBaseUrl('/img/editor/canvases/flow-canvas/ai-v1.0.png'),
+    }}
+/>
+
 | Sub-category | Use it for | Reference |
 |---|---|---|
 | **Direct LLM** | Send a prompt to an LLM and bind the response to a typed variable. | [Model providers](../../../develop-and-test/integration-artifacts/model-providers.md) |
@@ -492,63 +516,6 @@ Select **Add Data Loader** to open the picker with the supported data loaders.
 
 For the ingestion flow, supported formats, and how to point the loader at a directory of documents, see the [Ingest documents](../../../develop-and-test/integration-artifacts/knowledge-bases/ingest-documents.md).
 
-### Recursive Document Chunker
-
-`chunkDocumentRecursively` splits a text document into chunks before it is embedded. It starts with the selected strategy and falls back to finer-grained strategies when the content exceeds **Max Chunk Size**.
-
-<ThemedImage
-    alt="Recursive Document Chunker button under RAG"
-    sources={{
-        light: useBaseUrl('/img/editor/canvases/flow-canvas/recursive-document-chunker-node-v1.0.png'),
-        dark: useBaseUrl('/img/editor/canvases/flow-canvas/recursive-document-chunker-node-v1.0.png'),
-    }}
-/>
-
-| Field | Description |
-|---|---|
-| **Document** | The input document or string to be chunked. |
-| **Max Chunk Size** | Maximum number of characters allowed per chunk. Defaults to `200`. |
-| **Max Overlap Size** | Maximum number of characters to reuse from the end of the previous chunk. Defaults to `40`. |
-| **Strategy** | The recursive chunking strategy to use. Defaults to `PARAGRAPH`. |
-| **Result** | Name of the result variable. |
-
-<ThemedImage
-    alt="Recursive Document Chunker form with Document, Max Chunk Size, Max Overlap Size, and Strategy fields"
-    sources={{
-        light: useBaseUrl('/img/editor/canvases/flow-canvas/recursive-document-chunker-form-v1.0.png'),
-        dark: useBaseUrl('/img/editor/canvases/flow-canvas/recursive-document-chunker-form-v1.0.png'),
-    }}
-/>
-
-### Chunker
-
-A chunker is a reusable component that splits documents into chunks, for example the chunker a knowledge base uses before embedding.
-
-<ThemedImage
-    alt="Chunker button under RAG"
-    sources={{
-        light: useBaseUrl('/img/editor/canvases/flow-canvas/chunker-node-v1.0.png'),
-        dark: useBaseUrl('/img/editor/canvases/flow-canvas/chunker-node-v1.0.png'),
-    }}
-/>
-
-Select **Add Chunker** to open the picker with the supported chunkers.
-
-| Chunker | Description |
-|---|---|
-| **AI Chunkers** | Chunkers from the `ballerina/ai` module, grouped under one entry. |
-| **Devant Chunker** | Splits documents loaded by the **Devant Binary Data Loader** into chunks using the Devant AI service. |
-
-<ThemedImage
-    alt="Chunkers list with AI Chunkers and Devant Chunker"
-    sources={{
-        light: useBaseUrl('/img/editor/canvases/flow-canvas/chunkers-offered-v1.0.png'),
-        dark: useBaseUrl('/img/editor/canvases/flow-canvas/chunkers-offered-v1.0.png'),
-    }}
-/>
-
-For the full reference, see [Chunkers](../../../develop-and-test/integration-artifacts/knowledge-bases/chunkers.md).
-
 ### Augment Query
 
 `augmentUserQuery` is the bridge between RAG and the LLM. It takes the chunks already retrieved from a knowledge base and the user's original question, and produces a chat user message that bundles them in a format the LLM understands. Pass the result directly to a `generate` call or to an agent.
@@ -578,54 +545,6 @@ For the full reference, see [Chunkers](../../../develop-and-test/integration-art
 
 For the recommended agent-based workflow, where retrieval is exposed to an AI agent as a tool, see [Retrieve from a knowledge base with an agent](../../../develop-and-test/integration-artifacts/knowledge-bases/use-with-an-agent.md).
 
-### Vector Store
-
-A vector store holds the embeddings of your chunks so a knowledge base can retrieve the most relevant ones at query time.
-
-<ThemedImage
-    alt="Vector Store button under RAG"
-    sources={{
-        light: useBaseUrl('/img/editor/canvases/flow-canvas/vector-store-node-v1.0.png'),
-        dark: useBaseUrl('/img/editor/canvases/flow-canvas/vector-store-node-v1.0.png'),
-    }}
-/>
-
-Select **Add Vector Store** to open the picker with the supported vector stores: **In Memory Vector Store**, **Amazon S3 Vectors Vector Store**, **Milvus Vector Store**, **Pgvector Vector Store**, **Pinecone Vector Store**, and **Weaviate Vector Store**.
-
-<ThemedImage
-    alt="Vector stores list with In Memory, Amazon S3 Vectors, Milvus, Pgvector, Pinecone, and Weaviate vector stores"
-    sources={{
-        light: useBaseUrl('/img/editor/canvases/flow-canvas/vector-stores-offered-v1.0.png'),
-        dark: useBaseUrl('/img/editor/canvases/flow-canvas/vector-stores-offered-v1.0.png'),
-    }}
-/>
-
-For the full reference, see [Vector stores](../../../develop-and-test/integration-artifacts/knowledge-bases/vector-stores.md).
-
-### Embedding Provider
-
-An embedding provider turns text into vectors, for both the chunks you ingest and the queries you retrieve with.
-
-<ThemedImage
-    alt="Embedding Provider button under RAG"
-    sources={{
-        light: useBaseUrl('/img/editor/canvases/flow-canvas/embedding-provider-node-v1.0.png'),
-        dark: useBaseUrl('/img/editor/canvases/flow-canvas/embedding-provider-node-v1.0.png'),
-    }}
-/>
-
-Select **Add Embedding Provider** to open the picker with the supported embedding providers: **Default Embedding Provider (Choreo)**, **Bedrock Embedding Providers**, **Azure Embedding Provider**, **Google Vertex Embedding Provider**, **OpenAI Embedding Provider**, and **OpenRouter Embedding Provider**.
-
-<ThemedImage
-    alt="Embedding providers list with Default (Choreo), Bedrock, Azure, Google Vertex, OpenAI, and OpenRouter providers"
-    sources={{
-        light: useBaseUrl('/img/editor/canvases/flow-canvas/embedding-providers-offered-v1.0.png'),
-        dark: useBaseUrl('/img/editor/canvases/flow-canvas/embedding-providers-offered-v1.0.png'),
-    }}
-/>
-
-For the full reference, see [Embedding providers](../../../develop-and-test/integration-artifacts/knowledge-bases/embedding-providers.md).
-
 ### Agent
 
 An agent runs an autonomous workflow against a model and a set of tools. Given a query, it plans the next step, calls tools or other integrations, observes the results, and iterates until the task is complete or the iteration budget is reached.
@@ -638,10 +557,18 @@ An agent runs an autonomous workflow against a model and a set of tools. Given a
     }}
 />
 
-Selecting **Agent** lists the agents already defined in the agentic integration. Select **+** to create a new agent, or select an existing agent to run it from the flow.
+Selecting **Agent** lists the agents already defined in the agentic integration. Select **+** to create a new agent, or select an existing agent from list to run it from the flow.
 
 <ThemedImage
-    alt="Agents list with an existing aiAgent and a + action"
+    alt="Create new Agent"
+    sources={{
+        light: useBaseUrl('/img/editor/canvases/flow-canvas/add-agent-v1.0.png'),
+        dark: useBaseUrl('/img/editor/canvases/flow-canvas/add-agent-v1.0.png'),
+    }}
+/>
+
+<ThemedImage
+    alt="Agents list with an existing aiAgent"
     sources={{
         light: useBaseUrl('/img/editor/canvases/flow-canvas/agents-list-v1.0.png'),
         dark: useBaseUrl('/img/editor/canvases/flow-canvas/agents-list-v1.0.png'),
@@ -668,9 +595,144 @@ Selecting an agent opens the **AI Agent** form, which runs the agent for a given
 
 For tool binding, memory, and observability, see [AI agents](../../../develop-and-test/integration-artifacts/agents/agents.md). To expose an agent as a chat service, select **Add Trigger** on the agent card in the [Integration view](../../views/integration-view.md) and pick **Agent Chat**, instead of adding the node by hand. To reach the same agent over a voice call instead, add this node to a [Voice Agent Service](../../../develop-and-test/integration-artifacts/voice-agent/voice-agent.md) instead of a chat service.
 
+### Advanced AI Nodes
+
+You can enable these advanced node in node palette by **Settings > Workspace > Extensions > ballerina Extension > Show Advanced Ai Nodes**.
+
+<ThemedImage
+    alt="Enable Advanced AI Nodes"
+    sources={{
+        light: useBaseUrl('/img/editor/canvases/flow-canvas/advanced-ai-nodes-v1.0.png'),
+        dark: useBaseUrl('/img/editor/canvases/flow-canvas/advanced-ai-nodes-v1.0.png'),
+    }}
+/>
+
+Then Advanced Ai Nodes will appear in node palette as below.
+
+<ThemedImage
+    alt="Advanced AI Nodes"
+    sources={{
+        light: useBaseUrl('/img/editor/canvases/flow-canvas/advanced-ai-nodes-v1.0.png'),
+        dark: useBaseUrl('/img/editor/canvases/flow-canvas/advanced-ai-nodes-v1.0.png'),
+    }}
+/>
+
+#### Recursive Document Chunker
+
+`chunkDocumentRecursively` splits a text document into chunks before it is embedded. It starts with the selected strategy and falls back to finer-grained strategies when the content exceeds **Max Chunk Size**.
+
+<ThemedImage
+    alt="Recursive Document Chunker button under RAG"
+    sources={{
+        light: useBaseUrl('/img/editor/canvases/flow-canvas/recursive-document-chunker-node-v1.0.png'),
+        dark: useBaseUrl('/img/editor/canvases/flow-canvas/recursive-document-chunker-node-v1.0.png'),
+    }}
+/>
+
+| Field | Description |
+|---|---|
+| **Document** | The input document or string to be chunked. |
+| **Max Chunk Size** | Maximum number of characters allowed per chunk. Defaults to `200`. |
+| **Max Overlap Size** | Maximum number of characters to reuse from the end of the previous chunk. Defaults to `40`. |
+| **Strategy** | The recursive chunking strategy to use. Defaults to `PARAGRAPH`. |
+| **Result** | Name of the result variable. |
+
+<ThemedImage
+    alt="Recursive Document Chunker form with Document, Max Chunk Size, Max Overlap Size, and Strategy fields"
+    sources={{
+        light: useBaseUrl('/img/editor/canvases/flow-canvas/recursive-document-chunker-form-v1.0.png'),
+        dark: useBaseUrl('/img/editor/canvases/flow-canvas/recursive-document-chunker-form-v1.0.png'),
+    }}
+/>
+
+#### Chunker
+
+A chunker is a reusable component that splits documents into chunks, for example the chunker a knowledge base uses before embedding.
+
+<ThemedImage
+    alt="Chunker button under RAG"
+    sources={{
+        light: useBaseUrl('/img/editor/canvases/flow-canvas/chunker-node-v1.0.png'),
+        dark: useBaseUrl('/img/editor/canvases/flow-canvas/chunker-node-v1.0.png'),
+    }}
+/>
+
+Select **Add Chunker** to open the picker with the supported chunkers.
+
+| Chunker | Description |
+|---|---|
+| **AI Chunkers** | Chunkers from the `ballerina/ai` module, grouped under one entry. |
+| **Devant Chunker** | Splits documents loaded by the **Devant Binary Data Loader** into chunks using the Devant AI service. |
+
+<ThemedImage
+    alt="Chunkers list with AI Chunkers and Devant Chunker"
+    sources={{
+        light: useBaseUrl('/img/editor/canvases/flow-canvas/chunkers-offered-v1.0.png'),
+        dark: useBaseUrl('/img/editor/canvases/flow-canvas/chunkers-offered-v1.0.png'),
+    }}
+/>
+
+For the full reference, see [Chunkers](../../../develop-and-test/integration-artifacts/knowledge-bases/chunkers.md).
+
+#### Vector Store
+
+A vector store holds the embeddings of your chunks so a knowledge base can retrieve the most relevant ones at query time.
+
+<ThemedImage
+    alt="Vector Store button under RAG"
+    sources={{
+        light: useBaseUrl('/img/editor/canvases/flow-canvas/vector-store-node-v1.0.png'),
+        dark: useBaseUrl('/img/editor/canvases/flow-canvas/vector-store-node-v1.0.png'),
+    }}
+/>
+
+Select **Add Vector Store** to open the picker with the supported vector stores: **In Memory Vector Store**, **Amazon S3 Vectors Vector Store**, **Milvus Vector Store**, **Pgvector Vector Store**, **Pinecone Vector Store**, and **Weaviate Vector Store**.
+
+<ThemedImage
+    alt="Vector stores list with In Memory, Amazon S3 Vectors, Milvus, Pgvector, Pinecone, and Weaviate vector stores"
+    sources={{
+        light: useBaseUrl('/img/editor/canvases/flow-canvas/vector-stores-offered-v1.0.png'),
+        dark: useBaseUrl('/img/editor/canvases/flow-canvas/vector-stores-offered-v1.0.png'),
+    }}
+/>
+
+For the full reference, see [Vector stores](../../../develop-and-test/integration-artifacts/knowledge-bases/vector-stores.md).
+
+#### Embedding Provider
+
+An embedding provider turns text into vectors, for both the chunks you ingest and the queries you retrieve with.
+
+<ThemedImage
+    alt="Embedding Provider button under RAG"
+    sources={{
+        light: useBaseUrl('/img/editor/canvases/flow-canvas/embedding-provider-node-v1.0.png'),
+        dark: useBaseUrl('/img/editor/canvases/flow-canvas/embedding-provider-node-v1.0.png'),
+    }}
+/>
+
+Select **Add Embedding Provider** to open the picker with the supported embedding providers: **Default Embedding Provider (Choreo)**, **Bedrock Embedding Providers**, **Azure Embedding Provider**, **Google Vertex Embedding Provider**, **OpenAI Embedding Provider**, and **OpenRouter Embedding Provider**.
+
+<ThemedImage
+    alt="Embedding providers list with Default (Choreo), Bedrock, Azure, Google Vertex, OpenAI, and OpenRouter providers"
+    sources={{
+        light: useBaseUrl('/img/editor/canvases/flow-canvas/embedding-providers-offered-v1.0.png'),
+        dark: useBaseUrl('/img/editor/canvases/flow-canvas/embedding-providers-offered-v1.0.png'),
+    }}
+/>
+
+For the full reference, see [Embedding providers](../../../develop-and-test/integration-artifacts/knowledge-bases/embedding-providers.md).
+
 ## Error Handling
 
 The **Error Handling** section of the node palette covers nodes that catch errors in the flow, raise an error value to the caller, or abort the strand entirely. Use the nodes here to add error-handling logic to a flow or to raise errors yourself.
+
+<ThemedImage
+    alt="Error Handling section"
+    sources={{
+        light: useBaseUrl('/img/editor/canvases/flow-canvas/error-handling-v1.0.png'),
+        dark: useBaseUrl('/img/editor/canvases/flow-canvas/error-handling-v1.0.png'),
+    }}
+/>
 
 ### ErrorHandler
 
@@ -695,6 +757,14 @@ The configuration form requires no parameters and does not return a result. The 
 />
 
 Add steps inside the `ErrorHandler` branch to log, transform, or compensate when an error is caught. For example, log the error with the nodes in [Logging](#logging), transform it into an HTTP error response, or trigger a compensating action.
+
+<ThemedImage
+    alt="Sample flow with ErrorHandler"
+    sources={{
+        light: useBaseUrl('/img/editor/canvases/flow-canvas/error-handler-sample-v1.0.png'),
+        dark: useBaseUrl('/img/editor/canvases/flow-canvas/error-handler-sample-v1.0.png'),
+    }}
+/>
 
 ### Fail
 
@@ -747,6 +817,14 @@ Aborts the current strand and unwinds the call stack. A panic represents an abno
 ## Concurrency
 
 The **Concurrency** section of the node palette starts parallel work, waits for results, and protects mutable state. Use it when an integration needs to call multiple downstream services at the same time, gather their results, or guard shared state from concurrent updates.
+
+<ThemedImage
+    alt="Concurrency section"
+    sources={{
+        light: useBaseUrl('/img/editor/canvases/flow-canvas/concurrency-v1.0.png'),
+        dark: useBaseUrl('/img/editor/canvases/flow-canvas/concurrency-v1.0.png'),
+    }}
+/>
 
 ### Fork
 
@@ -849,6 +927,14 @@ For most integration flows, prefer immutable values to avoid the need for locks 
 The **Logging** section of the node panel emits a message to the integration's log output at a specific severity level. Use it to trace execution, surface errors, and aid debugging in development and production.
 
 The four logging nodes are shortcuts to the corresponding `log:print*` functions in the Ballerina `log` library. Each form takes a single required **Msg** field, followed by optional **Error**, **Stack Trace**, and **Additional Values** (structured key-value pairs) fields.
+
+<ThemedImage
+    alt="Logging section"
+    sources={{
+        light: useBaseUrl('/img/editor/canvases/flow-canvas/logging-v1.0.png'),
+        dark: useBaseUrl('/img/editor/canvases/flow-canvas/logging-v1.0.png'),
+    }}
+/>
 
 ### Log Info
 
@@ -970,7 +1056,8 @@ The picker organizes functions in three sections.
 |---|---|
 | **Within Project** | Functions defined in the current integration project. Use **Create Function** to define a new one inline. |
 | **Imported Functions** | Functions exposed by libraries imported into the project, grouped by library (for example, `log`). |
-| **Standard Library** | Functions from the Ballerina standard library. |
+| **Standard Library** | Functions from the Ballerina standard library (ballerina/* packages, such as http, io and ai) that you haven't imported yet. |
+| **Extended Library** | Functions from extended library packages (ballerinax/*, such as connectors and vendor integrations) that you haven't imported yet. Selecting one adds its import to the project. |
 
 <ThemedImage
     alt="Functions picker showing Within Project, Imported Functions, and Standard Library sections"

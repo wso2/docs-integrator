@@ -24,7 +24,7 @@ The Flow Canvas has two main parts.
 
 The canvas shows the flow as a sequence of nodes connected from a **Start** node down to an end terminator. The canvas shows the order of execution, how data passes between nodes, and any branching or concurrency in the logic. Use **Flow** and **Sequence** at the top right of the canvas to switch between the two views of the same logic.
 
-To add a step to the flow, select **+** between two nodes (or below **Start**) to open the node palette.
+To add a step to the flow, select **+** between two nodes (or below **Start**) to open the [Node Palette](node-palette.md).
 
 <ThemedImage
     alt="Canvas for a new function with a Start node, a + button, and an end terminator, with the Flow and Sequence toggle at the top right highlighted"
