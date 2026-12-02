@@ -424,6 +424,16 @@ const sidebars: SidebarsConfig = {
         },
         {
           type: 'category',
+          label: 'eBay Listing',
+          link: { type: 'doc', id: 'catalog/ecommerce/ebay.listing/overview' },
+          items: [
+            'catalog/ecommerce/ebay.listing/setup-guide',
+            'catalog/ecommerce/ebay.listing/action-reference',
+            'catalog/ecommerce/ebay.listing/example',
+          ],
+        },
+        {
+          type: 'category',
           label: 'Elastic Cloud',
           link: { type: 'doc', id: 'catalog/cloud-infrastructure/elastic.elasticcloud/elastic-cloud-connector-overview' },
           items: [
