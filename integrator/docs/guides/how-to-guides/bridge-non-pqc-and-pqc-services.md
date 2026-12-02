@@ -1,8 +1,8 @@
 ---
-title: Bridge Non-PQC and PQC Services
+title: Bridge Post-quantum cryptography (PQC) and Non-PQC Services
 ---
 
-# Bridge Non-PQC and PQC Services with WSO2 Integrator
+# Bridge Post-quantum cryptography (PQC) and Non-PQC Services with WSO2 Integrator
 
 **Time:** 30 minutes | **What you'll build:** Four patterns of bridging between classical and post-quantum services, and testing them locally with OpenSSL.
 
