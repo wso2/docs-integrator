@@ -21,6 +21,10 @@ FTP, SFTP, and FTPS [file integrations](../../../../get-started/concepts/concept
 | **SFTP** | File transfer over an SSH tunnel. Use this for secure transfers when the remote server supports SSH. | SSH | Username/password or private key |
 | **FTPS** | FTP extended with SSL/TLS encryption. Use this when the remote server requires FTP with certificate-based security. | SSL/TLS | Username/password with certificate verification |
 
+:::info Note
+The cloud editor runs in Choreo Cloud and cannot connect to a server running on `localhost` on your computer. Make sure the server is accessible over the internet.
+:::
+
 ## Creating an FTP service
 
 Use this flow for plain (unencrypted) FTP. Default port: `21`. Supports anonymous connections and username/password authentication.
@@ -39,7 +43,7 @@ Use this flow for plain (unencrypted) FTP. Default port: `21`. Supports anonymou
        }}
    />
 
-3. In the **Create FTP Integration** form, keep **Protocol** set to **ftp**.
+3. In the **Create FTP Integration** form, keep **Protocol** set to **FTP**.
 
    <ThemedImage
        alt="Create FTP Integration form, FTP protocol"
@@ -55,7 +59,7 @@ Use this flow for plain (unencrypted) FTP. Default port: `21`. Supports anonymou
    |---|---|
    | **Listener Name** | Identifier for this listener (e.g., `ftpListener`). |
    | **Host** | Hostname or IP address of the remote server (e.g., `ftp.example.com`). |
-   | **Port Number** | Port to connect on. Set to `21` for standard FTP. |
+   | **Port** | Port to connect on. Set to `21` for standard FTP. |
 
 5. Choose an **authentication method**:
 
@@ -64,7 +68,7 @@ Use this flow for plain (unencrypted) FTP. Default port: `21`. Supports anonymou
    | **No Authentication** | — | The server accepts anonymous logins or a username alone without a password. |
    | **Basic Authentication** | **Username**, **Password** | The server requires a username and password. |
 
-6. Enter the **Monitoring Path** — the directory on the remote server to poll for new files (e.g., `/uploads`). Defaults to `/`.
+6. Enter the **Monitored Path** — the directory on the remote server to poll for new files (e.g., `/uploads`). Defaults to `/`.
 
 7. Click **Create**. Choreo Integrator opens the service in the **Service Designer** with the listener pill attached.
 
@@ -76,7 +80,7 @@ Use this flow for plain (unencrypted) FTP. Default port: `21`. Supports anonymou
        }}
    />
 
-8. Click [**+ Add File Handler**](#adding-a-file-handler) to define how incoming files are processed.
+8. Click [**+ Add Handler**](#adding-a-file-handler) to define how incoming files are processed.
 
 </TabItem>
 <TabItem value="code" label="Ballerina Code">
@@ -143,7 +147,7 @@ part of the configuration.
 <TabItem value="ui" label="Visual Designer" default>
 
 1. Click **+ Add Artifact** → **FTP / SFTP** under **File Integration**.
-2. In the **Create FTP Integration** form, select **Protocol** → **ftps**.
+2. In the **Create FTP Integration** form, select **Protocol** → **FTPS**.
 
    <ThemedImage
        alt="Create FTP Integration form, FTPS protocol"
@@ -159,7 +163,7 @@ part of the configuration.
    |---|---|
    | **Listener Name** | Identifier for this listener (e.g., `ftpsListener`). |
    | **Host** | Hostname or IP address of the remote server (e.g., `ftps.example.com`). |
-   | **Port Number** | Port to connect on. Set to `21` for explicit FTPS or `990` for implicit FTPS. |
+   | **Port** | Port to connect on. Set to `21` for explicit FTPS or `990` for implicit FTPS. |
 
 4. Choose an **authentication method**:
 
@@ -182,9 +186,9 @@ part of the configuration.
    See [SSL/TLS configuration](https://central.ballerina.io/ballerina/ftp/latest#SecureSocket) for the full
    field set, including mutual TLS and protocol-version pinning.
 
-6. Enter the **Monitoring Path** and click **Create**.
+6. Enter the **Monitored Path** and click **Create**.
 
-7. Click [**+ Add File Handler**](#adding-a-file-handler) in the Service Designer to define how incoming files are processed.
+7. Click [**+ Add Handler**](#adding-a-file-handler) in the Service Designer to define how incoming files are processed.
 
 </TabItem>
 <TabItem value="code" label="Ballerina Code">
@@ -239,7 +243,7 @@ Use this flow for SFTP (FTP over SSH). Default port: `22`. The form collects the
 <TabItem value="ui" label="Visual Designer" default>
 
 1. Click **+ Add Artifact** → **FTP / SFTP** under **File Integration**.
-2. In the **Create FTP Integration** form, select **Protocol** → **sftp**.
+2. In the **Create FTP Integration** form, select **Protocol** → **SFTP**.
 
    <ThemedImage
        alt="Create FTP Integration form, SFTP protocol"
@@ -255,26 +259,18 @@ Use this flow for SFTP (FTP over SSH). Default port: `22`. The form collects the
    |---|---|
    | **Listener Name** | Identifier for this listener (e.g., `sftpListener`). |
    | **Host** | Hostname or IP address of the remote server (e.g., `sftp.example.com`). |
-   | **Port Number** | Port to connect on. Set to `22` for SFTP. |
+   | **Port** | Port to connect on. Set to `22` for SFTP. |
 
 4. Choose **Certificate-Based Authentication** under **authentication method**. This reveals the **Private Key** and **Username** fields.
 
-5. Enter the **Private Key** record. Click **Record** on the field and supply:
+5. In **Private Key**, enter the path to the private key file (e.g., `/path/to/private.key`).
 
-   ```ballerina
-   {path: "/path/to/private_key"}
-   ```
+   If the private key is passphrase-protected, use the Ballerina Code
+   tab to include the passphrase.
 
-   If the private key is passphrase-protected, include the passphrase
-   in the record:
+6. Enter the **Username** that matches the configured private key and the **Monitored Path**.
 
-   ```ballerina
-   {path: "/path/to/private_key", password: "my-passphrase"}
-   ```
-
-6. Enter the **Username** that matches the configured private key and the **Monitoring Path**.
-
-7. Click **Create**. Then click [**+ Add File Handler**](#adding-a-file-handler) in the Service Designer.
+7. Click **Create**. Then click [**+ Add Handler**](#adding-a-file-handler) in the Service Designer.
 
 </TabItem>
 <TabItem value="code" label="Ballerina Code">
@@ -373,7 +369,7 @@ At least one **onCreate** or **onFileDelete** handler is required — a service 
 <Tabs>
 <TabItem value="ui" label="Visual Designer" default>
 
-In the **Service Designer**, click **+ Add File Handler** and pick **onCreate**, **onDelete**, or **onError**. The handler configuration panel opens on the right.
+In the **Service Designer**, click **+ Add Handler** and pick **onCreate**, **onDelete**, or **onError**. The handler configuration panel opens on the right.
 
 <ThemedImage
     alt="File handler configuration panel"
@@ -385,14 +381,14 @@ In the **Service Designer**, click **+ Add File Handler** and pick **onCreate**,
 
 | Field | Description |
 |---|---|
-| **File Format** | (onCreate only) The format of incoming files. Determines the handler function name and the type of the `content` parameter. Options: **TEXT**, **JSON**, **XML**, **CSV**, **RAW**. See [Content types](#content-types). |
+| **Format** | (onCreate only) The format of incoming files. Determines the handler function name and the type of the `content` parameter. Options: **TEXT**, **JSON**, **XML**, **CSV**, **RAW**. See [Content types](#content-types). |
 | **+ Define Content Schema** | (JSON, XML only) Binds the document to a record type you build in a form. See [Data binding](#data-binding). |
 | **+ Define Row Schema** | (CSV only) Binds each row to a record type you build in a form. See [Data binding](#data-binding). |
 | **Stream (Large Files)** | (CSV, RAW only) Hands the handler the file a piece at a time instead of loading it all into memory. See [Streaming large files](#streaming-large-files). |
-| **After File Processing — Success** | Action to take when the handler completes without error: **Move** to a destination path or **Delete** the file. See [Post-processing](#post-processing-moving-or-deleting-files). |
-| **After File Processing — Error** | Action to take when the handler returns an error: **Move** to an error directory or **Delete** the file. |
+| **File Handling Options — On Success** | Action to take when the handler completes without error: **Move** to a destination path or **Delete** the file. See [Post-processing](#post-processing-moving-or-deleting-files). |
+| **File Handling Options — On Error** | Action to take when the handler returns an error: **Move** to an error directory or **Delete** the file. |
 
-Expand **Advanced Parameters** for optional handler parameters:
+Expand **Advanced Configurations** for optional handler parameters:
 
 | Field | Description |
 |---|---|
@@ -467,9 +463,9 @@ remote function onError(ftp:Error ftpError) returns error? {
 
 ### Content types
 
-The **File Format** chosen on an onCreate handler determines the function name and the type of the `content` parameter.
+The **Format** chosen on an onCreate handler determines the function name and the type of the `content` parameter.
 
-| File Format | Handler function | Content type | Use when |
+| Format | Handler function | Content type | Use when |
 |---|---|---|---|
 | **TEXT** | `onFileText` | `string` | Files are plain text (logs, EDI, custom formats). |
 | **JSON** | `onFileJson` | `json` or a record type | Files are JSON documents. |
@@ -479,22 +475,22 @@ The **File Format** chosen on an onCreate handler determines the function name a
 
 ### Post-processing: moving or deleting files
 
-Once a handler finishes — whether successfully or with an error — the runtime can move the file to another directory on the same server or delete it outright. You configure this directly on the Add File Handler form; switch to the Ballerina Code tab only when you need to review or adjust the generated annotation.
+Once a handler finishes — whether successfully or with an error — the runtime can move the file to another directory on the same server or delete it outright. You configure this directly on the handler configuration panel; switch to the Ballerina Code tab only when you need to review or adjust the generated annotation.
 
 <Tabs>
 <TabItem value="ui" label="Visual Designer" default>
 
-The Add File Handler form's **After File Processing** section has two independent toggles:
+The handler configuration panel's **File Handling Options** section has two independent toggles:
 
 | Event | Ticked by default? | Action picker | Extra input |
 |---|---|---|---|
-| **Success** | Yes | **Move** or **Delete** | **Move To** destination path (required when Move is chosen) |
-| **Error** | Yes | **Move** or **Delete** | **Move To** destination path (required when Move is chosen) |
+| **On Success** | Yes | **Move** or **Delete** | **Move To** destination path (required when Move is chosen) |
+| **On Error** | Yes | **Move** or **Delete** | **Move To** destination path (required when Move is chosen) |
 
 Common combinations:
 - **Move on success, move on error** — archive processed files and quarantine failures. Set separate destinations like `/processed` and `/errors`.
 - **Delete on success, move on error** — discard successfully processed files, keep failures for review.
-- **Leave the file alone for this outcome** — untick **Success** or **Error** to skip the action for that side.
+- **Leave the file alone for this outcome** — untick **On Success** or **On Error** to skip the action for that side.
 
 The choices update the handler's `@ftp:FunctionConfig` annotation as you toggle; switch to the Ballerina Code tab to review the generated annotation.
 
@@ -535,9 +531,9 @@ A handler can take the file content in a generic shape (`json`, `xml`, or a list
 <Tabs>
 <TabItem value="ui" label="Visual Designer" default>
 
-On the Add File Handler form, the **File Format** you pick decides which button appears:
+On the handler configuration panel, the **Format** you pick decides which button appears:
 
-| File Format | Button | What it does |
+| Format | Button | What it does |
 |---|---|---|
 | **JSON** | **+ Define Content Schema** | Builds a record type for the whole JSON document. Skip it and the handler receives plain `json`. |
 | **XML** | **+ Define Content Schema** | Builds a record type for the whole XML document. Skip it and the handler receives plain `xml`. |
@@ -600,9 +596,9 @@ The runtime normally reads the whole file into memory before calling the handler
 <Tabs>
 <TabItem value="ui" label="Visual Designer" default>
 
-Tick **Stream (Large Files)** on the Add File Handler form. The option only appears for the **CSV** and **RAW** formats:
+Tick **Stream (Large Files)** on the handler configuration panel. The option only appears for the **CSV** and **RAW** formats:
 
-| File Format | What the handler receives when streaming is on |
+| Format | What the handler receives when streaming is on |
 |---|---|
 | **CSV** | One row at a time. Combine it with **+ Define Row Schema** and each row arrives as a filled-in record. |
 | **RAW** | The file in 8 KB blocks. |
@@ -610,7 +606,7 @@ Tick **Stream (Large Files)** on the Add File Handler form. The option only appe
 **JSON** and **XML** offer no streaming option — both have to be read in full before they can be parsed.
 
 <ThemedImage
-    alt="Add File Handler form with Stream (Large Files) selected"
+    alt="Handler configuration panel with Stream (Large Files) selected"
     sources={{
         light: useBaseUrl('/img/develop/integration-artifacts/file/ftp-sftp/step-stream-option.png'),
         dark: useBaseUrl('/img/develop/integration-artifacts/file/ftp-sftp/step-stream-option.png'),
@@ -845,17 +841,17 @@ Use this flow to build the **one listener ↔ many services** topology. After th
        }}
    />
 
-3. The **Listener Name** field is a dropdown prefilled with the first available listener. Pick a different one if needed. **Protocol**, **Host**, **Port Number**, and the authentication method are locked (they belong to the listener, not to this service) so you can see the settings the new service will inherit but cannot change them here.
+3. The **Select Listener** field is a dropdown prefilled with the first available listener. Pick a different one if needed. **Host**, **Port**, and the authentication method are locked (they belong to the listener, not to this service) so you can see the settings the new service will inherit but cannot change them here.
 
    <ThemedImage
-       alt="Use existing listener — listener fields locked, Monitoring Path editable"
+       alt="Use existing listener — listener fields locked, Monitored Path editable"
        sources={{
            light: useBaseUrl('/img/develop/integration-artifacts/file/ftp-sftp/step-attach-use-existing-form.png'),
            dark: useBaseUrl('/img/develop/integration-artifacts/file/ftp-sftp/step-attach-use-existing-form.png'),
        }}
    />
 
-4. Enter the **Monitoring Path** for the new service (this is service-level, so it stays editable even under **Use existing**) and click **Create**.
+4. Enter the **Monitored Path** for the new service (this is service-level, so it stays editable even under **Use existing**) and click **Create**.
 
 5. The project tree now shows both services under **Entry Points** and the single shared listener under **Listeners**:
 
@@ -928,7 +924,7 @@ Use this flow to build the **one service ↔ many listeners** topology. It attac
 4. Pick the listener to attach. The panel closes and the **Attached Listeners** list in the left nav now includes both listeners:
 
    <ThemedImage
-       alt="Attached Listeners list showing ftpShared and ftpBackup"
+       alt="Attached Listeners list showing ftpBackup and ftpListener"
        sources={{
            light: useBaseUrl('/img/develop/integration-artifacts/file/ftp-sftp/step-attach-attached-listeners-list.png'),
            dark: useBaseUrl('/img/develop/integration-artifacts/file/ftp-sftp/step-attach-attached-listeners-list.png'),
@@ -978,7 +974,7 @@ The `@ftp:ServiceConfig` annotation controls what the service monitors — the d
 <Tabs>
 <TabItem value="ui" label="Visual Designer" default>
 
-In the **Service Designer**, click **Configure** to open the **FTP Integration Configuration** panel. The panel has a left-hand navigation that lists the service (**FTP Integration**) and every listener under **Attached Listeners**. Clicking a name pivots the right pane between the service's own configuration fields and the inline configuration for the selected listener — headed **Configuration for `<listenerName>`**.
+In the **Service Designer**, click **Configure** to open the **FTP Integration Configuration** panel. The panel has a left-hand navigation that lists the service (**FTP Integration**) and every listener under **Attached Listeners**. Clicking a name pivots the right pane between the service's own configuration fields and the inline configuration for the selected listener, shown under **Attached Listeners** with the listener's name as its heading.
 
 <ThemedImage
     alt="Service Configuration panel with Attached Listeners left navigation"

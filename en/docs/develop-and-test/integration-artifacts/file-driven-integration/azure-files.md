@@ -24,12 +24,12 @@ One flow creates the listener and the service together; the authentication metho
 <Tabs>
 <TabItem value="ui" label="Visual Designer" default>
 
-1. Click **+** in the Choreo Integrator side panel header to open the **New Integration** wizard (on an empty project, the **+ Add Integration or Library** button in the project view opens the same wizard), and continue to the **Type** step.
+1. Click **+ Add Artifact** in the canvas or click **+** next to **Entry Points** in the sidebar.
 
-2. Scroll to the **File Integration** category, select the **Azure Files** card, and click **Next**.
+2. In the **Artifacts** panel, select **Azure Files** under **File Integration**.
 
    <ThemedImage
-       alt="New Integration wizard with the Azure Files card selected"
+       alt="Artifacts panel showing Azure Files under File Integration"
        sources={{
            light: useBaseUrl('/img/connectors/catalog/storage-file/azure.storage.files/azure_files_trigger_screenshots_01_new_integration_wizard.png'),
            dark: useBaseUrl('/img/connectors/catalog/storage-file/azure.storage.files/azure_files_trigger_screenshots_01_new_integration_wizard.png'),
@@ -42,7 +42,7 @@ One flow creates the listener and the service together; the authentication metho
    |---|---|
    | **Listener Name** | Identifier for this listener (e.g., `shareListener`). |
    | **Share Name** | The name of the file share to watch. |
-   | **Monitoring Path** | The directory on the share to poll for files (e.g., `/incoming`). `/` watches the share root. |
+   | **Monitored Path** | The directory on the share to poll for files (e.g., `/incoming`). `/` watches the share root. |
 
 4. Choose an **authentication method**. For **Shared Key**, fill in:
 
@@ -61,7 +61,7 @@ One flow creates the listener and the service together; the authentication metho
 
    The selector's other options — SAS token, SAS URL, connection string, and Microsoft Entra ID — reveal the fields of the matching credential record shown on the Ballerina Code tab.
 
-5. Click **Create**. Choreo Integrator generates the listener and the service, and a **files:Service** entry appears in the sidebar under **Entry Points**.
+5. Click **Create**. Choreo Integrator generates the listener and the service, and an **Azure Files Integration - `<path>`** entry appears in the sidebar under **Entry Points**.
 
 6. Click [**+ Add Handler**](#adding-a-file-handler) in the service view to define how incoming files are processed.
 
@@ -213,7 +213,7 @@ There is no delete handler: the listener dispatches the files present on the sha
 <Tabs>
 <TabItem value="ui" label="Visual Designer" default>
 
-1. Open the service view (select **files:Service** under **Entry Points**) and click **+ Add Handler**. The handler picker offers **On Create**, which fires for files appearing on the monitoring path; select it.
+1. Open the service view (select **Azure Files Integration - `<path>`** under **Entry Points**) and click **+ Add Handler**. The handler picker offers **On Create**, which fires for files appearing on the monitored path, and **On Error**; select **On Create**.
 
    <ThemedImage
        alt="Handler picker with the On Create handler"
@@ -228,8 +228,8 @@ There is no delete handler: the listener dispatches the files present on the sha
    | Field | Description |
    |---|---|
    | **Format** | The format of incoming files. Determines the handler function name and the type of the `content` parameter. Options: **JSON**, **XML**, **CSV**, **Text**, **Raw Bytes**. See [Content types](#content-types). |
-   | **After File Processing — On Success** | Action to take when the handler completes without error: **Move** to a destination path or **Delete** the file. See [Post-processing](#post-processing-moving-or-deleting-files). |
-   | **After File Processing — On Error** | Action to take when the handler returns an error: **Move** to an error directory or **Delete** the file. It also covers a content-binding failure, unless the service declares an `onError` handler in code, in which case the binding failure's disposition follows `onError`'s own actions instead. See [Post-processing](#post-processing-moving-or-deleting-files). |
+   | **File Handling Options — On Success** | Action to take when the handler completes without error: **Move** to a destination path or **Delete** the file. See [Post-processing](#post-processing-moving-or-deleting-files). |
+   | **File Handling Options — On Error** | Action to take when the handler returns an error: **Move** to an error directory or **Delete** the file. It also covers a content-binding failure, unless the service declares an `onError` handler in code, in which case the binding failure's disposition follows `onError`'s own actions instead. See [Post-processing](#post-processing-moving-or-deleting-files). |
 
    <ThemedImage
        alt="On Create handler configuration with the format and post-processing actions"
@@ -249,7 +249,7 @@ There is no delete handler: the listener dispatches the files present on the sha
        }}
    />
 
-An `onError` handler for poll, read, and content-binding failures is added in the code view — see the Ballerina Code tab. Declaring one changes how content-binding failures are post-processed; see [Post-processing](#post-processing-moving-or-deleting-files).
+An `onError` handler for poll, read, and content-binding failures is added by picking **On Error** in the handler picker, or in code — see the Ballerina Code tab. Declaring one changes how content-binding failures are post-processed; see [Post-processing](#post-processing-moving-or-deleting-files).
 
 </TabItem>
 <TabItem value="code" label="Ballerina Code">
@@ -346,7 +346,7 @@ Delivery is at-least-once: the listener keeps no per-file state, so a file that 
 <Tabs>
 <TabItem value="ui" label="Visual Designer" default>
 
-The handler configuration panel's **After File Processing** section has two independent actions:
+The handler configuration panel's **File Handling Options** section has two independent actions:
 
 | Event | Action picker | Extra input |
 |---|---|---|

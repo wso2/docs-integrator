@@ -16,6 +16,10 @@ SMB [file integrations](../../../get-started/concepts/concepts.mdx#integration-t
 
 The listener speaks SMB dialects 2.0.2 through 3.1.1 and authenticates with NTLMv2 credentials or Kerberos. It can optionally require message signing and encrypt data in transit.
 
+:::info Note
+The cloud editor runs in Choreo Cloud and cannot connect to a server running on `localhost` on your computer. Make sure the server is accessible over the internet.
+:::
+
 ## Creating an SMB service
 
 <Tabs>
@@ -71,7 +75,7 @@ The listener speaks SMB dialects 2.0.2 through 3.1.1 and authenticates with NTLM
        }}
    />
 
-8. Select [**+ Handler**](#adding-a-file-handler) to define how incoming files are processed.
+8. Select [**+ Add Handler**](#adding-a-file-handler) to define how incoming files are processed.
 
 > **Tip:** Bind **Username** and **Password** to configurable variables instead of typing literals. Switch the field to **Expression** and reference a configurable so credentials never reach source control.
 
@@ -154,7 +158,7 @@ A file handler is a `remote function` the runtime calls each time a polling cycl
 In the service designer, select **+ Handler**, then pick **On Create**, **On Delete**, or **On Error**. The handler configuration panel opens on the right.
 
 <ThemedImage
-    alt="Configure On Create Handler panel with format, file handling options, and advanced parameters"
+    alt="Configure On Create Handler panel with format, file handling options, and advanced configurations"
     sources={{
         light: useBaseUrl('/img/develop/integration-artifacts/file/smb/step-add-handler.png'),
         dark: useBaseUrl('/img/develop/integration-artifacts/file/smb/step-add-handler.png'),
@@ -171,7 +175,7 @@ In the service designer, select **+ Handler**, then pick **On Create**, **On Del
 | **On Error** | Action to take when the handler returns an error. Same choices as **On Success**. |
 | **Move To** | Destination directory, required when **Move** is selected. |
 
-Expand **Advanced Parameters** for optional handler parameters:
+Expand **Advanced Configurations** for optional handler parameters:
 
 | Field | Description |
 |---|---|
