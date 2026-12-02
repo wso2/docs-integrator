@@ -1,6 +1,6 @@
 ---
 sidebar_position: 10
-title: "Bridge Non-PQC and PQC Services"
+title: "Bridge Post-quantum cryptography (PQC) and Non-PQC Services with WSO2 Integrator"
 description: Use WSO2 Integrator to connect services that only support classical TLS with services that require post-quantum (PQC) TLS, using four bridge patterns and a local test setup.
 slug: /guides/how-to-guides/bridge-non-pqc-and-pqc-services
 card_icon: security
@@ -8,7 +8,7 @@ card_summary: Connect classical TLS and post-quantum TLS services through WSO2 I
 card_keywords: [pqc, post-quantum, tls, x25519mlkem768, ml-kem, hybrid key exchange, legacy, openssl, harvest now decrypt later]
 ---
 
-# Bridge Non-PQC and PQC Services with WSO2 Integrator
+# Bridge Post-quantum cryptography (PQC) and Non-PQC Services with WSO2 Integrator
 
 **Time:** 30 minutes | **What you'll build:** Four patterns of bridging between classical and post-quantum services, and testing them locally with OpenSSL.
 
