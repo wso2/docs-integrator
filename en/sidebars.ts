@@ -374,6 +374,16 @@ const sidebars: SidebarsConfig = {
         },
         {
           type: 'category',
+          label: 'Constant Contact',
+          link: { type: 'doc', id: 'catalog/marketing-social/constantcontact/overview' },
+          items: [
+            'catalog/marketing-social/constantcontact/setup-guide',
+            'catalog/marketing-social/constantcontact/action-reference',
+            'catalog/marketing-social/constantcontact/example',
+          ],
+        },
+        {
+          type: 'category',
           label: 'Copybook',
           link: { type: 'doc', id: 'catalog/developer-tools/copybook/connector-overview' },
           items: [
@@ -1301,6 +1311,16 @@ const sidebars: SidebarsConfig = {
         },
         {
           type: 'category',
+          label: 'Pipedrive',
+          link: { type: 'doc', id: 'catalog/crm-sales/pipedrive/overview' },
+          items: [
+            'catalog/crm-sales/pipedrive/setup-guide',
+            'catalog/crm-sales/pipedrive/action-reference',
+            'catalog/crm-sales/pipedrive/example',
+          ],
+        },
+        {
+          type: 'category',
           label: 'Plaid',
           link: { type: 'doc', id: 'catalog/finance-accounting/plaid/overview' },
           items: [
@@ -1360,6 +1380,16 @@ const sidebars: SidebarsConfig = {
             'catalog/messaging/rabbitmq/actions',
             'catalog/messaging/rabbitmq/triggers',
             'catalog/messaging/rabbitmq/example',
+          ],
+        },
+        {
+          type: 'category',
+          label: 'Recurly',
+          link: { type: 'doc', id: 'catalog/finance-accounting/recurly/overview' },
+          items: [
+            'catalog/finance-accounting/recurly/setup-guide',
+            'catalog/finance-accounting/recurly/action-reference',
+            'catalog/finance-accounting/recurly/example',
           ],
         },
         {
@@ -2378,6 +2408,16 @@ const sidebars: SidebarsConfig = {
         },
         {
           type: 'category',
+          label: 'Xero Projects',
+          link: { type: 'doc', id: 'catalog/finance-accounting/xero.projects/overview' },
+          items: [
+            'catalog/finance-accounting/xero.projects/setup-guide',
+            'catalog/finance-accounting/xero.projects/action-reference',
+            'catalog/finance-accounting/xero.projects/example',
+          ],
+        },
+        {
+          type: 'category',
           label: 'Xero Files',
           link: { type: 'doc', id: 'catalog/storage-file/xero.files/overview' },
           items: [
@@ -2416,7 +2456,18 @@ const sidebars: SidebarsConfig = {
             'catalog/communication/zoom.scheduler/example',
           ],
         },
-      ],
+      
+        {
+          type: 'category',
+          label: 'Zuora Revenue',
+          link: { type: 'doc', id: 'catalog/finance-accounting/zuora.revenue/overview' },
+          items: [
+            'catalog/finance-accounting/zuora.revenue/setup-guide',
+            'catalog/finance-accounting/zuora.revenue/action-reference',
+            'catalog/finance-accounting/zuora.revenue/example',
+          ],
+        },
+],
     },
     { type: 'doc', id: 'overview', label: 'Overview', customProps: { separatorBefore: 'WSO2 Connectors' } },
     { type: 'doc', id: 'using-connectors', label: 'Using Connectors' },
