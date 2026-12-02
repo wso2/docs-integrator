@@ -1085,6 +1085,16 @@ const sidebars: SidebarsConfig = {
         },
         {
           type: 'category',
+          label: 'Microsoft OneNote',
+          link: { type: 'doc', id: 'catalog/productivity-collaboration/microsoft.onenote/overview' },
+          items: [
+            'catalog/productivity-collaboration/microsoft.onenote/setup-guide',
+            'catalog/productivity-collaboration/microsoft.onenote/action-reference',
+            'catalog/productivity-collaboration/microsoft.onenote/example',
+          ],
+        },
+        {
+          type: 'category',
           label: 'Microsoft Outlook Calendar',
           link: { type: 'doc', id: 'catalog/productivity-collaboration/microsoft.outlook.calendar/overview' },
           items: [
