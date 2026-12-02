@@ -1,13 +1,13 @@
 ---
 connector: true
 connector_name: "constantcontact"
-title: "Constantcontact"
+title: "Constant Contact"
 description: "Overview of the ballerinax/constantcontact connector for WSO2 Integrator."
 ---
 
-# Constantcontact
+# Constant Contact
 
-Constant Contact is a leading email marketing platform for small businesses, providing tools for contact management, email campaigns, automation workflows, event management, social posting, and performance reporting. The Constantcontact connector integrates with version 3 of the Constant Contact API and lets applications manage contacts, run email campaigns, track engagement, and handle partner account operations programmatically.
+Constant Contact is a leading email marketing platform for small businesses, providing tools for contact management, email campaigns, automation workflows, event management, social posting, and performance reporting. The Constant Contact connector integrates with version 3 of the Constant Contact API and lets applications manage contacts, run email campaigns, track engagement, and handle partner account operations programmatically.
 
 ## Key Features
 
@@ -22,7 +22,7 @@ Constant Contact is a leading email marketing platform for small businesses, pro
 
 ## Actions
 
-The Constantcontact connector exposes a single `Client` that covers the full breadth of the Constant Contact V3 API, from account settings and contact management to email campaigns, events, and social publishing.
+The Constant Contact connector exposes a single `Client` that covers the full breadth of the Constant Contact V3 API, from account settings and contact management to email campaigns, events, and social publishing.
 
 | Client | Actions |
 |--------|---------|
@@ -36,7 +36,7 @@ See the **[Action Reference](action-reference.md)** for the full list of operati
 
 * **[Action Reference](action-reference.md)**: Full reference for all clients, with operations, parameters, return types, and sample code.
 
-* **[Example](example.md)**: Learn how to build and configure an integration using the **Constantcontact** connector, including connection setup, operation configuration, and execution flow.
+* **[Example](example.md)**: Learn how to build and configure an integration using the **Constant Contact** connector, including connection setup, operation configuration, and execution flow.
 
 ## How to contribute
 
@@ -44,6 +44,6 @@ As an open source project, WSO2 welcomes contributions from the community.
 
 To contribute to the code for this connector, please create a pull request in the following repository.
 
-* [Constantcontact Connector GitHub repository](https://github.com/ballerina-platform/module-ballerinax-constantcontact)
+* [Constant Contact Connector GitHub repository](https://github.com/ballerina-platform/module-ballerinax-constantcontact)
 
 Check the issue tracker for open issues that interest you. We look forward to receiving your contributions.
