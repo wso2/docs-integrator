@@ -111,7 +111,7 @@ The **Choreo Agent Builder** tab represents the visual designer for the current 
 
 The editor toolbar appears on the right side of the editor tab bar and provides quick actions for the active agentic integration. Its actions depend on the view you have open.
 
-In the [Project view](views/project-view.md), the toolbar adds **Open Copilot**:
+In the [Project view](views/project-view.md), the toolbar shows **Open Copilot** control:
 
 <ThemedImage
     alt="Editor toolbar in the Project view with Open Copilot, Run, Debug, Split editor, and More actions highlighted"
@@ -131,7 +131,7 @@ On an agentic integration's overview, in the [Integration view](views/integratio
     }}
 />
 
-When a specific artifact is open, such as an agent's flow on the [Flow Canvas](canvases/flow-canvas/flow-canvas.md), the toolbar adds **Show Source**:
+When a specific artifact is open, such as an agent's flow on the [Flow Canvas](canvases/flow-canvas/flow-canvas.md), the toolbar shows **Show Source** control:
 
 <ThemedImage
     alt="Editor toolbar on the Flow Canvas for an agent, with Run, Debug, Show Source, Split editor, and More actions highlighted"

@@ -597,7 +597,7 @@ For tool binding, memory, and observability, see [AI agents](../../../develop-an
 
 ### Advanced AI Nodes
 
-You can enable these advanced node in node palette by **Settings > Workspace > Extensions > ballerina Extension > Show Advanced Ai Nodes**.
+You can enable these advanced nodes in node palette by **Settings > Workspace > Extensions > ballerina Extension > Show Advanced Ai Nodes**.
 
 <ThemedImage
     alt="Enable Advanced AI Nodes"
