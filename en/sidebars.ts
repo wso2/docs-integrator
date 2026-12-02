@@ -424,6 +424,16 @@ const sidebars: SidebarsConfig = {
         },
         {
           type: 'category',
+          label: 'eBay Browse',
+          link: { type: 'doc', id: 'catalog/ecommerce/ebay.browse/overview' },
+          items: [
+            'catalog/ecommerce/ebay.browse/setup-guide',
+            'catalog/ecommerce/ebay.browse/action-reference',
+            'catalog/ecommerce/ebay.browse/example',
+          ],
+        },
+        {
+          type: 'category',
           label: 'eBay Listing',
           link: { type: 'doc', id: 'catalog/ecommerce/ebay.listing/overview' },
           items: [
