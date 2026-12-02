@@ -384,33 +384,6 @@ const sidebars: SidebarsConfig = {
         },
         {
           type: 'category',
-          label: 'Docusign eSignature',
-          link: { type: 'doc', id: 'catalog/productivity-collaboration/docusign.dsesign/overview' },
-          items: [
-            'catalog/productivity-collaboration/docusign.dsesign/setup-guide',
-            'catalog/productivity-collaboration/docusign.dsesign/action-reference',
-          ],
-        },
-        {
-          type: 'category',
-          label: 'Ebay Browse',
-          link: { type: 'doc', id: 'catalog/ecommerce/ebay.browse/overview' },
-          items: [
-            'catalog/ecommerce/ebay.browse/setup-guide',
-            'catalog/ecommerce/ebay.browse/action-reference',
-          ],
-        },
-        {
-          type: 'category',
-          label: 'Ebay Listing',
-          link: { type: 'doc', id: 'catalog/ecommerce/ebay.listing/overview' },
-          items: [
-            'catalog/ecommerce/ebay.listing/setup-guide',
-            'catalog/ecommerce/ebay.listing/action-reference',
-          ],
-        },
-        {
-          type: 'category',
           label: 'Elastic Cloud',
           link: { type: 'doc', id: 'catalog/cloud-infrastructure/elastic.elasticcloud/elastic-cloud-connector-overview' },
           items: [
@@ -1072,15 +1045,6 @@ const sidebars: SidebarsConfig = {
         },
         {
           type: 'category',
-          label: 'Microsoft Onenote',
-          link: { type: 'doc', id: 'catalog/productivity-collaboration/microsoft.onenote/overview' },
-          items: [
-            'catalog/productivity-collaboration/microsoft.onenote/setup-guide',
-            'catalog/productivity-collaboration/microsoft.onenote/action-reference',
-          ],
-        },
-        {
-          type: 'category',
           label: 'Microsoft Outlook Mail',
           link: { type: 'doc', id: 'catalog/communication/microsoft.outlook.mail/overview' },
           items: [
@@ -1253,15 +1217,6 @@ const sidebars: SidebarsConfig = {
             'catalog/finance-accounting/paypal.orders/setup-guide',
             'catalog/finance-accounting/paypal.orders/actions',
             'catalog/finance-accounting/paypal.orders/example',
-          ],
-        },
-        {
-          type: 'category',
-          label: 'Pandadoc',
-          link: { type: 'doc', id: 'catalog/productivity-collaboration/pandadoc/overview' },
-          items: [
-            'catalog/productivity-collaboration/pandadoc/setup-guide',
-            'catalog/productivity-collaboration/pandadoc/action-reference',
           ],
         },
         {
@@ -2287,15 +2242,6 @@ const sidebars: SidebarsConfig = {
             'catalog/network-protocols/udp/action-reference',
             'catalog/network-protocols/udp/trigger-reference',
             'catalog/network-protocols/udp/example',
-          ],
-        },
-        {
-          type: 'category',
-          label: 'Weaviate',
-          link: { type: 'doc', id: 'catalog/ai-ml/weaviate/overview' },
-          items: [
-            'catalog/ai-ml/weaviate/setup-guide',
-            'catalog/ai-ml/weaviate/action-reference',
           ],
         },
         {
