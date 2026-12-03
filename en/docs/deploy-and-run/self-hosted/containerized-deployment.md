@@ -936,7 +936,7 @@ If a task stops right after it starts, `aws ecs describe-tasks` shows the `stopp
 
 Amazon Bedrock AgentCore Runtime is AWS's serverless runtime for AI agents. It runs your container image and gives each session its own microVM. You don't manage a cluster, nodes, or a load balancer. Callers invoke the runtime through the AWS API with IAM (SigV4) authentication.
 
-The steps below deploy an AI agent built with `ballerina/ai`. Code to Cloud builds the image, and the agent reaches its model and tools through Amazon Bedrock AgentCore Gateway.
+The steps below deploy an agent built in Choreo Agent Builder. The agent reaches its model and tools through Amazon Bedrock AgentCore Gateway.
 
 ### Prerequisites
 
@@ -1361,7 +1361,7 @@ service on agentCoreListener {
 
 Microsoft Foundry Agent Service runs your container image as a hosted agent. Each session gets its own sandbox, which Foundry provisions on the first request and stops when the session goes idle. You don't manage a cluster, replicas, or a load balancer. Callers invoke the agent through the Foundry project endpoint with Microsoft Entra ID authentication.
 
-The steps below deploy an AI agent built with `ballerina/ai` that speaks the Foundry Invocations protocol. The agent calls an Azure OpenAI model deployment with its own Microsoft Entra ID identity, so it needs no API key.
+The steps below deploy an agent built in Choreo Agent Builder as a hosted agent that speaks the Foundry Invocations protocol. The agent calls an Azure OpenAI model deployment with its own Microsoft Entra ID identity, so it needs no API key.
 
 ### Prerequisites
 
