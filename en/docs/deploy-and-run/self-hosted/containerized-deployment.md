@@ -960,45 +960,15 @@ AgentCore Runtime starts your container and talks to it over a fixed contract. A
 - Answers `GET /ping` with the status your `get ping` resource returns. It reports a new `time_of_last_update` only when that status changes, so an idle session still stops after 15 minutes instead of running, and billing, until its 8 hour limit.
 - Reads the AgentCore request headers into an `agentcore:Context`, converts the JSON body to the type you declare, and returns your result as JSON.
 
-The following service exposes an agent over this contract. It uses the session id as the agent's memory key:
-
-```ballerina
-import ballerina/ai;
-import ballerina/http;
-import ballerina/uuid;
-import ballerinax/ai.aws.bedrock.agentcore;
-
-type InvocationRequest record {
-    string prompt;
-};
-
-listener agentcore:Listener agentCoreListener = new;
-
-service on agentCoreListener {
-
-    // AgentCore's health check. Keep it cheap; it never calls the model.
-    resource function get ping() returns agentcore:PingStatus => agentcore:HEALTHY;
-
-    resource function post invocations(@http:Payload InvocationRequest payload, agentcore:Context ctx)
-            returns json|error {
-        // A call without a session id gets a fresh UUID, never the caller-controlled request id, and the two kinds of
-        // key are prefixed, so no header can select another conversation's memory.
-        string? sessionId = ctx.sessionId;
-        string session = sessionId is string ? "session:" + sessionId : "oneoff:" + uuid:createType4AsString();
-        ai:Agent agent = check agentFor();
-        string response = check agent.run(payload.prompt, sessionId = session);
-        return {response, status: "success"};
-    }
-}
-```
-
-`agentFor()` returns the agent, which Step 2 builds. Each invocation carries the session id in the `X-Amzn-Bedrock-AgentCore-Runtime-Session-Id` header, which the listener puts in `ctx.sessionId`. A session id has at least 33 characters. Each session runs in its own microVM.
-
-The compiler checks the service: it must declare `get ping` and `post invocations`, no other resource or remote function, and it must be attached at the root path. The payload type must be one a JSON body can hold, so `xml`, `table`, and `string:RegExp` are rejected. A request body that doesn't match `InvocationRequest` is answered with `400` before the resource runs.
-
-To add the service from Choreo Agent Builder, select **Add Trigger** on the agent's canvas and choose **Amazon Bedrock AgentCore** under **AI Platforms**. Then make the generated `post invocations` resource use the memory key shown above.
+In Choreo Agent Builder, select **Add Trigger** on the agent's canvas, choose **Amazon Bedrock AgentCore** under **AI Platforms**, and select **Create**.
 
 ![The Add Trigger dialog in Choreo Agent Builder, with Amazon Bedrock AgentCore under AI Platforms highlighted](/img/deploy-and-run/self-hosted/03-agentcore-add-trigger-v1.0.png)
+
+Choreo Agent Builder generates a service on an `agentcore:Listener`, with a `get ping` resource that reports the agent as healthy and a `post invocations` resource that runs the agent. Each invocation carries the session id in the `X-Amzn-Bedrock-AgentCore-Runtime-Session-Id` header, which the listener puts in `ctx.sessionId`. A session id has at least 33 characters. Each session runs in its own microVM.
+
+The generated `post invocations` resource uses the session id as the agent's memory key, and falls back to `ctx.requestId` when a call has none. The caller controls the request id, so change that fallback to a new UUID for each call without a session id. The [source code](#source-code) at the end of this section shows the finished service.
+
+The compiler checks the service: it must declare `get ping` and `post invocations`, no other resource or remote function, and it must be attached at the root path. The payload type must be one a JSON body can hold, so `xml`, `table`, and `string:RegExp` are rejected. A request body that doesn't match the payload type is answered with `400` before the resource runs.
 
 :::caution Conversations last only as long as the microVM
 The agent keeps its conversation memory inside the container. By default, AgentCore Runtime stops a session's microVM after 15 minutes without an invocation or after 8 hours of compute lifetime, and it also stops one that fails its health check. A later call with the same session id starts a new microVM with a fresh lifetime, and the agent no longer remembers the conversation. It doesn't report an error.
@@ -1346,6 +1316,47 @@ If the runtime doesn't deploy or the invocation fails, the usual causes are:
 - Model calls return `400` with `Failed to fetch outbound api key`: the Gateway's service role can't read the model provider's key from AgentCore Identity. It needs `bedrock-agentcore:GetResourceApiKey` on the credential provider and `secretsmanager:GetSecretValue` on its secret.
 - Model calls fail partway through a long session: the Gateway token expired. Start a new session.
 
+### Source code
+
+<details>
+<summary>View the Ballerina code</summary>
+
+Step 1 produces the following service, after you change the memory key's fallback. `agentFor()` returns the agent that Step 2 builds.
+
+**`main.bal`**
+
+```ballerina
+import ballerina/ai;
+import ballerina/http;
+import ballerina/uuid;
+import ballerinax/ai.aws.bedrock.agentcore;
+
+type InvocationRequest record {
+    string prompt;
+};
+
+listener agentcore:Listener agentCoreListener = new;
+
+service on agentCoreListener {
+
+    // AgentCore's health check. Keep it cheap; it never calls the model.
+    resource function get ping() returns agentcore:PingStatus => agentcore:HEALTHY;
+
+    resource function post invocations(@http:Payload InvocationRequest payload, agentcore:Context ctx)
+            returns json|error {
+        // A call without a session id gets a fresh UUID, never the caller-controlled request id, and the two kinds of
+        // key are prefixed, so no header can select another conversation's memory.
+        string? sessionId = ctx.sessionId;
+        string session = sessionId is string ? "session:" + sessionId : "oneoff:" + uuid:createType4AsString();
+        ai:Agent agent = check agentFor();
+        string response = check agent.run(payload.prompt, sessionId = session);
+        return {response, status: "success"};
+    }
+}
+```
+
+</details>
+
 ## Microsoft Foundry hosted agent deployment
 
 Microsoft Foundry Agent Service runs your container image as a hosted agent. Each session gets its own sandbox, which Foundry provisions on the first request and stops when the session goes idle. You don't manage a cluster, replicas, or a load balancer. Callers invoke the agent through the Foundry project endpoint with Microsoft Entra ID authentication.
@@ -1371,40 +1382,13 @@ Foundry starts your container and talks to it over the Invocations protocol. It 
 - Reads the session id from the caller's `agent_session_id` query parameter, or from the `FOUNDRY_AGENT_SESSION_ID` variable Foundry sets in the session's sandbox, and returns it in the `x-agent-session-id` response header.
 - Reads Foundry's request headers into an `azure:FoundryContext`, and converts the JSON body to the type you declare.
 
-The following service exposes an agent over this contract:
-
-```ballerina
-import ballerina/http;
-import ballerinax/ai.azure;
-
-type InvocationRequest record {
-    string message;
-};
-
-listener azure:FoundryListener foundryListener = new;
-
-service azure:FoundryInvocationService on foundryListener {
-
-    // Foundry's readiness probe. Keep it cheap; it never calls the model.
-    resource function get readiness() returns json => {status: "healthy"};
-
-    resource function post invocations(@http:Payload InvocationRequest payload, azure:FoundryContext ctx)
-            returns json|error {
-        // One conversation per session and, when Foundry sends a user id, per user.
-        string memoryKey = [ctx.userId, ctx.sessionId].toJsonString();
-        string reply = check agent.run(payload.message, memoryKey);
-        return {reply, sessionId: ctx.sessionId};
-    }
-}
-```
-
-`agent` is the agent that Step 2 builds. The memory key joins the user id and the session id as a JSON array, so two users never share a conversation, whatever characters the ids contain.
-
-The compiler checks the service: it must declare `post invocations` and `get readiness`, it can also declare `get invocations/[string invocationId]` and `post invocations/[string invocationId]/cancel`, and it must be attached at the root path. The listener doesn't stream responses.
-
-To add the service from Choreo Agent Builder, select **Add Trigger** on the agent's canvas and choose **Microsoft Foundry** under **AI Platforms**. The generated `post invocations` resource reads a `message` field and keys the agent's memory by `ctx.sessionId`. To keep users apart within a session, use the memory key shown above.
+In Choreo Agent Builder, select **Add Trigger** on the agent's canvas, choose **Microsoft Foundry** under **AI Platforms**, and select **Create**.
 
 ![The Add Trigger dialog in Choreo Agent Builder, with Microsoft Foundry under AI Platforms highlighted](/img/deploy-and-run/self-hosted/05-foundry-add-trigger-v1.0.png)
+
+Choreo Agent Builder generates a service on an `azure:FoundryListener`, with a `get readiness` resource that reports the agent as healthy and a `post invocations` resource that runs the agent. The `post invocations` resource reads the `message` field of the JSON body, uses the session id as the agent's memory key, and returns the reply with the session id and the invocation id. You don't need to change it. The [source code](#source-code-1) at the end of this section shows the generated service.
+
+The compiler checks the service: it must declare `post invocations` and `get readiness`, it can also declare `get invocations/[string invocationId]` and `post invocations/[string invocationId]/cancel`, and it must be attached at the root path. The listener doesn't stream responses.
 
 :::caution Conversations last only as long as the sandbox
 The agent keeps its conversation memory in the process. Foundry stops a session's sandbox after it's idle for the version's idle timeout, 15 minutes by default, and starts it again on the next call with the same session id. Files under `$HOME` and `/files` are restored, but the process starts fresh, and the agent no longer remembers the conversation. It doesn't report an error.
@@ -1413,7 +1397,7 @@ To keep a conversation beyond that, store it outside the process in a durable [m
 :::
 
 :::note
-When the resource returns an error, the listener logs it on an `unhandled error in the Foundry listener` line and answers `500` with the `x-platform-error-source: upstream` header and the body `{"error":{"code":"internal_error","message":"Internal server error"}}`. A body that doesn't match the payload type is answered with `400` before the resource runs. The caller never sees the cause; it's in the session's log stream (Step 7).
+When the resource returns an error, the listener logs it on an `unhandled error in the Foundry listener` line and answers `500` with the `x-platform-error-source: upstream` header and the body `{"error":{"code":"internal_error","message":"Internal server error"}}`, so a JSON body without a `message` field also gets `500`. A body that isn't JSON is answered with `400` before the resource runs. The caller never sees the cause; it's in the session's log stream (Step 7).
 :::
 
 ### Step 2: Connect the agent to its model
@@ -1601,6 +1585,37 @@ If the agent doesn't deploy or the invocation fails, the usual causes are:
 - That line shows `401` or `403` from the model: the agent's identity doesn't have **Cognitive Services OpenAI User** on the Foundry resource, or the role assignment hasn't applied yet.
 - The caller gets `401` or `403` from Foundry: the caller's token isn't for `https://ai.azure.com`, or the caller doesn't have **Foundry Agent Consumer** or **Foundry User** on the project. `403` with `AgentDisabled` means the agent is disabled.
 - The agent forgets the conversation after a pause: the session was idle for longer than the idle timeout. See the caution in Step 1.
+
+### Source code
+
+<details>
+<summary>View the generated Ballerina code</summary>
+
+Step 1 generates the following service. `agent` is the agent that Step 2 builds.
+
+**`main.bal`**
+
+```ballerina
+import ballerina/http;
+import ballerinax/ai.azure;
+
+listener azure:FoundryListener azureListener = new ();
+
+service azure:FoundryInvocationService on azureListener {
+    resource function get readiness() returns json {
+        return {status: "healthy"};
+    }
+
+    resource function post invocations(@http:Payload json payload, azure:FoundryContext ctx)
+            returns json|error {
+        string message = check payload.message;
+        string reply = check agent.run(message, sessionId = ctx.sessionId);
+        return {reply: reply, sessionId: ctx.sessionId, invocationId: ctx.invocationId};
+    }
+}
+```
+
+</details>
 
 ## Azure AKS deployment
 
