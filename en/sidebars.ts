@@ -1268,6 +1268,16 @@ const sidebars: SidebarsConfig = {
         },
         {
           type: 'category',
+          label: '1Password',
+          link: { type: 'doc', id: 'catalog/security-identity/onepassword/overview' },
+          items: [
+            'catalog/security-identity/onepassword/setup-guide',
+            'catalog/security-identity/onepassword/action-reference',
+            'catalog/security-identity/onepassword/example',
+          ],
+        },
+        {
+          type: 'category',
 
           label: 'OpenAI',
           link: { type: 'doc', id: 'catalog/ai-ml/openai/connector-overview' },
