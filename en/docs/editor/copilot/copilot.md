@@ -38,8 +38,6 @@ If you are already signed in with your Choreo Cloud account, Choreo Integrator C
          }}
      />
 
-   When a Ballerina file or diagram is open, you can also select the **Open Choreo Integrator Copilot** icon in the editor toolbar.
-
 2. The Copilot panel opens on the welcome screen with the available sign-in options.
 
    <ThemedImage
@@ -50,8 +48,6 @@ If you are already signed in with your Choreo Cloud account, Choreo Integrator C
        }}
    />
 
-   - **Login using your Choreo Cloud account** (recommended): Sign in with your Choreo Cloud account. No API keys are required.
-   - Under **Use your own AI provider**:
      - **Anthropic API Key**: Use your own [Anthropic API key](https://platform.claude.com/settings/keys) to power Copilot.
      - **AWS Bedrock**: Use your [AWS Bedrock](https://docs.aws.amazon.com/bedrock/latest/userguide/getting-started.html) account.
      - **Google Vertex AI**: Use your [Google Vertex AI](https://docs.cloud.google.com/vertex-ai/docs/authentication) account.
