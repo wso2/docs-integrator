@@ -33,19 +33,6 @@ During the planning or generation phase, Copilot may identify missing informatio
     }}
 />
 
-
-## Using web tools
-
-Copilot can search the internet for external context or up-to-date documentation. It asks for permission before each search unless you enable the web tools toggle in the input bar.
-
-<ThemedImage
-    alt="The web tools toggle in the Copilot input bar."
-    sources={{
-        light: useBaseUrl('/img/editor/copilot/web-tool-v1.0.png'),
-        dark: useBaseUrl('/img/editor/copilot/web-tool-v1.0.png'),
-    }}
-/>
-
 ## Generating connectors
 
 Copilot can generate a custom connector when a pre-built one is not available. During generation, if no pre-built connector exists, Copilot prompts you for an OpenAPI specification. You can also ask Copilot directly to generate a custom connector. Provide the specification with **Upload File**, **From URL**, or **Paste Spec**, or select **Skip** to continue without it. Once generated, the connector is available for Copilot to use, for example as a tool for your agent.
