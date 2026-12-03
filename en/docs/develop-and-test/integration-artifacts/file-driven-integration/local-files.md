@@ -53,7 +53,7 @@ Local file services monitor a directory on the local file system and trigger eve
 
 4. Click **Create**.
 
-5. Choreo Integrator opens the service in the **Service Designer**. The canvas shows the attached listener pill and the **Event Handlers** section.
+5. Choreo Integrator opens the service in the **Service Designer**. The canvas shows the attached listener pill and the **File Handlers** section.
 
    <ThemedImage
        alt="Service Designer showing the local file service canvas"
@@ -116,7 +116,7 @@ In the **Service Designer**, click the **Configure** icon in the header to open 
 
 Select **Local Files** in the left panel to view service-level settings, or select **fileListener** under **Attached Listeners** to configure the listener.
 
-**Configuration for fileListener**
+**Listener configuration** (under **fileListener**)
 
 | Field | Description | Default |
 |---|---|---|
