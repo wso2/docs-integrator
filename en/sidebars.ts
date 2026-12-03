@@ -92,6 +92,16 @@ const sidebars: SidebarsConfig = {
         },
         {
           type: 'category',
+          label: 'Apideck Accounting',
+          link: { type: 'doc', id: 'catalog/finance-accounting/apideck.accounting/overview' },
+          items: [
+            'catalog/finance-accounting/apideck.accounting/setup-guide',
+            'catalog/finance-accounting/apideck.accounting/action-reference',
+            'catalog/finance-accounting/apideck.accounting/example',
+          ],
+        },
+        {
+          type: 'category',
           label: 'Ardoq',
           link: { type: 'doc', id: 'catalog/erp-business/ardoq/overview' },
           items: [
