@@ -995,9 +995,9 @@ service on agentCoreListener {
 
 The compiler checks the service: it must declare `get ping` and `post invocations`, no other resource or remote function, and it must be attached at the root path. The payload type must be one a JSON body can hold, so `xml`, `table`, and `string:RegExp` are rejected. A request body that doesn't match `InvocationRequest` is answered with `400` before the resource runs.
 
-To add the service from WSO2 Agent Builder, select **Add Trigger** on the agent's canvas and choose **Amazon Bedrock AgentCore** under **AI Platforms**. Then make the generated `post invocations` resource use the memory key shown above.
+To add the service from Choreo Agent Builder, select **Add Trigger** on the agent's canvas and choose **Amazon Bedrock AgentCore** under **AI Platforms**. Then make the generated `post invocations` resource use the memory key shown above.
 
-![The Add Trigger dialog in WSO2 Agent Builder, with Amazon Bedrock AgentCore under AI Platforms highlighted](/img/deploy-and-run/self-hosted/03-agentcore-add-trigger-v1.0.png)
+![The Add Trigger dialog in Choreo Agent Builder, with Amazon Bedrock AgentCore under AI Platforms highlighted](/img/deploy-and-run/self-hosted/03-agentcore-add-trigger-v1.0.png)
 
 :::caution Conversations last only as long as the microVM
 The agent keeps its conversation memory inside the container. By default, AgentCore Runtime stops a session's microVM after 15 minutes without an invocation or after 8 hours of compute lifetime, and it also stops one that fails its health check. A later call with the same session id starts a new microVM with a fresh lifetime, and the agent no longer remembers the conversation. It doesn't report an error.
@@ -1121,7 +1121,7 @@ AgentCore Policy and guardrails apply only to calls that pass through the Gatewa
 
 ### Step 3: Configure the image
 
-`Ballerina.toml` and `Cloud.toml` apply to the terminal build. WSO2 Agent Builder's **Build Image** writes its own `Dockerfile` and `start.sh` instead and doesn't read `Cloud.toml`. The rules at the end of this step apply to both.
+`Ballerina.toml` and `Cloud.toml` apply to the terminal build. Choreo Agent Builder's **Build Image** writes its own `Dockerfile` and `start.sh` instead and doesn't read `Cloud.toml`. The rules at the end of this step apply to both.
 
 Set the cloud target in `Ballerina.toml`:
 
@@ -1152,7 +1152,7 @@ Follow these rules for every image you deploy to AgentCore Runtime:
 
 ### Step 4: Build and test locally
 
-In WSO2 Agent Builder, open the agentic integration's overview, select **Deploy**, expand **Amazon Bedrock AgentCore**, and select **Build Image**. To send the agent's traces to AWS X-Ray and CloudWatch, keep **Export traces to AWS X-Ray and CloudWatch** selected. WSO2 Agent Builder generates a `Dockerfile`, a `.dockerignore`, and a `start.sh` in the project, then runs `bal build --observability-included` and `docker buildx build --platform linux/arm64 --provenance=false --load`, so the image already meets the first two rules above.
+In Choreo Agent Builder, open the agentic integration's overview, select **Deploy**, expand **Amazon Bedrock AgentCore**, and select **Build Image**. To send the agent's traces to AWS X-Ray and CloudWatch, keep **Export traces to AWS X-Ray and CloudWatch** selected. Choreo Agent Builder generates a `Dockerfile`, a `.dockerignore`, and a `start.sh` in the project, then runs `bal build --observability-included` and `docker buildx build --platform linux/arm64 --provenance=false --load`, so the image already meets the first two rules above.
 
 ![The Deploy panel on an agentic integration's overview, with Amazon Bedrock AgentCore expanded and the Build Image button highlighted](/img/deploy-and-run/self-hosted/04-agentcore-build-image-v1.0.png)
 
