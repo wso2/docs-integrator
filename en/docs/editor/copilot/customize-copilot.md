@@ -21,6 +21,36 @@ Customize Copilot beyond its built-in behavior: give it standing instructions fo
     }}
 />
 
+## General settings
+
+Open the Copilot settings panel to configure general behavior, integrations, and your account.
+
+<ThemedImage
+    alt="Copilot settings showing general options, GitHub Copilot integration, and the account sign-out action."
+    sources={{
+        light: useBaseUrl('/img/editor/copilot/copilot-general-settings-v1.0.png'),
+        dark: useBaseUrl('/img/editor/copilot/copilot-general-settings-v1.0.png'),
+    }}
+/>
+
+### General
+
+The **General** section controls the following settings:
+
+- **Show Copilot orb**: Show the Copilot orb in the title bar when Copilot is open.
+- **Follow-up suggestions**: Suggest follow-up actions after Copilot responds.
+- **Web search**: Search the web and read pages without asking for approval first. When web search is off, Copilot asks for approval before it searches or fetches a page.
+
+### Integrations
+
+The **Integrations** section lists external services that you can connect to Copilot.
+
+Under **GitHub Copilot**, select **Authorize** to enable inline completions through GitHub Copilot.
+
+### Account
+
+In the **Account** section, select **Sign out** to end your session and disconnect from AI services. Settings persist across sessions.
+
 ## Project instructions
 
 Add an `AGENTS.md` file to your project root to give Copilot standing instructions for the workspace, such as preferred libraries, naming and style rules, or error-handling patterns. Copilot reads the file as project context and applies the relevant instructions on every request.

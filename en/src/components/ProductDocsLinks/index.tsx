@@ -2,7 +2,9 @@ import type { ReactNode } from 'react';
 import clsx from 'clsx';
 import Link from '@docusaurus/Link';
 import useBaseUrl from '@docusaurus/useBaseUrl';
+import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 
+import { detectCurrentProduct } from '@site/src/components/SidebarProductHeader';
 import styles from './styles.module.css';
 
 type ProductLink = {
@@ -13,11 +15,15 @@ type ProductLink = {
    * why these two specific files (unaltered, as provided) and not a
    * recolored/resized copy. */
   ballerinaLogo?: boolean;
+  /** MI/SI are WSO2 Integrator products with no Agent Builder equivalent --
+   * hidden on that product so its sidebar doesn't link out to unrelated
+   * products (see detectCurrentProduct below). */
+  wso2IntegratorOnly?: boolean;
 };
 
 const PRODUCT_LINKS: ProductLink[] = [
-  { href: 'https://mi.docs.wso2.com', title: 'WSO2 Integrator: MI' },
-  { href: 'https://si.docs.wso2.com/latest/', title: 'WSO2 Integrator: SI' },
+  { href: 'https://mi.docs.wso2.com', title: 'WSO2 Integrator: MI', wso2IntegratorOnly: true },
+  { href: 'https://si.docs.wso2.com/latest/', title: 'WSO2 Integrator: SI', wso2IntegratorOnly: true },
   { href: 'https://ballerina.io/learn/', title: 'Learn', ballerinaLogo: true },
 ];
 
@@ -72,20 +78,26 @@ function ProductLinkRow({
 /**
  * Renders external WSO2 product doc links as plain sidebar-style entries.
  *
- * Used at the bottom of both the homepage drawer (SiteNav) and the docs
- * page sidebar (swizzled DocSidebar/Desktop) so navigation to the related
- * MI and SI doc sites stays one click away regardless of where the user
- * is. Typography matches Docusaurus's `.menu__link` so the links blend
- * in with the rest of the sidebar; a divider above marks the boundary.
+ * Used at the bottom of the docs page sidebar (swizzled DocSidebar/Desktop)
+ * so navigation to the related MI and SI doc sites stays one click away.
+ * Typography matches Docusaurus's `.menu__link` so the links blend in with
+ * the rest of the sidebar; a divider above marks the boundary.
+ *
+ * MI and SI are WSO2 Integrator products, so their links are hidden on
+ * Agent Builder, which has no equivalent of its own.
  */
 export default function ProductDocsLinks({
   onLinkClick,
 }: {
   onLinkClick?: () => void;
 } = {}): ReactNode {
+  const { siteConfig } = useDocusaurusContext();
+  const isAgentBuilder = detectCurrentProduct(siteConfig.baseUrl) === 'agentBuilder';
+  const links = PRODUCT_LINKS.filter((link) => !isAgentBuilder || !link.wso2IntegratorOnly);
+
   return (
     <div className={styles.productLinks}>
-      {PRODUCT_LINKS.map((link) => (
+      {links.map((link) => (
         <ProductLinkRow key={link.href} {...link} onLinkClick={onLinkClick} />
       ))}
     </div>

@@ -13,6 +13,44 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 
 Customize Copilot beyond its built-in behavior: give it standing instructions for your project, define reusable skills, or extend its toolset by connecting Model Context Protocol (MCP) servers. Find all three under **Copilot** > **Settings** > **Customize Agent Builder Copilot**.
 
+<ThemedImage
+    alt="The Copilot Settings."
+    sources={{
+        light: useBaseUrl('/img/editor/copilot/copilot-settings-v1.0.png'),
+        dark: useBaseUrl('/img/editor/copilot/copilot-settings-v1.0.png'),
+    }}
+/>
+
+## General settings
+
+Open the Copilot settings panel to configure general behavior, integrations, and your account.
+
+<ThemedImage
+    alt="Copilot settings showing general options, GitHub Copilot integration, and the account sign-out action."
+    sources={{
+        light: useBaseUrl('/img/editor/copilot/copilot-general-settings-v1.0.png'),
+        dark: useBaseUrl('/img/editor/copilot/copilot-general-settings-v1.0.png'),
+    }}
+/>
+
+### General
+
+The **General** section controls the following settings:
+
+- **Show Copilot orb**: Show the Copilot orb in the title bar when Copilot is open.
+- **Follow-up suggestions**: Suggest follow-up actions after Copilot responds.
+- **Web search**: Search the web and read pages without asking for approval first. When web search is off, Copilot asks for approval before it searches or fetches a page.
+
+### Integrations
+
+The **Integrations** section lists external services that you can connect to Copilot.
+
+Under **GitHub Copilot**, select **Authorize** to enable inline completions through GitHub Copilot.
+
+### Account
+
+In the **Account** section, select **Sign out** to end your session and disconnect from AI services. Settings persist across sessions.
+
 ## Project instructions
 
 Add an `AGENTS.md` file to your project root to give Copilot standing instructions for the workspace, such as preferred libraries, naming and style rules, or error-handling patterns. Copilot reads the file as project context and applies the relevant instructions on every request.
@@ -36,6 +74,14 @@ Copilot organizes skills into three groups:
 - **Built-in**: Skills shipped with Copilot.
 - **Project**: Skills saved to your project under `.agents/skills`.
 - **User**: Skills saved in your user folder and available across all your projects.
+
+<ThemedImage
+    alt="The Customize Copilot section in Settings with the Skills row."
+    sources={{
+        light: useBaseUrl('/img/editor/copilot/agents-md-skills-row-v1.0.png'),
+        dark: useBaseUrl('/img/editor/copilot/agents-md-skills-row-v1.0.png'),
+    }}
+/>
 
 ### Manage skills
 
