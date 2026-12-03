@@ -2458,6 +2458,16 @@ const sidebars: SidebarsConfig = {
         },
         {
           type: 'category',
+          label: 'Xero Assets',
+          link: { type: 'doc', id: 'catalog/finance-accounting/xero.assets/overview' },
+          items: [
+            'catalog/finance-accounting/xero.assets/setup-guide',
+            'catalog/finance-accounting/xero.assets/action-reference',
+            'catalog/finance-accounting/xero.assets/example',
+          ],
+        },
+        {
+          type: 'category',
           label: 'Xero Bankfeeds',
           link: { type: 'doc', id: 'catalog/finance-accounting/xero.bankfeeds/overview' },
           items: [
