@@ -46,12 +46,12 @@ Click any card to navigate to the [Integration view](integration-view.md) or [Li
 
 Click the **+ Add** button at the top of the canvas to add a new agentic integration or library to the project. Select the type, provide a name and configuration, and the new entry appears in the card grid and project explorer.
 
-## Deploy menu
+## Deploy panel
 
-Click **Deploy** at the top right of the Project view to deploy or package the agentic integrations in the project.
+Select **Deploy** at the top right of the Project view to open the deploy panel on the right side of the view. The panel lists where you can deploy or package every agentic integration in the project. Select **Deploy** again to close it.
 
 <ThemedImage
-    alt="Deploy menu"
+    alt="Deploy panel in the Project view, with Choreo Cloud expanded showing 0 of 3 Deployed and a Deploy 3 Integrations button, and Docker Image, Virtual Machine, and Integration Control Plane under Management"
     sources={{
         light: useBaseUrl('/img/editor/views/project-view/deployment-options-v1.0.png'),
         dark: useBaseUrl('/img/editor/views/project-view/deployment-options-v1.0.png'),
@@ -60,9 +60,11 @@ Click **Deploy** at the top right of the Project view to deploy or package the a
 
 | Option | Target |
 |---|---|
-| [**Deploy to Choreo Cloud**](../../deploy-and-run/deploy-to-choreo-cloud/deploy-to-choreo-cloud.md) | Fully managed cloud platform for hosting and running agentic integrations. |
-| [**Build Docker Image**](product://integrator/deploy-and-run/self-hosted/containerized-deployment) | Build Docker images to deploy on Docker, Kubernetes, or OpenShift. |
-| [**Build Executable**](product://integrator/deploy-and-run/self-hosted/vm-deployment) | Build standalone JAR files to run on virtual machines. |
+| [**Choreo Cloud**](../../deploy-and-run/deploy-to-choreo-cloud/deploy-to-choreo-cloud.md) | Fully managed cloud platform for hosting and running agentic integrations. Shows how many of the project's integrations are already deployed (for example, `0 of 3 Deployed`) and a **Deploy `<n>` Integrations** button. Sign in with your Choreo Cloud account to deploy. |
+| [**Docker Image**](product://integrator/deploy-and-run/self-hosted/containerized-deployment) | Build Docker images to deploy on Docker, Kubernetes, or OpenShift. |
+| [**Virtual Machine**](product://integrator/deploy-and-run/self-hosted/vm-deployment) | Build standalone JAR files to run on virtual machines. |
+
+The panel also includes a **Management** section for monitoring and managing your deployments, with the [Integration Control Plane (ICP)](../integration-control-plane.md).
 
 ## What's next
 

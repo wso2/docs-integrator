@@ -107,28 +107,48 @@ The editor tab area sits above the canvas and shows one tab per open editor. The
 
 The **Choreo Agent Builder** tab represents the visual designer for the current view. Other tabs, such as a Ballerina source file opened from the explorer, appear alongside it.
 
-### Editor toolbar
+## Editor toolbar
 
-The editor toolbar appears on the right side of the editor tab bar and provides quick actions for the active agentic integration.
+The editor toolbar appears on the right side of the editor tab bar and provides quick actions for the active agentic integration. Its actions depend on the view you have open.
+
+In the [Project view](views/project-view.md), the toolbar shows **Open Copilot** control:
 
 <ThemedImage
-    alt="Editor toolbar with Open Copilot, Run, Debug, Split editor, and More actions highlighted"
+    alt="Editor toolbar in the Project view with Open Copilot, Run, Debug, Split editor, and More actions highlighted"
     sources={{
         light: useBaseUrl('/img/editor/editor-window/editor-toolbar-v1.0.png'),
         dark: useBaseUrl('/img/editor/editor-window/editor-toolbar-v1.0.png'),
     }}
 />
 
+On an agentic integration's overview, in the [Integration view](views/integration-view.md), the toolbar shows only the base set of actions. Open [Choreo Agent Builder Copilot](copilot/copilot.md) instead from the Copilot orb in the bottom-right corner of the canvas.
+
+<ThemedImage
+    alt="Editor toolbar on an agentic integration's overview, with Run, Debug, Split editor, and More actions highlighted"
+    sources={{
+        light: useBaseUrl('/img/editor/editor-window/editor-toolbar-integration-view-v1.0.png'),
+        dark: useBaseUrl('/img/editor/editor-window/editor-toolbar-integration-view-v1.0.png'),
+    }}
+/>
+
+When a specific artifact is open, such as an agent's flow on the [Flow Canvas](canvases/flow-canvas/flow-canvas.md), the toolbar shows **Show Source** control:
+
+<ThemedImage
+    alt="Editor toolbar on the Flow Canvas for an agent, with Run, Debug, Show Source, Split editor, and More actions highlighted"
+    sources={{
+        light: useBaseUrl('/img/editor/editor-window/editor-toolbar-flow-canvas-v1.0.png'),
+        dark: useBaseUrl('/img/editor/editor-window/editor-toolbar-flow-canvas-v1.0.png'),
+    }}
+/>
+
 | Action | Description |
 |---|---|
-| **Open Copilot** | Opens the [Choreo Agent Builder Copilot](copilot/copilot.md) chat panel for AI-powered assistance with building and troubleshooting your agents. |
+| **Open Copilot** | Opens the [Choreo Agent Builder Copilot](copilot/copilot.md) chat panel for AI-powered assistance with building and troubleshooting your agents. Only available in the Project view. |
 | **Run** | Builds and runs the agentic integration locally, starting all services and streaming output to the terminal. |
 | **Debug** | Launches the agentic integration with the debugger attached so you can set breakpoints and inspect variables. |
-| **Show Source** | Switches the editor from the visual designer to the Ballerina source for the current artifact. |
+| **Show Source** | Switches the editor from the visual designer to the Ballerina source for the current artifact. Only available when a specific artifact, such as a function or a flow, is open. |
 | **Split editor** | Opens the active editor in a second column so you can view two surfaces side by side. |
 | **More** (**⋯**) | Reveals additional editor actions, such as reopening recently closed editors and pinning the tab. |
-
-The available actions depend on what is open. **Open Copilot** appears in the [Project view](views/project-view.md), and **Show Source** appears when an artifact such as a function is open.
 
 ## Status bar
 

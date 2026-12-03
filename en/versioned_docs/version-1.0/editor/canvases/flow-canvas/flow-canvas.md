@@ -24,15 +24,47 @@ The Flow Canvas has two main parts.
 
 The canvas shows the flow as a sequence of nodes connected from a **Start** node down to an end terminator. The canvas shows the order of execution, how data passes between nodes, and any branching or concurrency in the logic. Use **Flow** and **Sequence** at the top right of the canvas to switch between the two views of the same logic.
 
-To add a step to the flow, select **+** between two nodes (or below **Start**) to open the node palette.
+To add a step to the flow, select **+** between two nodes (or below **Start**) to open the [Node Palette](node-palette.md).
 
 <ThemedImage
-    alt="Canvas for a new function with a Start node, a + button, and an end terminator"
+    alt="Canvas for a new function with a Start node, a + button, and an end terminator, with the Flow and Sequence toggle at the top right highlighted"
     sources={{
         light: useBaseUrl('/img/editor/canvases/flow-canvas/canvas-v1.0.png'),
         dark: useBaseUrl('/img/editor/canvases/flow-canvas/canvas-v1.0.png'),
     }}
 />
+
+#### Flow view and Sequence view
+
+**Flow** is the default view. It shows the logic as a flowchart: branches, loops, variable declarations, and error handling, in the order they execute.
+
+<ThemedImage
+    alt="Flow view of the reviewOrder function, with an If node checking whether the order has no items, a Return node for that case, and a Declare Variable node followed by a Foreach node"
+    sources={{
+        light: useBaseUrl('/img/editor/canvases/flow-canvas/flow-view-v1.0.png'),
+        dark: useBaseUrl('/img/editor/canvases/flow-canvas/flow-view-v1.0.png'),
+    }}
+/>
+
+**Sequence** shows the same logic as a sequence diagram instead: a lane for the function itself and a lane for every connection or agent it calls, with arrows for each call and its response, in the order they happen.
+
+:::note Sequence view is experimental
+The canvas labels this view **Experimental**. It's still evolving, so its behavior and appearance may change.
+:::
+
+<ThemedImage
+    alt="Sequence view of the reviewOrder function, marked Experimental, with lanes for reviewOrder and inventoryClient showing a get call and its response"
+    sources={{
+        light: useBaseUrl('/img/editor/canvases/flow-canvas/sequence-view-v1.0.png'),
+        dark: useBaseUrl('/img/editor/canvases/flow-canvas/sequence-view-v1.0.png'),
+    }}
+/>
+
+| | Flow view | Sequence view |
+|---|---|---|
+| **Purpose** | Shows the logic: what happens, in what order, and under which conditions. | Shows the interactions: who talks to whom, and when. |
+| **What you see** | Branches (for example, an `if` for an empty order), loops (a `foreach` over items), conditional branches (such as checking stock availability), and error handling (`do` / `on fail`). | A lane per participant, such as the function, a connection it calls, and an agent it calls, with arrows for each call and the response that comes back. |
+| **Best for** | Understanding and editing branching, loops, and error paths. | Understanding which external systems and agents are called, and in what order. |
 
 ### Node palette
 

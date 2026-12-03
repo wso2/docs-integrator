@@ -159,10 +159,10 @@ Use the controls in the bottom-left corner of the canvas to adjust the view.
 | **−** | Zooms out. |
 
 <ThemedImage
-    alt="Canvas controls in the bottom-left corner"
+    alt="Canvas controls in the bottom-left corner, labeled Download, Refresh, Fit to screen, Zoom in, and Zoom out"
     sources={{
-        light: useBaseUrl('/img/editor/canvases/type-canvas/09-canvas-controls-v1.0.png'),
-        dark: useBaseUrl('/img/editor/canvases/type-canvas/09-canvas-controls-v1.0.png'),
+        light: useBaseUrl('/img/editor/canvases/type-canvas/09-canvas-controls-v1.0.jpg'),
+        dark: useBaseUrl('/img/editor/canvases/type-canvas/09-canvas-controls-v1.0.jpg'),
     }}
 />
 

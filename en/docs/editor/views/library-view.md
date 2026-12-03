@@ -25,8 +25,6 @@ The Library view is a dedicated view in Choreo Agent Builder for creating utilit
 
 The library overview canvas is the central area of the Library view. It provides a dashboard for the library, showing the library name as a heading and an **Artifacts summary** with a card for each artifact category that has artifacts, such as **Types** and **Functions**. Each card shows the number of artifacts defined in that category.
 
-A new library with no artifacts shows the Copilot composer instead. Describe what the library should provide, pick one of the **Examples**, or select **Add Artifact** under **Or start from scratch**.
-
 <ThemedImage
     alt="Library overview canvas"
     sources={{
@@ -35,16 +33,25 @@ A new library with no artifacts shows the Copilot composer instead. Describe wha
     }}
 />
 
+A new library with no artifacts shows the Copilot composer instead. Describe what the library should provide, pick one of the **Examples** (**Reusable Agent**, **Shared Tools**, **Shared Types**, or **Shared Functions**), or select **Add Artifact** under **Or start from scratch**.
+
+<ThemedImage
+    alt="The Copilot composer on a new library, with Reusable Agent, Shared Tools, Shared Types, and Shared Functions examples, and an Add Artifact button to start from scratch"
+    sources={{
+        light: useBaseUrl('/img/editor/views/library-view/copilot-composer-v1.0.png'),
+        dark: useBaseUrl('/img/editor/views/library-view/copilot-composer-v1.0.png'),
+    }}
+/>
+
 ## Add supportive artifacts
 
 Click the **+ Add Artifacts** button at the top right of the canvas to add a new component to your library. This opens the **Library Artifacts** view, which lists all available artifact types that can be created in a library:
 
+- **Agent Definition**
+- **Agent Tool**
 - **Function**
 - **Data Mapper**
 - **Type**
-- **Connection**
-- **Agent**
-- **Agent Definition**
 - **Configuration**
 
 <ThemedImage

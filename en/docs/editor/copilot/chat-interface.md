@@ -57,13 +57,32 @@ Type `/` in the Copilot input bar to invoke a command for a specific task. You c
 Copilot has two modes: plan and edit. Switch between them using the toggle in the Copilot input bar.
 
 - **Edit Mode**: Copilot starts generating immediately and applies the changes to your integration. Best for quick edits.
-- **Plan Mode**: Copilot first proposes a high-level plan with a step-by-step task breakdown. If it needs more details, it asks clarifying questions before planning. When the plan is ready, select **Start building** to begin generation, or describe what should be different to revise the plan.
+
+    <ThemedImage
+        alt="Plan mode showing a structured step-by-step breakdown of execution tasks."
+        sources={{
+            light: useBaseUrl('/img/editor/copilot/edit-mode-v1.0.png'),
+            dark: useBaseUrl('/img/editor/copilot/edit-mode-v1.0.png'),
+        }}
+    />
+
+- **Plan Mode**: Copilot first proposes a high-level plan with a step-by-step task breakdown. If it needs more details, it asks clarifying questions before planning.
+
+  <ThemedImage
+      alt="Plan mode asking questions."
+      sources={{
+          light: useBaseUrl('/img/editor/copilot/plan-mode-v1.0.png'),
+          dark: useBaseUrl('/img/editor/copilot/plan-mode-v1.0.png'),
+      }}
+  />
+
+  When the plan is ready, select **Start building** to begin generation, or describe what should be different to revise the plan.
 
   <ThemedImage
       alt="Plan mode showing a structured step-by-step breakdown of execution tasks."
       sources={{
-          light: useBaseUrl('/img/editor/copilot/plan-mode-v1.0.png'),
-          dark: useBaseUrl('/img/editor/copilot/plan-mode-v1.0.png'),
+          light: useBaseUrl('/img/editor/copilot/2-plan-mode-v1.0.png'),
+          dark: useBaseUrl('/img/editor/copilot/2-plan-mode-v1.0.png'),
       }}
   />
 

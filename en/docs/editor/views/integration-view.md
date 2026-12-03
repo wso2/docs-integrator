@@ -47,14 +47,30 @@ Click any node to open that component. Click a node's three-dot menu (**⋮**) t
 
 ### Canvas controls
 
-Use the controls in the bottom-left corner of the canvas to adjust the view:
+Use the controls in the bottom-left corner of the canvas to adjust the view, and **Find** at the top right to search it.
+
+<ThemedImage
+    alt="Canvas controls (Lay out top to bottom, Fit to screen, Zoom in, and Zoom out) in the bottom-left corner, and Find at the top right of the canvas, highlighted"
+    sources={{
+        light: useBaseUrl('/img/editor/views/integration-view/canvas-controls-v1.0.png'),
+        dark: useBaseUrl('/img/editor/views/integration-view/canvas-controls-v1.0.png'),
+    }}
+/>
 
 - **Lay out top to bottom**: switches the diagram between a left-to-right and a top-to-bottom layout.
 - **Fit to screen**: adjusts the zoom level to show all nodes.
 - **+**: zoom in.
 - **−**: zoom out.
 
-Select **Find** at the top right of the canvas, or press **/**, to search for entry points and agents.
+Select **Find** at the top right of the canvas, or press **/**, to search for entry points and agents. Results are grouped and counted by type as you type.
+
+<ThemedImage
+    alt="The Find search open, listing one entry point (Agent Chat on /ai-agent) and one agent (aiAgent), with keyboard hints to move, pin, open, and close"
+    sources={{
+        light: useBaseUrl('/img/editor/views/integration-view/find-search-v1.0.png'),
+        dark: useBaseUrl('/img/editor/views/integration-view/find-search-v1.0.png'),
+    }}
+/>
 
 ### Build with Copilot
 
@@ -83,6 +99,14 @@ Describe what you want in natural language, and [Choreo Agent Builder Copilot](.
 ### Add agents and MCP servers
 
 Use the buttons at the top of the canvas to add components to your agentic integration:
+
+<ThemedImage
+    alt="Add Agent and Add MCP buttons at the top right of the canvas, highlighted"
+    sources={{
+        light: useBaseUrl('/img/editor/views/integration-view/add-agent-mcp-v1.0.png'),
+        dark: useBaseUrl('/img/editor/views/integration-view/add-agent-mcp-v1.0.png'),
+    }}
+/>
 
 - **Add Agent**: Create an agent, a durable agent, or an agent definition, or select one of the pre-built agents.
 - **Add MCP**: Add an MCP server that exposes tools to MCP clients.
@@ -122,7 +146,7 @@ Select **Deploy** in the toolbar to open the deploy panel on the right side of t
 />
 
 <ThemedImage
-    alt="Deploy panel"
+    alt="Deploy panel for aiAgent, with Choreo Cloud expanded showing Not Deployed and a Deploy to Choreo Cloud button, Self-Hosted Agent Manager, Docker Image, and Virtual Machine collapsed, and Agent Manager Observability and Integration Control Plane under Management"
     sources={{
         light: useBaseUrl('/img/editor/views/integration-view/deployment-options-v1.0.png'),
         dark: useBaseUrl('/img/editor/views/integration-view/deployment-options-v1.0.png'),
@@ -131,8 +155,8 @@ Select **Deploy** in the toolbar to open the deploy panel on the right side of t
 
 | Option | Target |
 |---|---|
-| **Choreo Agent Manager** | Deploy the agent on Choreo Agent Manager. Select **Connect to Agent Manager** to sign in to your Agent Manager instance. |
-| [**Choreo Cloud**](../../deploy-and-run/deploy-to-choreo-cloud/deploy-to-choreo-cloud.md) | Fully managed cloud platform for hosting and running agentic integrations. |
+| [**Choreo Cloud**](../../deploy-and-run/deploy-to-choreo-cloud/deploy-to-choreo-cloud.md) | Fully managed cloud platform for hosting and running agentic integrations. Shows the agent's deployment status (for example, **Not Deployed**) and a **Deploy to Choreo Cloud** button. Sign in with your Choreo Cloud account to deploy. |
+| **Self-Hosted Agent Manager** | Deploy the agent on a self-hosted Agent Manager instance. |
 | [**Docker Image**](product://integrator/deploy-and-run/self-hosted/containerized-deployment) | Build Docker images to deploy on Docker, Kubernetes, or OpenShift. |
 | [**Virtual Machine**](product://integrator/deploy-and-run/self-hosted/vm-deployment) | Deploy agentic integrations as standalone JAR files on virtual machines. |
 

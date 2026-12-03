@@ -60,15 +60,7 @@ In Choreo Agent Builder, you create a data mapper from a flow, for example the f
 
 4. Select **Open in Data Mapper** to create the data mapper and start mapping right away, or **Save** to add the node to the flow and map later.
 
-The new data mapper opens with the inputs on the left and the output fields on the right, ready to map. Once a data mapper exists, the project explorer shows a **Data Mappers** section that lists every data mapper in the integration.
-
-<ThemedImage
-    alt="New toOrderSummary data mapper with the 'order input and the OrderSummary output fields set to default values, and the Data Mappers section in the project explorer listing toOrderSummary and transform."
-    sources={{
-        light: useBaseUrl('/img/editor/designers/data-mapper-v1.0/05-new-data-mapper-v1.0.png'),
-        dark: useBaseUrl('/img/editor/designers/data-mapper-v1.0/05-new-data-mapper-v1.0.png'),
-    }}
-/>
+The new data mapper will opens with the inputs on the left and the output fields on the right, ready to map. Once a data mapper exists, the project explorer shows a **Data Mappers** section that lists every data mapper in the integration.
 
 ## Open the data mapper
 
@@ -148,7 +140,7 @@ When the integration has values that are reachable from anywhere, such as config
 
 ### Sub Mappings
 
-A sub mapping is a named intermediate mapping computed once inside the data mapper and reused across multiple output fields. Select **+ Add Sub Mapping** at the bottom of the inputs side, then enter a **Name** (for example, `fullName`) and **Type** (for example, `string`) in the **Add New Sub Mapping** panel, and select **Add**. A sub mapping behaves like an additional input field. Use sub mappings to avoid repeating the same computation across many output fields, or to break a complex transformation into named steps.
+A sub mapping is a named intermediate mapping computed once inside the data mapper and reused across multiple output fields. Select **+ Add Sub Mapping** at the bottom of the inputs side, then enter a **Name** (for example, `region`) and **Type** (for example, `string`) in the **Add New Sub Mapping** panel, and select **Add**. A sub mapping behaves like an additional input field. Use sub mappings to avoid repeating the same computation across many output fields, or to break a complex transformation into named steps.
 
 <ThemedImage
     alt="Add Sub Mapping button highlighted at the bottom of the inputs side, and the Add New Sub Mapping panel with Name fullName and Type string."
@@ -158,7 +150,7 @@ A sub mapping is a named intermediate mapping computed once inside the data mapp
     }}
 />
 
-The sub mapping appears in a **Sub Mappings** section on the inputs side, and you can map it like any other input. Here, `fullName` joins the customer's first and last names and is mapped to `customerName`. Select **+ Add Another Sub Mapping** to add more.
+The sub mapping appears in a **Sub Mappings** section on the inputs side, and you can map it like any other input. Here, `region` joins the customer's country and state and is mapped to `region` on output side. Select **+ Add Another Sub Mapping** to add more.
 
 <ThemedImage
     alt="Sub Mappings section on the inputs side with the fullName string sub mapping mapped to the customerName output field, and the Add Another Sub Mapping option."

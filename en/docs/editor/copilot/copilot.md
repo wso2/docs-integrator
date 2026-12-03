@@ -38,7 +38,15 @@ If you are already signed in with your Choreo Cloud account, Choreo Agent Builde
          }}
      />
 
-   When a Ballerina file or diagram is open, you can also select the **Open Copilot** icon in the editor toolbar.
+   In project view, you can also select the **Open Copilot** icon in the editor toolbar.
+
+   <ThemedImage
+         alt="The Choreo Agent Builder Copilot from editor toolbar."
+         sources={{
+             light: useBaseUrl('/img/editor/copilot/copilot-toolbar-v1.0.png'),
+             dark: useBaseUrl('/img/editor/copilot/copilot-toolbar-v1.0.png'),
+         }}
+     />
 
 2. The Copilot panel opens on the welcome screen with the available sign-in options.
 
