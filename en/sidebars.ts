@@ -73,6 +73,16 @@ const sidebars: SidebarsConfig = {
         },
         {
           type: 'category',
+          label: 'Amadeus Flight Offers Price',
+          link: { type: 'doc', id: 'catalog/ecommerce/amadeus.flightoffersprice/overview' },
+          items: [
+            'catalog/ecommerce/amadeus.flightoffersprice/setup-guide',
+            'catalog/ecommerce/amadeus.flightoffersprice/action-reference',
+            'catalog/ecommerce/amadeus.flightoffersprice/example',
+          ],
+        },
+        {
+          type: 'category',
           label: 'AMP',
           link: { type: 'doc', id: 'catalog/developer-tools/amp/connector-overview' },
           items: [
