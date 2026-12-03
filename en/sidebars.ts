@@ -102,6 +102,16 @@ const sidebars: SidebarsConfig = {
         },
         {
           type: 'category',
+          label: 'Apideck Proxy',
+          link: { type: 'doc', id: 'catalog/developer-tools/apideck.proxy/overview' },
+          items: [
+            'catalog/developer-tools/apideck.proxy/setup-guide',
+            'catalog/developer-tools/apideck.proxy/action-reference',
+            'catalog/developer-tools/apideck.proxy/example',
+          ],
+        },
+        {
+          type: 'category',
           label: 'Ardoq',
           link: { type: 'doc', id: 'catalog/erp-business/ardoq/overview' },
           items: [
