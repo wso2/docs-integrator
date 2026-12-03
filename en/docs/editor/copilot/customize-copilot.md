@@ -13,6 +13,14 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 
 Customize Copilot beyond its built-in behavior: give it standing instructions for your project, define reusable skills, or extend its toolset by connecting Model Context Protocol (MCP) servers. Find all three under **Copilot** > **Settings** > **Customize Agent Builder Copilot**.
 
+<ThemedImage
+    alt="The Copilot Settings."
+    sources={{
+        light: useBaseUrl('/img/editor/copilot/copilot-settings-v1.0.png'),
+        dark: useBaseUrl('/img/editor/copilot/copilot-settings-v1.0.png'),
+    }}
+/>
+
 ## Project instructions
 
 Add an `AGENTS.md` file to your project root to give Copilot standing instructions for the workspace, such as preferred libraries, naming and style rules, or error-handling patterns. Copilot reads the file as project context and applies the relevant instructions on every request.
@@ -36,6 +44,14 @@ Copilot organizes skills into three groups:
 - **Built-in**: Skills shipped with Copilot.
 - **Project**: Skills saved to your project under `.agents/skills`.
 - **User**: Skills saved in your user folder and available across all your projects.
+
+<ThemedImage
+    alt="The Customize Copilot section in Settings with the Skills row."
+    sources={{
+        light: useBaseUrl('/img/editor/copilot/agents-md-skills-row-v1.0.png'),
+        dark: useBaseUrl('/img/editor/copilot/agents-md-skills-row-v1.0.png'),
+    }}
+/>
 
 ### Manage skills
 
