@@ -2187,6 +2187,16 @@ const sidebars: SidebarsConfig = {
         },
         {
           type: 'category',
+          label: 'Shortcut',
+          link: { type: 'doc', id: 'catalog/productivity-collaboration/shortcut/overview' },
+          items: [
+            'catalog/productivity-collaboration/shortcut/setup-guide',
+            'catalog/productivity-collaboration/shortcut/action-reference',
+            'catalog/productivity-collaboration/shortcut/example',
+          ],
+        },
+        {
+          type: 'category',
           label: 'Slack',
           link: { type: 'doc', id: 'catalog/communication/slack/connector-overview' },
           items: [
