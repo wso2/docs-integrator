@@ -375,6 +375,36 @@ const sidebars: SidebarsConfig = {
         },
         {
           type: 'category',
+          label: 'Commercetools Audit Log',
+          link: { type: 'doc', id: 'catalog/ecommerce/commercetools.auditlog/overview' },
+          items: [
+            'catalog/ecommerce/commercetools.auditlog/setup-guide',
+            'catalog/ecommerce/commercetools.auditlog/action-reference',
+            'catalog/ecommerce/commercetools.auditlog/example',
+          ],
+        },
+        {
+          type: 'category',
+          label: 'Commercetools Customize Data',
+          link: { type: 'doc', id: 'catalog/ecommerce/commercetools.customizedata/overview' },
+          items: [
+            'catalog/ecommerce/commercetools.customizedata/setup-guide',
+            'catalog/ecommerce/commercetools.customizedata/action-reference',
+            'catalog/ecommerce/commercetools.customizedata/example',
+          ],
+        },
+        {
+          type: 'category',
+          label: 'Commercetools Pricing Discount',
+          link: { type: 'doc', id: 'catalog/ecommerce/commercetools.pricingdiscount/overview' },
+          items: [
+            'catalog/ecommerce/commercetools.pricingdiscount/setup-guide',
+            'catalog/ecommerce/commercetools.pricingdiscount/action-reference',
+            'catalog/ecommerce/commercetools.pricingdiscount/example',
+          ],
+        },
+        {
+          type: 'category',
           label: 'Confluent Avro SerDes',
           link: { type: 'doc', id: 'catalog/messaging/confluent.cavroserdes/confluent-avro-serdes-connector-overview' },
           items: [
