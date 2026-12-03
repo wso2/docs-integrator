@@ -494,6 +494,26 @@ const sidebars: SidebarsConfig = {
         },
         {
           type: 'category',
+          label: 'eBay Inventory',
+          link: { type: 'doc', id: 'catalog/ecommerce/ebay.inventory/overview' },
+          items: [
+            'catalog/ecommerce/ebay.inventory/setup-guide',
+            'catalog/ecommerce/ebay.inventory/action-reference',
+            'catalog/ecommerce/ebay.inventory/example',
+          ],
+        },
+        {
+          type: 'category',
+          label: 'eBay Logistics',
+          link: { type: 'doc', id: 'catalog/ecommerce/ebay.logistics/overview' },
+          items: [
+            'catalog/ecommerce/ebay.logistics/setup-guide',
+            'catalog/ecommerce/ebay.logistics/action-reference',
+            'catalog/ecommerce/ebay.logistics/example',
+          ],
+        },
+        {
+          type: 'category',
           label: 'Elastic Cloud',
           link: { type: 'doc', id: 'catalog/cloud-infrastructure/elastic.elasticcloud/elastic-cloud-connector-overview' },
           items: [
