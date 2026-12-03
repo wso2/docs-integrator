@@ -76,6 +76,8 @@ A working WSO2 Integrator environment.
 
 ## Step 2: Add the durable workflow artifact
 
+Use the video controls in each step to pause, replay, or scrub through the walkthrough at your own pace.
+
 1. In the design view, click **Add Artifact Manually**.
 2. On the **Artifacts** page, under **Durable Workflow**, click **Durable Workflow**. The **Create New Durable Workflow** form opens.
 3. Set **Name** to `orderWorkflow`.
@@ -95,13 +97,16 @@ A working WSO2 Integrator environment.
 9. Click **Save**. The record is added to your project and appears under **Types** in the sidebar.
 10. Click **Create**. The workflow is generated and its diagram opens with a single **Start** node, ready for the first step. The workflow receives the order as its `input` parameter.
 
-<ThemedImage
-    alt="Creating the orderWorkflow durable workflow and its OrderInfo input type"
-    sources={{
-        light: useBaseUrl('/img/workflows/getting-started/build-an-order-processing-workflow/create-workflow.gif'),
-        dark: useBaseUrl('/img/workflows/getting-started/build-an-order-processing-workflow/create-workflow.gif'),
-    }}
-/>
+<video
+    aria-label="Creating the orderWorkflow durable workflow and its OrderInfo input type"
+    controls
+    playsInline
+    preload="none"
+    poster={useBaseUrl('/video/workflows/build-durable-workflow/create-workflow.jpg')}
+    style={{width: '100%'}}
+>
+    <source src={useBaseUrl('/video/workflows/build-durable-workflow/create-workflow.mp4')} type="video/mp4" />
+</video>
 
 :::tip Reuse an existing type
 **+ Create New Type** is only one way to fill **Workflow Input Data Type**. Pick any type already in the project straight from the list, or click **Open Type Browser** to search the wider set. Either way the result is an ordinary record you can edit later from **Types** in the sidebar. See [Types](../../develop-and-test/integration-artifacts/supportive-artifacts/types.md).
@@ -131,13 +136,16 @@ The first step of the order process reserves stock. You create the activity and 
 10. Give the activity something to do. Click the open icon on the node to open its own diagram. To keep it simple, mock the implementation with a log line.
 11. Click **+**, then **Log Info** under **Logging**. Set **Msg** to `Inventory reserved` and click **Save**.
 
-<ThemedImage
-    alt="Creating the reserveInventory activity and calling it from the workflow"
-    sources={{
-        light: useBaseUrl('/img/workflows/getting-started/build-an-order-processing-workflow/add-activity.gif'),
-        dark: useBaseUrl('/img/workflows/getting-started/build-an-order-processing-workflow/add-activity.gif'),
-    }}
-/>
+<video
+    aria-label="Creating the reserveInventory activity and calling it from the workflow"
+    controls
+    playsInline
+    preload="none"
+    poster={useBaseUrl('/video/workflows/build-durable-workflow/add-activity.jpg')}
+    style={{width: '100%'}}
+>
+    <source src={useBaseUrl('/video/workflows/build-durable-workflow/add-activity.mp4')} type="video/mp4" />
+</video>
 
 :::tip Where activities come from
 **+ Create Activity** writes a new activity function in your integration. **Create Activity from a Connection** wraps an action on a connector you already have, and **[Prebuilt Activities](../../develop-and-test/integration-artifacts/workflow/durable-workflow/prebuilt-activities/prebuilt-activities.md)** holds the ones that ship with the runtime, for REST calls, SOAP calls, and email. See [Activities](../../develop-and-test/integration-artifacts/workflow/durable-workflow/activities.md).
@@ -162,13 +170,16 @@ Payment is confirmed by something outside the workflow, such as a payment gatewa
 The diagram gains a **Wait for payment** node, drawn with an incoming arrow from outside the flow, because that is where the value comes from.
 The workflow now suspends at this line, and only at this line. It holds no thread and no connection while it waits, and it survives a restart of the runtime.
 
-<ThemedImage
-    alt="Adding the payment data event to the workflow"
-    sources={{
-        light: useBaseUrl('/img/workflows/getting-started/build-an-order-processing-workflow/await-data-event.gif'),
-        dark: useBaseUrl('/img/workflows/getting-started/build-an-order-processing-workflow/await-data-event.gif'),
-    }}
-/>
+<video
+    aria-label="Adding the payment data event to the workflow"
+    controls
+    playsInline
+    preload="none"
+    poster={useBaseUrl('/video/workflows/build-durable-workflow/await-data-event.jpg')}
+    style={{width: '100%'}}
+>
+    <source src={useBaseUrl('/video/workflows/build-durable-workflow/await-data-event.mp4')} type="video/mp4" />
+</video>
 
 :::tip Data event or human task?
 Use a **data event** when a system or a person submits *content* the workflow processes, as here. Use a [human task](../../develop-and-test/integration-artifacts/workflow/durable-workflow/await-human-task.md) when a person makes a *decision* that the Integration Control Plane should render as a form in their inbox.
@@ -186,13 +197,16 @@ The value that arrived decides what happens next, so split the flow in two.
 
 The diagram splits into a `payment` path and an **Else** path, each with its own **+**.
 
-<ThemedImage
-    alt="Branching the workflow on the payment result"
-    sources={{
-        light: useBaseUrl('/img/workflows/getting-started/build-an-order-processing-workflow/branch-on-payment.gif'),
-        dark: useBaseUrl('/img/workflows/getting-started/build-an-order-processing-workflow/branch-on-payment.gif'),
-    }}
-/>
+<video
+    aria-label="Branching the workflow on the payment result"
+    controls
+    playsInline
+    preload="none"
+    poster={useBaseUrl('/video/workflows/build-durable-workflow/branch-on-payment.jpg')}
+    style={{width: '100%'}}
+>
+    <source src={useBaseUrl('/video/workflows/build-durable-workflow/branch-on-payment.mp4')} type="video/mp4" />
+</video>
 
 :::tip More than two paths
 **+ Add Else If Block** adds another condition to the same node, and **Remove Else Block** drops the else path when a branch is all you need.
@@ -220,13 +234,16 @@ The `payment` path tells the customer the order is confirmed. Create that activi
 
 9. Click **Save**.
 
-<ThemedImage
-    alt="Creating the sendEmail activity, calling it, and logging the customer address"
-    sources={{
-        light: useBaseUrl('/img/workflows/getting-started/build-an-order-processing-workflow/send-email.gif'),
-        dark: useBaseUrl('/img/workflows/getting-started/build-an-order-processing-workflow/send-email.gif'),
-    }}
-/>
+<video
+    aria-label="Creating the sendEmail activity, calling it, and logging the customer address"
+    controls
+    playsInline
+    preload="none"
+    poster={useBaseUrl('/video/workflows/build-durable-workflow/send-email.jpg')}
+    style={{width: '100%'}}
+>
+    <source src={useBaseUrl('/video/workflows/build-durable-workflow/send-email.mp4')} type="video/mp4" />
+</video>
 
 :::tip Text or Expression?
 Keep **Msg** on **Text** whenever the message is words with values dropped into it. Text takes what you type as the message and turns each inserted value into an interpolation, which is what produces the string template above. **Expression** treats the whole field as a single Ballerina expression, so bare words like `Email sent to` are a syntax error there. The same toggle appears on any field that accepts either, such as **Order Info** on a call.
@@ -248,13 +265,16 @@ The **Else** path releases the hold instead.
 
 Both branches now end in an activity, and the workflow is complete.
 
-<ThemedImage
-    alt="Creating the cancelOrder activity and calling it on the else path"
-    sources={{
-        light: useBaseUrl('/img/workflows/getting-started/build-an-order-processing-workflow/cancel-order.gif'),
-        dark: useBaseUrl('/img/workflows/getting-started/build-an-order-processing-workflow/cancel-order.gif'),
-    }}
-/>
+<video
+    aria-label="Creating the cancelOrder activity and calling it on the else path"
+    controls
+    playsInline
+    preload="none"
+    poster={useBaseUrl('/video/workflows/build-durable-workflow/cancel-order.jpg')}
+    style={{width: '100%'}}
+>
+    <source src={useBaseUrl('/video/workflows/build-durable-workflow/cancel-order.mp4')} type="video/mp4" />
+</video>
 
 ## Step 8: Start the workflow from a service
 
@@ -274,13 +294,16 @@ A workflow does not start itself. It is launched from an entry point such as a s
 
 The resource now starts a run for every order it receives and answers with that run's workflow ID.
 
-<ThemedImage
-    alt="Adding an HTTP service with a POST order resource that starts the workflow"
-    sources={{
-        light: useBaseUrl('/img/workflows/getting-started/build-an-order-processing-workflow/step-8-start-workflow.gif'),
-        dark: useBaseUrl('/img/workflows/getting-started/build-an-order-processing-workflow/step-8-start-workflow.gif'),
-    }}
-/>
+<video
+    aria-label="Adding an HTTP service with a POST order resource that starts the workflow"
+    controls
+    playsInline
+    preload="none"
+    poster={useBaseUrl('/video/workflows/build-durable-workflow/step-8-start-workflow.jpg')}
+    style={{width: '100%'}}
+>
+    <source src={useBaseUrl('/video/workflows/build-durable-workflow/step-8-start-workflow.mp4')} type="video/mp4" />
+</video>
 
 :::info Hold on to the workflow ID
 **Run Workflow** starts an instance and returns immediately with its ID. It does not wait for the order to finish, which is the point: the run may sit on the payment event for days. Return the ID to the caller, because it is what ties a later payment confirmation to this instance.
@@ -315,13 +338,16 @@ The run is now waiting on the `payment` data event, and it will wait forever unt
 
 The node reads **Send to payment** and is drawn with a dashed arrow across to `orderWorkflow`, because it hands a value to a run rather than calling something.
 
-<ThemedImage
-    alt="Adding a payment resource that sends the data event into the running workflow"
-    sources={{
-        light: useBaseUrl('/img/workflows/getting-started/build-an-order-processing-workflow/step-9-send-data-event.gif'),
-        dark: useBaseUrl('/img/workflows/getting-started/build-an-order-processing-workflow/step-9-send-data-event.gif'),
-    }}
-/>
+<video
+    aria-label="Adding a payment resource that sends the data event into the running workflow"
+    controls
+    playsInline
+    preload="none"
+    poster={useBaseUrl('/video/workflows/build-durable-workflow/step-9-send-data-event.jpg')}
+    style={{width: '100%'}}
+>
+    <source src={useBaseUrl('/video/workflows/build-durable-workflow/step-9-send-data-event.mp4')} type="video/mp4" />
+</video>
 
 :::tip Take the value from the request
 Anyone holding the workflow ID can deliver the value, so in a real integration this resource is what the payment gateway's callback hits. This walkthrough leaves it unprotected to keep the steps short. A real callback needs authentication and authorization on this resource, because the workflow ID on its own is not an authorization check. See [Await data events](../../develop-and-test/integration-artifacts/workflow/durable-workflow/data-events.md).
@@ -335,13 +361,16 @@ A durable workflow keeps its record in a workflow engine, and by default the run
 2. On the **Configurable Variables** page, under **Imported libraries**, click **ballerina/workflow**.
 3. In the box under `mode`, enter `"IN_MEMORY"`.
 
-   <ThemedImage
-       alt="Setting the workflow mode to IN_MEMORY in Configurable Variables"
-       sources={{
-           light: useBaseUrl('/img/workflows/getting-started/build-an-order-processing-workflow/set-in-memory-mode.gif'),
-           dark: useBaseUrl('/img/workflows/getting-started/build-an-order-processing-workflow/set-in-memory-mode.gif'),
-       }}
-   />
+   <video
+       aria-label="Setting the workflow mode to IN_MEMORY in Configurable Variables"
+       controls
+       playsInline
+       preload="none"
+       poster={useBaseUrl('/video/workflows/build-durable-workflow/set-in-memory-mode.jpg')}
+       style={{width: '100%'}}
+   >
+       <source src={useBaseUrl('/video/workflows/build-durable-workflow/set-in-memory-mode.mp4')} type="video/mp4" />
+   </video>
 
    :::warning `IN_MEMORY` does not survive a restart
    The in-memory engine keeps the record in the integration's own memory, so stopping the integration loses every run that was in flight. It is meant for trying a workflow out, not for the crash safety this guide is about. To see a suspended order survive a restart, set `mode` back to `"LOCAL"` and start a Temporal server with `temporal server start-dev` before running.
