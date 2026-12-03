@@ -23,8 +23,8 @@ To start creating a new project:
 <ThemedImage
     alt="Choreo Agent Builder home page"
     sources={{
-        light: useBaseUrl('/img/create-project/wso2-agent-builder-v1.0.png'),
-        dark: useBaseUrl('/img/create-project/wso2-agent-builder-v1.0.png'),
+        light: useBaseUrl('/img/create-project/choreo-agent-builder-v1.0.png'),
+        dark: useBaseUrl('/img/create-project/choreo-agent-builder-v1.0.png'),
     }}
 />
 

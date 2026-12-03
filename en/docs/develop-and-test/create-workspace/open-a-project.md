@@ -24,7 +24,7 @@ On the Choreo Agent Builder home screen, click **Open** on the **Start Building 
 
 ## Choose a source
 
-The form opens with the prompt `Choose how you'd like to open a project` and presents two cards.
+The Open Project form opens with two options.
 
       <ThemedImage
           alt="Open Project options"
