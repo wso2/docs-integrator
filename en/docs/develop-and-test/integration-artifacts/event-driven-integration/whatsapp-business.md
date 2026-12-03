@@ -27,6 +27,15 @@ After starting the integration, configure the webhook in the **Meta App Dashboar
 
 1. Click **+ Add Artifact** in the canvas or click **+** next to **Entry Points** in the sidebar.
 2. In the **Artifacts** panel, select **WhatsApp Business** under **Event Integration**.
+
+   <ThemedImage
+       alt="Artifacts page with WhatsApp Business highlighted under Event Integration"
+       sources={{
+           light: useBaseUrl('/img/develop/integration-artifacts/event/whatsapp-business/select-whatsapp-business.png'),
+           dark: useBaseUrl('/img/develop/integration-artifacts/event/whatsapp-business/select-whatsapp-business.png'),
+       }}
+   />
+
 3. In the creation form, fill in the following fields:
 
    <ThemedImage

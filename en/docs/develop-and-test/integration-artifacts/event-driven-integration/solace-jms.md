@@ -21,6 +21,15 @@ Solace (JMS) event integrations consume messages from a Solace PubSub+ queue or 
 
 1. Click **+ Add Artifact** in the canvas or click **+** next to **Entry Points** in the sidebar.
 2. In the **Artifacts** panel, select **Solace (JMS)** under **Event Integration**.
+
+   <ThemedImage
+       alt="Artifacts page with Solace (JMS) highlighted under Event Integration"
+       sources={{
+           light: useBaseUrl('/img/develop/integration-artifacts/event/solace-jms/select-solace-jms.png'),
+           dark: useBaseUrl('/img/develop/integration-artifacts/event/solace-jms/select-solace-jms.png'),
+       }}
+   />
+
 3. In the creation form, fill in the following fields:
 
    <ThemedImage
@@ -31,10 +40,18 @@ Solace (JMS) event integrations consume messages from a Solace PubSub+ queue or 
        }}
    />
 
+   <ThemedImage
+       alt="Create Solace (JMS) Event Integration form showing the destination, Queue Name, and Acknowledgement Mode fields"
+       sources={{
+           light: useBaseUrl('/img/develop/integration-artifacts/event/solace-jms/step-creation-form-destination.png'),
+           dark: useBaseUrl('/img/develop/integration-artifacts/event/solace-jms/step-creation-form-destination.png'),
+       }}
+   />
+
    | Field | Description | Default |
    |---|---|---|
    | **Listener Name** | Identifier for the listener created with this service. | `jmsListener` |
-   | **Broker URL** | The Solace broker URL in the format `[protocol:]host[:port]`. Supported schemes: `smf` (plain-text) and `smfs` (TLS). | `smf://localhost:55555` |
+   | **Broker URL** | The Solace broker URL in the format `[protocol:]host[:port]`. Supported schemes: `smf` (plain-text) and `smfs` (TLS). | `smfs://localhost:55443` |
    | **Message VPN** | The message VPN to connect to. | `default` |
    | **Authentication configuration** | How to authenticate with the broker. Select **Basic Authentication**, **Kerberos Authentication**, or **OAuth 2.0 Authentication**. | `Basic Authentication` |
    | **Destination** | Whether to consume from a **Queue** or a **Topic**. | `Queue` |
@@ -210,7 +227,7 @@ In the **Solace (JMS) Event Integration Configuration** panel, select **jmsListe
 | Field | Description | Default |
 |---|---|---|
 | **Name** | Identifier for the listener. | `jmsListener` |
-| **Url** | The Solace broker URL in the format `[protocol:]host[:port]`. Supported schemes: `smf` (plain-text) and `smfs` (TLS). | `smf://localhost:55555` |
+| **Url** | The Solace broker URL in the format `[protocol:]host[:port]`. Supported schemes: `smf` (plain-text) and `smfs` (TLS). | `smfs://localhost:55443` |
 | **Message Vpn** | The name of the message VPN to connect to. | `default` |
 | **Auth** | Authentication configuration. Supports basic authentication, Kerberos, and OAuth 2.0. | Required |
 | **Secure Socket** | TLS/SSL configuration for secure connections. | — |

@@ -20,6 +20,15 @@ Azure Service Bus event integrations consume messages from a queue or topic subs
 
 1. Click **+ Add Artifact** in the canvas or click **+** next to **Entry Points** in the sidebar.
 2. In the **Artifacts** panel, select **Azure Service Bus** under **Event Integration**.
+
+   <ThemedImage
+       alt="Artifacts page with Azure Service Bus highlighted under Event Integration"
+       sources={{
+           light: useBaseUrl('/img/develop/integration-artifacts/event/azure-service-bus/select-azure-service-bus.png'),
+           dark: useBaseUrl('/img/develop/integration-artifacts/event/azure-service-bus/select-azure-service-bus.png'),
+       }}
+   />
+
 3. In the creation form, fill in the following fields:
 
    <ThemedImage
@@ -30,16 +39,14 @@ Azure Service Bus event integrations consume messages from a queue or topic subs
        }}
    />
 
-   | Field | Description |
-   |---|---|
-   | **Connection String** | Service Bus connection string with Shared Access Signatures. Format: `Endpoint=sb://<NAMESPACE>.servicebus.windows.net/;SharedAccessKeyName=<KEY_NAME>;SharedAccessKey=<KEY_VALUE>`. Required. |
-   | **Entity Config** | Configuration for the queue or topic subscription to connect to. Accepts a `QueueConfig` or `TopicSubsConfig` record expression. Required. |
-
-   Expand **Advanced Configurations** to set the listener name.
+   Select **Create new** to create a new listener, or **Use existing** to attach the service to an existing Azure Service Bus listener. Under **Listener Configurations**, fill in the following fields:
 
    | Field | Description | Default |
    |---|---|---|
-   | **Listener Name** | Identifier for the listener created with this service. | `asbListener` |
+   | **Listener Name** | Identifier for the listener created with this service. Required. | `asbListener` |
+   | **Connection String** | Service Bus connection string with Shared Access Signatures. Format: `Endpoint=sb://<NAMESPACE>.servicebus.windows.net/;SharedAccessKeyName=<KEY_NAME>;SharedAccessKey=<KEY_VALUE>`. Required. | — |
+   | **Queue** / **Topic Subscription** | Whether the listener subscribes to a queue or to a topic subscription. | **Queue** |
+   | **Queue Name** | Name of the Service Bus queue to subscribe to. Shown when **Queue** is selected. Required. | — |
 
 4. Click **Create**.
 
@@ -165,7 +172,7 @@ Azure Service Bus services support two handler types: `onMessage` and `onError`,
 <Tabs>
 <TabItem value="ui" label="Visual Designer" default>
 
-In the **Service Designer**, click **+ Add Handler**. The **Select Handler to Add** panel lists `onMessage` and `onError`. Click either handler to add it directly. No additional configuration is required.
+In the **Service Designer**, click **+ Add Handler**. The **Select Handler to Add** panel lists **On Message** and **On Error**. Click either handler to add it directly. No additional configuration is required.
 
 | Handler | Triggered when |
 |---|---|

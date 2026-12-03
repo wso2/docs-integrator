@@ -231,7 +231,7 @@ service jco:RfcService on sapListener {
         string requestText = (importParams["REQUTEXT"] ?: "").toString();
         return {
             "ECHOTEXT": requestText,
-            "RESPTEXT": "Handled by WSO2 Integrator"
+            "RESPTEXT": "Handled by Choreo Integrator"
         };
     }
 
@@ -276,7 +276,7 @@ Click **Save Changes** to apply updates.
 listener jco:Listener sapListener = new ({
     gwhost: "sap.example.com",     // SAP gateway host
     gwserv: "sapgw00",             // Gateway service (port 3300)
-    progid: "WSO2_INTEGRATOR",     // Program ID registered in SM59
+    progid: "Choreo_INTEGRATOR",     // Program ID registered in SM59
     connectionCount: 2,            // Registered connections at the gateway
     repositoryDestination: {       // SAP logon used for metadata lookups
         ashost: "sap.example.com",
@@ -335,7 +335,7 @@ passwd = "<password>"
 [serverConfig]
 gwhost = "sap.example.com"
 gwserv = "sapgw00"
-progid = "WSO2_INTEGRATOR"
+progid = "Choreo_INTEGRATOR"
 repositoryDestination = "ECC_DEMO"
 ```
 
@@ -347,7 +347,7 @@ To set JCo properties that `jco:ServerConfig` does not expose, such as SNC or me
 listener jco:Listener sapListener = new ({
     "jco.server.gwhost": "sap.example.com",
     "jco.server.gwserv": "sapgw00",
-    "jco.server.progid": "WSO2_INTEGRATOR",
+    "jco.server.progid": "Choreo_INTEGRATOR",
     "jco.server.connection_count": "2",
     "jco.server.repository_destination": "ECC_DEMO",
     "jco.server.snc_mode": "1",
@@ -467,7 +467,7 @@ To build it, click **+** on the canvas and add nodes in order:
 
 1. **If** with the condition `functionName != "STFC_CONNECTION"`. Inside the branch, add **Return** with `error("Unsupported function module: " + functionName)`.
 2. **Declare Variable** `importParams` with `parameters.importParameters ?: {}`, and `requestText` with `(importParams["REQUTEXT"] ?: "").toString()`.
-3. **Return** with the record `{"ECHOTEXT": requestText, "RESPTEXT": "Handled by WSO2 Integrator"}`. Its fields become the export parameters `ECHOTEXT` and `RESPTEXT` on the SAP side.
+3. **Return** with the record `{"ECHOTEXT": requestText, "RESPTEXT": "Handled by Choreo Integrator"}`. Its fields become the export parameters `ECHOTEXT` and `RESPTEXT` on the SAP side.
 
 </TabItem>
 <TabItem value="code" label="Ballerina Code">
@@ -486,7 +486,7 @@ service jco:RfcService on sapListener {
         // The returned record becomes the export parameters of the function module.
         return {
             "ECHOTEXT": requestText,
-            "RESPTEXT": "Handled by WSO2 Integrator"
+            "RESPTEXT": "Handled by Choreo Integrator"
         };
     }
 
