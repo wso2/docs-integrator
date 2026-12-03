@@ -414,12 +414,52 @@ const sidebars: SidebarsConfig = {
         },
         {
           type: 'category',
+          label: 'DocuSign eSignature',
+          link: { type: 'doc', id: 'catalog/productivity-collaboration/docusign.dsesign/overview' },
+          items: [
+            'catalog/productivity-collaboration/docusign.dsesign/setup-guide',
+            'catalog/productivity-collaboration/docusign.dsesign/action-reference',
+            'catalog/productivity-collaboration/docusign.dsesign/example',
+          ],
+        },
+        {
+          type: 'category',
           label: 'DocuSign Monitor',
           link: { type: 'doc', id: 'catalog/productivity-collaboration/docusign.monitor/overview' },
           items: [
             'catalog/productivity-collaboration/docusign.monitor/setup-guide',
             'catalog/productivity-collaboration/docusign.monitor/action-reference',
             'catalog/productivity-collaboration/docusign.monitor/example',
+          ],
+        },
+        {
+          type: 'category',
+          label: 'eBay Account',
+          link: { type: 'doc', id: 'catalog/ecommerce/ebay.account/overview' },
+          items: [
+            'catalog/ecommerce/ebay.account/setup-guide',
+            'catalog/ecommerce/ebay.account/action-reference',
+            'catalog/ecommerce/ebay.account/example',
+          ],
+        },
+        {
+          type: 'category',
+          label: 'eBay Browse',
+          link: { type: 'doc', id: 'catalog/ecommerce/ebay.browse/overview' },
+          items: [
+            'catalog/ecommerce/ebay.browse/setup-guide',
+            'catalog/ecommerce/ebay.browse/action-reference',
+            'catalog/ecommerce/ebay.browse/example',
+          ],
+        },
+        {
+          type: 'category',
+          label: 'eBay Listing',
+          link: { type: 'doc', id: 'catalog/ecommerce/ebay.listing/overview' },
+          items: [
+            'catalog/ecommerce/ebay.listing/setup-guide',
+            'catalog/ecommerce/ebay.listing/action-reference',
+            'catalog/ecommerce/ebay.listing/example',
           ],
         },
         {
@@ -1095,6 +1135,16 @@ const sidebars: SidebarsConfig = {
         },
         {
           type: 'category',
+          label: 'Microsoft OneNote',
+          link: { type: 'doc', id: 'catalog/productivity-collaboration/microsoft.onenote/overview' },
+          items: [
+            'catalog/productivity-collaboration/microsoft.onenote/setup-guide',
+            'catalog/productivity-collaboration/microsoft.onenote/action-reference',
+            'catalog/productivity-collaboration/microsoft.onenote/example',
+          ],
+        },
+        {
+          type: 'category',
           label: 'Microsoft Outlook Calendar',
           link: { type: 'doc', id: 'catalog/productivity-collaboration/microsoft.outlook.calendar/overview' },
           items: [
@@ -1257,6 +1307,16 @@ const sidebars: SidebarsConfig = {
             'catalog/database/oracledb/actions',
             'catalog/database/oracledb/triggers',
             'catalog/database/oracledb/example',
+          ],
+        },
+        {
+          type: 'category',
+          label: 'PandaDoc',
+          link: { type: 'doc', id: 'catalog/productivity-collaboration/pandadoc/overview' },
+          items: [
+            'catalog/productivity-collaboration/pandadoc/setup-guide',
+            'catalog/productivity-collaboration/pandadoc/action-reference',
+            'catalog/productivity-collaboration/pandadoc/example',
           ],
         },
         {
@@ -2322,6 +2382,16 @@ const sidebars: SidebarsConfig = {
             'catalog/network-protocols/udp/action-reference',
             'catalog/network-protocols/udp/trigger-reference',
             'catalog/network-protocols/udp/example',
+          ],
+        },
+        {
+          type: 'category',
+          label: 'Weaviate',
+          link: { type: 'doc', id: 'catalog/ai-ml/weaviate/overview' },
+          items: [
+            'catalog/ai-ml/weaviate/setup-guide',
+            'catalog/ai-ml/weaviate/action-reference',
+            'catalog/ai-ml/weaviate/example',
           ],
         },
         {
