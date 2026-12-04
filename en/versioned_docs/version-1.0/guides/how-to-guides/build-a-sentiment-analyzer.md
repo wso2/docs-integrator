@@ -35,7 +35,7 @@ This quick start shows the full cycle in Choreo Agent Builder: define the result
 2. Set **Project name** to `Sentiment-Analyzer` and choose a **Location**.
 3. Under **What do you want to build?**, keep **Agentic Integration** selected.
 4. Set **Agentic integration name** to `SentimentAnalyzer`.
-5. Select **Create Agentic Integration**.
+5. Select **Create**.
 
 <ThemedImage
     alt="Create a Project form with Project name set to Sentiment-Analyzer, the Agentic Integration option selected, and Agentic integration name set to SentimentAnalyzer"
@@ -108,18 +108,29 @@ The **Types** view shows `SentimentResult` linked to the `Sentiment` enum.
 ## Step 3: Create the agent
 
 1. Return to the integration home page and, under **Or start from scratch**, select **Add Agent**.
-2. In the **Add Agent** dialog, select **Create Agent** under **Create New**.
+2. In the **Add Agent** dialog, select **Agent** under **Create New Agent**.
 
 <ThemedImage
-    alt="Add Agent dialog showing the Create Agent, Create Durable Agent, and Create Agent Definition options"
+    alt="Add Agent dialog showing the Agent and Durable Agent options under Create New Agent, and Browse Agent Definitions under Start from a Definition"
     sources={{
         light: useBaseUrl('/img/genai/getting-started/build-a-sentiment-analyzer-v1.0/06-add-agent-v1.0.png'),
         dark: useBaseUrl('/img/genai/getting-started/build-a-sentiment-analyzer-v1.0/06-add-agent-v1.0.png'),
     }}
 />
 
-3. Set **Role** to `SentimentAnalyzer`.
-4. Set **Instructions** to:
+3. Set **Agent Name** to `SentimentAnalyzer`.
+4. Keep **Model** as **Default Choreo Model Provider**. No third-party API key is required. To use a different LLM, see [Model providers](../../develop-and-test/integration-artifacts/model-providers.md).
+5. Set **Role** to `SentimentAnalyzer`.
+
+<ThemedImage
+    alt="Create Agent form with Agent Name set to SentimentAnalyzer, Model set to Default Choreo Model Provider, and Role set to SentimentAnalyzer"
+    sources={{
+        light: useBaseUrl('/img/genai/getting-started/build-a-sentiment-analyzer-v1.0/07-create-agent-v1.0.png'),
+        dark: useBaseUrl('/img/genai/getting-started/build-a-sentiment-analyzer-v1.0/07-create-agent-v1.0.png'),
+    }}
+/>
+
+6. Set **Instructions** to:
 
    ```plain
    You are a sentiment analysis assistant for customer reviews.
@@ -131,21 +142,10 @@ The **Types** view shows `SentimentResult` linked to the `Sentiment` enum.
 
    You don't need to describe the output format. The typed response you set on the HTTP trigger in Step 4 tells the model what shape to return.
 
-5. Keep **Model** as **Default Choreo Model Provider**. No third-party API key is required. To use a different LLM, see [Model providers](../../develop-and-test/integration-artifacts/model-providers.md).
-
-<ThemedImage
-    alt="Create Agent form with Role set to SentimentAnalyzer, the sentiment classification instructions, and Model set to Default Choreo Model Provider"
-    sources={{
-        light: useBaseUrl('/img/genai/getting-started/build-a-sentiment-analyzer-v1.0/07-create-agent-v1.0.png'),
-        dark: useBaseUrl('/img/genai/getting-started/build-a-sentiment-analyzer-v1.0/07-create-agent-v1.0.png'),
-    }}
-/>
-
-6. Scroll down and set **Agent Name** to `SentimentAnalyzer`.
 7. Select **Create Agent**.
 
 <ThemedImage
-    alt="Bottom of the Create Agent form with Agent Name set to SentimentAnalyzer and the Create Agent button"
+    alt="Bottom of the Create Agent form with the sentiment classification instructions and the Create Agent button"
     sources={{
         light: useBaseUrl('/img/genai/getting-started/build-a-sentiment-analyzer-v1.0/08-name-agent-v1.0.png'),
         dark: useBaseUrl('/img/genai/getting-started/build-a-sentiment-analyzer-v1.0/08-name-agent-v1.0.png'),
