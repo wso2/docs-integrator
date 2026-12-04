@@ -965,6 +965,16 @@ const sidebars: SidebarsConfig = {
         },
         {
           type: 'category',
+          label: 'IBM Db2',
+          link: { type: 'doc', id: 'catalog/database/ibm.db2/connector-overview' },
+          items: [
+            'catalog/database/ibm.db2/setup-guide',
+            'catalog/database/ibm.db2/actions',
+            'catalog/database/ibm.db2/example',
+          ],
+        },
+        {
+          type: 'category',
           label: 'IBM MQ',
           link: { type: 'doc', id: 'catalog/messaging/ibm.ibmmq/ibm-mq-connector-overview' },
           items: [
