@@ -183,6 +183,14 @@ The trigger appears on the canvas, connected to the agent.
 
 1. Select **AIAgent** in the breadcrumb to open the integration's **Overview**, and click **Run**.
 
+   <ThemedImage
+      alt="The AIAgent integration Overview with the run button highlighted"
+      sources={{
+         light: useBaseUrl('/img/get-started/build-ai-agent/run-agent-v1.0.png'),
+         dark: useBaseUrl('/img/get-started/build-ai-agent/run-agent-v1.0.png'),
+      }}
+   />
+
 2. When the integration starts, a pop-up says **1 service found in the integration. Test with Try It Client?** Click **Test**.
 
    <ThemedImage

@@ -23,8 +23,8 @@ To start creating a new project:
 <ThemedImage
     alt="Choreo Agent Builder home page"
     sources={{
-        light: useBaseUrl('/img/create-project/wso2-agent-builder-v1.0.png'),
-        dark: useBaseUrl('/img/create-project/wso2-agent-builder-v1.0.png'),
+        light: useBaseUrl('/img/create-project/choreo-agent-builder-v1.0.png'),
+        dark: useBaseUrl('/img/create-project/choreo-agent-builder-v1.0.png'),
     }}
 />
 
@@ -84,7 +84,7 @@ Expand the **Advanced Configurations** panel to specify the Ballerina Package de
 
 To add more components, switch to the **Project view** by clicking the home icon at the top left of the editor. The project view lists all agentic integrations and libraries in the project.
 
-Click **+ Add** in the **Agentic Integrations & Libraries** section. The **Add an Integration or Library** form opens.
+Click **+ Add** in the **Agentic Integrations & Libraries** section.
 
 <ThemedImage
     alt="Project view"
@@ -93,6 +93,8 @@ Click **+ Add** in the **Agentic Integrations & Libraries** section. The **Add a
         dark: useBaseUrl('/img/create-project/add-integration-v1.0.png'),
     }}
 />
+
+The **Add an Integration or Library** form opens.
 
 <ThemedImage
     alt="Add an Integration or Library form"
@@ -118,7 +120,7 @@ Click **+ Add** in the **Agentic Integrations & Libraries** section. The **Add a
    | **Organization Name** | Inherited from the parent project and shown as read-only. |
    | **Package Version** | The initial version of the package. Defaults to `0.1.0`. |
 
-4. Click **Add**.
+4. Click **Add** to open **Add an Integration or Library** form.
 
 <ThemedImage
     alt="Add New Agentic Integration form"

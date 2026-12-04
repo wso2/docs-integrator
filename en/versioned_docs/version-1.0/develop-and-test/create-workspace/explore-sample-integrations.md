@@ -45,9 +45,17 @@ Use the controls at the top of the view to find samples:
 
 The result count appears below the controls (for example, `4 results`).
 
+<ThemedImage
+    alt="Search Samples"
+    sources={{
+        light: useBaseUrl('/img/explore-samples/search-samples-v1.0.png'),
+        dark: useBaseUrl('/img/explore-samples/search-samples-v1.0.png'),
+    }}
+/>
+
 ## Use a sample
 
-Click **Use this** on a sample card. A native file browser appears so you can choose the directory where the sample project will be created.
+Hover over the sample card and click **Use this**. A native file browser appears so you can choose the directory where the sample project will be created.
 
 <ThemedImage
     alt="Select folder"
