@@ -14,6 +14,9 @@ Install WSO2 Integrator IDE on your machine to develop, test, and debug integrat
 
 1. Visit the [WSO2 Integrator previous releases page](https://wso2.com/integration/previous-releases/). The main Downloads page always offers the newest release, so use this page to get version 5.0.
 2. Under **WSO2 Integrator**, select **Version 5.0.0.1**.
+
+   ![Previous releases page with WSO2 Integrator Version 5.0.0.1 selected](/img/get-started/setup/previous-releases-5.0.png)
+
 3. Download the installer for your operating system.
 
 ### Step 2: Install WSO2 Integrator
