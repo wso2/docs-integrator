@@ -86,7 +86,7 @@ Configure the following settings and save the configuration.
 Selecting **MSSQL Short Term Memory Store** opens a configuration form for creating an MSSQL-backed memory store.
 
 <ThemedImage
-    alt="Create Memory Store form for MSSQL. Fields: MS SQL Client* (default `new ('', (), (), (), 0, '', (), ())`), Max Messages Per Key (Default: 20), Cache Config (Default: {}), Table Name (Default: 'ChatMessages'), Checkpoint Table Name (Default: 'Checkpoints')."
+    alt="Create Memory Store form for MSSQL, with a note that the chat messages table and checkpoint table must be created first. Fields: MS SQL Client* (default `new ('', (), (), (), 0, '', (), ())`), Max Messages Per Key (Default: 20), Cache Config (value `()`), Table Name (Default: 'ChatMessages'), Checkpoint Table Name (Default: 'Checkpoints')."
     sources={{
         light: useBaseUrl('/img/genai/develop/agents/memory/04-create-mssql-memory-store-v1.0.png'),
         dark: useBaseUrl('/img/genai/develop/agents/memory/04-create-mssql-memory-store-v1.0.png'),
@@ -122,7 +122,7 @@ Selecting **Redis Short Term Memory Store** opens a configuration form for creat
 | Field | Required | Description |
 |---|---|---|
 <ThemedImage
-    alt="Create Memory Store form for Redis. Fields: Redis Client* (default `new ({})`), Max Messages Per Key (Default: 20), Cache Config (Default: ()), Key Prefix (Default: 'chat_memory'), Memory Store Name* (default 'redisShorttermmemorystore'), Result Type* (default 'redis:ShortTermMemoryStore', locked)."
+    alt="Create Memory Store form for Redis. Fields: Redis Client* (default `new ({})`), Max Messages Per Key (Default: 20), Cache Config (value `()`), Key Prefix (Default: 'chat_memory'), Memory Store Name* (default 'redisShorttermmemorystore'), Result Type* (default 'redis:ShortTermMemoryStore', locked)."
     sources={{
         light: useBaseUrl('/img/genai/develop/agents/memory/06-create-redis-memory-store-v1.0.png'),
         dark: useBaseUrl('/img/genai/develop/agents/memory/06-create-redis-memory-store-v1.0.png'),
@@ -145,7 +145,7 @@ Whether the conversation history survives a restart depends on your Redis persis
 Selecting **PostgreSQL Short Term Memory Store** opens a configuration form for creating a PostgreSQL-backed memory store.
 
 <ThemedImage
-    alt="Create Memory Store form for PostgreSQL. Fields: Database Connection* (default empty database name), Max Messages Per Key (Default: 20), Table Name (Default: 'chat_messages'), Checkpoint Table Name (Default: 'checkpoints')."
+    alt="Create Memory Store form for PostgreSQL, with a note that the chat messages table and checkpoint table must be created first. Fields: Database Connection* (default empty database name), Max Messages Per Key (Default: 20), Table Name (Default: 'chat_messages'), Checkpoint Table Name (Default: 'checkpoints')."
     sources={{
         light: useBaseUrl('/img/genai/develop/agents/memory/07-create-postgresql-memory-store-v1.0.png'),
         dark: useBaseUrl('/img/genai/develop/agents/memory/07-create-postgresql-memory-store-v1.0.png'),
@@ -176,7 +176,7 @@ Scrolling further shows the end of **Checkpoint Table Name**, **Memory Store Nam
 Selecting **SQLite Short Term Memory Store** opens a configuration form for creating a SQLite-backed memory store. SQLite provides durable, file-backed memory without running a separate database server.
 
 <ThemedImage
-    alt="Create Memory Store form for SQLite. Fields: Database Connection* (default empty URL), Maximum Messages Per Key (Default: 20), Table Name (Default: 'chat_messages'), Checkpoint Table Name (Default: 'checkpoints'), and the start of Memory Store Name*."
+    alt="Create Memory Store form for SQLite, with a note that the chat messages table and checkpoint table must be created first. Fields: Database Connection* (default empty URL), Maximum Messages Per Key (Default: 20), Table Name (Default: 'chat_messages'), and Checkpoint Table Name (Default: 'checkpoints')."
     sources={{
         light: useBaseUrl('/img/genai/develop/agents/memory/09-create-sqlite-memory-store-v1.0.png'),
         dark: useBaseUrl('/img/genai/develop/agents/memory/09-create-sqlite-memory-store-v1.0.png'),
