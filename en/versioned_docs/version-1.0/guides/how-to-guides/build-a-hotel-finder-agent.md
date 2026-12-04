@@ -33,7 +33,7 @@ import TabItem from '@theme/TabItem';
 2. Set **Project name** to `AI-Integrations` and choose a **Location**.
 3. Under **What do you want to build?**, keep **Agentic Integration** selected.
 4. Set **Agentic integration name** to `HotelFinder`.
-5. Select **Create Agentic Integration**.
+5. Select **Create**.
 
 <ThemedImage
     alt="Create a Project form with Project name set to AI-Integrations, the Agentic Integration option selected, and Agentic integration name set to HotelFinder"
@@ -57,18 +57,29 @@ The integration opens with the Choreo Agent Builder Copilot, which asks **What s
     }}
 />
 
-2. In the **Add Agent** dialog, select **Create Agent** under **Create New**.
+2. In the **Add Agent** dialog, select **Agent** under **Create New Agent**.
 
 <ThemedImage
-    alt="Add Agent dialog showing the Create Agent, Create Durable Agent, and Create Agent Definition options, and a list of pre-built agents"
+    alt="Add Agent dialog showing the Agent and Durable Agent options under Create New Agent, and Browse Agent Definitions under Start from a Definition"
     sources={{
         light: useBaseUrl('/img/genai/getting-started/build-a-hotel-finder-agent-v1.0/03-add-agent-v1.0.png'),
         dark: useBaseUrl('/img/genai/getting-started/build-a-hotel-finder-agent-v1.0/03-add-agent-v1.0.png'),
     }}
 />
 
-3. Set **Role** to `HotelFinderAssistant`.
-4. Set **Instructions** to:
+3. Set **Agent Name** to `HotelFinderAssistant`.
+4. Keep the model as the **Default Choreo Model Provider**, and leave the remaining agent settings at their defaults.
+5. Set **Role** to `HotelFinderAssistant`.
+
+<ThemedImage
+    alt="Create Agent form with Agent Name set to HotelFinderAssistant, Model set to Default Choreo Model Provider, and Role set to HotelFinderAssistant"
+    sources={{
+        light: useBaseUrl('/img/genai/getting-started/build-a-hotel-finder-agent-v1.0/04-create-agent-v1.0.png'),
+        dark: useBaseUrl('/img/genai/getting-started/build-a-hotel-finder-agent-v1.0/04-create-agent-v1.0.png'),
+    }}
+/>
+
+6. Set **Instructions** to:
 
    ```plain
    You are a friendly hotel finder assistant.
@@ -85,20 +96,10 @@ The integration opens with the Choreo Agent Builder Copilot, which asks **What s
    - Show hotels clearly with price, rating, and key amenities.
    ```
 
-<ThemedImage
-    alt="Create Agent form with Role set to HotelFinderAssistant and the hotel finder instructions filled in"
-    sources={{
-        light: useBaseUrl('/img/genai/getting-started/build-a-hotel-finder-agent-v1.0/04-create-agent-v1.0.png'),
-        dark: useBaseUrl('/img/genai/getting-started/build-a-hotel-finder-agent-v1.0/04-create-agent-v1.0.png'),
-    }}
-/>
-
-5. Keep the model as the **Default Choreo Model Provider**, and leave the remaining agent settings at their defaults.
-6. Set **Agent Name** to `HotelFinderAssistant`.
 7. Select **Create Agent**.
 
 <ThemedImage
-    alt="Bottom of the Create Agent form with Agent Name set to HotelFinderAssistant and the Create Agent button"
+    alt="Bottom of the Create Agent form with the hotel finder instructions and the Create Agent button"
     sources={{
         light: useBaseUrl('/img/genai/getting-started/build-a-hotel-finder-agent-v1.0/05-name-agent-v1.0.png'),
         dark: useBaseUrl('/img/genai/getting-started/build-a-hotel-finder-agent-v1.0/05-name-agent-v1.0.png'),
@@ -131,7 +132,7 @@ The agent canvas for `HotelFinderAssistant` opens. The **AI Agent** node is conn
 2. In the **Add Tool** panel, select **Create Custom Tool**.
 
 <ThemedImage
-    alt="Add Tool panel listing Use Connection, Use Function, Use Agent, Use MCP Server, Use Knowledge Base, and Create Custom Tool"
+    alt="Add Tool panel listing Use Connector, Use Function, Use Agent, Use MCP Server, Use Knowledge Base, and Create Custom Tool"
     sources={{
         light: useBaseUrl('/img/genai/getting-started/build-a-hotel-finder-agent-v1.0/07-add-tool-panel-v1.0.png'),
         dark: useBaseUrl('/img/genai/getting-started/build-a-hotel-finder-agent-v1.0/07-add-tool-panel-v1.0.png'),
@@ -385,7 +386,7 @@ This creates an **AI Agent Services** entry point with a `POST chat` resource an
 The agent calls `searchHotels` and returns the matching Paris options (`Grand Plaza Hotel` and `City Center Inn`, not `Luxury Suites`, which is in New York). Continue the conversation in the same chat session to check availability.
 
 <ThemedImage
-    alt="Chat Agent Service flow for the chat resource next to the Agent Chat panel, where the user asks for hotels in Paris and the agent responds with Grand Plaza Hotel and City Center Inn and asks for check-in and check-out dates"
+    alt="HotelFinderAssistant agent canvas next to the Agent Chat panel, where the user asks for hotels in Paris and the agent responds with Grand Plaza Hotel and City Center Inn and asks whether to check availability"
     sources={{
         light: useBaseUrl('/img/genai/getting-started/build-a-hotel-finder-agent-v1.0/21-run-and-test-v1.0.png'),
         dark: useBaseUrl('/img/genai/getting-started/build-a-hotel-finder-agent-v1.0/21-run-and-test-v1.0.png'),

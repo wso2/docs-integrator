@@ -83,7 +83,7 @@ In this section, you will create the agentic integration and configure the AI ag
 2. Set **Project name** to `IT-Helpdesk` and choose a **Location**.
 3. Under **What do you want to build?**, keep **Agentic Integration** selected.
 4. Set **Agentic integration name** to `ITHelpdesk`.
-5. Select **Create Agentic Integration**.
+5. Select **Create**.
 
 <ThemedImage
     alt="Create a Project form with Project name set to IT-Helpdesk, the Agentic Integration option selected, and Agentic integration name set to ITHelpdesk"
@@ -148,10 +148,10 @@ The tool you add in Step 4 searches `kbArticles` by matching `tags` against the 
 <Tabs>
 <TabItem value="ui" label="Visual Designer" default>
 
-1. Under **Or start from scratch**, select **Add Agent**, then select **Create Agent** under **Create New**.
+1. Under **Or start from scratch**, select **Add Agent**, then select **Agent** under **Create New Agent**.
 
 <ThemedImage
-    alt="Add Agent dialog showing the Create Agent, Create Durable Agent, and Create Agent Definition options"
+    alt="Add Agent dialog showing the Agent and Durable Agent options under Create New Agent, and Browse Agent Definitions under Start from a Definition"
     sources={{
         light: useBaseUrl('/img/genai/tutorials/it-helpdesk-chatbot-v1.0/03-add-agent-v1.0.png'),
         dark: useBaseUrl('/img/genai/tutorials/it-helpdesk-chatbot-v1.0/03-add-agent-v1.0.png'),
@@ -159,6 +159,8 @@ The tool you add in Step 4 searches `kbArticles` by matching `tags` against the 
 />
 
 2. On the **Create Agent** form, set:
+   - **Agent Name** to `itHelpDeskAgent`.
+   - **Model** as **Default Choreo Model Provider**.
    - **Role** to `itHelpDesk`.
    - **Instructions** to:
 
@@ -173,17 +175,15 @@ The tool you add in Step 4 searches `kbArticles` by matching `tags` against the 
        - Remember previous conversations.
      ```
 
-   - **Model** as **Default Choreo Model Provider**.
-
 <ThemedImage
-    alt="Create Agent form with Role set to itHelpDesk, the helpdesk instructions filled in, and Model set to Default Choreo Model Provider"
+    alt="Create Agent form with Agent Name set to itHelpDeskAgent, Model set to Default Choreo Model Provider, Role set to itHelpDesk, and the helpdesk instructions filled in"
     sources={{
         light: useBaseUrl('/img/genai/tutorials/it-helpdesk-chatbot-v1.0/04-create-agent-v1.0.png'),
         dark: useBaseUrl('/img/genai/tutorials/it-helpdesk-chatbot-v1.0/04-create-agent-v1.0.png'),
     }}
 />
 
-3. Scroll down, set **Agent Name** to `itHelpDeskAgent`, and select **Create Agent**.
+3. Select **Create Agent**.
 
 The agent canvas opens. The **AI Agent** node is connected to the model provider, with **Add Trigger** on its left, **+ Add Memory** inside it, and **Add Tool** at its bottom-right corner.
 
@@ -228,7 +228,7 @@ Rules:
 1. Select **Add Tool** on the **AI Agent** node, then select **Create Custom Tool**.
 
 <ThemedImage
-    alt="Add Tool panel listing Use Connection, Use Function, Use Agent, Use MCP Server, Use Knowledge Base, and Create Custom Tool"
+    alt="Add Tool panel listing Use Connector, Use Function, Use Agent, Use MCP Server, Use Knowledge Base, and Create Custom Tool"
     sources={{
         light: useBaseUrl('/img/genai/tutorials/it-helpdesk-chatbot-v1.0/06-add-tool-panel-v1.0.png'),
         dark: useBaseUrl('/img/genai/tutorials/it-helpdesk-chatbot-v1.0/06-add-tool-panel-v1.0.png'),
@@ -539,7 +539,7 @@ service /it\-helpdesk on agentChatListener {
 4. Stop the integration, then run it again. Once it's back up, ask *"Do you remember my issue?"* in the same **Agent Chat** panel, which still uses the same session ID.
 
 <ThemedImage
-    alt="Agent Chat panel after the restart, with the agent answering that the VPN is not working and that the VPN client was already restarted"
+    alt="Agent Chat panel after the restart, with the earlier VPN conversation still shown and the agent answering Do you remember my issue? with: your issue is that your VPN is not working"
     sources={{
         light: useBaseUrl('/img/genai/tutorials/it-helpdesk-chatbot-v1.0/22-memory-after-restart-v1.0.png'),
         dark: useBaseUrl('/img/genai/tutorials/it-helpdesk-chatbot-v1.0/22-memory-after-restart-v1.0.png'),

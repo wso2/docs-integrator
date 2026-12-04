@@ -46,10 +46,10 @@ The agent receives customer messages over HTTP, reasons about which tool to call
 
 1. Open Choreo Agent Builder and create or open your project.
 2. On the project home page, under **Or start from scratch**, select **Add Agent**.
-3. In the **Add Agent** dialog, under **Create New**, select **Create Agent**.
+3. In the **Add Agent** dialog, under **Create New Agent**, select **Agent**.
 
 <ThemedImage
-    alt="The Add Agent dialog with Create Agent, Create Durable Agent, and Create Agent Definition under Create New, and a Pre-built Agents section with All, Project, and Organization filters and a search box"
+    alt="The Add Agent dialog with Agent and Durable Agent under Create New Agent, and Browse Agent Definitions under Start from a Definition"
     sources={{
         light: useBaseUrl('/img/genai/tutorials/customer-care-agent-mcp-v5.1/01-create-agent-1-v1.0.png'),
         dark: useBaseUrl('/img/genai/tutorials/customer-care-agent-mcp-v5.1/01-create-agent-1-v1.0.png'),
@@ -57,6 +57,8 @@ The agent receives customer messages over HTTP, reasons about which tool to call
 />
 
 4. In the **Create Agent** form, set:
+   - **Agent Name** to `CustomerCareAgent`.
+   - **Model** to **Default Choreo Model Provider**.
    - **Role** to `Customer Support Agent`.
    - **Instructions** to:
 
@@ -67,10 +69,8 @@ Always use the available tools to look up accurate information. Never guess.
 Keep responses friendly and concise. Include relevant IDs (order ID, return ID) in your responses.
 ```
 
-   - **Model** to **Default Choreo Model Provider**.
-
 <ThemedImage
-    alt="The Create Agent form with Role set to Customer Support Agent, the ShopEasy instructions in Instructions, and Model set to Default Choreo Model Provider"
+    alt="The Create Agent form with Agent Name set to CustomerCareAgent, Model set to Default Choreo Model Provider, Role set to Customer Support Agent, and the ShopEasy instructions in Instructions"
     sources={{
         light: useBaseUrl('/img/genai/tutorials/customer-care-agent-mcp-v5.1/02-create-agent-2-v1.0.png'),
         dark: useBaseUrl('/img/genai/tutorials/customer-care-agent-mcp-v5.1/02-create-agent-2-v1.0.png'),
@@ -83,11 +83,10 @@ Keep responses friendly and concise. Include relevant IDs (order ID, return ID) 
 `INFER_TOOL_COUNT` resolves to `max(number of tools, 10)`: at least 10 reasoning-action cycles, or more if the agent has more tools available. Once the MCP toolkit is attached in Step 2, this default already gives the agent enough room to reason, call a tool, and respond, without needing a manual override.
 :::
 
-6. Set **Agent Name** to `CustomerCareAgent`.
-7. Select **Create Agent**.
+6. Select **Create Agent**.
 
 <ThemedImage
-    alt="The lower part of the Create Agent form with Verbose (False), Tool Loading Strategy (NO_FILTER), Execute Tool Calls In Parallel (True), and Agent Credential at their defaults, Agent Name set to CustomerCareAgent, and the Create Agent button"
+    alt="The lower part of the Create Agent form with Maximum Iterations (INFER_TOOL_COUNT), Verbose (False), Tool Loading Strategy (NO_FILTER), Execute Tool Calls In Parallel (True), and Agent Credential at their defaults, and the Create Agent button"
     sources={{
         light: useBaseUrl('/img/genai/tutorials/customer-care-agent-mcp-v5.1/03-create-agent-3-v1.0.png'),
         dark: useBaseUrl('/img/genai/tutorials/customer-care-agent-mcp-v5.1/03-create-agent-3-v1.0.png'),
@@ -96,9 +95,9 @@ Keep responses friendly and concise. Include relevant IDs (order ID, return ID) 
 
 Choreo Agent Builder adds the `CustomerCareAgent` agent under **Agents** and opens the agent canvas, where the **AI Agent** node connects to the default Choreo model provider.
 
-8. Select **Add Trigger** to the left of the **AI Agent** node.
-9. In the **Add Trigger** dialog, under **Chat Channels**, select **Agent Chat**.
-10. Leave **Service Path** as `/customer-care-agent` and select **Create**.
+7. Select **Add Trigger** to the left of the **AI Agent** node.
+8. In the **Add Trigger** dialog, under **Chat Channels**, select **Agent Chat**.
+9. Leave **Service Path** as `/customer-care-agent` and select **Create**.
 
 The **Agent Chat** trigger connects to the **AI Agent** node, and an **AI Agent Services - /customer-care-agent** entry point with a `chat` resource appears under **Entry Points**. The **AI Agent** node has a **+ Add Memory** button and an **Add Tool** button at its bottom-right corner.
 
@@ -114,10 +113,10 @@ The **Agent Chat** trigger connects to the **AI Agent** node, and an **AI Agent 
 
 ### 2.1 Select the tool type
 
-Select **Add Tool** at the bottom-right corner of the **AI Agent** node. The **Add Tool** panel opens, listing **Use Connection**, **Use Function**, **Use Agent**, **Use MCP Server**, **Use Knowledge Base**, and **Create Custom Tool**. Select **Use MCP Server**.
+Select **Add Tool** at the bottom-right corner of the **AI Agent** node. The **Add Tool** panel opens, listing **Use Connector**, **Use Function**, **Use Agent**, **Use MCP Server**, **Use Knowledge Base**, and **Create Custom Tool**. Select **Use MCP Server**.
 
 <ThemedImage
-    alt="The Add Tool panel listing Use Connection, Use Function, Use Agent, Use MCP Server (highlighted), Use Knowledge Base, and Create Custom Tool, each with a short description"
+    alt="The Add Tool panel listing Use Connector, Use Function, Use Agent, Use MCP Server (highlighted), Use Knowledge Base, and Create Custom Tool, each with a short description"
     sources={{
         light: useBaseUrl('/img/genai/tutorials/customer-care-agent-mcp-v5.1/05-add-mcp-1-v1.0.png'),
         dark: useBaseUrl('/img/genai/tutorials/customer-care-agent-mcp-v5.1/05-add-mcp-1-v1.0.png'),
@@ -127,11 +126,11 @@ Select **Add Tool** at the bottom-right corner of the **AI Agent** node. The **A
 ### 2.2 Configure the server URL
 
 1. Select **Connect Manually**. (The other option, **Choreo Agent Manager**, lists MCP servers that your organization added to Choreo Agent Manager.)
-2. Set **Server Url** to `http://localhost:8080/mcp`.
+2. Set **ServerUrl** to `http://localhost:8080/mcp`.
 3. Leave **Requires Authentication** off.
 
 <ThemedImage
-    alt="The Add Tool - Use MCP Server panel with Server Url set to http://localhost:8080/mcp, Requires Authentication unchecked, Tools to Include set to All, a collapsed Advanced Configurations section, and Result set to aiMcpbasetoolkit"
+    alt="The Add Tool - Use MCP Server panel with ServerUrl set to http://localhost:8080/mcp, Requires Authentication unchecked, Tools to Include set to All, a collapsed Advanced Configurations section, and Result set to shopEasyMcpServer"
     sources={{
         light: useBaseUrl('/img/genai/tutorials/customer-care-agent-mcp-v5.1/06-add-mcp-2-v1.0.png'),
         dark: useBaseUrl('/img/genai/tutorials/customer-care-agent-mcp-v5.1/06-add-mcp-2-v1.0.png'),
@@ -140,12 +139,12 @@ Select **Add Tool** at the bottom-right corner of the **AI Agent** node. The **A
 
 The panel also shows **Tools to Include** (defaults to **All**) and a collapsed **Advanced Configurations** section. It holds **Info** (the MCP client identity sent to the server) and HTTP client options such as timeout, redirects, pooling, caching, compression, circuit breaker, retries, and TLS. Leave these at their defaults for this tutorial.
 
-4. Leave **Result** as the default `aiMcpbasetoolkit` and select **Save**.
+4. Leave **Result** as the default `shopEasyMcpServer` and select **Save**. Choreo Agent Builder fills in this name from the MCP server once you enter the URL.
 
-The MCP toolkit appears as `aiMcpbasetoolkit` attached to the agent node, connected by a dashed line, and a `McpToolKit` type is added under **Types** in the sidebar. The agent discovers the available tools from the server at startup.
+The MCP toolkit appears as **ShopEasy MCP Server** (the name the server reports) attached to the agent node, connected by a dashed line. The agent discovers the available tools from the server at startup.
 
 <ThemedImage
-    alt="The completed agent canvas with the Agent Chat trigger, the AI Agent node connected to the Default Choreo Model Provider, and aiMcpbasetoolkit attached to the AI Agent node by a dashed line"
+    alt="The completed agent canvas with the Agent Chat trigger, the AI Agent node connected to the Default Choreo Model Provider, and the ShopEasy MCP Server toolkit attached to the AI Agent node by a dashed line"
     sources={{
         light: useBaseUrl('/img/genai/tutorials/customer-care-agent-mcp-v5.1/07-add-mcp-3-v1.0.png'),
         dark: useBaseUrl('/img/genai/tutorials/customer-care-agent-mcp-v5.1/07-add-mcp-3-v1.0.png'),
@@ -157,7 +156,7 @@ The MCP toolkit appears as `aiMcpbasetoolkit` attached to the agent node, connec
 Make sure the ShopEasy MCP server is running, then select **Run**. Choreo Agent Builder compiles and starts the service, with progress shown in the integrated terminal.
 
 <ThemedImage
-    alt="The chat resource flow with Start, an agent:run node for CustomerCareAgent with an Open Agent button, and Return, above the integrated terminal showing bal run compiling customer_care and Running executable"
+    alt="The chat resource flow with Start, an agent:run node for CustomerCareAgent with an Open Agent button, and Return, above the integrated terminal showing bal run compiling customer_care_agent and Running executable"
     sources={{
         light: useBaseUrl('/img/genai/tutorials/customer-care-agent-mcp-v5.1/08-run-and-test-v1.0.png'),
         dark: useBaseUrl('/img/genai/tutorials/customer-care-agent-mcp-v5.1/08-run-and-test-v1.0.png'),
@@ -188,7 +187,7 @@ Try the following messages to exercise all three tools:
 **`connections.bal`** creates the MCP toolkit:
 
 ```ballerina
-final McpToolKit aiMcpbasetoolkit = check new ("http://localhost:8080/mcp");
+final ShopEasyMcpServerToolkit shopEasyMcpServer = check new ("http://localhost:8080/mcp");
 ```
 
 The model provider is initialized inline with `ai:getDefaultModelProvider()` in `agents.bal`, so no separate connection is needed for the default Choreo model provider.
@@ -197,7 +196,7 @@ The model provider is initialized inline with `ai:getDefaultModelProvider()` in 
 
 ```ballerina
 import ballerina/ai;
-import ballerina/mcp;
+import ballerina/mcp.v2 as mcpv2;
 
 final ai:Agent CustomerCareAgent = check new (
     systemPrompt = {
@@ -206,18 +205,19 @@ final ai:Agent CustomerCareAgent = check new (
 Help customers with product availability, order tracking, and return requests.
 Always use the available tools to look up accurate information. Never guess.
 Keep responses friendly and concise. Include relevant IDs (order ID, return ID) in your responses.`
-    }, model = check ai:getDefaultModelProvider(), tools = [aiMcpbasetoolkit]
+    }, model = check ai:getDefaultModelProvider(), tools = [shopEasyMcpServer]
 );
 
-isolated class McpToolKit {
+@display {label: "ShopEasy MCP Server"}
+isolated class ShopEasyMcpServerToolkit {
     *ai:McpBaseToolKit;
-    private final mcp:StreamableHttpClient mcpClient;
+    private final mcpv2:StreamableHttpClient mcpClient;
     private final readonly & ai:ToolConfig[] tools;
 
-    public isolated function init(string serverUrl, mcp:Implementation info = {name: "MCP", version: "1.0.0"},
-            *mcp:StreamableHttpClientTransportConfig config) returns ai:Error? {
+    public isolated function init(string serverUrl, mcpv2:Implementation info = {name: "MCP", version: "1.0.0"},
+            *mcpv2:StreamableHttpClientConfig config) returns ai:Error? {
         do {
-            self.mcpClient = check new mcp:StreamableHttpClient(serverUrl, config);
+            self.mcpClient = check new mcpv2:StreamableHttpClient(serverUrl, config);
             self.tools = check ai:getPermittedMcpToolConfigs(self.mcpClient, info, self.callTool).cloneReadOnly();
         } on fail error e {
             return error ai:Error("Failed to initialize MCP toolkit", e);
@@ -227,7 +227,7 @@ isolated class McpToolKit {
     public isolated function getTools() returns ai:ToolConfig[] => self.tools;
 
     @ai:AgentTool
-    public isolated function callTool(mcp:CallToolParams params) returns mcp:CallToolResult|error {
+    public isolated function callTool(mcpv2:CallToolParams params) returns mcpv2:CallToolResult|error {
         return self.mcpClient->callTool(params);
     }
 }
