@@ -63,6 +63,16 @@ const sidebars: SidebarsConfig = {
         },
         {
           type: 'category',
+          label: 'Amadeus Flight Create Orders',
+          link: { type: 'doc', id: 'catalog/ecommerce/amadeus.flightcreateorders/overview' },
+          items: [
+            'catalog/ecommerce/amadeus.flightcreateorders/setup-guide',
+            'catalog/ecommerce/amadeus.flightcreateorders/action-reference',
+            'catalog/ecommerce/amadeus.flightcreateorders/example',
+          ],
+        },
+        {
+          type: 'category',
           label: 'AMP',
           link: { type: 'doc', id: 'catalog/developer-tools/amp/connector-overview' },
           items: [
