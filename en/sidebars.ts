@@ -337,6 +337,16 @@ const sidebars: SidebarsConfig = {
         },
         {
           type: 'category',
+          label: 'Bitly',
+          link: { type: 'doc', id: 'catalog/marketing-social/bitly/overview' },
+          items: [
+            'catalog/marketing-social/bitly/setup-guide',
+            'catalog/marketing-social/bitly/action-reference',
+            'catalog/marketing-social/bitly/example',
+          ],
+        },
+        {
+          type: 'category',
           label: 'Box',
           link: { type: 'doc', id: 'catalog/storage-file/box/overview' },
           items: [
