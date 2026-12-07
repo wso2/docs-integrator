@@ -444,6 +444,16 @@ const sidebars: SidebarsConfig = {
         },
         {
           type: 'category',
+          label: 'eBay Analytics',
+          link: { type: 'doc', id: 'catalog/ecommerce/ebay.analytics/overview' },
+          items: [
+            'catalog/ecommerce/ebay.analytics/setup-guide',
+            'catalog/ecommerce/ebay.analytics/action-reference',
+            'catalog/ecommerce/ebay.analytics/example',
+          ],
+        },
+        {
+          type: 'category',
           label: 'eBay Finances',
           link: { type: 'doc', id: 'catalog/finance-accounting/ebay.finances/overview' },
           items: [
