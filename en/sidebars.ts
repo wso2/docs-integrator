@@ -347,6 +347,16 @@ const sidebars: SidebarsConfig = {
         },
         {
           type: 'category',
+          label: 'Botify',
+          link: { type: 'doc', id: 'catalog/marketing-social/botify/overview' },
+          items: [
+            'catalog/marketing-social/botify/setup-guide',
+            'catalog/marketing-social/botify/action-reference',
+            'catalog/marketing-social/botify/example',
+          ],
+        },
+        {
+          type: 'category',
           label: 'Box',
           link: { type: 'doc', id: 'catalog/storage-file/box/overview' },
           items: [
