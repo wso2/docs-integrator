@@ -444,6 +444,16 @@ const sidebars: SidebarsConfig = {
         },
         {
           type: 'category',
+          label: 'eBay Finances',
+          link: { type: 'doc', id: 'catalog/finance-accounting/ebay.finances/overview' },
+          items: [
+            'catalog/finance-accounting/ebay.finances/setup-guide',
+            'catalog/finance-accounting/ebay.finances/action-reference',
+            'catalog/finance-accounting/ebay.finances/example',
+          ],
+        },
+        {
+          type: 'category',
           label: 'Elastic Cloud',
           link: { type: 'doc', id: 'catalog/cloud-infrastructure/elastic.elasticcloud/elastic-cloud-connector-overview' },
           items: [
