@@ -2326,6 +2326,16 @@ const sidebars: SidebarsConfig = {
         },
         {
           type: 'category',
+          label: 'Virus Scan',
+          link: { type: 'doc', id: 'catalog/security-identity/cloudmersive.virusscan/overview' },
+          items: [
+            'catalog/security-identity/cloudmersive.virusscan/setup-guide',
+            'catalog/security-identity/cloudmersive.virusscan/action-reference',
+            'catalog/security-identity/cloudmersive.virusscan/example',
+          ],
+        },
+        {
+          type: 'category',
           label: 'WSO2 APIM Catalog',
           link: { type: 'doc', id: 'catalog/developer-tools/wso2.apim.catalog/apim-catalog-connector-overview' },
           items: [
