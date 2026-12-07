@@ -1037,6 +1037,16 @@ const sidebars: SidebarsConfig = {
         },
         {
           type: 'category',
+          label: 'Karbon',
+          link: { type: 'doc', id: 'catalog/erp-business/karbon/overview' },
+          items: [
+            'catalog/erp-business/karbon/setup-guide',
+            'catalog/erp-business/karbon/action-reference',
+            'catalog/erp-business/karbon/example',
+          ],
+        },
+        {
+          type: 'category',
           label: 'Mailchimp Marketing',
           link: { type: 'doc', id: 'catalog/marketing-social/mailchimp.marketing/mailchimp-marketing-connector-overview' },
           items: [
