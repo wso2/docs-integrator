@@ -102,6 +102,16 @@ const sidebars: SidebarsConfig = {
         },
         {
           type: 'category',
+          label: 'Reckon One',
+          link: { type: 'doc', id: 'catalog/finance-accounting/reckon.one/overview' },
+          items: [
+            'catalog/finance-accounting/reckon.one/setup-guide',
+            'catalog/finance-accounting/reckon.one/action-reference',
+            'catalog/finance-accounting/reckon.one/example',
+          ],
+        },
+        {
+          type: 'category',
           label: 'Apideck Proxy',
           link: { type: 'doc', id: 'catalog/developer-tools/apideck.proxy/overview' },
           items: [
