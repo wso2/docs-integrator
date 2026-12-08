@@ -14,7 +14,7 @@ You can deploy your agents to Choreo Agent Manager directly from Choreo Agent Bu
 :::info Prerequisites
 - Access to a Choreo Agent Manager instance: its console URL and an account that can sign in to it.
 - A project with an agentic integration that has something to run, such as an [agent](../../develop-and-test/integration-artifacts/agents/create-an-agent.md) with a trigger.
-- The project published to a GitHub repository. Agent Manager builds from GitHub, so it needs your code there. To publish a project, see steps 5a–5e in [Deploy to Choreo Cloud](../deploy-to-choreo-cloud/deploy-to-choreo-cloud.md#deploy-an-agentic-integration).
+- The project published to a GitHub repository. Agent Manager builds from GitHub, so it needs your code there. To publish a project, see step 6 (**Push to GitHub**) in [Deploy to Choreo Cloud](../deploy-to-choreo-cloud/deploy-to-choreo-cloud.md#deploy-an-agentic-integration).
 :::
 
 ## Connect to Agent Manager
