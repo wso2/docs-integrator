@@ -21,10 +21,10 @@ In Choreo Agent Builder, you first create an agent, then decide how it's called:
 ## Create an agent
 
 1. Open the **Add Agent** dialog. Select **Add Agent** on your agentic integration's overview, or select the **Add Agent** action on the **Agents** node in the Choreo Agent Builder side bar.
-2. Under **Create New**, select **Create Agent**.
+2. Under **Create New Agent**, select **Agent**.
 
     <ThemedImage
-        alt="The Add Agent dialog with the Create Agent option highlighted, next to Create Durable Agent, Create Agent Definition, and the Pre-built Agents section."
+        alt="The Add Agent dialog with the Agent option highlighted under Create New Agent, above Durable Agent and Browse Agent Definitions."
         sources={{
             light: useBaseUrl('/img/genai/develop/agents/create-an-agent/01-add-agent-dialog-v1.0.png'),
             dark: useBaseUrl('/img/genai/develop/agents/create-an-agent/01-add-agent-dialog-v1.0.png'),
@@ -33,45 +33,36 @@ In Choreo Agent Builder, you first create an agent, then decide how it's called:
 
     To create a reusable agent definition or use a pre-built agent instead, see [Create an Agent Definition](definitions/definitions.md).
 
-3. Configure the agent's role, instructions, and model:
+3. Configure the agent's name, model, role, and instructions:
 
     | Field | Required | Description |
     |---|---|---|
+    | **Agent Name** | Yes | An identifier for the agent, such as `orderAssistant`. It starts as `aiAgent`. |
+    | **Model** | Yes | The model used by the agent. Keep **Default Choreo Model Provider**, select another model provider, or select **Create New Model Provider**. |
     | **Role** | Yes | Defines the agent's primary function, for example `Order Assistant`. |
     | **Instructions** | Yes | Detailed instructions for the agent. |
-    | **Model** | Yes | The model used by the agent. Keep **Default Choreo Model Provider**, select another model provider, or select **Create New Model Provider**. |
 
     <ThemedImage
-        alt="The empty Create Agent form with Role, Instructions, Model set to Default Choreo Model Provider, a collapsed Advanced Configurations section, and the Agent Name field."
+        alt="The empty Create Agent form with Agent Name set to aiAgent, Model set to Default Choreo Model Provider, and empty Role and Instructions fields."
         sources={{
             light: useBaseUrl('/img/genai/develop/agents/create-an-agent/02-create-agent-form-empty-v1.0.png'),
             dark: useBaseUrl('/img/genai/develop/agents/create-an-agent/02-create-agent-form-empty-v1.0.png'),
         }}
     />
 
-4. Fill in **Role** and **Instructions**, and leave **Model** as **Default Choreo Model Provider**.
+4. Set **Agent Name** to `orderAssistant`, leave **Model** as **Default Choreo Model Provider**, and fill in **Role** and **Instructions**.
 
     <ThemedImage
-        alt="The Create Agent form with Role set to Order Assistant, Instructions filled in, and Model set to Default Choreo Model Provider."
+        alt="The Create Agent form with Agent Name set to orderAssistant, Model set to Default Choreo Model Provider, Role set to Order Assistant, and Instructions filled in."
         sources={{
             light: useBaseUrl('/img/genai/develop/agents/create-an-agent/03-create-agent-form-filled-v1.0.png'),
             dark: useBaseUrl('/img/genai/develop/agents/create-an-agent/03-create-agent-form-filled-v1.0.png'),
         }}
     />
 
-5. Optionally, expand **Advanced Configurations** to change how the agent runs, such as its maximum iterations or tool loading strategy. See [Advanced configuration](#advanced-configuration).
+5. Select **Create Agent**.
 
-    <ThemedImage
-        alt="The Create Agent form scrolled to Advanced Configurations, showing Maximum Iterations, Verbose, Tool Loading Strategy, Execute Tool Calls In Parallel, and Agent Credential."
-        sources={{
-            light: useBaseUrl('/img/genai/develop/agents/create-an-agent/04-create-agent-form-advanced-v1.0.png'),
-            dark: useBaseUrl('/img/genai/develop/agents/create-an-agent/04-create-agent-form-advanced-v1.0.png'),
-        }}
-    />
-
-6. Set **Agent Name**, an identifier such as `orderAssistant`, then select **Create Agent**.
-
-The agent appears under **Agents** in the side bar, and its canvas opens.
+The agent appears under **Agents** in the side bar, and its canvas opens. To change advanced settings such as the maximum iterations or tool loading strategy, select the **AI Agent** node on the canvas. See [Advanced configuration](#advanced-configuration).
 
 <Tabs>
 <TabItem value="ui" label="Visual Designer" default>
@@ -117,7 +108,7 @@ Connect the agent to an **Agent Chat** trigger to call it over HTTP and chat wit
 2. Under **Chat Channels**, select **Agent Chat**.
 
     <ThemedImage
-        alt="The Add Trigger dialog for orderAssistant listing Chat Channels (Agent Chat, Google Chat, Telegram, WhatsApp Business), API Endpoints (HTTP), and Event Sources."
+        alt="The Add Trigger dialog for orderAssistant listing Chat Channels (Agent Chat, Voice Chat, Google Chat, Telegram, WhatsApp Business), API Endpoints (HTTP), Agent-to-Agent (A2A), AI Platforms (Choreo Agent Manager, Amazon Bedrock AgentCore, Microsoft Foundry), and Event Sources."
         sources={{
             light: useBaseUrl('/img/genai/develop/agents/create-an-agent/06-add-trigger-dialog-v1.0.png'),
             dark: useBaseUrl('/img/genai/develop/agents/create-an-agent/06-add-trigger-dialog-v1.0.png'),
@@ -146,7 +137,7 @@ Choreo Agent Builder generates the following:
 The trigger appears on the left of the agent canvas, and under **Entry Points** in the side bar. An agent can have more than one trigger. In the following example, `orderAssistant` is also called from an HTTP trigger on `/orders`.
 
 <ThemedImage
-    alt="The orderAssistant agent canvas with two triggers on the left, an Agent Chat trigger on /order-assistant and an HTTP Service trigger on /orders, both connected to the AI Agent node."
+    alt="The orderAssistant agent canvas with two triggers on the left, an Agent Chat trigger on /order-assistant and an HTTP Service trigger on POST /orders, each with a Try-It link, both connected to the AI Agent node."
     sources={{
         light: useBaseUrl('/img/genai/develop/agents/create-an-agent/08-agent-canvas-with-triggers-v1.0.png'),
         dark: useBaseUrl('/img/genai/develop/agents/create-an-agent/08-agent-canvas-with-triggers-v1.0.png'),

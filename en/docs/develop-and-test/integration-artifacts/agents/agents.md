@@ -34,7 +34,7 @@ In Choreo Agent Builder, you design agents visually inside an agentic integratio
 Open the **Add Agent** dialog from the **Add Agent** button on your agentic integration's overview, or from the **Add Agent** action on the **Agents** node in the Choreo Agent Builder side bar.
 
 <ThemedImage
-    alt="The Add Agent dialog with Create Agent, Create Durable Agent, and Create Agent Definition under Create New, and a Pre-built Agents section with All, Project, and Organization filters."
+    alt="The Add Agent dialog with Agent and Durable Agent under Create New Agent, and Browse Agent Definitions under Start from a Definition."
     sources={{
         light: useBaseUrl('/img/genai/develop/agents/01-add-agent-dialog-v1.0.png'),
         dark: useBaseUrl('/img/genai/develop/agents/01-add-agent-dialog-v1.0.png'),
@@ -43,10 +43,10 @@ Open the **Add Agent** dialog from the **Add Agent** button on your agentic inte
 
 | You want | Use | You get |
 |---|---|---|
-| An agent for this agentic integration | **Add Agent** → **Create Agent** | A single agent instance |
-| An agent that can wait days for a person or an event and resume after a restart | **Add Agent** → **Create Durable Agent** | An agent that runs as a durable workflow |
-| An agent reused across agentic integrations or projects | **Add Agent** → **Create Agent Definition** | A reusable template that you can share |
-| An agent someone has already built | **Add Agent** → **Pre-built Agents** | An instance of an existing definition |
+| An agent for this agentic integration | **Add Agent** → **Agent** | A single agent instance |
+| An agent that can wait days for a person or an event and resume after a restart | **Add Agent** → **Durable Agent** | An agent that runs as a durable workflow |
+| An agent reused across agentic integrations or projects | **Add Agent** → **Browse Agent Definitions** → **New Agent Definition** | A reusable template that you can share |
+| An agent someone has already built | **Add Agent** → **Browse Agent Definitions** | An instance of an existing definition |
 
 The last two are covered in [Create an Agent Definition](definitions/definitions.md). For a durable agent, see [Build a Durable Agent](../../../get-started/quickstarts/build-durable-agent.md).
 
@@ -56,8 +56,10 @@ An agent runs when a trigger calls it. On the agent canvas, click **Add Trigger*
 
 | Trigger group | What it does | Options |
 |---|---|---|
-| **Chat Channels** | Incoming messages are passed to the agent, and its reply is sent back. | Agent Chat, Google Chat, Telegram, WhatsApp Business |
+| **Chat Channels** | Incoming messages are passed to the agent, and its reply is sent back. | Agent Chat, Voice Chat, Google Chat, Telegram, WhatsApp Business |
 | **API Endpoints** | Exposes the agent at a URL. A caller sends a request and gets the agent's answer back. | HTTP |
+| **Agent-to-Agent** | Lets other agents call this agent over the A2A protocol. | A2A |
+| **AI Platforms** | Runs the agent as a hosted agent on an AI platform. | Choreo Agent Manager, Amazon Bedrock AgentCore, Microsoft Foundry |
 | **Event Sources** | Runs the agent when something happens in another system. | For example Kafka, RabbitMQ, AWS SQS, Salesforce, GitHub |
 | **File Sources** | Runs the agent when a file becomes available in a location. | Azure Files, FTP / SFTP, Local Files, SMB |
 
@@ -73,7 +75,7 @@ Select an agent under **Agents** in the side bar, or on the agentic integration'
 - **Add Tool** below the model provider, and the tools the agent can call
 
 <ThemedImage
-    alt="The agent canvas for supportAgent, showing an Agent Chat trigger on /support-agent connected to the AI Agent node, which has an Add Memory button and the agent's role and instructions, and is connected to the Default Choreo Model Provider. Add Trigger and Add Tool buttons sit beside the node, and Evaluations and Tracing: Off buttons are at the top right."
+    alt="The agent canvas for supportAgent, showing an Agent Chat trigger on /support-agent, with a Try-It link, connected to the AI Agent node, which has an Add Memory button and the agent's role and instructions, and is connected to the Default Choreo Model Provider. Add Trigger and Add Tool buttons sit beside the node, and Evaluations and Tracing: Off buttons are at the top right."
     sources={{
         light: useBaseUrl('/img/genai/develop/agents/02-agent-flow-canvas-v1.0.png'),
         dark: useBaseUrl('/img/genai/develop/agents/02-agent-flow-canvas-v1.0.png'),
@@ -97,6 +99,8 @@ To chat with an agent that has an **Agent Chat** trigger:
 1. On the agent canvas, click the **Agent Chat** trigger. This opens the **Chat Agent Service** view, where the agent runs between **Start** and **Return**.
 2. Click **Chat** at the top right.
 3. If the agentic integration isn't running yet, Choreo Agent Builder asks whether to run it. Select **Run Integration**.
+
+As a shortcut, select **Try-It** under the **Agent Chat** trigger on the agent canvas. This runs the agentic integration and opens the chat in one step.
 
 The **Agent Chat** panel opens next to the canvas. Send a message to see the agent's reply.
 

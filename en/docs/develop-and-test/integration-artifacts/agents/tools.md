@@ -32,7 +32,7 @@ To add a tool to an agent, select **Add Tool** on the agent canvas. It sits belo
 This opens the **Add Tool** panel, where you choose how to add capabilities to the agent.
 
 <ThemedImage
-    alt="The Add Tool panel listing Use Connection, Use Function, Use Agent, Use MCP Server, Use Knowledge Base, and Create Custom Tool, each with a one-line description."
+    alt="The Add Tool panel listing Use Connector, Use Function, Use Agent, Use MCP Server, Use Knowledge Base, and Create Custom Tool, each with a one-line description."
     sources={{
         light: useBaseUrl('/img/genai/develop/agents/tools/02-add-tool-panel-v1.0.png'),
         dark: useBaseUrl('/img/genai/develop/agents/tools/02-add-tool-panel-v1.0.png'),
@@ -44,7 +44,7 @@ The following options are available:
 | Option | Description |
 |---|---|
 | **Create Custom Tool** | Define a new tool by specifying its name, description, parameters, and return type, then implement its logic. |
-| **Use Connection** | Call an action on an HTTP client, database, message broker, or SaaS connector such as Salesforce or GitHub. Pick a connector, choose the action, then point it at a connection. |
+| **Use Connector** | Call an action on an HTTP client, database, message broker, or SaaS connector such as Salesforce or GitHub. Pick a connector, choose the action, then point it at a connection. |
 | **Use Function** | Turn a function from your agentic integration, or one from a library, into a tool. |
 | **Use Agent** | Delegate to another agent, wrapped as a tool, so this agent can hand off requests and use the response. |
 | **Use MCP Server** | Connect to tools hosted on an MCP server, either one your organization added to Choreo Agent Manager or any server you connect to manually. |
@@ -98,10 +98,10 @@ isolated function getOrderStatus(string orderId) returns string {
 
 ## 2. Use connection
 
-Selecting **Use Connection** opens the **Add Tool - Use Connection** panel. Pick an existing connection, or pick a connector to browse its actions.
+Selecting **Use Connector** opens the **Add Tool - Use Connector** panel. Pick a connector to browse its actions.
 
 <ThemedImage
-    alt="The Add Tool - Use Connection panel with a search box, an All Categories dropdown, and the Popular category listing connectors such as HTTP, Salesforce, SAP, and Snowflake."
+    alt="The Add Tool - Use Connector panel with a search box, an All Categories dropdown, and the Popular category listing connectors such as HTTP, Salesforce, SAP, and Snowflake."
     sources={{
         light: useBaseUrl('/img/genai/develop/agents/tools/03-use-connection-popular-v1.0.png'),
         dark: useBaseUrl('/img/genai/develop/agents/tools/03-use-connection-popular-v1.0.png'),
@@ -119,7 +119,7 @@ The panel provides the following options for finding a connector:
 Choosing a category from the **All Categories** dropdown filters the list to show only the connectors in that category.
 
 <ThemedImage
-    alt="The Add Tool - Use Connection panel filtered to the Network category, listing connectors such as HTTP, GraphQL, and WebSocket."
+    alt="The Add Tool - Use Connector panel filtered to the Network category, listing connectors such as HTTP, GraphQL, and WebSocket."
     sources={{
         light: useBaseUrl('/img/genai/develop/agents/tools/04-use-connection-category-v1.0.png'),
         dark: useBaseUrl('/img/genai/develop/agents/tools/04-use-connection-category-v1.0.png'),
@@ -131,7 +131,7 @@ Choosing a category from the **All Categories** dropdown filters the list to sho
 After selecting a connector, Choreo Agent Builder lists its available actions:
 
 <ThemedImage
-    alt="The Add Tool - Use Connection panel showing the HTTP connector's actions, including Delete, Execute, Forward, and Get, each with a short description."
+    alt="The Add Tool - Use Connector panel showing the HTTP connector's actions, including Delete, Execute, Forward, and Get, each with a short description."
     sources={{
         light: useBaseUrl('/img/genai/develop/agents/tools/05-use-connection-actions-v1.0.png'),
         dark: useBaseUrl('/img/genai/develop/agents/tools/05-use-connection-actions-v1.0.png'),
@@ -165,7 +165,7 @@ Select **Save Tool** to add it. Use this option when a suitable connector alread
 Selecting **Use Function** opens the **Add Tool - Use Function** panel. Pick a function from your agentic integration or from a library, and the function becomes the tool.
 
 <ThemedImage
-    alt="The Add Tool - Use Function panel with a Search functions box, Within Project expanded to show the current integration and a Create Function action, a collapsed Standard Library section, and Extended Library expanded to show functions grouped by module."
+    alt="The Add Tool - Use Function panel with a Search functions box, Within Project expanded to show the current integration and a Create Function action, collapsed Agent Tools and Standard Library sections, and Extended Library expanded to show functions grouped by module."
     sources={{
         light: useBaseUrl('/img/genai/develop/agents/tools/07-use-function-panel-v1.0.png'),
         dark: useBaseUrl('/img/genai/develop/agents/tools/07-use-function-panel-v1.0.png'),
@@ -187,10 +187,11 @@ The panel provides the following sections for selecting a function:
 | Section | Description |
 |---|---|
 | **Within Project** | Functions defined in your agentic integration. Select **+ Create Function** to author a new one. |
+| **Agent Tools** | Agent tools already defined in your project, such as a custom tool you created earlier, grouped by integration. |
 | **Standard Library** | Ballerina standard library functions, grouped by module (for example `regex`, `yaml`, `test`). |
 | **Extended Library** | Functions from connector modules available to the project, grouped by module name. |
 
-Use **Search functions** to find a function by name across all three sections. Selecting a function opens its tool configuration:
+Use **Search functions** to find a function by name across all sections. Selecting a function opens its tool configuration:
 
 <ThemedImage
     alt="Tool configuration for the regex module's matches function, with Tool Name set to matchesTool, a Description prefilled from the function's documentation, a Requires Approval checkbox, collapsed Inputs and Mapping, OAuth Client Configuration, and Result Type sections, and a Save Tool button."
@@ -239,7 +240,7 @@ Selecting **Use MCP Server** offers two ways to add MCP tools:
 Selecting **Connect Manually** opens the MCP server configuration:
 
 <ThemedImage
-    alt="The Connect Manually form with Server Url, Requires Authentication, Tools to Include set to All, a collapsed Advanced Configurations section, and Result set to aiMcpbasetoolkit."
+    alt="The Connect Manually form with ServerUrl, Requires Authentication, Tools to Include set to All, a collapsed Advanced Configurations section, and Result set to aiMcpbasetoolkit."
     sources={{
         light: useBaseUrl('/img/genai/develop/agents/tools/11-mcp-connect-manually-v1.0.png'),
         dark: useBaseUrl('/img/genai/develop/agents/tools/11-mcp-connect-manually-v1.0.png'),
@@ -248,7 +249,7 @@ Selecting **Connect Manually** opens the MCP server configuration:
 
 | Field | Description |
 |---|---|
-| **Server Url** | The MCP endpoint URL, for example `http://localhost:9090/mcp` or `https://mcp.example.com`. |
+| **ServerUrl** | The MCP endpoint URL, for example `http://localhost:9090/mcp` or `https://mcp.example.com`. |
 | **Requires Authentication** | Enable this option if the server requires authentication, then configure the required authentication settings. |
 | **Tools to Include** | Select `All` to expose every tool advertised by the server, or choose a specific subset of tools by name. |
 | **Advanced Configurations** | Additional [HTTP client configurations](product://connectors/catalog/network-protocols/http/action-reference#client). |
@@ -263,7 +264,7 @@ After saving, every tool exposed by the MCP server, or every tool selected in **
 Selecting **Use Knowledge Base** opens the **Add Tool - Use Knowledge Base** panel. Pick an existing knowledge base, or a knowledge base type to browse its actions.
 
 <ThemedImage
-    alt="The Add Tool - Use Knowledge Base panel listing the knowledge base types Vector Knowledge Base, Azure AI Search Knowledge Base, and Choreo Cloud Knowledge Base."
+    alt="The Add Tool - Use Knowledge Base panel listing the knowledge base types Vector Knowledge Base, Bedrock Knowledge Bases, Azure AI Search Knowledge Base, and Choreo Cloud Knowledge Base."
     sources={{
         light: useBaseUrl('/img/genai/develop/agents/tools/12-use-knowledge-base-v1.0.png'),
         dark: useBaseUrl('/img/genai/develop/agents/tools/12-use-knowledge-base-v1.0.png'),
@@ -307,7 +308,7 @@ Write the description for the LLM, not for a developer:
 - **Mention side effects,** such as "Issues a real refund. It can't be undone." This also helps reviewers decide on [gated tools](human-in-the-loop/gate-tools-for-approval.md).
 - **Use a clear tool name,** such as `getOrderStatus` rather than `getTool`. The name is also sent to the LLM.
 
-**Edit prefilled descriptions.** For **Use Connection** and **Use Function**, Choreo Agent Builder prefills **Tool Name** and **Description** from the connector or function documentation. That text describes the API, not your use case. For example, the HTTP connector's **get** action is prefilled with "Retrieve a representation of a specified resource from an HTTP endpoint.", which doesn't tell the agent when to call it. Replace it before you select **Save Tool**. To change an existing tool, select its node and then **Configure**.
+**Edit prefilled descriptions.** For **Use Connector** and **Use Function**, Choreo Agent Builder prefills **Tool Name** and **Description** from the connector or function documentation. That text describes the API, not your use case. For example, the HTTP connector's **get** action is prefilled with "Retrieve a representation of a specified resource from an HTTP endpoint.", which doesn't tell the agent when to call it. Replace it before you select **Save Tool**. To change an existing tool, select its node and then **Configure**.
 
 | | Description |
 |---|---|

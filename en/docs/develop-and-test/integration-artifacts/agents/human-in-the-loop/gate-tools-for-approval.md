@@ -56,7 +56,7 @@ Gating is configured on the tool, not on the agent.
 3. In the tool configuration panel, select **Requires Approval**.
 
     <ThemedImage
-        alt="The Create Custom Tool panel for a refundOrder tool with orderId and amount parameters, with Requires Approval selected and the Approval Function field shown below it."
+        alt="The Create Custom Tool panel for a refundOrder tool with orderId and amount parameters, with Requires Approval selected and the Approval Function section, with an Add Approval Function link, shown below it."
         sources={{
             light: useBaseUrl('/img/genai/develop/agents/gated-tools/02-required-approval-field-v1.0.png'),
             dark: useBaseUrl('/img/genai/develop/agents/gated-tools/02-required-approval-field-v1.0.png'),
@@ -87,7 +87,7 @@ Gating is configured on the tool, not on the agent.
 | Tool option | Supports Requires Approval |
 |---|---|
 | **Create Custom Tool** | Yes |
-| **Use Connection** | Yes |
+| **Use Connector** | Yes |
 | **Use Function** | Yes |
 | **Use Agent** | Yes |
 | **Use MCP Server** | No |
@@ -99,12 +99,12 @@ Tools discovered from an MCP server are generated from the remote server's tool 
 Gating every call to a tool is often stricter than you need. A refund of 5 USD and a refund of 5000 USD are the same tool call, but only one of them needs a person's attention. **Approval Function** lets you decide for each call, based on the arguments the agent proposes.
 
 1. Select **Requires Approval**.
-2. Set **Approval Function**. Pick a compatible function from your agentic integration, or type a new name to create one. A compatible function takes the same parameters as the tool it gates and returns `boolean`, and the picker lists only functions that match.
+2. Under **Approval Function**, select **+ Add Approval Function**. In the **New Approval Function** form, keep the generated **Function Name** or change it, and select **Add**. The function takes the same parameters as the tool it gates and returns `boolean`.
 
-    Typing a new name has Choreo Agent Builder generate a function with the correct signature and a placeholder body that always requires approval.
+    Choreo Agent Builder generates a function with the correct signature and a placeholder body that always requires approval.
 
     <ThemedImage
-        alt="The Approval Function field with a new function name, refundNeedsReview, typed in."
+        alt="The New Approval Function form under Approval Function, with Function Name set to refundNeedsReview, the orderId and amount parameters generated from the tool, Return Type boolean, and Cancel and Add buttons."
         sources={{
             light: useBaseUrl('/img/genai/develop/agents/gated-tools/03-approval-function-field-v1.0.png'),
             dark: useBaseUrl('/img/genai/develop/agents/gated-tools/03-approval-function-field-v1.0.png'),
@@ -250,7 +250,7 @@ When you chat with the agent through an **Agent Chat** trigger, pending approval
 4. Or select **Reject**, optionally enter a reason, and select **Confirm Reject**. The reason is shown to the agent, which replans without running the tool.
 
     <ThemedImage
-        alt="The Approval required card after selecting Reject, with a reason typed into the Reason (optional), shown to the agent box, and Cancel and Confirm Reject buttons."
+        alt="The Approval required card after selecting Reject, with an empty Reason (optional), shown to the agent box, and Cancel and Confirm Reject buttons."
         sources={{
             light: useBaseUrl('/img/genai/develop/agents/gated-tools/09-chat-reject-reason-v1.0.png'),
             dark: useBaseUrl('/img/genai/develop/agents/gated-tools/09-chat-reject-reason-v1.0.png'),
@@ -279,7 +279,7 @@ A paused run is stored as a checkpoint in the agent's memory store, keyed by the
 The default in-memory store is sufficient for development and testing. However, for production environments where human approvals might take hours, configure a durable memory store. To do this, select **Add Memory** on the **AI Agent** node, select **Create New Memory Store**, and choose a durable option, such as PostgreSQL, MSSQL, Redis, or Amazon DynamoDB. This single store persists both the conversation history and the pause checkpoints. See [Memory](../memory.md#add-memory-store).
 
 <ThemedImage
-    alt="The Configure Memory panel with the Select Memory Store list showing In Memory, Amazon DynamoDB, MSSQL, PostgreSQL, and Redis short-term memory stores."
+    alt="The Configure Memory panel with the Select Memory Store list showing In Memory, Amazon DynamoDB, MSSQL, PostgreSQL, Redis, and SQLite short-term memory stores."
     sources={{
         light: useBaseUrl('/img/genai/develop/agents/gated-tools/11-memory-store-options-v1.0.png'),
         dark: useBaseUrl('/img/genai/develop/agents/gated-tools/11-memory-store-options-v1.0.png'),

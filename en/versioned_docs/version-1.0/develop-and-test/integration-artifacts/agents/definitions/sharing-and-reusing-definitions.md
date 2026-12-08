@@ -2,7 +2,7 @@
 sidebar_position: 2
 sidebar_label: Publish and Reuse
 title: Publish and Reuse Definitions
-description: Publish an agent definition as a library package, discover shared definitions in the Pre-built Agents catalog, and version a definition without breaking its consumers.
+description: Publish an agent definition as a library package, discover shared definitions through Browse Agent Definitions, and version a definition without breaking its consumers.
 ---
 
 import ThemedImage from '@theme/ThemedImage';
@@ -10,7 +10,7 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 
 # Publish and Reuse Definitions
 
-An agent definition created in a library package can be published and used by other integrations, other projects, and other teams in your organization. Consumers find it in the **Pre-built Agents** catalog and create instances of it directly, instead of recreating its role, instructions, and tools themselves.
+An agent definition created in a library package can be published and used by other integrations, other projects, and other teams in your organization. Consumers find it through **Browse Agent Definitions** and create instances of it directly, instead of recreating its role, instructions, and tools themselves.
 
 This page describes how to publish a definition, how consumers find and use it, and how to change a published definition without breaking them.
 
@@ -67,7 +67,7 @@ The description file is what consumers read on Ballerina Central, and a new libr
 2. Click **Publish**. A dialog confirms what will be published.
 
     <ThemedImage
-        alt={"The publish dialog for ReturnsPolicyAgent showing Organization radith, Package returns_policy_agent, Version 0.1.0, Visibility Private, and Description file README.md, with the note \"Your library will be accessible only to members of the radith organization\" and the Publish to Central, Edit Package Details, Open Description File, and Cancel buttons."}
+        alt={"The publish dialog for ReturnsPolicyAgent showing Organization janani, Package returns_policy_agent, Version 0.1.0, Visibility Private, and Description file README.md, with the note \"Your library will be accessible only to members of the janani organization\" and the Publish to Central, Edit Package Details, Open Description File, and Cancel buttons."}
         sources={{
             light: useBaseUrl('/img/genai/develop/agents/definitions/08-publish-dialog-v1.0.png'),
             dark: useBaseUrl('/img/genai/develop/agents/definitions/08-publish-dialog-v1.0.png'),
@@ -95,10 +95,10 @@ Publishing also tags the package with the `Type/Agent` keyword in its `Ballerina
 
 ## Find a shared definition
 
-Shared definitions appear under **Pre-built Agents** in the **Add Agent** dialog, wherever that dialog is opened from. Definitions your organization has published are on the **Organization** tab.
+Shared definitions appear under **Browse Agent Definitions** in the **Add Agent** dialog, wherever that dialog is opened from. Definitions your organization has published are on the **Organization** tab.
 
 <ThemedImage
-    alt="The Pre-built Agents section of the Add Agent dialog with the Organization tab selected, listing ReturnsPolicyAgent (radith / returns_policy_agent) from the current project, and the published orchestrator_agent (radith / orchestrator_agent) and returns_policy_agent (radith / returns_policy_agent) packages."
+    alt="The Agent Definitions screen of the Add Agent dialog with the Organization tab selected, showing the New Agent Definition card, OrchestratorAgent (janani / orchestrator_agent), and ReturnsPolicyAgent (janani / returns_policy_agent)."
     sources={{
         light: useBaseUrl('/img/genai/develop/agents/definitions/10-prebuilt-organization-v1.0.png'),
         dark: useBaseUrl('/img/genai/develop/agents/definitions/10-prebuilt-organization-v1.0.png'),
@@ -119,7 +119,7 @@ Use the search box to filter by name.
 
 ## Use a shared definition
 
-Select the definition under **Pre-built Agents**. Choreo Agent Builder adds the package as a dependency and opens the **Configure Agent** step, where you supply its model provider, memory, and any [initialization parameters](definitions.md#initialization-parameters) it declares.
+Select the definition under **Browse Agent Definitions**. Choreo Agent Builder adds the package as a dependency and opens the **Configure Agent** step, where you supply its model provider, memory, and any [initialization parameters](definitions.md#initialization-parameters) it declares.
 
 The definition can be used in two places:
 
