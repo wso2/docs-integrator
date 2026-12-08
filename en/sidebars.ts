@@ -92,6 +92,16 @@ const sidebars: SidebarsConfig = {
         },
         {
           type: 'category',
+          label: 'Apple App Store',
+          link: { type: 'doc', id: 'catalog/developer-tools/apple.appstore/overview' },
+          items: [
+            'catalog/developer-tools/apple.appstore/setup-guide',
+            'catalog/developer-tools/apple.appstore/action-reference',
+            'catalog/developer-tools/apple.appstore/example',
+          ],
+        },
+        {
+          type: 'category',
           label: 'Ardoq',
           link: { type: 'doc', id: 'catalog/erp-business/ardoq/overview' },
           items: [
