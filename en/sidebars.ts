@@ -1494,6 +1494,16 @@ const sidebars: SidebarsConfig = {
         },
         {
           type: 'category',
+          label: 'Sakari Sms',
+          link: { type: 'doc', id: 'catalog/communication/sakari.sms/overview' },
+          items: [
+            'catalog/communication/sakari.sms/setup-guide',
+            'catalog/communication/sakari.sms/action-reference',
+            'catalog/communication/sakari.sms/example',
+          ],
+        },
+        {
+          type: 'category',
           label: 'SAP',
           link: { type: 'doc', id: 'catalog/erp-business/sap/connector-overview' },
           items: [
