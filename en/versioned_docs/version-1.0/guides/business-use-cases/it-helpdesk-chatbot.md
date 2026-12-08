@@ -68,8 +68,8 @@ Then create a database (for example `helpdesk`) and the `ChatMessages` table in 
 <ThemedImage
     alt="Architecture: an employee sends a message and session ID over HTTP to the Agent Chat trigger at /it-helpdesk/chat, which runs itHelpDeskAgent with the Default Choreo Model Provider, the searchKnowledgeBase tool, and ShortTermMemory that stores conversation history in the MSSQL ChatMessages table"
     sources={{
-        light: useBaseUrl('/img/genai/tutorials/it-helpdesk-chatbot-v5.1/architecture-v1.0.png'),
-        dark: useBaseUrl('/img/genai/tutorials/it-helpdesk-chatbot-v5.1/architecture-v1.0.png'),
+        light: useBaseUrl('/img/genai/tutorials/it-helpdesk-chatbot-v1.0/architecture-v1.0.png'),
+        dark: useBaseUrl('/img/genai/tutorials/it-helpdesk-chatbot-v1.0/architecture-v1.0.png'),
     }}
 />
 
