@@ -1,13 +1,13 @@
 ---
 connector: true
 connector_name: "cloudmersive.virusscan"
-title: "Virus Scan"
+title: "Cloudmersive Virus Scan"
 description: "Overview of the ballerinax/cloudmersive.virusscan connector for WSO2 Integrator."
 ---
 
-# Virus Scan
+# Cloudmersive Virus Scan
 
-The Virus Scan connector enables applications to scan files, websites, and cloud storage objects for viruses, malware, and other content threats using the Cloudmersive Virus Scan API. It supports signature-based virus detection combined with configurable content policies that can block executables, scripts, macros, and other high-risk content. The connector also supports scanning objects stored in Azure Blob Storage, AWS S3, Google Cloud Storage, and SharePoint Online without requiring them to be downloaded first.
+The Cloudmersive Virus Scan connector enables applications to scan files, websites, and cloud storage objects for viruses, malware, and other content threats using the Cloudmersive Virus Scan API. It supports signature-based virus detection combined with configurable content policies that can block executables, scripts, macros, and other high-risk content. The connector also supports scanning objects stored in Azure Blob Storage, AWS S3, Google Cloud Storage, and SharePoint Online without requiring them to be downloaded first.
 
 ## Key Features
 

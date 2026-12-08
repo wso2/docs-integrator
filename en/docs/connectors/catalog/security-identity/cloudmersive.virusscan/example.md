@@ -11,7 +11,7 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 
 ## What you'll build
 
-You'll build an integration that scans a website URL for malware, phishing, and forced downloads with the Virus Scan connector, and logs the scan result. The integration runs as an automation, so it starts when you run it and doesn't need an incoming request.
+You'll build an integration that scans a website URL for malware, phishing, and forced downloads with the Cloudmersive Virus Scan connector, and logs the scan result. The integration runs as an automation, so it starts when you run it and doesn't need an incoming request.
 
 **Operations used:**
 - **Scan Website** : Scans a website URL for malicious content and returns the threat type and the HTTP response code.
@@ -21,39 +21,39 @@ You'll build an integration that scans a website URL for malware, phishing, and 
 ```mermaid
 flowchart LR
     A((User)) --> B[Scan Website]
-    B --> C[Virus Scan Connector]
+    B --> C[Cloudmersive Virus Scan Connector]
     C --> D((Cloudmersive Virus Scan API))
 ```
 
 ## Prerequisites
 
-- A Cloudmersive account and an API key. See the [Virus Scan setup guide](setup-guide.md).
+- A Cloudmersive account and an API key. See the [Cloudmersive Virus Scan setup guide](setup-guide.md).
 - The URL of the website to scan, beginning with `http://` or `https://`.
 
-## Setting up the Virus Scan integration
+## Setting up the Cloudmersive Virus Scan integration
 
 > **New to WSO2 Integrator?** Follow the [Create a New Integration](product://integrator/develop-and-test/create-workspace) guide to set up your integration first, then return here to add the connector.
 
-## Adding the Virus Scan connector
+## Adding the Cloudmersive Virus Scan connector
 
 ### Step 1: Open the connector palette
 
 Select **Add Connection** in the **Connections** section.
 
 <ThemedImage
-    alt="Virus Scan connector palette open before selection"
+    alt="Cloudmersive Virus Scan connector palette open before selection"
     sources={{
         light: useBaseUrl('/img/connectors/catalog/security-identity/cloudmersive.virusscan/ballerinax_cloudmersive_virusscan_screenshot_01_palette.png'),
         dark: useBaseUrl('/img/connectors/catalog/security-identity/cloudmersive.virusscan/ballerinax_cloudmersive_virusscan_screenshot_01_palette.png'),
     }}
 />
 
-### Step 2: Select the Virus Scan connector
+### Step 2: Select the Cloudmersive Virus Scan connector
 
 1. Enter `cloudmersive.virusscan` in the search field.
-2. Select the **Cloudmersive Virusscan** connector card.
+2. Select the **Cloudmersive Virus Scan** connector card.
 
-## Configuring the Virus Scan connection
+## Configuring the Cloudmersive Virus Scan connection
 
 ### Step 3: Bind the connection parameters to configurable variables
 
@@ -65,7 +65,7 @@ Bind the connection fields to configurable variables so that no secret is stored
 - **Connection Name** : The name of the connection. The operation steps use it to find the connection.
 
 <ThemedImage
-    alt="Virus Scan connection form with all parameters bound before saving"
+    alt="Cloudmersive Virus Scan connection form with all parameters bound before saving"
     sources={{
         light: useBaseUrl('/img/connectors/catalog/security-identity/cloudmersive.virusscan/ballerinax_cloudmersive_virusscan_screenshot_02_connection_form.png'),
         dark: useBaseUrl('/img/connectors/catalog/security-identity/cloudmersive.virusscan/ballerinax_cloudmersive_virusscan_screenshot_02_connection_form.png'),
@@ -77,7 +77,7 @@ Bind the connection fields to configurable variables so that no secret is stored
 Select **Save Connection** and verify that the connection appears in the **Connections** section.
 
 <ThemedImage
-    alt="Virus Scan connection visible after saving"
+    alt="Cloudmersive Virus Scan connection visible after saving"
     sources={{
         light: useBaseUrl('/img/connectors/catalog/security-identity/cloudmersive.virusscan/ballerinax_cloudmersive_virusscan_screenshot_03_connections_list.png'),
         dark: useBaseUrl('/img/connectors/catalog/security-identity/cloudmersive.virusscan/ballerinax_cloudmersive_virusscan_screenshot_03_connections_list.png'),
@@ -93,7 +93,7 @@ Select **Save Connection** and verify that the connection appears in the **Conne
 - **serviceUrl** (`string`) : The Cloudmersive Virus Scan service URL. It defaults to the public endpoint.
 - **websiteUrl** (`string`) : The URL of the website to scan.
 
-## Configuring the Virus Scan Scan Website operation
+## Configuring the Cloudmersive Virus Scan Scan Website operation
 
 ### Step 6: Add an automation entry point
 
@@ -107,7 +107,7 @@ Select **Save Connection** and verify that the connection appears in the **Conne
 2. Expand **virusscanClient** to display its operations.
 
 <ThemedImage
-    alt="Virus Scan connection expanded to display operations before selection"
+    alt="Cloudmersive Virus Scan connection expanded to display operations before selection"
     sources={{
         light: useBaseUrl('/img/connectors/catalog/security-identity/cloudmersive.virusscan/ballerinax_cloudmersive_virusscan_screenshot_04_operations_panel.png'),
         dark: useBaseUrl('/img/connectors/catalog/security-identity/cloudmersive.virusscan/ballerinax_cloudmersive_virusscan_screenshot_04_operations_panel.png'),
@@ -120,7 +120,7 @@ Select **Save Connection** and verify that the connection appears in the **Conne
 - **Result** : The name of the variable that holds the scan result. Keep the default name.
 
 <ThemedImage
-    alt="Virus Scan Scan Website operation with all values entered before saving"
+    alt="Cloudmersive Virus Scan Scan Website operation with all values entered before saving"
     sources={{
         light: useBaseUrl('/img/connectors/catalog/security-identity/cloudmersive.virusscan/ballerinax_cloudmersive_virusscan_screenshot_05_operation_form.png'),
         dark: useBaseUrl('/img/connectors/catalog/security-identity/cloudmersive.virusscan/ballerinax_cloudmersive_virusscan_screenshot_05_operation_form.png'),
@@ -139,7 +139,7 @@ Add a log action for the returned value, then return to the visual flow.
 4. Select **Save**.
 
 <ThemedImage
-    alt="Completed Virus Scan flow with the Scan Website operation and the log step"
+    alt="Completed Cloudmersive Virus Scan flow with the Scan Website operation and the log step"
     sources={{
         light: useBaseUrl('/img/connectors/catalog/security-identity/cloudmersive.virusscan/ballerinax_cloudmersive_virusscan_screenshot_06_completed_flow.png'),
         dark: useBaseUrl('/img/connectors/catalog/security-identity/cloudmersive.virusscan/ballerinax_cloudmersive_virusscan_screenshot_06_completed_flow.png'),
@@ -156,7 +156,7 @@ Try this sample in WSO2 Integration Platform.
 
 ## More code examples
 
-The Virus Scan connector provides practical examples illustrating usage in various scenarios. Explore these [examples](https://github.com/ballerina-platform/module-ballerinax-cloudmersive.virusscan/tree/main/examples/), covering the following use cases:
+The Cloudmersive Virus Scan connector provides practical examples illustrating usage in various scenarios. Explore these [examples](https://github.com/ballerina-platform/module-ballerinax-cloudmersive.virusscan/tree/main/examples/), covering the following use cases:
 
 1. [Upload threat screening](https://github.com/ballerina-platform/module-ballerinax-cloudmersive.virusscan/tree/main/examples/upload_threat_screening) - Scans an uploaded file with the basic and advanced scans, reports threats, and checks the linked website.
 2. [Cloud blob batch scan](https://github.com/ballerina-platform/module-ballerinax-cloudmersive.virusscan/tree/main/examples/cloud_blob_batch_scan) - Starts an advanced Azure Blob scan as a batch job and polls its status until it completes.

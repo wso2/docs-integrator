@@ -405,6 +405,26 @@ const sidebars: SidebarsConfig = {
         },
         {
           type: 'category',
+          label: 'Cloudmersive Validate',
+          link: { type: 'doc', id: 'catalog/developer-tools/cloudmersive.validate/overview' },
+          items: [
+            'catalog/developer-tools/cloudmersive.validate/setup-guide',
+            'catalog/developer-tools/cloudmersive.validate/action-reference',
+            'catalog/developer-tools/cloudmersive.validate/example',
+          ],
+        },
+        {
+          type: 'category',
+          label: 'Cloudmersive Virus Scan',
+          link: { type: 'doc', id: 'catalog/security-identity/cloudmersive.virusscan/overview' },
+          items: [
+            'catalog/security-identity/cloudmersive.virusscan/setup-guide',
+            'catalog/security-identity/cloudmersive.virusscan/action-reference',
+            'catalog/security-identity/cloudmersive.virusscan/example',
+          ],
+        },
+        {
+          type: 'category',
           label: 'Confluent Avro SerDes',
           link: { type: 'doc', id: 'catalog/messaging/confluent.cavroserdes/confluent-avro-serdes-connector-overview' },
           items: [
@@ -2422,16 +2442,6 @@ const sidebars: SidebarsConfig = {
             'catalog/network-protocols/udp/action-reference',
             'catalog/network-protocols/udp/trigger-reference',
             'catalog/network-protocols/udp/example',
-          ],
-        },
-        {
-          type: 'category',
-          label: 'Virus Scan',
-          link: { type: 'doc', id: 'catalog/security-identity/cloudmersive.virusscan/overview' },
-          items: [
-            'catalog/security-identity/cloudmersive.virusscan/setup-guide',
-            'catalog/security-identity/cloudmersive.virusscan/action-reference',
-            'catalog/security-identity/cloudmersive.virusscan/example',
           ],
         },
         {
