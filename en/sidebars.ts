@@ -16,7 +16,7 @@ const sidebars: SidebarsConfig = {
       type: 'category',
       label: 'Connector Catalog',
       className: 'catalog-pinned-row',
-      customProps: { badge: '237', collapseOwnPage: true },
+      customProps: { badge: '264', collapseOwnPage: true },
       collapsed: true,
       link: { type: 'doc', id: 'catalog/index' },
       items: [
@@ -63,11 +63,61 @@ const sidebars: SidebarsConfig = {
         },
         {
           type: 'category',
+          label: 'Amadeus Flight Offers Search',
+          link: { type: 'doc', id: 'catalog/ecommerce/amadeus.flightofferssearch/overview' },
+          items: [
+            'catalog/ecommerce/amadeus.flightofferssearch/setup-guide',
+            'catalog/ecommerce/amadeus.flightofferssearch/action-reference',
+            'catalog/ecommerce/amadeus.flightofferssearch/example',
+          ],
+        },
+        {
+          type: 'category',
+          label: 'Amadeus Flight Offers Price',
+          link: { type: 'doc', id: 'catalog/ecommerce/amadeus.flightoffersprice/overview' },
+          items: [
+            'catalog/ecommerce/amadeus.flightoffersprice/setup-guide',
+            'catalog/ecommerce/amadeus.flightoffersprice/action-reference',
+            'catalog/ecommerce/amadeus.flightoffersprice/example',
+          ],
+        },
+        {
+          type: 'category',
           label: 'AMP',
           link: { type: 'doc', id: 'catalog/developer-tools/amp/connector-overview' },
           items: [
             'catalog/developer-tools/amp/setup-guide',
             'catalog/developer-tools/amp/actions',
+          ],
+        },
+        {
+          type: 'category',
+          label: 'Apideck Accounting',
+          link: { type: 'doc', id: 'catalog/finance-accounting/apideck.accounting/overview' },
+          items: [
+            'catalog/finance-accounting/apideck.accounting/setup-guide',
+            'catalog/finance-accounting/apideck.accounting/action-reference',
+            'catalog/finance-accounting/apideck.accounting/example',
+          ],
+        },
+        {
+          type: 'category',
+          label: 'Reckon One',
+          link: { type: 'doc', id: 'catalog/finance-accounting/reckon.one/overview' },
+          items: [
+            'catalog/finance-accounting/reckon.one/setup-guide',
+            'catalog/finance-accounting/reckon.one/action-reference',
+            'catalog/finance-accounting/reckon.one/example',
+          ],
+        },
+        {
+          type: 'category',
+          label: 'Apideck Proxy',
+          link: { type: 'doc', id: 'catalog/developer-tools/apideck.proxy/overview' },
+          items: [
+            'catalog/developer-tools/apideck.proxy/setup-guide',
+            'catalog/developer-tools/apideck.proxy/action-reference',
+            'catalog/developer-tools/apideck.proxy/example',
           ],
         },
         {
@@ -355,6 +405,36 @@ const sidebars: SidebarsConfig = {
         },
         {
           type: 'category',
+          label: 'Commercetools Audit Log',
+          link: { type: 'doc', id: 'catalog/ecommerce/commercetools.auditlog/overview' },
+          items: [
+            'catalog/ecommerce/commercetools.auditlog/setup-guide',
+            'catalog/ecommerce/commercetools.auditlog/action-reference',
+            'catalog/ecommerce/commercetools.auditlog/example',
+          ],
+        },
+        {
+          type: 'category',
+          label: 'Commercetools Customize Data',
+          link: { type: 'doc', id: 'catalog/ecommerce/commercetools.customizedata/overview' },
+          items: [
+            'catalog/ecommerce/commercetools.customizedata/setup-guide',
+            'catalog/ecommerce/commercetools.customizedata/action-reference',
+            'catalog/ecommerce/commercetools.customizedata/example',
+          ],
+        },
+        {
+          type: 'category',
+          label: 'Commercetools Pricing Discount',
+          link: { type: 'doc', id: 'catalog/ecommerce/commercetools.pricingdiscount/overview' },
+          items: [
+            'catalog/ecommerce/commercetools.pricingdiscount/setup-guide',
+            'catalog/ecommerce/commercetools.pricingdiscount/action-reference',
+            'catalog/ecommerce/commercetools.pricingdiscount/example',
+          ],
+        },
+        {
+          type: 'category',
           label: 'Confluent Avro SerDes',
           link: { type: 'doc', id: 'catalog/messaging/confluent.cavroserdes/confluent-avro-serdes-connector-overview' },
           items: [
@@ -434,6 +514,16 @@ const sidebars: SidebarsConfig = {
         },
         {
           type: 'category',
+          label: 'eBay Inventory',
+          link: { type: 'doc', id: 'catalog/ecommerce/ebay.inventory/overview' },
+          items: [
+            'catalog/ecommerce/ebay.inventory/setup-guide',
+            'catalog/ecommerce/ebay.inventory/action-reference',
+            'catalog/ecommerce/ebay.inventory/example',
+          ],
+        },
+        {
+          type: 'category',
           label: 'eBay Account',
           link: { type: 'doc', id: 'catalog/ecommerce/ebay.account/overview' },
           items: [
@@ -444,6 +534,15 @@ const sidebars: SidebarsConfig = {
         },
         {
           type: 'category',
+          label: 'eBay Logistics',
+          link: { type: 'doc', id: 'catalog/ecommerce/ebay.logistics/overview' },
+          items: [
+            'catalog/ecommerce/ebay.logistics/setup-guide',
+            'catalog/ecommerce/ebay.logistics/action-reference',
+            'catalog/ecommerce/ebay.logistics/example',
+          ],
+        },
+        { type: 'category',
           label: 'eBay Browse',
           link: { type: 'doc', id: 'catalog/ecommerce/ebay.browse/overview' },
           items: [
@@ -1274,6 +1373,16 @@ const sidebars: SidebarsConfig = {
             'catalog/messaging/nats/actions',
             'catalog/messaging/nats/triggers',
             'catalog/messaging/nats/example',
+          ],
+        },
+        {
+          type: 'category',
+          label: '1Password',
+          link: { type: 'doc', id: 'catalog/security-identity/onepassword/overview' },
+          items: [
+            'catalog/security-identity/onepassword/setup-guide',
+            'catalog/security-identity/onepassword/action-reference',
+            'catalog/security-identity/onepassword/example',
           ],
         },
         {
@@ -2237,6 +2346,16 @@ const sidebars: SidebarsConfig = {
         },
         {
           type: 'category',
+          label: 'Shortcut',
+          link: { type: 'doc', id: 'catalog/productivity-collaboration/shortcut/overview' },
+          items: [
+            'catalog/productivity-collaboration/shortcut/setup-guide',
+            'catalog/productivity-collaboration/shortcut/action-reference',
+            'catalog/productivity-collaboration/shortcut/example',
+          ],
+        },
+        {
+          type: 'category',
           label: 'Slack',
           link: { type: 'doc', id: 'catalog/communication/slack/connector-overview' },
           items: [
@@ -2474,6 +2593,16 @@ const sidebars: SidebarsConfig = {
             'catalog/finance-accounting/xero.appstore/setup-guide',
             'catalog/finance-accounting/xero.appstore/action-reference',
             'catalog/finance-accounting/xero.appstore/example',
+          ],
+        },
+        {
+          type: 'category',
+          label: 'Xero Assets',
+          link: { type: 'doc', id: 'catalog/finance-accounting/xero.assets/overview' },
+          items: [
+            'catalog/finance-accounting/xero.assets/setup-guide',
+            'catalog/finance-accounting/xero.assets/action-reference',
+            'catalog/finance-accounting/xero.assets/example',
           ],
         },
         {
