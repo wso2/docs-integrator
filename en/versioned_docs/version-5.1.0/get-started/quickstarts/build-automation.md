@@ -160,13 +160,16 @@ If you're using the cloud editor, a project is already open, so you can skip thi
 
 2. Confirm the terminal output contains `Hello World`.
 
-   <ThemedImage
-      alt="Running the automation and seeing the Hello World output in the terminal"
-      sources={{
-         light: useBaseUrl('/img/get-started/build-automation/run-and-test-light.gif'),
-         dark: useBaseUrl('/img/get-started/build-automation/run-and-test-light.gif'),
-      }}
-   />
+   <video
+       aria-label="Running the automation and seeing the Hello World output in the terminal"
+       controls
+       playsInline
+       preload="none"
+       poster={useBaseUrl('/video/get-started/build-automation/run-and-test.jpg')}
+       style={{width: '100%'}}
+   >
+       <source src={useBaseUrl('/video/get-started/build-automation/run-and-test.mp4')} type="video/mp4" />
+   </video>
 
 ## Step 5: Deploy to WSO2 Cloud
 
