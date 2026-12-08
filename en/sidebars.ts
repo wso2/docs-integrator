@@ -2276,6 +2276,16 @@ const sidebars: SidebarsConfig = {
         },
         {
           type: 'category',
+          label: 'Shipwire Receivings',
+          link: { type: 'doc', id: 'catalog/erp-business/shipwire.receivings/overview' },
+          items: [
+            'catalog/erp-business/shipwire.receivings/setup-guide',
+            'catalog/erp-business/shipwire.receivings/action-reference',
+            'catalog/erp-business/shipwire.receivings/example',
+          ],
+        },
+        {
+          type: 'category',
           label: 'Shopify Admin',
           link: { type: 'doc', id: 'catalog/ecommerce/shopify.admin/shopify-admin-connector-overview' },
           items: [
