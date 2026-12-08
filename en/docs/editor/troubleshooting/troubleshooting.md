@@ -17,32 +17,21 @@ If the editor shows **WSO2 Integrator cannot start** or **Your project dependenc
 
 ## Steps : Capture verbose editor output
 
-### 1. Enable verbose logging
+### 1. Enable trace logs
 
-1. Open **Settings** with `Cmd+,` on macOS, or `Ctrl+,` on Windows and Linux.
+1. Open an integration project in WSO2 Integrator. The command is available only when a project is open.
+2. Press `Cmd+Shift+P` on macOS, or `Ctrl+Shift+P` on Windows and Linux.
+3. Run **WSO2 Integrator: Toggle Trace Logs**. A notification confirms that trace logs are enabled.
 
     <ThemedImage
-        alt="Open Settings from the command menu"
+        alt="Toggle Trace Logs command in the Command Palette"
         sources={{
-            light: useBaseUrl('/img/editor/troubleshooting/ide-troubleshooting/open-settings-command-v5.1.png'),
-            dark: useBaseUrl('/img/editor/troubleshooting/ide-troubleshooting/open-settings-command-v5.1.png'),
+            light: useBaseUrl('/img/editor/troubleshooting/ide-troubleshooting/toggle-trace-logs-command.png'),
+            dark: useBaseUrl('/img/editor/troubleshooting/ide-troubleshooting/toggle-trace-logs-command.png'),
         }}
     />
 
-2. In the search box, type `ballerina`.
-
-    <ThemedImage
-        alt="Settings page"
-        sources={{
-            light: useBaseUrl('/img/editor/troubleshooting/ide-troubleshooting/settings-page-v5.1.png'),
-            dark: useBaseUrl('/img/editor/troubleshooting/ide-troubleshooting/settings-page-v5.1.png'),
-        }}
-    />
-
-3. Set each of the following to the value shown:
-    - `ballerina.traceLog`: enabled (`true`).
-    - `ballerina.debugLog`: enabled (`true`).
-    - `ballerina-vscode.trace.server`: `verbose`.
+The command turns on debug logs, trace logs, and verbose language server output in your user settings. Run the same command again to turn them off after you capture the output.
 
 ### 2. Open the output panel
 
@@ -64,11 +53,37 @@ If the editor shows **WSO2 Integrator cannot start** or **Your project dependenc
 2. Scroll through the Ballerina channel and look for errors or stack traces.
 3. Copy any error text you find.
 
+## Find the version information
+
+Include the WSO2 Integrator version in every issue report. WSO2 Integrator provides two views of the version:
+
+- **About**: shows the WSO2 Integrator version and the operating system. On macOS, select **WSO2 Integrator** > **About WSO2 Integrator**. On Windows and Linux, select **Help** > **About**.
+- **Version Information**: shows the WSO2 Integrator version, the operating system, and the version of each runtime (Ballerina, Ballerina JRE, and ICP) and each built-in WSO2 extension. Select **Help** > **Version Information**. A version marked `(updated)` differs from the version that shipped with the installer.
+
+<ThemedImage
+    alt="Version Information in the Help menu"
+    sources={{
+        light: useBaseUrl('/img/editor/troubleshooting/ide-troubleshooting/help-menu-version-information.png'),
+        dark: useBaseUrl('/img/editor/troubleshooting/ide-troubleshooting/help-menu-version-information.png'),
+    }}
+/>
+
+To copy the details for an issue report, select **Copy** in the **Version Information** dialog.
+
+<ThemedImage
+    alt="Version Information dialog with the Copy button"
+    sources={{
+        light: useBaseUrl('/img/editor/troubleshooting/ide-troubleshooting/version-information-dialog.png'),
+        dark: useBaseUrl('/img/editor/troubleshooting/ide-troubleshooting/version-information-dialog.png'),
+    }}
+/>
+
 ## Report the issue
 
 Open a new issue in the [wso2/product-integrator](https://github.com/wso2/product-integrator/issues) repository and include:
 
 - A short title that describes the symptom.
+- The details copied from **Help** > **Version Information**.
 - The exact steps you followed to reproduce the issue.
 - The error text copied from the Ballerina output channel, in a fenced code block.
 - A screen recording of the reproduction, if you can capture one.
