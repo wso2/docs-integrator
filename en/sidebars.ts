@@ -82,6 +82,16 @@ const sidebars: SidebarsConfig = {
         },
         {
           type: 'category',
+          label: 'Apideck Lead',
+          link: { type: 'doc', id: 'catalog/crm-sales/apideck.lead/overview' },
+          items: [
+            'catalog/crm-sales/apideck.lead/setup-guide',
+            'catalog/crm-sales/apideck.lead/action-reference',
+            'catalog/crm-sales/apideck.lead/example',
+          ],
+        },
+        {
+          type: 'category',
           label: 'Ardoq',
           link: { type: 'doc', id: 'catalog/erp-business/ardoq/overview' },
           items: [
@@ -2308,6 +2318,16 @@ const sidebars: SidebarsConfig = {
             'catalog/finance-accounting/square/setup-guide',
             'catalog/finance-accounting/square/action-reference',
             'catalog/finance-accounting/square/example',
+          ],
+        },
+        {
+          type: 'category',
+          label: 'Storecove',
+          link: { type: 'doc', id: 'catalog/finance-accounting/storecove/overview' },
+          items: [
+            'catalog/finance-accounting/storecove/setup-guide',
+            'catalog/finance-accounting/storecove/action-reference',
+            'catalog/finance-accounting/storecove/example',
           ],
         },
         {
