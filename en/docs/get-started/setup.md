@@ -87,7 +87,7 @@ After installation, launch Choreo Agent Builder:
     }}
 />
 
-### Step 4: Sign in to Choreo Agent Builder
+### Step 4: Sign in to Choreo Cloud
 
 Sign in with your Choreo Cloud account to use the Default Choreo Model Provider, deploy to Choreo Cloud, and use [Choreo Agent Builder Copilot](../editor/copilot/copilot.md).
 

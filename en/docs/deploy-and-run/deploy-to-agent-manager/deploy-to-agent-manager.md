@@ -14,21 +14,22 @@ You can deploy your agents to Choreo Agent Manager directly from Choreo Agent Bu
 :::info Prerequisites
 - Access to a Choreo Agent Manager instance: its console URL and an account that can sign in to it.
 - A project with an agentic integration that has something to run, such as an [agent](../../develop-and-test/integration-artifacts/agents/create-an-agent.md) with a trigger.
-- The project published to a GitHub repository. Agent Manager builds from GitHub, so it needs your code there. To publish a project, see steps 5a–5e in [Deploy to Choreo Cloud](../deploy-to-choreo-cloud/deploy-to-choreo-cloud.md#deploy-an-agentic-integration).
+- The project published to a GitHub repository. Agent Manager builds from GitHub, so it needs your code there. To publish a project, see step 6 (**Push to GitHub**) in [Deploy to Choreo Cloud](../deploy-to-choreo-cloud/deploy-to-choreo-cloud.md#deploy-an-agentic-integration).
 :::
 
 ## Connect to Agent Manager
 
-1. In Choreo Agent Builder, open the agentic integration's overview. To get there, select the agentic integration's name in the sidebar.
-2. Select **Deploy** at the top right. In the **Deploy** panel, expand **Choreo Agent Manager** and select **Connect to Agent Manager**.
+1. In Choreo Agent Builder, open the [Integration view](../../editor/views/integration-view.md).
+2. Select **Deploy** in the toolbar to open **Deploy panel**.
+3. In the Deploy panel, expand **Self-Hosted Agent Manager** and select **Connect to Agent Manager**.
 
     ![The Deploy panel on an agentic integration's overview, with Choreo Agent Manager expanded and the Connect to Agent Manager button highlighted](/img/deploy-and-run/deploy-to-agent-manager/01-connect-v1.0.png)
 
-3. Enter your **Agent Manager Console URL**, for example `https://console.agent-manager.example.com`, and press **Enter**.
+4. Enter your **Agent Manager Console URL**, for example `https://console.agent-manager.example.com`, and press **Enter**.
 
     ![The Connect to Agent Manager input box with an Agent Manager console URL entered](/img/deploy-and-run/deploy-to-agent-manager/02-console-url-v1.0.png)
 
-4. A browser opens on the Agent Manager sign-in page. Sign in, then return to Choreo Agent Builder when the browser asks you to.
+5. A browser opens on the Agent Manager sign-in page. Sign in, then return to Choreo Agent Builder when the browser asks you to.
 
     If your account belongs to more than one Agent Manager organization, Choreo Agent Builder asks you to select one.
 
