@@ -395,6 +395,16 @@ const sidebars: SidebarsConfig = {
         },
         {
           type: 'category',
+          label: 'Cloudmersive Security',
+          link: { type: 'doc', id: 'catalog/security-identity/cloudmersive.security/overview' },
+          items: [
+            'catalog/security-identity/cloudmersive.security/setup-guide',
+            'catalog/security-identity/cloudmersive.security/action-reference',
+            'catalog/security-identity/cloudmersive.security/example',
+          ],
+        },
+        {
+          type: 'category',
           label: 'Confluent Avro SerDes',
           link: { type: 'doc', id: 'catalog/messaging/confluent.cavroserdes/confluent-avro-serdes-connector-overview' },
           items: [
