@@ -524,6 +524,16 @@ const sidebars: SidebarsConfig = {
         },
         {
           type: 'category',
+          label: 'eBay Metadata',
+          link: { type: 'doc', id: 'catalog/ecommerce/ebay.metadata/overview' },
+          items: [
+            'catalog/ecommerce/ebay.metadata/setup-guide',
+            'catalog/ecommerce/ebay.metadata/action-reference',
+            'catalog/ecommerce/ebay.metadata/example',
+          ],
+        },
+        {
+          type: 'category',
           label: 'Elastic Cloud',
           link: { type: 'doc', id: 'catalog/cloud-infrastructure/elastic.elasticcloud/elastic-cloud-connector-overview' },
           items: [
@@ -1081,6 +1091,16 @@ const sidebars: SidebarsConfig = {
             'catalog/communication/intercom/setup-guide',
             'catalog/communication/intercom/action-reference',
             'catalog/communication/intercom/example',
+          ],
+        },
+        {
+          type: 'category',
+          label: 'Interzoid Currency Rate',
+          link: { type: 'doc', id: 'catalog/finance-accounting/interzoid.currencyrate/overview' },
+          items: [
+            'catalog/finance-accounting/interzoid.currencyrate/setup-guide',
+            'catalog/finance-accounting/interzoid.currencyrate/action-reference',
+            'catalog/finance-accounting/interzoid.currencyrate/example',
           ],
         },
         {
