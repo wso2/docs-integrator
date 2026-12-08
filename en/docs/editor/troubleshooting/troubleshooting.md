@@ -31,7 +31,9 @@ If the editor shows **WSO2 Integrator cannot start** or **Your project dependenc
         }}
     />
 
-The command turns on debug logs, trace logs, and verbose language server output in your user settings. Run the same command again to turn them off after you capture the output.
+4. When the editor asks you to restart, select **Restart Now**. The new settings take effect after the restart.
+
+The command turns on debug logs, trace logs, and verbose language server output in your user settings. If the notification says that trace logs are disabled, they were already on, so run the command once more to turn them back on. After you capture the output, run the command again to turn them off.
 
 ### 2. Open the output panel
 
@@ -55,10 +57,13 @@ The command turns on debug logs, trace logs, and verbose language server output 
 
 ## Find the version information
 
-Include the WSO2 Integrator version in every issue report. WSO2 Integrator provides two views of the version:
+Include the WSO2 Integrator version details in every issue report. Select **Help** > **Version Information**, or run **Help: Version Information** from the Command Palette. The dialog shows:
 
-- **About**: shows the WSO2 Integrator version and the operating system. On macOS, select **WSO2 Integrator** > **About WSO2 Integrator**. On Windows and Linux, select **Help** > **About**.
-- **Version Information**: shows the WSO2 Integrator version, the operating system, and the version of each runtime (Ballerina, Ballerina JRE, and ICP) and each built-in WSO2 extension. Select **Help** > **Version Information**. A version marked `(updated)` differs from the version that shipped with the installer.
+- The WSO2 Integrator version and the operating system.
+- The version of each runtime: Ballerina, Ballerina JRE, and ICP. A runtime marked `not installed` is missing from the installation.
+- The version of each built-in WSO2 extension. An extension marked `(not running)` is disabled or failed to start, which can explain the issue.
+
+A version marked `(updated)` differs from the version that shipped with the installer. **WSO2 Integrator** > **About WSO2 Integrator** on macOS shows only the WSO2 Integrator version and the operating system.
 
 <ThemedImage
     alt="Version Information in the Help menu"
