@@ -20,14 +20,14 @@ This page describes how to attach an agent as a tool, how to configure the resul
 
 The steps follow one customer support example in a `support_desk` agentic integration. An orchestrator answers the customer and hands each part of a question to the specialist that owns it:
 
-- **The orchestrator** is `supportOrchestrator`, created with **Create Agent**, with **Role** `Customer Support Orchestrator` and these **Instructions**:
+- **The orchestrator** is `supportOrchestrator`, created with **Agent** under **Create New Agent**, with **Role** `Customer Support Orchestrator` and these **Instructions**:
 
     ```text
     Answer customer questions about orders. Delegate questions about returns or return eligibility to the returns policy tool, and questions about shipping options, costs, or delivery times to the shipping info tool. Include the order ID and the customer's details in each task. A question can need both tools. Combine their answers into one reply, and treat them as authoritative.
     ```
 
 - **The first specialist** is `returnsPolicyAgent`, an instance of the `ReturnsPolicyAgent` definition created in [Create an Agent Definition](../definitions/definitions.md#create-a-definition). It decides whether an order can be returned.
-- **The second specialist** is `shippingInfoAgent`, a new agent created with **Create Agent** while attaching it. It answers questions about shipping options, costs, and delivery times.
+- **The second specialist** is `shippingInfoAgent`, a new agent created with **Agent** under **Create New Agent** while attaching it. It answers questions about shipping options, costs, and delivery times.
 
 When you finish, the integration's **Overview** shows the hierarchy: an **Agent Chat** trigger calls `supportOrchestrator`, and dashed edges run from the orchestrator to each specialist it can delegate to.
 
@@ -60,7 +60,7 @@ If the canvas shows **Start**, an `agent : run` node, and **Return**, you are lo
 1. Click **Add Tool** on the **AI Agent** node. The **Add Tool** panel opens with the available tool types.
 
     <ThemedImage
-        alt="The Add Tool panel listing Use Connection, Use Function, Use Agent, Use MCP Server, Use Knowledge Base, and Create Custom Tool."
+        alt="The Add Tool panel listing Use Connector, Use Function, Use Agent, Use MCP Server, Use Knowledge Base, and Create Custom Tool."
         sources={{
             light: useBaseUrl('/img/genai/develop/agents/multi-agent/03-add-tool-panel-v1.0.png'),
             dark: useBaseUrl('/img/genai/develop/agents/multi-agent/03-add-tool-panel-v1.0.png'),
@@ -82,7 +82,7 @@ If the canvas shows **Start**, an `agent : run` node, and **Return**, you are lo
 3. If the agent you want doesn't exist yet, click **+ Add Agent**, or the **+** next to **Agent** when the list already has agents, and choose where the new agent comes from.
 
     <ThemedImage
-        alt="The Add Agent dialog showing Create Agent, Create Agent Definition, and a Pre-built Agents section with All, Project, and Organization tabs, filtered by returns to show returns_policy_agent."
+        alt="The Agent Definitions screen of the Add Agent dialog, opened from Browse Agent Definitions, with All, Project, and Organization tabs, a search box, the New Agent Definition card, and ReturnsPolicyAgent (janani / returns_policy_agent)."
         sources={{
             light: useBaseUrl('/img/genai/develop/agents/multi-agent/05-add-agent-dialog-v1.0.png'),
             dark: useBaseUrl('/img/genai/develop/agents/multi-agent/05-add-agent-dialog-v1.0.png'),
@@ -91,17 +91,16 @@ If the canvas shows **Start**, an `agent : run` node, and **Return**, you are lo
 
     | Option | Result |
     |---|---|
-    | **Create Agent** | A new agent created in this integration and used only here. |
-    | **Create Agent Definition** | A reusable definition, and an instance of it attached as the tool. |
-    | **Pre-built Agents** | An instance of a definition that already exists in this project or your organization. |
+    | **Agent**, under **Create New Agent** | A new agent created in this integration and used only here. |
+    | **Browse Agent Definitions**, under **Start from a Definition** | An instance of a definition that already exists in this project or your organization. Select **New Agent Definition** there to create a reusable definition and attach an instance of it as the tool. |
 
-    **Create Durable Agent**, which appears when you add an agent from the integration's **Overview**, isn't offered when you add an agent from a tool.
+    **Durable Agent**, which appears when you add an agent from the integration's **Overview**, isn't offered when you add an agent from a tool.
 
     For the fields in each path, see [Create a definition](../definitions/definitions.md#create-a-definition).
 
-    In the example, select **returns_policy_agent** under **Pre-built Agents**.
+    In the example, select **Browse Agent Definitions**, then select **ReturnsPolicyAgent**.
 
-4. If you picked a pre-built agent, the **Configure Agent** step asks for the values the definition needs to create an instance: its **Model**, an optional **Memory**, any initialization parameters the definition declares, and an **Agent Name** for the new instance. In the example, keep the **Default Choreo Model Provider**, leave **Memory** empty, and keep the generated **Agent Name**, `returnsPolicyAgent`. Click **Add Agent**.
+4. If you picked an agent definition, the **Configure Agent** step asks for the values the definition needs to create an instance: its **Model**, an optional **Memory**, any initialization parameters the definition declares, and an **Agent Name** for the new instance. In the example, keep the **Default Choreo Model Provider**, leave **Memory** empty, and keep the generated **Agent Name**, `returnsPolicyAgent`. Click **Add Agent**.
 
     <ThemedImage
         alt="The Configure Agent step for ReturnsPolicyAgent, with Model set to Default Choreo Model Provider, an empty Memory selector with a Create New Memory link, and Agent Name set to returnsPolicyAgent."
@@ -171,7 +170,7 @@ Repeat the same steps for each specialist the orchestrator delegates to. This ti
         }}
     />
 
-2. Click the **+** next to **Agent**, and select **Create Agent** in the **Add Agent** dialog.
+2. Click the **+** next to **Agent**, and select **Agent** under **Create New Agent** in the **Add Agent** dialog.
 3. Fill in the new agent. In the example, set **Role** to `Shipping Information Specialist`, **Agent Name** to `shippingInfoAgent`, and **Instructions** to:
 
     ```text
@@ -221,7 +220,7 @@ Delegation must only go one way. Don't attach an agent as a tool of one of its o
 
 ## What the sub-agent returns
 
-The value the calling agent receives is determined by the sub-agent's response type. For an instance of an [agent definition](../definitions/definitions.md#response-type), this is the definition's **Response Type**. An agent created with **Create Agent** returns `string`.
+The value the calling agent receives is determined by the sub-agent's response type. For an instance of an [agent definition](../definitions/definitions.md#response-type), this is the definition's **Response Type**. An agent created with **Agent** under **Create New Agent** returns `string`.
 
 The tool's **Result Type** is the type the calling agent sees, and defaults to `string`.
 
@@ -234,7 +233,7 @@ An agent only runs when a trigger calls it, so give the calling agent a trigger 
 1. On the calling agent's canvas, or on its card in the integration's **Overview**, click **Add Trigger**.
 
     <ThemedImage
-        alt="The Add Trigger dialog for supportOrchestrator, listing Chat Channels (Agent Chat, Google Chat, Telegram, WhatsApp Business), API Endpoints (HTTP), and Event Sources such as AWS SQS, Kafka, and Salesforce."
+        alt="The Add Trigger dialog for supportOrchestrator, listing Chat Channels (Agent Chat, Voice Chat, Google Chat, Telegram, WhatsApp Business), API Endpoints (HTTP), Agent-to-Agent (A2A), AI Platforms (Choreo Agent Manager, Amazon Bedrock AgentCore, Microsoft Foundry), and Event Sources such as AWS SQS, Azure Service Bus, and CDC for Microsoft SQL Server."
         sources={{
             light: useBaseUrl('/img/genai/develop/agents/multi-agent/10-add-trigger-panel-v1.0.png'),
             dark: useBaseUrl('/img/genai/develop/agents/multi-agent/10-add-trigger-panel-v1.0.png'),
@@ -260,14 +259,14 @@ An agent only runs when a trigger calls it, so give the calling agent a trigger 
 4. Click **Run** on the integration's **Overview**. When the pop-up **1 service found in the integration. Test with Try It Client?** appears, click **Test**. The **Agent Chat** panel opens beside the **Overview**. Ask something that needs both specialists, such as `Can I return order 10423? The jacket arrived in the wrong size. How long will the replacement take to arrive?`
 
     <ThemedImage
-        alt="The Agent Chat panel beside the support_desk Overview. The question about returning order 10423 and the replacement's delivery time is followed by six Execution Steps, including Execute Tool returnsPolicyAgentTool and Execute Tool shippingInfoAgentTool, then one reply that answers both parts, and a View Trace link."
+        alt="The Agent Chat panel beside the support_desk Overview. The question about returning order 10423 and the replacement's delivery time is followed by six Execution Steps, including Agent Shipping Information Specialist and Agent Returns Policy Specialist, each with its own Chat gpt-4o-mini step nested under it, then one reply that answers both parts, and a View Trace link."
         sources={{
             light: useBaseUrl('/img/genai/develop/agents/multi-agent/12-chat-test-v1.0.png'),
             dark: useBaseUrl('/img/genai/develop/agents/multi-agent/12-chat-test-v1.0.png'),
         }}
     />
 
-    With tracing on, **Execution Steps** lists the calling agent's run. An **Execute Tool** step for an agent tool means the calling agent delegated to that specialist. In the example, the orchestrator delegates to both specialists and combines their answers into one reply. If it's missing, the calling agent answered on its own; see [Common pitfalls](#common-pitfalls).
+    With tracing on, **Execution Steps** lists the calling agent's run. An **Agent** step named after a specialist's role means the calling agent delegated to that specialist, and the specialist's own steps are nested under it. In the example, the orchestrator delegates to both specialists and combines their answers into one reply. If it's missing, the calling agent answered on its own; see [Common pitfalls](#common-pitfalls).
 
 5. Click **View Trace**. Each sub-agent's run appears under the calling agent's run as its own **Invoke Agent** span. Select one to see the task the calling agent actually sent.
 
@@ -295,7 +294,7 @@ For the rest of the trace viewer, see [Observability](../observability.md).
 
 | Symptom | Likely cause | Fix |
 |---|---|---|
-| The sub-agent is never called, and **Execution Steps** has no **Execute Tool** step for it. | The description is still the generated default, which names the agent but says nothing about the situations it handles. | Replace it with the conditions that should trigger a hand-off. |
+| The sub-agent is never called, and **Execution Steps** has no **Agent** step for it. | The description is still the generated default, which names the agent but says nothing about the situations it handles. | Replace it with the conditions that should trigger a hand-off. |
 | The calling agent re-answers what the sub-agent already answered. | The response type is `string` and the result reads as advice. | Narrow the response type, and say in the instructions that the result is authoritative. |
 | The sub-agent lacks information it needs. | The task the calling agent composed omitted it. Check the sub-agent's **USER** input in the trace. | Say in the tool description and the calling agent's instructions what a complete handoff must include. |
 | Two callers see each other's conversation. | A single agent with shared memory is attached to both. | Create a separate agent for each caller. |

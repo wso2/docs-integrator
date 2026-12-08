@@ -149,14 +149,14 @@ An **Agent Chat** trigger lets you try the chain from inside Agent Builder.
 3. Click **View Trace**. Each agent's run is its own **Invoke Agent** span, one after the other rather than nested. Select the second agent's span to see the input it received.
 
     <ThemedImage
-        alt="The Trace Logs view beside the Agent Chat panel, with two top-level spans, Invoke Agent Support Reply Drafter and Invoke Agent Support Reply Reviewer, each with its own Chat span. The selected reviewer span shows the Support Reply Reviewer role and instructions, and a USER input that starts with Draft reply: followed by the drafter's reply, which offers to expedite a replacement and to start a refund."
+        alt="The Trace Logs view beside the Agent Chat panel, with two top-level spans, Invoke Agent Support Reply Drafter and Invoke Agent Support Reply Reviewer, each with its own Chat span. The selected reviewer span shows the Support Reply Reviewer role and instructions, and a USER input that starts with Draft reply: followed by the drafter's reply, which offers to send a replacement and to start a refund."
         sources={{
             light: useBaseUrl('/img/genai/develop/agents/multi-agent/20-sequential-trace-v1.0.png'),
             dark: useBaseUrl('/img/genai/develop/agents/multi-agent/20-sequential-trace-v1.0.png'),
         }}
     />
 
-    The reviewer's **USER** input is the drafter's output, prefixed with `Draft reply:`. Compare it with the reviewer's output to see what the second stage changed. In the example, the draft offers to expedite a replacement and to start a refund. The reviewed reply drops both promises and ends with `The Support Team`.
+    The reviewer's **USER** input is the drafter's output, prefixed with `Draft reply:`. Compare it with the reviewer's output to see what the second stage changed. In the example, the draft offers to send a replacement and to start a refund. The reviewed reply drops both promises and ends with `The Support Team`.
 
 For the rest of the trace viewer, see [Observability](../observability.md).
 

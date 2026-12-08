@@ -51,10 +51,10 @@ Only a definition in a library package can be published and consumed by other pr
 
 1. Open your agentic integration in Choreo Agent Builder.
 2. Click **Add Agent** on the integration's **Overview**. In an integration with no agents yet, **Add Agent** is under **Or start from scratch**.
-3. In the **Add Agent** dialog, select **Create Agent Definition**.
+3. In the **Add Agent** dialog, select **Browse Agent Definitions** under **Start from a Definition**, then select **New Agent Definition**.
 
     <ThemedImage
-        alt="The Add Agent dialog opened in a new support_desk integration that has no agents yet, showing Create Agent, Create Durable Agent, and Create Agent Definition under Create New, and a Pre-built Agents section with All, Project, and Organization tabs."
+        alt="The Add Agent dialog opened in a new support_desk integration that has no agents yet, showing Agent and Durable Agent under Create New Agent, and Browse Agent Definitions under Start from a Definition."
         sources={{
             light: useBaseUrl('/img/genai/develop/agents/definitions/01-add-agent-dialog-v1.0.png'),
             dark: useBaseUrl('/img/genai/develop/agents/definitions/01-add-agent-dialog-v1.0.png'),
@@ -137,7 +137,7 @@ Tools added to a definition are part of the template: every instance created fro
 **Use Agent** works differently inside a definition. A definition has no integration of its own to pick an agent from, so the agent it delegates to is passed in when an instance is created.
 
 <ThemedImage
-    alt={"The Use Agent dialog in the Agent Definition Designer, headed \"Choose the agent this definition should delegate to. The selected agent will be passed into this definition when it is created.\", with a Generic ai:Agent option and an Agent Types section listing pre-built agent definitions."}
+    alt={"The Use Agent dialog in the Agent Definition Designer, headed \"Choose the agent this definition should delegate to. The selected agent will be passed into this definition when it is created.\", with a Generic ai:Agent option and an Agent Types section with All, Project, and Organization tabs listing the OrchestratorAgent definition (janani / orchestrator_agent)."}
     sources={{
         light: useBaseUrl('/img/genai/develop/agents/definitions/09-definition-use-agent-v1.0.png'),
         dark: useBaseUrl('/img/genai/develop/agents/definitions/09-definition-use-agent-v1.0.png'),
@@ -239,7 +239,7 @@ The model provider and memory are constructor parameters rather than fixed value
 
 ## Create an instance from a definition
 
-Once a definition exists, create instances of it from the **Pre-built Agents** section of the **Add Agent** dialog, in either of the places that dialog appears:
+Once a definition exists, create instances of it from **Browse Agent Definitions** in the **Add Agent** dialog, in either of the places that dialog appears:
 
 - **Add Agent** on the integration's **Overview** - to use the agent in an integration, called by its own trigger.
 - **Add Tool → Use Agent → + Add Agent** - to use the agent as a tool of another agent. See [Hierarchical Agents](../multi-agent/hierarchical-agents.md).
@@ -252,7 +252,7 @@ The instance is listed under **Agents** in the project tree. On the integration'
 
 | Symptom | Likely cause | Fix |
 |---|---|---|
-| The definition doesn't appear under **Pre-built Agents** in another project. | It was created in the current integration rather than a library package. | Recreate it with **New library package**, then publish it. |
+| The definition doesn't appear under **Browse Agent Definitions** in another project. | It was created in the current integration rather than a library package. | Recreate it with **New library package**, then publish it. |
 | An existing instance fails with `missing required parameter`. | An initialization parameter was added to the definition, for example by **Use Agent**. | Supply a value for the new parameter in each instance. |
 | An instance has no **Add Tool** button. | Its tools come from the definition. | Add the tool in the Agent Definition Designer. |
 | Instances share state you expected to be isolated. | The same instance is being reused rather than a new one created. | Create a separate instance, or scope state through initialization parameters. |

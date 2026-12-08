@@ -111,7 +111,7 @@ An evalset records what the agent did during the chat. It becomes a golden datas
 Open the **Test Explorer** by clicking the test beaker icon in the activity bar on the left. The **Evalsets** panel lists every evalset in the project. Click an evalset to open it in the **Evalset Viewer**, which lists its threads. Expand an evalset in the panel to see its threads, then click a thread to open it.
 
 <ThemedImage
-    alt="Test Explorer with the math-tutor evalset in the Evalsets panel, and the Evalset Viewer open on the right listing its thread-1c603f79 thread."
+    alt="Test Explorer with the math-tutor evalset in the Evalsets panel, and the Evalset Viewer open on the right listing its two thread-ad00d2c8 threads."
     sources={{
         light: useBaseUrl('/img/genai/develop/agents/evaluations/test-explorer-evalset-viewer-v1.0.png'),
         dark: useBaseUrl('/img/genai/develop/agents/evaluations/test-explorer-evalset-viewer-v1.0.png'),
@@ -123,7 +123,7 @@ Open the **Test Explorer** by clicking the test beaker icon in the activity bar 
 In the **Evalset Viewer**, each entry shows the user input, agent response, and tool executions from the original session.
 
 <ThemedImage
-    alt="Evalset Viewer showing the math-tutor variable-assignment-test thread with user messages, agent responses, and tool executions."
+    alt="Evalset Viewer showing the math-tutor thread-ad00d2c8 thread with user messages, agent responses, and tool executions."
     sources={{
         light: useBaseUrl('/img/genai/develop/agents/evaluations/viewer-v1.0.png'),
         dark: useBaseUrl('/img/genai/develop/agents/evaluations/viewer-v1.0.png'),
@@ -157,7 +157,7 @@ In Edit Mode you can:
 Click a tool execution to open the **Edit Tool Call** dialog. Pick the tool from the **Tool Name** list and update the **Input Arguments**, then click **Save Changes**.
 
 <ThemedImage
-    alt="Edit Tool Call dialog with Tool Name set to sumTool and Input Arguments fields num1 and num2."
+    alt="Edit Tool Call dialog with Tool Name set to calculate and the expression input argument set to 5 + 23."
     sources={{
         light: useBaseUrl('/img/genai/develop/agents/evaluations/edit-tool-call-v1.0.png'),
         dark: useBaseUrl('/img/genai/develop/agents/evaluations/edit-tool-call-v1.0.png'),

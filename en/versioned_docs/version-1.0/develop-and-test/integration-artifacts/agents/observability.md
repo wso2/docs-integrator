@@ -88,7 +88,7 @@ When you chat with an agent through an **Agent Chat** trigger (see [Try it and r
 Click **View Trace** on any reply to open the detailed trace for that single message in the **Trace Logs** view.
 
 <ThemedImage
-    alt="The Trace Logs view. The left sidebar lists the spans: Invoke Agent Order Assistant, two Chat gpt-4o-mini spans, and two Execute Tool getOrderStatus spans. The center pane shows the Invoke Agent - Order Assistant span with Latency, Total Input Tokens, Total Output Tokens, Provider, and Start and End times, followed by Input and Output sections. The chat stays open on the right."
+    alt="The Trace Logs view. The left sidebar lists the spans: Invoke Agent Order Assistant, two Chat gpt-4o-mini spans, and two Execute Tool getOrderStatus spans. The center pane shows the Invoke Agent - Order Assistant span with Latency, Total Input Tokens, Total Output Tokens, and Start and End times, followed by Input and Output sections. The chat stays open on the right."
     sources={{
         light: useBaseUrl('/img/genai/develop/agents/observability/07-view-trace-detail-v1.0.png'),
         dark: useBaseUrl('/img/genai/develop/agents/observability/07-view-trace-detail-v1.0.png'),
@@ -176,7 +176,7 @@ Click **Timeline** at the top of the sidebar to switch from the list view to a G
 Each span shows a row of quick info pills under its title, summarizing the metadata you care about most. The exact set depends on the span type.
 
 <ThemedImage
-    alt="A Chat - gpt-4o-mini span detail header with a row of pills: Latency 2.52s, Input Tokens 424, Output Tokens 50, Temperature 0.7, Provider Choreo, Model gpt-4o-mini, Start Time, and End Time."
+    alt="A Chat - gpt-4o-mini span detail header with a row of pills: Latency 2.22s, Input Tokens 409, Output Tokens 50, Temperature 0.7, Provider WSO2, Model gpt-4o-mini, Start Time, and End Time."
     sources={{
         light: useBaseUrl('/img/genai/develop/agents/observability/09-quick-info-pills-v1.0.png'),
         dark: useBaseUrl('/img/genai/develop/agents/observability/09-quick-info-pills-v1.0.png'),
@@ -224,7 +224,7 @@ Every span also has an **Advanced Details** section, collapsed by default. It li
 For an **Execute Tool** span, Input shows the named arguments the agent supplied and Output shows the returned value. The span header also carries a **Tool Description** pill so you can see what the agent thought the tool did.
 
 <ThemedImage
-    alt="The Execute Tool - getOrderStatus span detail. Pills show Latency 9ms and Tool Description Look up the current status of an order by its order ID. The Input section labeled TOOL ARGUMENTS lists orderId 1042. The Output section labeled TOOL OUTPUT shows Shipped."
+    alt="The Execute Tool - getOrderStatus span detail. Pills show Latency 9ms and Tool Description Gets the current status of an order. The Input section labeled TOOL ARGUMENTS lists orderId 1042. The Output section labeled TOOL OUTPUT shows Order 1042 has shipped and will arrive in 2 days."
     sources={{
         light: useBaseUrl('/img/genai/develop/agents/observability/14-execute-tool-detail-v1.0.png'),
         dark: useBaseUrl('/img/genai/develop/agents/observability/14-execute-tool-detail-v1.0.png'),

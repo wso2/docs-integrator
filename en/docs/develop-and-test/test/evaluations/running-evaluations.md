@@ -61,7 +61,7 @@ The **Evaluation Report** opens automatically after a run.
 When an evaluation fails, its card in the **Evaluation Report** shows **Fix with Copilot** next to the pass rate. **Evaluation History** shows the same button while the evaluation's latest run is failing.
 
 <ThemedImage
-    alt="Evaluation Report for a failed run of evaluateWeatherAgentToolTrajectory with a 60% pass rate against 90%, and Fix with Copilot highlighted."
+    alt="Evaluation Report for a failed run of evaluateWeatherAgentToolTrajectory with a 40% pass rate against 90%, and Fix with Copilot highlighted."
     sources={{
         light: useBaseUrl('/img/genai/develop/agents/evaluations/fix-with-copilot-report-v1.0.png'),
         dark: useBaseUrl('/img/genai/develop/agents/evaluations/fix-with-copilot-report-v1.0.png'),
