@@ -1,14 +1,14 @@
 ---
-title: Bridge Post-quantum cryptography (PQC) and Non-PQC Services
+title: Bridge Post-quantum cryptography (PQC) and Non-PQC with WSO2 Integrator
 ---
 
-# Bridge Post-quantum cryptography (PQC) and Non-PQC Services with WSO2 Integrator
+# Bridge Post-quantum cryptography (PQC) and Non-PQC with WSO2 Integrator
 
 **Time:** 30 minutes | **What you'll build:** Four patterns of bridging between classical and post-quantum services, and testing them locally with OpenSSL.
 
 ## Introduction
 
-Large-scale quantum computers are expected to break the public-key algorithms that most systems use today, such as RSA and elliptic-curve cryptography. An attacker can record encrypted traffic now and decrypt it later when a quantum computer is available. This is known as a harvest-now, decrypt-later attack.
+Large-scale quantum computers are expected to break the public-key algorithms that most systems use today, such as RSA and elliptic-curve cryptography. An attacker can record encrypted traffic now and decrypt it later or forge signatures when such a cryptographically relevant quantum computer is available. This is known as a harvest-now, decrypt-later or trust now, forge later attack.
 
 Only a few organizations can upgrade every client and server at once to use post-quantum cryptography (PQC). A bridge lets the PQC-ready parts of a system use post-quantum protection now while legacy parts catch up. By deploying WSO2 Integrator closely with a non-PQC component, such as in proxy mode or as a sidecar, you effectively transform that non-PQC actor into a PQC-compliant actor.
 
