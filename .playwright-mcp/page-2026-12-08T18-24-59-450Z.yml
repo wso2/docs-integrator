@@ -1,0 +1,282 @@
+- application [ref=f118e2]:
+  - generic [ref=f118e6]:
+    - generic [ref=f118e8]:
+      - toolbar [ref=f118e16]:
+        - button "Go Back (⌃-)" [disabled] [ref=f118e490]: 
+        - button "Go Forward (⌃⇧-)" [disabled] [ref=f118e491]: 
+        - listitem [ref=f118e492] [cursor=pointer]:
+          - toolbar [ref=f118e495]:
+            - button "interzoid.weatherzip_connector_sample" [ref=f118e496]:
+              - generic [ref=f118e497]: 
+        - listitem [ref=f118e499] [cursor=pointer]:
+          - generic [ref=f118e501]:
+            - button [ref=f118e502]:
+              - button "Toggle Chat" [ref=f118e503]: 
+            - button "More Actions" [ref=f118e507]: 
+      - toolbar "Title actions" [ref=f118e39]:
+        - button "Customize Layout..." [ref=f118e635] [cursor=pointer]: 
+        - button "Toggle Primary Side Bar (⌘B)" [pressed] [ref=f118e636] [cursor=pointer]: 
+        - button "Toggle Panel (⌘J)" [ref=f118e637] [cursor=pointer]: 
+        - button "Toggle Secondary Side Bar (⌥⌘B)" [ref=f118e638] [cursor=pointer]: 
+    - generic [ref=f118e49]:
+      - generic [ref=f118e51]:
+        - menubar [ref=f118e52]:
+          - menuitem "Application Menu" [ref=f118e53]:
+            - generic [ref=f118e54] [cursor=pointer]: 
+        - tablist "Active View Switcher" [ref=f118e57]:
+          - tab "Explorer (⇧⌘E)" [ref=f118e58] [cursor=pointer]:
+            - generic "Explorer (⇧⌘E)" [ref=f118e59]: 
+          - tab "Search (⇧⌘F)" [ref=f118e60] [cursor=pointer]:
+            - generic "Search (⇧⌘F)" [ref=f118e61]: 
+          - tab "Source Control (⌃⇧G)" [ref=f118e62] [cursor=pointer]:
+            - generic "Source Control (⌃⇧G)" [ref=f118e63]: 
+          - tab "Run and Debug (⇧⌘D)" [ref=f118e64] [cursor=pointer]:
+            - generic "Run and Debug (⇧⌘D)" [ref=f118e65]: 
+          - tab "Extensions (⇧⌘X)" [ref=f118e66] [cursor=pointer]:
+            - generic "Extensions (⇧⌘X)" [ref=f118e67]: 
+          - tab "Testing" [ref=f118e456] [cursor=pointer]:
+            - generic "Testing" [ref=f118e457]: 
+          - tab "WSO2 Integrator" [expanded] [selected] [ref=f118e406] [cursor=pointer]
+        - toolbar "Manage" [ref=f118e70]:
+          - button "Accounts" [ref=f118e71] [cursor=pointer]:
+            - generic "Accounts" [ref=f118e72]: 
+          - button "Manage" [ref=f118e73] [cursor=pointer]:
+            - generic "Manage" [ref=f118e74]: 
+      - generic [ref=f118e75]:
+        - generic [ref=f118e76]:
+          - 'heading "WSO2 Integrator: interzoid.weatherzip_connector_sample" [level=2] [ref=f118e458]'
+          - 'toolbar "WSO2 Integrator: interzoid.weatherzip_connector_sample actions" [ref=f118e459]':
+            - button "Convert to Project" [ref=f118e712] [cursor=pointer]: 
+            - button "Open Overview" [ref=f118e713] [cursor=pointer]
+            - button "Refresh" [ref=f118e714] [cursor=pointer]: 
+          - generic:
+            - generic:
+              - generic:
+                - toolbar
+        - generic [ref=f118e468]:
+          - text:   
+          - tree "interzoid.weatherzip_connector_sample" [ref=f118e512]:
+            - generic [ref=f118e513]:
+              - treeitem "InterzoidWeatherzipSample" [expanded] [level=1] [ref=f118e514] [cursor=pointer]:
+                - generic [ref=f118e515]:
+                  - generic [ref=f118e516]: 
+                  - generic "InterzoidWeatherzipSample" [ref=f118e518]:
+                    - generic [ref=f118e519]: 
+                    - text: 
+              - treeitem "Entry Points" [expanded] [level=2] [ref=f118e523] [cursor=pointer]:
+                - generic [ref=f118e524]:
+                  - generic [ref=f118e525]: 
+                  - generic "Entry Points" [ref=f118e527]:
+                    - toolbar [ref=f118e696]:
+                      - button "Add Entry Point" [ref=f118e715]: 
+              - treeitem "main" [level=3] [selected] [ref=f118e716] [cursor=pointer]:
+                - generic "main" [ref=f118e720]:
+                  - generic [ref=f118e722]: Automation
+                  - toolbar [ref=f118e727]:
+                    - button "Delete" [ref=f118e728]: 
+              - treeitem "Listeners" [expanded] [level=2] [ref=f118e532] [cursor=pointer]:
+                - generic [ref=f118e533]:
+                  - generic [ref=f118e534]: 
+                  - generic "Listeners" [ref=f118e536]
+              - treeitem "Connections" [level=2] [ref=f118e541] [cursor=pointer]:
+                - generic [ref=f118e542]:
+                  - generic [ref=f118e543]: 
+                  - generic "Connections" [ref=f118e545]: 
+              - treeitem "Agents" [expanded] [level=2] [ref=f118e550] [cursor=pointer]:
+                - generic [ref=f118e551]:
+                  - generic [ref=f118e552]: 
+                  - generic "Agents" [ref=f118e554]: 
+              - treeitem "Types" [expanded] [level=2] [ref=f118e559] [cursor=pointer]:
+                - generic [ref=f118e560]:
+                  - generic [ref=f118e561]: 
+                  - generic "Types" [ref=f118e563]: 
+              - treeitem "Functions" [expanded] [level=2] [ref=f118e568] [cursor=pointer]:
+                - generic [ref=f118e569]:
+                  - generic [ref=f118e570]: 
+                  - generic "Functions" [ref=f118e572]: 
+              - treeitem "Data Mappers" [expanded] [level=2] [ref=f118e577] [cursor=pointer]:
+                - generic [ref=f118e578]:
+                  - generic [ref=f118e579]: 
+                  - generic "Data Mappers" [ref=f118e581]: 
+              - treeitem "Workflows" [level=2] [ref=f118e586] [cursor=pointer]:
+                - generic [ref=f118e587]:
+                  - generic [ref=f118e588]: 
+                  - generic "Workflows" [ref=f118e590]: 
+              - treeitem "Workflow Activities" [level=2] [ref=f118e595] [cursor=pointer]:
+                - generic [ref=f118e596]:
+                  - generic [ref=f118e597]: 
+                  - generic "Workflow Activities" [ref=f118e599]: 
+              - treeitem "Configurations" [level=2] [ref=f118e604] [cursor=pointer]:
+                - generic "Configurations" [ref=f118e608]: 
+      - main [ref=f118e132]:
+        - generic [ref=f118e142] [cursor=pointer]:
+          - tablist [ref=f118e143]:
+            - tab "WSO2 Integrator" [selected] [ref=f118e613]:
+              - toolbar "Tab actions" [ref=f118e150]:
+                - button "Close (⌘W)" [ref=f118e151]: 
+          - toolbar "Editor actions" [ref=f118e155]:
+            - button "Run Integration" [ref=f118e729]
+            - button "Debug Integration" [ref=f118e730]
+            - button "Show Source" [ref=f118e731]: 
+            - button "Split Editor Right (⌘\\) [⌥] Split Editor Down" [ref=f118e732]: 
+            - button "More Actions..." [ref=f118e735]: 
+    - status [ref=f118e331]:
+      - generic [ref=f118e332]:
+        - generic "remote" [ref=f118e333]:
+          - button "remote" [ref=f118e334] [cursor=pointer]:
+            - generic [ref=f118e335]: 
+        - generic "No Problems" [ref=f118e339]:
+          - button "No Problems" [ref=f118e340] [cursor=pointer]:
+            - generic [ref=f118e341]: 
+            - text: "0"
+            - generic [ref=f118e342]: 
+            - text: "0"
+        - generic "No Ports Forwarded" [ref=f118e343]:
+          - button "No Ports Forwarded" [ref=f118e344] [cursor=pointer]:
+            - generic [ref=f118e345]: 
+            - text: "0"
+      - generic [ref=f118e346]:
+        - generic "Notifications" [ref=f118e347]:
+          - button "Notifications" [ref=f118e348] [cursor=pointer]:
+            - generic [ref=f118e484]: 
+        - 'generic "Layout: U.S." [ref=f118e350]':
+          - 'button "Layout: U.S." [ref=f118e351] [cursor=pointer]'
+        - 'generic "server-environment ICP: Stopped, Integration Control Plane is stopped. Click to start." [ref=f118e485]':
+          - 'button "server-environment ICP: Stopped, Integration Control Plane is stopped. Click to start." [ref=f118e486] [cursor=pointer]':
+            - generic [ref=f118e487]: 
+            - text: "ICP: Stopped"
+        - generic "Ballerina 2201.13.4 (Swan Lake Update 13)" [ref=f118e488]:
+          - button "Ballerina 2201.13.4 (Swan Lake Update 13)" [ref=f118e489] [cursor=pointer]
+        - generic "Copilot status" [ref=f118e352]:
+          - button "Copilot status" [ref=f118e353] [cursor=pointer]:
+            - generic [ref=f118e354]: 
+  - generic [ref=f118e640]:
+    - alert
+    - alert [ref=f118e698]: collapsed
+  - iframe [active] [ref=f118e455]:
+    - document [ref=f120e1]:
+      - iframe [active] [ref=f120e2]:
+        - document [active] [ref=f121e1]:
+          - generic [ref=f121e2]:
+            - generic [ref=f121e2698]:
+              - generic [ref=f121e2699]:
+                - generic [ref=f121e2700] [cursor=pointer]: 
+                - generic [ref=f121e2703]:
+                  - generic "Artifacts" [ref=f121e2705] [cursor=pointer]
+                  - generic [ref=f121e2706] [cursor=pointer]: 
+                  - generic "Automation" [ref=f121e2709]
+              - generic [ref=f121e2710]:
+                - generic [ref=f121e2711]:
+                  - generic [ref=f121e2712] [cursor=pointer]: 
+                  - heading "Automation" [level=2] [ref=f121e2716]
+                - generic [ref=f121e2717]:
+                  - generic [ref=f121e2718]:
+                    - generic "Icon Button" [ref=f121e2720] [cursor=pointer]:
+                      - button "Icon Button" [ref=f121e2721]:
+                        - generic [ref=f121e2722]: 
+                    - generic "Icon Button" [ref=f121e2724]:
+                      - button "Icon Button" [disabled] [ref=f121e2725]:
+                        - generic [ref=f121e2726]: 
+                  - button " Configure" [ref=f121e2730] [cursor=pointer]:
+                    - generic [ref=f121e2731]:
+                      - generic:
+                        - generic [ref=f121e2732]: 
+                        - text: Configure
+              - generic [ref=f121e2734]:
+                - generic [ref=f121e2735]: Flow
+                - generic [ref=f121e2738]: Sequence
+              - generic [ref=f121e2741]:
+                - progressbar [ref=f121e3224]
+                - generic [ref=f121e2742]:
+                  - generic [ref=f121e2743]:
+                    - generic [ref=f121e2744] [cursor=pointer]: 
+                    - generic [ref=f121e2747]:
+                      - generic [ref=f121e2748] [cursor=pointer]: 
+                      - generic [ref=f121e2751] [cursor=pointer]: 
+                  - generic [ref=f121e2755]:
+                    - generic:
+                      - generic [ref=f121e2799] [cursor=pointer]:
+                        - generic [ref=f121e2800]: 
+                        - generic [ref=f121e2805]:
+                          - generic [ref=f121e2806]: Error Handler
+                          - generic "Icon Button" [ref=f121e2808]:
+                            - button "Icon Button" [ref=f121e2809]
+                      - generic [ref=f121e2813]: Start
+                      - generic [ref=f121e2820]: Select node from node panel.
+              - generic [ref=f121e2827]:
+                - generic [ref=f121e3049]:
+                  - generic [ref=f121e3050]:
+                    - generic "Icon Button" [ref=f121e3052] [cursor=pointer]:
+                      - button "Icon Button" [ref=f121e3053]
+                    - text: weatherzipClient → getWeatherByZipCode
+                  - generic "Icon Button" [ref=f121e3058] [cursor=pointer]:
+                    - button "Icon Button" [ref=f121e3059]
+                - generic [ref=f121e3064]:
+                  - paragraph [ref=f121e3068]: Retrieve Current Weather by Zip Code
+                  - generic [ref=f121e3069]:
+                    - generic [ref=f121e3072]:
+                      - generic [ref=f121e3074]:
+                        - generic [ref=f121e3075]:
+                          - generic [ref=f121e3076]: Headers
+                          - generic [ref=f121e3078]: Headers to be sent with the request
+                        - generic [ref=f121e3082]:
+                          - generic [ref=f121e3083] [cursor=pointer]: Map
+                          - generic [ref=f121e3084] [cursor=pointer]: Expression
+                      - generic "Icon Button" [ref=f121e3086] [cursor=pointer]:
+                        - button "Icon Button" [ref=f121e3087]:
+                          - generic [ref=f121e3088]:
+                            - generic:
+                              - generic [ref=f121e3089]: 
+                              - text: Initialize Map
+                    - generic [ref=f121e3093]:
+                      - generic [ref=f121e3094]:
+                        - generic [ref=f121e3096]:
+                          - generic [ref=f121e3097]: Zip
+                          - text: "*"
+                          - generic "string" [ref=f121e3099]
+                        - generic [ref=f121e3100]:
+                          - paragraph [ref=f121e3103]: The US zip code for which weather data is retrieved.
+                          - generic [ref=f121e3106]:
+                            - generic [ref=f121e3107] [cursor=pointer]: Text
+                            - generic [ref=f121e3108] [cursor=pointer]: Expression
+                      - generic [ref=f121e3115]:
+                        - textbox [ref=f121e3119]:
+                          - generic [ref=f121e3120]: "90210"
+                        - generic [ref=f121e3121]:
+                          - button "Open Helper Panel" [ref=f121e3221] [cursor=pointer]
+                          - button "Expand Editor" [ref=f121e3125] [cursor=pointer]
+                    - generic [ref=f121e3130]:
+                      - generic [ref=f121e3133]:
+                        - generic [ref=f121e3134]: Additional Values
+                        - generic [ref=f121e3136]: Capture key value pairs
+                      - generic "Icon Button" [ref=f121e3139] [cursor=pointer]:
+                        - button "Icon Button" [ref=f121e3140]:
+                          - generic [ref=f121e3141]:
+                            - generic:
+                              - generic [ref=f121e3142]: 
+                              - text: Initialize Map
+                  - generic [ref=f121e3144]:
+                    - generic "Result*Name of the result variable" [ref=f121e3148]:
+                      - generic [ref=f121e3149] [cursor=pointer]:
+                        - generic:
+                          - generic [ref=f121e3150]:
+                            - generic [ref=f121e3151]: Result
+                            - generic [ref=f121e3152]: "*"
+                          - generic [ref=f121e3153]: Name of the result variable
+                      - textbox "Result*Name of the result variable" [ref=f121e3155]: weatherzipWeatherresponse
+                    - generic [ref=f121e3157]:
+                      - generic [ref=f121e3158]:
+                        - generic [ref=f121e3159]: Result Type
+                        - generic [ref=f121e3160]: "*"
+                      - generic [ref=f121e3161]: Type of the variable
+                      - generic [ref=f121e3162]:
+                        - generic [ref=f121e3163]: weatherzip:WeatherResponse
+                        - generic "Icon Button" [ref=f121e3167]:
+                          - button "Icon Button" [disabled] [ref=f121e3168]:
+                            - generic [ref=f121e3169]: 
+                  - button [disabled] [ref=f121e3226]:
+                    - generic [ref=f121e3227]:
+                      - alert "Loading" [ref=f121e3228]
+                      - text: Saving...
+            - button "Click to open the WSO2 Integrator Copilot mini chat, double-click for the chat panel, right-click to hide the orb" [ref=f121e2791]:
+              - generic [ref=f121e2792]: 

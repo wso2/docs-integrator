@@ -1,0 +1,392 @@
+- application [ref=f94e2]:
+  - generic [ref=f94e6]:
+    - generic [ref=f94e8]:
+      - toolbar [ref=f94e16]:
+        - button "Go Back (⌃-)" [disabled] [ref=f94e672]: 
+        - button "Go Forward (⌃⇧-)" [disabled] [ref=f94e673]: 
+        - listitem [ref=f94e674] [cursor=pointer]:
+          - toolbar [ref=f94e677]:
+            - button "avaza_connector_sample" [ref=f94e678]:
+              - generic [ref=f94e679]: 
+        - listitem [ref=f94e681] [cursor=pointer]:
+          - generic [ref=f94e683]:
+            - button [ref=f94e684]:
+              - button "Toggle Chat" [ref=f94e685]: 
+            - button "More Actions" [ref=f94e689]: 
+      - toolbar "Title actions" [ref=f94e33]:
+        - button "Customize Layout..." [ref=f94e699] [cursor=pointer]: 
+        - button "Toggle Primary Side Bar (⌘B)" [pressed] [ref=f94e700] [cursor=pointer]: 
+        - button "Toggle Panel (⌘J)" [ref=f94e701] [cursor=pointer]: 
+        - button "Toggle Secondary Side Bar (⌥⌘B)" [ref=f94e702] [cursor=pointer]: 
+    - generic [ref=f94e43]:
+      - generic [ref=f94e45]:
+        - menubar [ref=f94e46]:
+          - menuitem "Application Menu" [ref=f94e47]:
+            - generic [ref=f94e48] [cursor=pointer]: 
+        - tablist "Active View Switcher" [ref=f94e51]:
+          - tab "Explorer (⇧⌘E)" [ref=f94e52] [cursor=pointer]:
+            - generic "Explorer (⇧⌘E)" [ref=f94e53]: 
+          - tab "Search (⇧⌘F)" [ref=f94e54] [cursor=pointer]:
+            - generic "Search (⇧⌘F)" [ref=f94e55]: 
+          - tab "Source Control (⌃⇧G)" [ref=f94e56] [cursor=pointer]:
+            - generic "Source Control (⌃⇧G)" [ref=f94e57]: 
+          - tab "Run and Debug (⇧⌘D)" [ref=f94e58] [cursor=pointer]:
+            - generic "Run and Debug (⇧⌘D)" [ref=f94e59]: 
+          - tab "Extensions (⇧⌘X)" [ref=f94e60] [cursor=pointer]:
+            - generic "Extensions (⇧⌘X)" [ref=f94e61]: 
+          - tab "Testing" [ref=f94e521] [cursor=pointer]:
+            - generic "Testing" [ref=f94e522]: 
+          - tab "WSO2 Integrator" [expanded] [selected] [ref=f94e462] [cursor=pointer]
+        - toolbar "Manage" [ref=f94e66]:
+          - button "Accounts" [ref=f94e67] [cursor=pointer]:
+            - generic "Accounts" [ref=f94e68]: 
+          - button "Manage" [ref=f94e69] [cursor=pointer]:
+            - generic "Manage" [ref=f94e70]: 
+      - generic [ref=f94e71]:
+        - generic [ref=f94e72]:
+          - 'heading "WSO2 Integrator: avaza_connector_sample" [level=2] [ref=f94e523]'
+          - 'toolbar "WSO2 Integrator: avaza_connector_sample actions" [ref=f94e524]':
+            - button "Convert to Project" [ref=f94e744] [cursor=pointer]: 
+            - button "Open Overview" [ref=f94e745] [cursor=pointer]
+            - button "Refresh" [ref=f94e746] [cursor=pointer]: 
+          - generic:
+            - generic:
+              - generic:
+                - toolbar
+        - generic [ref=f94e533]:
+          - text:   
+          - tree "avaza_connector_sample" [ref=f94e537]:
+            - generic [ref=f94e538]:
+              - treeitem "AvazaSample" [expanded] [level=1] [selected] [ref=f94e747] [cursor=pointer]:
+                - generic [ref=f94e748]:
+                  - generic [ref=f94e749]: 
+                  - generic "AvazaSample" [ref=f94e751]:
+                    - generic [ref=f94e752]: 
+                    - toolbar [ref=f94e758]:
+                      - button "Force Update Artifacts" [ref=f94e759]: 
+                      - button "Show Visualizer" [ref=f94e760]
+              - treeitem "Entry Points" [level=2] [ref=f94e761] [cursor=pointer]:
+                - generic [ref=f94e540]:
+                  - generic [ref=f94e541]: 
+                  - generic "Entry Points" [ref=f94e762]:
+                    - toolbar [ref=f94e724]:
+                      - button "Add Entry Point" [ref=f94e775]: 
+              - treeitem "Listeners" [expanded] [level=2] [ref=f94e763] [cursor=pointer]:
+                - generic [ref=f94e549]:
+                  - generic [ref=f94e550]: 
+                  - generic "Listeners" [ref=f94e764]
+              - treeitem "Connections" [expanded] [level=2] [ref=f94e765] [cursor=pointer]:
+                - generic [ref=f94e558]:
+                  - generic [ref=f94e559]: 
+                  - generic "Connections" [ref=f94e766]: 
+              - treeitem "avazaClient" [level=3] [ref=f94e767] [cursor=pointer]:
+                - generic "avazaClient" [ref=f94e768]: 
+              - treeitem "Agents" [expanded] [level=2] [ref=f94e575] [cursor=pointer]:
+                - generic [ref=f94e576]:
+                  - generic [ref=f94e577]: 
+                  - generic "Agents" [ref=f94e579]: 
+              - treeitem "Types" [expanded] [level=2] [ref=f94e584] [cursor=pointer]:
+                - generic [ref=f94e585]:
+                  - generic [ref=f94e586]: 
+                  - generic "Types" [ref=f94e588]: 
+              - treeitem "Functions" [expanded] [level=2] [ref=f94e593] [cursor=pointer]:
+                - generic [ref=f94e594]:
+                  - generic [ref=f94e595]: 
+                  - generic "Functions" [ref=f94e597]: 
+              - treeitem "Data Mappers" [expanded] [level=2] [ref=f94e602] [cursor=pointer]:
+                - generic [ref=f94e603]:
+                  - generic [ref=f94e604]: 
+                  - generic "Data Mappers" [ref=f94e606]: 
+              - treeitem "Workflows" [level=2] [ref=f94e611] [cursor=pointer]:
+                - generic [ref=f94e612]:
+                  - generic [ref=f94e613]: 
+                  - generic "Workflows" [ref=f94e615]: 
+              - treeitem "Workflow Activities" [level=2] [ref=f94e620] [cursor=pointer]:
+                - generic [ref=f94e621]:
+                  - generic [ref=f94e622]: 
+                  - generic "Workflow Activities" [ref=f94e624]: 
+              - treeitem "Configurations" [level=2] [ref=f94e629] [cursor=pointer]:
+                - generic "Configurations" [ref=f94e633]: 
+      - main [ref=f94e111]:
+        - generic [ref=f94e304] [cursor=pointer]:
+          - tablist [ref=f94e305]:
+            - tab "WSO2 Integrator" [selected] [ref=f94e690]:
+              - toolbar "Tab actions" [ref=f94e312]:
+                - button "Close (⌘W)" [ref=f94e313]: 
+          - toolbar "Editor actions" [ref=f94e317]:
+            - button "Run Integration" [ref=f94e769]
+            - button "Debug Integration" [ref=f94e770]
+            - button "Split Editor Right (⌘\\) [⌥] Split Editor Down" [ref=f94e771]: 
+            - button "More Actions..." [ref=f94e774]: 
+    - status [ref=f94e246]:
+      - generic [ref=f94e247]:
+        - generic "remote" [ref=f94e248]:
+          - button "remote" [ref=f94e249] [cursor=pointer]:
+            - generic [ref=f94e250]: 
+        - generic "No Problems" [ref=f94e254]:
+          - button "No Problems" [ref=f94e255] [cursor=pointer]:
+            - generic [ref=f94e256]: 
+            - text: "0"
+            - generic [ref=f94e257]: 
+            - text: "0"
+        - generic "No Ports Forwarded" [ref=f94e258]:
+          - button "No Ports Forwarded" [ref=f94e259] [cursor=pointer]:
+            - generic [ref=f94e260]: 
+            - text: "0"
+      - generic [ref=f94e261]:
+        - generic "Notifications" [ref=f94e262]:
+          - button "Notifications" [ref=f94e263] [cursor=pointer]:
+            - generic [ref=f94e666]: 
+        - 'generic "Layout: U.S." [ref=f94e265]':
+          - 'button "Layout: U.S." [ref=f94e266] [cursor=pointer]'
+        - 'generic "server-environment ICP: Stopped, Integration Control Plane is stopped. Click to start." [ref=f94e667]':
+          - 'button "server-environment ICP: Stopped, Integration Control Plane is stopped. Click to start." [ref=f94e668] [cursor=pointer]':
+            - generic [ref=f94e669]: 
+            - text: "ICP: Stopped"
+        - generic "Ballerina 2201.13.4 (Swan Lake Update 13)" [ref=f94e670]:
+          - button "Ballerina 2201.13.4 (Swan Lake Update 13)" [ref=f94e671] [cursor=pointer]
+        - generic "Copilot status" [ref=f94e267]:
+          - button "Copilot status" [ref=f94e268] [cursor=pointer]:
+            - generic [ref=f94e269]: 
+  - generic [ref=f94e704]:
+    - alert [ref=f94e705]: collapsed
+    - alert
+  - iframe [active] [ref=f94e502]:
+    - document [ref=f96e1]:
+      - iframe [active] [ref=f96e2]:
+        - document [active] [ref=f97e1]:
+          - generic [ref=f97e2]:
+            - generic [ref=f97e1285]:
+              - generic [ref=f97e1286]:
+                - generic [ref=f97e1287] [cursor=pointer]: 
+                - generic "Artifacts" [ref=f97e1292]
+              - generic [ref=f97e1294]:
+                - generic [ref=f97e1295] [cursor=pointer]: 
+                - generic [ref=f97e1298]:
+                  - heading "Artifacts" [level=2] [ref=f97e1299]
+                  - generic [ref=f97e1300]: Add a new artifact to your integration
+              - generic [ref=f97e1302]:
+                - generic [ref=f97e1303]:
+                  - tablist "Artifact categories" [ref=f97e1304]:
+                    - tab "All" [selected] [ref=f97e1305] [cursor=pointer]
+                    - tab "Automation" [ref=f97e1306] [cursor=pointer]
+                    - tab "Workflow" [ref=f97e1307] [cursor=pointer]
+                    - tab "AI" [ref=f97e1308] [cursor=pointer]
+                    - tab "API" [ref=f97e1309] [cursor=pointer]
+                    - tab "Event" [ref=f97e1310] [cursor=pointer]
+                    - tab "File" [ref=f97e1311] [cursor=pointer]
+                    - tab "Other" [ref=f97e1312] [cursor=pointer]
+                  - generic "Text field" [ref=f97e1315]:
+                    - generic [ref=f97e1316]:
+                      - textbox "Text field" [ref=f97e1317]:
+                        - /placeholder: Search artifacts
+                      - generic [ref=f97e1318]: 
+                - generic [ref=f97e1322]:
+                  - generic [ref=f97e1323]:
+                    - generic [ref=f97e1324]:
+                      - heading "Automation" [level=2] [ref=f97e1325]
+                      - paragraph [ref=f97e1326]: Create an automation that can be invoked periodically or manually.
+                    - button " Automation" [ref=f97e1329] [cursor=pointer]:
+                      - generic [ref=f97e1330]:
+                        - generic [ref=f97e1331]: 
+                        - paragraph [ref=f97e1335]: Automation
+                  - generic [ref=f97e1336]:
+                    - generic [ref=f97e1337]:
+                      - heading "Durable Workflow" [level=2] [ref=f97e1338]
+                      - paragraph [ref=f97e1339]: Design static workflow logic that can be interrupted by events, use timer-based activities, involve human tasks, and run for long periods with crash recovery enabled.
+                    - button " Durable Workflow" [ref=f97e1342] [cursor=pointer]:
+                      - generic [ref=f97e1343]:
+                        - generic [ref=f97e1344]: 
+                        - paragraph [ref=f97e1348]: Durable Workflow
+                  - generic [ref=f97e1349]:
+                    - generic [ref=f97e1350]:
+                      - heading "AI Integration" [level=2] [ref=f97e1351]
+                      - paragraph [ref=f97e1352]: Create an integration that connects your system with AI capabilities.
+                    - generic [ref=f97e1353]:
+                      - button " Chat Agent Service" [ref=f97e1355] [cursor=pointer]:
+                        - generic [ref=f97e1356]:
+                          - generic [ref=f97e1357]: 
+                          - paragraph [ref=f97e1361]: Chat Agent Service
+                      - button "  Durable Agentic Workflow" [ref=f97e1363] [cursor=pointer]:
+                        - generic [ref=f97e1364]:
+                          - generic [ref=f97e1366]:
+                            - generic [ref=f97e1367]: 
+                            - generic [ref=f97e1369]: 
+                          - paragraph [ref=f97e1372]: Durable Agentic Workflow
+                      - button " Voice Agent Service" [ref=f97e1374] [cursor=pointer]:
+                        - generic [ref=f97e1375]:
+                          - generic [ref=f97e1376]: 
+                          - paragraph [ref=f97e1380]: Voice Agent Service
+                      - button " MCP Service" [ref=f97e1382] [cursor=pointer]:
+                        - generic [ref=f97e1383]:
+                          - generic [ref=f97e1384]: 
+                          - paragraph [ref=f97e1388]: MCP Service
+                  - generic [ref=f97e1389]:
+                    - generic [ref=f97e1390]:
+                      - heading "Integration as API" [level=2] [ref=f97e1391]
+                      - paragraph [ref=f97e1392]: Create an integration that can be exposed as an API in the specified protocol.
+                    - generic [ref=f97e1393]:
+                      - button " HTTP Service" [ref=f97e1395] [cursor=pointer]:
+                        - generic [ref=f97e1396]:
+                          - generic [ref=f97e1397]: 
+                          - paragraph [ref=f97e1401]: HTTP Service
+                      - button " GraphQL Service" [ref=f97e1403] [cursor=pointer]:
+                        - generic [ref=f97e1404]:
+                          - generic [ref=f97e1405]: 
+                          - paragraph [ref=f97e1409]:
+                            - text: GraphQL Service
+                            - img [ref=f97e1410]:
+                              - generic [ref=f97e1412]: Beta
+                      - button " TCP Service" [ref=f97e1414] [cursor=pointer]:
+                        - generic [ref=f97e1415]:
+                          - generic [ref=f97e1416]: 
+                          - paragraph [ref=f97e1420]:
+                            - text: TCP Service
+                            - img [ref=f97e1421]:
+                              - generic [ref=f97e1423]: Beta
+                  - generic [ref=f97e1424]:
+                    - generic [ref=f97e1425]:
+                      - heading "Event Integration" [level=2] [ref=f97e1426]
+                      - paragraph [ref=f97e1427]: Create an integration that can be triggered by an event.
+                    - generic [ref=f97e1428]:
+                      - button " Kafka" [ref=f97e1430] [cursor=pointer]:
+                        - generic [ref=f97e1431]:
+                          - generic [ref=f97e1432]: 
+                          - paragraph [ref=f97e1436]: Kafka
+                      - button " RabbitMQ" [ref=f97e1438] [cursor=pointer]:
+                        - generic [ref=f97e1439]:
+                          - generic [ref=f97e1440]: 
+                          - paragraph [ref=f97e1444]: RabbitMQ
+                      - button " Solace" [ref=f97e1446] [cursor=pointer]:
+                        - generic [ref=f97e1447]:
+                          - generic [ref=f97e1448]: 
+                          - paragraph [ref=f97e1452]: Solace
+                      - button " Solace (JMS)" [ref=f97e1454] [cursor=pointer]:
+                        - generic [ref=f97e1455]:
+                          - generic [ref=f97e1456]: 
+                          - paragraph [ref=f97e1460]: Solace (JMS)
+                      - button " MQTT" [ref=f97e1462] [cursor=pointer]:
+                        - generic [ref=f97e1463]:
+                          - generic [ref=f97e1464]: 
+                          - paragraph [ref=f97e1468]: MQTT
+                      - button [ref=f97e1470] [cursor=pointer]:
+                        - generic [ref=f97e1471]:
+                          - img "Node Icon" [ref=f97e1474]
+                          - paragraph [ref=f97e1476]: Azure Service Bus
+                      - button [ref=f97e1478] [cursor=pointer]:
+                        - generic [ref=f97e1479]:
+                          - img "Node Icon" [ref=f97e1482]
+                          - paragraph [ref=f97e1484]: AWS SQS
+                      - button " CDC for MySQL" [ref=f97e1486] [cursor=pointer]:
+                        - generic [ref=f97e1487]:
+                          - generic [ref=f97e1488]: 
+                          - paragraph [ref=f97e1492]: CDC for MySQL
+                      - button " CDC for PostgreSQL" [ref=f97e1494] [cursor=pointer]:
+                        - generic [ref=f97e1495]:
+                          - generic [ref=f97e1496]: 
+                          - paragraph [ref=f97e1500]: CDC for PostgreSQL
+                      - button " CDC for Microsoft SQL Server" [ref=f97e1502] [cursor=pointer]:
+                        - generic [ref=f97e1503]:
+                          - generic [ref=f97e1504]: 
+                          - paragraph [ref=f97e1508]: CDC for Microsoft SQL Server
+                      - button " CDC for Oracle DB" [ref=f97e1510] [cursor=pointer]:
+                        - generic [ref=f97e1511]:
+                          - generic [ref=f97e1512]: 
+                          - paragraph [ref=f97e1516]: CDC for Oracle DB
+                      - button " SAP ECC (JCo)" [ref=f97e1518] [cursor=pointer]:
+                        - generic [ref=f97e1519]:
+                          - generic [ref=f97e1520]: 
+                          - paragraph [ref=f97e1524]: SAP ECC (JCo)
+                      - button [ref=f97e1526] [cursor=pointer]:
+                        - generic [ref=f97e1527]:
+                          - img "Node Icon" [ref=f97e1530]
+                          - paragraph [ref=f97e1532]: Salesforce
+                      - button " GitHub" [ref=f97e1534] [cursor=pointer]:
+                        - generic [ref=f97e1535]:
+                          - generic [ref=f97e1536]: 
+                          - paragraph [ref=f97e1540]:
+                            - text: GitHub
+                            - img [ref=f97e1541]:
+                              - generic [ref=f97e1543]: Beta
+                      - button " Shopify" [ref=f97e1545] [cursor=pointer]:
+                        - generic [ref=f97e1546]:
+                          - generic [ref=f97e1547]: 
+                          - paragraph [ref=f97e1551]:
+                            - text: Shopify
+                            - img [ref=f97e1552]:
+                              - generic [ref=f97e1554]: Beta
+                      - button " HubSpot" [ref=f97e1556] [cursor=pointer]:
+                        - generic [ref=f97e1557]:
+                          - generic [ref=f97e1558]: 
+                          - paragraph [ref=f97e1562]:
+                            - text: HubSpot
+                            - img [ref=f97e1563]:
+                              - generic [ref=f97e1565]: Beta
+                      - button [ref=f97e1567] [cursor=pointer]:
+                        - generic [ref=f97e1568]:
+                          - img "Node Icon" [ref=f97e1571]
+                          - paragraph [ref=f97e1573]: Twilio
+                      - button " WhatsApp Business" [ref=f97e1575] [cursor=pointer]:
+                        - generic [ref=f97e1576]:
+                          - generic [ref=f97e1577]: 
+                          - paragraph [ref=f97e1581]: WhatsApp Business
+                      - button " Telegram" [ref=f97e1583] [cursor=pointer]:
+                        - generic [ref=f97e1584]:
+                          - generic [ref=f97e1585]: 
+                          - paragraph [ref=f97e1589]: Telegram
+                      - button " Google Chat" [ref=f97e1591] [cursor=pointer]:
+                        - generic [ref=f97e1592]:
+                          - generic [ref=f97e1593]: 
+                          - paragraph [ref=f97e1597]: Google Chat
+                  - generic [ref=f97e1598]:
+                    - generic [ref=f97e1599]:
+                      - heading "File Integration" [level=2] [ref=f97e1600]
+                      - paragraph [ref=f97e1601]: Create an integration that can be triggered by the availability of files in a location.
+                    - generic [ref=f97e1602]:
+                      - button " FTP / SFTP" [ref=f97e1604] [cursor=pointer]:
+                        - generic [ref=f97e1605]:
+                          - generic [ref=f97e1606]: 
+                          - paragraph [ref=f97e1610]: FTP / SFTP
+                      - button " SMB" [ref=f97e1612] [cursor=pointer]:
+                        - generic [ref=f97e1613]:
+                          - generic [ref=f97e1614]: 
+                          - paragraph [ref=f97e1618]: SMB
+                      - button " Local Files" [ref=f97e1620] [cursor=pointer]:
+                        - generic [ref=f97e1621]:
+                          - generic [ref=f97e1622]: 
+                          - paragraph [ref=f97e1626]: Local Files
+                      - button " Azure Files" [ref=f97e1628] [cursor=pointer]:
+                        - generic [ref=f97e1629]:
+                          - generic [ref=f97e1630]: 
+                          - paragraph [ref=f97e1634]: Azure Files
+                  - generic [ref=f97e1635]:
+                    - generic [ref=f97e1636]:
+                      - heading "Other Artifacts" [level=2] [ref=f97e1637]
+                      - paragraph [ref=f97e1638]: Create supportive artifacts for your integration.
+                    - generic [ref=f97e1639]:
+                      - button " Function" [ref=f97e1641] [cursor=pointer]:
+                        - generic [ref=f97e1642]:
+                          - generic [ref=f97e1643]: 
+                          - paragraph [ref=f97e1647]: Function
+                      - button " Data Mapper" [ref=f97e1649] [cursor=pointer]:
+                        - generic [ref=f97e1650]:
+                          - generic [ref=f97e1651]: 
+                          - paragraph [ref=f97e1655]: Data Mapper
+                      - button " Type" [ref=f97e1657] [cursor=pointer]:
+                        - generic [ref=f97e1658]:
+                          - generic [ref=f97e1659]: 
+                          - paragraph [ref=f97e1663]: Type
+                      - button " Connection" [ref=f97e1665] [cursor=pointer]:
+                        - generic [ref=f97e1666]:
+                          - generic [ref=f97e1667]: 
+                          - paragraph [ref=f97e1671]: Connection
+                      - button " Agent" [ref=f97e1673] [cursor=pointer]:
+                        - generic [ref=f97e1674]:
+                          - generic [ref=f97e1675]: 
+                          - paragraph [ref=f97e1679]: Agent
+                      - button " Configuration" [ref=f97e1681] [cursor=pointer]:
+                        - generic [ref=f97e1682]:
+                          - generic [ref=f97e1683]: 
+                          - paragraph [ref=f97e1687]: Configuration
+            - button "Click to open the WSO2 Integrator Copilot mini chat, double-click for the chat panel, right-click to hide the orb" [ref=f97e1281]:
+              - generic [ref=f97e1282]: 

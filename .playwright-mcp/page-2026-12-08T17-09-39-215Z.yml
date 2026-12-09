@@ -1,0 +1,265 @@
+- application [ref=f94e2]:
+  - generic [ref=f94e6]:
+    - generic [ref=f94e8]:
+      - toolbar [ref=f94e16]:
+        - button "Go Back (⌃-)" [disabled] [ref=f94e1130]: 
+        - button "Go Forward (⌃⇧-)" [disabled] [ref=f94e1131]: 
+        - listitem [ref=f94e1132] [cursor=pointer]:
+          - toolbar [ref=f94e1135]:
+            - button "avaza_connector_sample" [ref=f94e1136]:
+              - generic [ref=f94e1137]: 
+        - listitem [ref=f94e1139] [cursor=pointer]:
+          - generic [ref=f94e1141]:
+            - button [ref=f94e1142]:
+              - button "Toggle Chat" [ref=f94e1143]: 
+            - button "More Actions" [ref=f94e1147]: 
+      - toolbar "Title actions" [ref=f94e33]:
+        - button "Customize Layout..." [ref=f94e1169] [cursor=pointer]: 
+        - button "Toggle Primary Side Bar (⌘B)" [pressed] [ref=f94e1170] [cursor=pointer]: 
+        - button "Toggle Panel (⌘J)" [pressed] [ref=f94e1171] [cursor=pointer]: 
+        - button "Toggle Secondary Side Bar (⌥⌘B)" [ref=f94e1172] [cursor=pointer]: 
+    - generic [ref=f94e43]:
+      - generic [ref=f94e45]:
+        - menubar [ref=f94e46]:
+          - menuitem "Application Menu" [ref=f94e47]:
+            - generic [ref=f94e48] [cursor=pointer]: 
+        - tablist "Active View Switcher" [ref=f94e51]:
+          - tab "Explorer (⇧⌘E)" [ref=f94e52] [cursor=pointer]:
+            - generic "Explorer (⇧⌘E)" [ref=f94e53]: 
+          - tab "Search (⇧⌘F)" [ref=f94e54] [cursor=pointer]:
+            - generic "Search (⇧⌘F)" [ref=f94e55]: 
+          - tab "Source Control (⌃⇧G)" [ref=f94e56] [cursor=pointer]:
+            - generic "Source Control (⌃⇧G)" [ref=f94e57]: 
+          - tab "Run and Debug (⇧⌘D)" [ref=f94e58] [cursor=pointer]:
+            - generic "Run and Debug (⇧⌘D)" [ref=f94e59]: 
+          - tab "Extensions (⇧⌘X)" [ref=f94e60] [cursor=pointer]:
+            - generic "Extensions (⇧⌘X)" [ref=f94e61]: 
+          - tab "Testing" [ref=f94e521] [cursor=pointer]:
+            - generic "Testing" [ref=f94e522]: 
+          - tab "WSO2 Integrator" [expanded] [selected] [ref=f94e462] [cursor=pointer]
+        - toolbar "Manage" [ref=f94e66]:
+          - button "Accounts" [ref=f94e67] [cursor=pointer]:
+            - generic "Accounts" [ref=f94e68]: 
+          - button "Manage" [ref=f94e69] [cursor=pointer]:
+            - generic "Manage" [ref=f94e70]: 
+      - generic [ref=f94e71]:
+        - generic [ref=f94e72]:
+          - 'heading "WSO2 Integrator: avaza_connector_sample" [level=2] [ref=f94e523]'
+          - 'toolbar "WSO2 Integrator: avaza_connector_sample actions" [ref=f94e524]':
+            - button "Convert to Project" [ref=f94e1173] [cursor=pointer]: 
+            - button "Open Overview" [ref=f94e1174] [cursor=pointer]
+            - button "Refresh" [ref=f94e1175] [cursor=pointer]: 
+          - generic:
+            - generic:
+              - generic:
+                - toolbar
+        - generic [ref=f94e533]:
+          - text:   
+          - tree "avaza_connector_sample" [ref=f94e537]:
+            - generic [ref=f94e538]:
+              - treeitem "AvazaSample" [expanded] [level=1] [ref=f94e747] [cursor=pointer]:
+                - generic [ref=f94e748]:
+                  - generic [ref=f94e749]: 
+                  - generic "AvazaSample" [ref=f94e751]:
+                    - generic [ref=f94e752]: 
+                    - text: 
+              - treeitem "Entry Points" [expanded] [level=2] [ref=f94e761] [cursor=pointer]:
+                - generic [ref=f94e540]:
+                  - generic [ref=f94e541]: 
+                  - generic "Entry Points" [ref=f94e762]:
+                    - toolbar [ref=f94e724]:
+                      - button "Add Entry Point" [ref=f94e1161]: 
+              - treeitem "main" [level=3] [selected] [ref=f94e793] [cursor=pointer]:
+                - generic "main" [ref=f94e797]:
+                  - generic [ref=f94e799]: Automation
+                  - toolbar [ref=f94e804]:
+                    - button "Delete" [ref=f94e1162]: 
+              - treeitem "Listeners" [expanded] [level=2] [ref=f94e763] [cursor=pointer]:
+                - generic [ref=f94e549]:
+                  - generic [ref=f94e550]: 
+                  - generic "Listeners" [ref=f94e764]
+              - treeitem "Connections" [expanded] [level=2] [ref=f94e765] [cursor=pointer]:
+                - generic [ref=f94e558]:
+                  - generic [ref=f94e559]: 
+                  - generic "Connections" [ref=f94e766]: 
+              - treeitem "avazaClient" [level=3] [ref=f94e767] [cursor=pointer]:
+                - generic "avazaClient" [ref=f94e768]: 
+              - treeitem "Agents" [expanded] [level=2] [ref=f94e575] [cursor=pointer]:
+                - generic [ref=f94e576]:
+                  - generic [ref=f94e577]: 
+                  - generic "Agents" [ref=f94e579]: 
+              - treeitem "Types" [expanded] [level=2] [ref=f94e584] [cursor=pointer]:
+                - generic [ref=f94e585]:
+                  - generic [ref=f94e586]: 
+                  - generic "Types" [ref=f94e588]: 
+              - treeitem "Functions" [expanded] [level=2] [ref=f94e593] [cursor=pointer]:
+                - generic [ref=f94e594]:
+                  - generic [ref=f94e595]: 
+                  - generic "Functions" [ref=f94e597]: 
+              - treeitem "Data Mappers" [expanded] [level=2] [ref=f94e602] [cursor=pointer]:
+                - generic [ref=f94e603]:
+                  - generic [ref=f94e604]: 
+                  - generic "Data Mappers" [ref=f94e606]: 
+              - treeitem "Workflows" [level=2] [ref=f94e611] [cursor=pointer]:
+                - generic [ref=f94e612]:
+                  - generic [ref=f94e613]: 
+                  - generic "Workflows" [ref=f94e615]: 
+              - treeitem "Workflow Activities" [level=2] [ref=f94e620] [cursor=pointer]:
+                - generic [ref=f94e621]:
+                  - generic [ref=f94e622]: 
+                  - generic "Workflow Activities" [ref=f94e624]: 
+              - treeitem "Configurations" [level=2] [ref=f94e629] [cursor=pointer]:
+                - generic "Configurations" [ref=f94e633]: 
+      - generic [ref=f94e109]:
+        - main [ref=f94e111]:
+          - generic [ref=f94e304] [cursor=pointer]:
+            - tablist [ref=f94e305]:
+              - tab "WSO2 Integrator" [selected] [ref=f94e690]:
+                - toolbar "Tab actions" [ref=f94e312]:
+                  - button "Close (⌘W)" [ref=f94e313]: 
+            - toolbar "Editor actions" [ref=f94e317]:
+              - button "Run Integration" [ref=f94e1151]
+              - button "Debug Integration" [ref=f94e1152]
+              - button "Show Source" [ref=f94e1153]: 
+              - button "Split Editor Right (⌘\\) [⌥] Split Editor Down" [ref=f94e1154]: 
+              - button "More Actions..." [ref=f94e1157]: 
+        - generic [ref=f94e1176]:
+          - generic [ref=f94e1177]:
+            - tablist "Active View Switcher" [ref=f94e1181]:
+              - tab "Problems (⇧⌘M) - Total 1 Problems Problems (⇧⌘M) - Total 1 Problems" [expanded] [selected] [ref=f94e1182] [cursor=pointer]:
+                - generic "Problems (⇧⌘M) - Total 1 Problems" [ref=f94e1183]: Problems
+                - generic "Problems (⇧⌘M) - Total 1 Problems" [ref=f94e1184]: "1"
+              - tab "Output (⇧⌘U)" [ref=f94e1186] [cursor=pointer]:
+                - generic "Output (⇧⌘U)" [ref=f94e1187]: Output
+              - tab "Debug Console (⇧⌘Y)" [ref=f94e1188] [cursor=pointer]:
+                - generic "Debug Console (⇧⌘Y)" [ref=f94e1189]: Debug Console
+              - 'tab "Terminal (⌃`)" [ref=f94e1190] [cursor=pointer]':
+                - 'generic "Terminal (⌃`)" [ref=f94e1191]': Terminal
+              - tab "Ports" [ref=f94e1192] [cursor=pointer]
+            - toolbar "Problems actions" [ref=f94e1197]:
+              - generic [ref=f94e1198] [cursor=pointer]:
+                - textbox "Filter Problems" [ref=f94e1201]:
+                  - /placeholder: Filter (e.g. text, **/*.ts, !**/node_modules/**, @source:ts)
+                - toolbar [ref=f94e1205]:
+                  - button "More Filters..." [ref=f94e1208]: 
+              - button "Collapse All" [ref=f94e1209] [cursor=pointer]: 
+              - button "View as Table" [ref=f94e1210] [cursor=pointer]: 
+            - toolbar [ref=f94e1215]:
+              - button "Maximize Panel" [ref=f94e1216] [cursor=pointer]: 
+              - button "Hide Panel (⌘J)" [ref=f94e1217] [cursor=pointer]: 
+          - generic [ref=f94e1224]:
+            - text:    
+            - generic [ref=f94e1226]:
+              - generic "Showing 1 problems"
+              - tree "Showing 1 problems" [active] [ref=f94e1229]:
+                - generic [ref=f94e1230]:
+                  - treeitem "1 problems in file automation.bal of folder ." [expanded] [level=1] [ref=f94e1231] [cursor=pointer]:
+                    - generic [ref=f94e1232]:
+                      - generic [ref=f94e1233]: 
+                      - generic [ref=f94e1234]:
+                        - generic "~/Documents/1.Repository/Connectors/artifacts/ballerinax-avaza/sample/avaza_connector_sample/automation.bal" [ref=f94e1236]: automation.bal
+                        - generic [ref=f94e1240]: "1"
+                  - 'treeitem "Warning: unused variable ''avazaProjectlist'' at line 6 and character 9." [level=2] [selected] [ref=f94e1242] [cursor=pointer]':
+                    - generic [ref=f94e1245]:
+                      - generic:
+                        - generic:
+                          - toolbar: 
+                      - generic [ref=f94e1246]: 
+                      - generic [ref=f94e1249]:
+                        - generic [ref=f94e1250]: unused variable 'avazaProjectlist'
+                        - generic [ref=f94e1251]: (BCE20403)
+                        - generic [ref=f94e1252]: "[Ln 6, Col 9]"
+                        - generic:
+                          - generic:
+                            - toolbar: 
+    - status [ref=f94e246]:
+      - generic [ref=f94e247]:
+        - generic "remote" [ref=f94e248]:
+          - button "remote" [ref=f94e249] [cursor=pointer]:
+            - generic [ref=f94e250]: 
+        - 'generic "Warnings: 1" [ref=f94e818]':
+          - 'button "Warnings: 1" [ref=f94e819] [cursor=pointer]':
+            - generic [ref=f94e820]: 
+            - text: "0"
+            - generic [ref=f94e821]: 
+            - text: "1"
+        - generic "No Ports Forwarded" [ref=f94e258]:
+          - button "No Ports Forwarded" [ref=f94e259] [cursor=pointer]:
+            - generic [ref=f94e260]: 
+            - text: "0"
+      - generic [ref=f94e261]:
+        - generic "Notifications" [ref=f94e262]:
+          - button "Notifications" [ref=f94e263] [cursor=pointer]:
+            - generic [ref=f94e666]: 
+        - 'generic "Layout: U.S." [ref=f94e265]':
+          - 'button "Layout: U.S." [ref=f94e266] [cursor=pointer]'
+        - 'generic "server-environment ICP: Stopped, Integration Control Plane is stopped. Click to start." [ref=f94e667]':
+          - 'button "server-environment ICP: Stopped, Integration Control Plane is stopped. Click to start." [ref=f94e668] [cursor=pointer]':
+            - generic [ref=f94e669]: 
+            - text: "ICP: Stopped"
+        - generic "Ballerina 2201.13.4 (Swan Lake Update 13)" [ref=f94e1128]:
+          - button "Ballerina 2201.13.4 (Swan Lake Update 13)" [ref=f94e1129] [cursor=pointer]
+        - generic "Copilot status" [ref=f94e267]:
+          - button "Copilot status" [ref=f94e268] [cursor=pointer]:
+            - generic [ref=f94e269]: 
+  - generic [ref=f94e704]:
+    - alert [ref=f94e705]: collapsed
+    - alert
+  - iframe [ref=f94e502]:
+    - document [ref=f96e1]:
+      - iframe [ref=f96e2]:
+        - document [ref=f97e1]:
+          - generic [ref=f97e2]:
+            - generic [ref=f97e1736]:
+              - generic [ref=f97e1737]:
+                - generic [ref=f97e1738] [cursor=pointer]: 
+                - generic [ref=f97e1741]:
+                  - generic "Artifacts" [ref=f97e1743] [cursor=pointer]
+                  - generic [ref=f97e1744] [cursor=pointer]: 
+                  - generic "Automation" [ref=f97e1747]
+              - generic [ref=f97e1748]:
+                - generic [ref=f97e1749]:
+                  - generic [ref=f97e1750] [cursor=pointer]: 
+                  - heading "Automation" [level=2] [ref=f97e1754]
+                - generic [ref=f97e1755]:
+                  - generic [ref=f97e4002]:
+                    - generic "Icon Button" [ref=f97e4004] [cursor=pointer]:
+                      - button "Icon Button" [ref=f97e4005]:
+                        - generic [ref=f97e4006]: 
+                    - generic "Icon Button" [ref=f97e4008]:
+                      - button "Icon Button" [disabled] [ref=f97e4009]:
+                        - generic [ref=f97e4010]: 
+                  - button " Configure" [ref=f97e4014] [cursor=pointer]:
+                    - generic [ref=f97e4015]:
+                      - generic:
+                        - generic [ref=f97e4016]: 
+                        - text: Configure
+              - generic [ref=f97e4018]:
+                - generic [ref=f97e4019]: Flow
+                - generic [ref=f97e4022]: Sequence
+              - generic [ref=f97e1780]:
+                - generic [ref=f97e1781]:
+                  - generic [ref=f97e1782] [cursor=pointer]: 
+                  - generic [ref=f97e1785]:
+                    - generic [ref=f97e1786] [cursor=pointer]: 
+                    - generic [ref=f97e1789] [cursor=pointer]: 
+                - generic [ref=f97e1793]:
+                  - generic:
+                    - generic [ref=f97e4608] [cursor=pointer]:
+                      - generic [ref=f97e4609]: 
+                      - generic [ref=f97e4614]:
+                        - generic [ref=f97e4615]: Error Handler
+                        - generic "Icon Button" [ref=f97e4617]:
+                          - button "Icon Button" [ref=f97e4618]
+                    - generic [ref=f97e4622]: Start
+                    - generic [ref=f97e4627] [cursor=pointer]:
+                      - generic [ref=f97e4634]:
+                        - generic [ref=f97e4635]:
+                          - generic [ref=f97e4636]: "avaza : listProjects"
+                          - generic [ref=f97e4637]: avazaProjectlist
+                        - generic "Icon Button" [ref=f97e4640]:
+                          - button "Icon Button" [ref=f97e4641]
+                      - img [ref=f97e4645]:
+                        - generic [ref=f97e4647]: avazaClient
+            - button "Click to open the WSO2 Integrator Copilot mini chat, double-click for the chat panel, right-click to hide the orb" [ref=f97e1829]:
+              - generic [ref=f97e1830]: 

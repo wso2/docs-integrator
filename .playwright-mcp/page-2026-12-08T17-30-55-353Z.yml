@@ -1,0 +1,554 @@
+- application [ref=f102e2]:
+  - generic [ref=f102e6]:
+    - generic [ref=f102e8]:
+      - toolbar [ref=f102e16]:
+        - button "Go Back (⌃-)" [disabled] [ref=f102e601]: 
+        - button "Go Forward (⌃⇧-)" [disabled] [ref=f102e602]: 
+        - listitem [ref=f102e603] [cursor=pointer]:
+          - toolbar [ref=f102e606]:
+            - button "graphhopper.directions_connector_sample" [ref=f102e607]:
+              - generic [ref=f102e608]: 
+        - listitem [ref=f102e610] [cursor=pointer]:
+          - generic [ref=f102e612]:
+            - button [ref=f102e613]:
+              - button "Toggle Chat" [ref=f102e614]: 
+            - button "More Actions" [ref=f102e618]: 
+      - toolbar "Title actions" [ref=f102e39]:
+        - button "Customize Layout..." [ref=f102e628] [cursor=pointer]: 
+        - button "Toggle Primary Side Bar (⌘B)" [pressed] [ref=f102e629] [cursor=pointer]: 
+        - button "Toggle Panel (⌘J)" [ref=f102e630] [cursor=pointer]: 
+        - button "Toggle Secondary Side Bar (⌥⌘B)" [ref=f102e631] [cursor=pointer]: 
+    - generic [ref=f102e49]:
+      - generic [ref=f102e51]:
+        - menubar [ref=f102e52]:
+          - menuitem "Application Menu" [ref=f102e53]:
+            - generic [ref=f102e54] [cursor=pointer]: 
+        - tablist "Active View Switcher" [ref=f102e57]:
+          - tab "Explorer (⇧⌘E)" [ref=f102e58] [cursor=pointer]:
+            - generic "Explorer (⇧⌘E)" [ref=f102e59]: 
+          - tab "Search (⇧⌘F)" [ref=f102e60] [cursor=pointer]:
+            - generic "Search (⇧⌘F)" [ref=f102e61]: 
+          - tab "Source Control (⌃⇧G)" [ref=f102e62] [cursor=pointer]:
+            - generic "Source Control (⌃⇧G)" [ref=f102e63]: 
+          - tab "Run and Debug (⇧⌘D)" [ref=f102e64] [cursor=pointer]:
+            - generic "Run and Debug (⇧⌘D)" [ref=f102e65]: 
+          - tab "Extensions (⇧⌘X)" [ref=f102e66] [cursor=pointer]:
+            - generic "Extensions (⇧⌘X)" [ref=f102e67]: 
+          - tab "Testing" [ref=f102e450] [cursor=pointer]:
+            - generic "Testing" [ref=f102e451]: 
+          - tab "WSO2 Integrator" [expanded] [selected] [ref=f102e391] [cursor=pointer]
+        - toolbar "Manage" [ref=f102e70]:
+          - button "Accounts" [ref=f102e71] [cursor=pointer]:
+            - generic "Accounts" [ref=f102e72]: 
+          - button "Manage" [ref=f102e73] [cursor=pointer]:
+            - generic "Manage" [ref=f102e74]: 
+      - generic [ref=f102e75]:
+        - generic [ref=f102e76]:
+          - 'heading "WSO2 Integrator: graphhopper.directions_connector_sample" [level=2] [ref=f102e452]'
+          - 'toolbar "WSO2 Integrator: graphhopper.directions_connector_sample actions" [ref=f102e453]':
+            - button "Convert to Project" [ref=f102e699] [cursor=pointer]: 
+            - button "Open Overview" [ref=f102e700] [cursor=pointer]
+            - button "Refresh" [ref=f102e701] [cursor=pointer]: 
+          - generic:
+            - generic:
+              - generic:
+                - toolbar
+        - generic [ref=f102e462]:
+          - text:   
+          - tree "graphhopper.directions_connector_sample" [ref=f102e466]:
+            - generic [ref=f102e467]:
+              - treeitem "GraphHopperDirectionsSample" [expanded] [level=1] [ref=f102e468] [cursor=pointer]:
+                - generic [ref=f102e469]:
+                  - generic [ref=f102e470]: 
+                  - generic "GraphHopperDirectionsSample" [ref=f102e472]:
+                    - generic [ref=f102e473]: 
+                    - text: 
+              - treeitem "Entry Points" [expanded] [level=2] [ref=f102e477] [cursor=pointer]:
+                - generic [ref=f102e478]:
+                  - generic [ref=f102e479]: 
+                  - generic "Entry Points" [ref=f102e481]:
+                    - toolbar [ref=f102e683]:
+                      - button "Add Entry Point" [ref=f102e702]: 
+              - treeitem "main" [level=3] [selected] [ref=f102e703] [cursor=pointer]:
+                - generic "main" [ref=f102e707]:
+                  - generic [ref=f102e709]: Automation
+                  - toolbar [ref=f102e714]:
+                    - button "Delete" [ref=f102e715]: 
+              - treeitem "Listeners" [expanded] [level=2] [ref=f102e486] [cursor=pointer]:
+                - generic [ref=f102e487]:
+                  - generic [ref=f102e488]: 
+                  - generic "Listeners" [ref=f102e490]
+              - treeitem "Connections" [level=2] [ref=f102e495] [cursor=pointer]:
+                - generic [ref=f102e496]:
+                  - generic [ref=f102e497]: 
+                  - generic "Connections" [ref=f102e499]: 
+              - treeitem "Agents" [expanded] [level=2] [ref=f102e504] [cursor=pointer]:
+                - generic [ref=f102e505]:
+                  - generic [ref=f102e506]: 
+                  - generic "Agents" [ref=f102e508]: 
+              - treeitem "Types" [expanded] [level=2] [ref=f102e513] [cursor=pointer]:
+                - generic [ref=f102e514]:
+                  - generic [ref=f102e515]: 
+                  - generic "Types" [ref=f102e517]: 
+              - treeitem "Functions" [expanded] [level=2] [ref=f102e522] [cursor=pointer]:
+                - generic [ref=f102e523]:
+                  - generic [ref=f102e524]: 
+                  - generic "Functions" [ref=f102e526]: 
+              - treeitem "Data Mappers" [expanded] [level=2] [ref=f102e531] [cursor=pointer]:
+                - generic [ref=f102e532]:
+                  - generic [ref=f102e533]: 
+                  - generic "Data Mappers" [ref=f102e535]: 
+              - treeitem "Workflows" [level=2] [ref=f102e540] [cursor=pointer]:
+                - generic [ref=f102e541]:
+                  - generic [ref=f102e542]: 
+                  - generic "Workflows" [ref=f102e544]: 
+              - treeitem "Workflow Activities" [level=2] [ref=f102e549] [cursor=pointer]:
+                - generic [ref=f102e550]:
+                  - generic [ref=f102e551]: 
+                  - generic "Workflow Activities" [ref=f102e553]: 
+              - treeitem "Configurations" [level=2] [ref=f102e558] [cursor=pointer]:
+                - generic "Configurations" [ref=f102e562]: 
+      - main [ref=f102e125]:
+        - generic [ref=f102e135] [cursor=pointer]:
+          - tablist [ref=f102e136]:
+            - tab "WSO2 Integrator" [selected] [ref=f102e619]:
+              - toolbar "Tab actions" [ref=f102e143]:
+                - button "Close (⌘W)" [ref=f102e144]: 
+          - toolbar "Editor actions" [ref=f102e148]:
+            - button "Run Integration" [ref=f102e716]
+            - button "Debug Integration" [ref=f102e717]
+            - button "Show Source" [ref=f102e718]: 
+            - button "Split Editor Right (⌘\\) [⌥] Split Editor Down" [ref=f102e719]: 
+            - button "More Actions..." [ref=f102e722]: 
+    - status [ref=f102e316]:
+      - generic [ref=f102e317]:
+        - generic "remote" [ref=f102e318]:
+          - button "remote" [ref=f102e319] [cursor=pointer]:
+            - generic [ref=f102e320]: 
+        - generic "No Problems" [ref=f102e324]:
+          - button "No Problems" [ref=f102e325] [cursor=pointer]:
+            - generic [ref=f102e326]: 
+            - text: "0"
+            - generic [ref=f102e327]: 
+            - text: "0"
+        - generic "No Ports Forwarded" [ref=f102e328]:
+          - button "No Ports Forwarded" [ref=f102e329] [cursor=pointer]:
+            - generic [ref=f102e330]: 
+            - text: "0"
+      - generic [ref=f102e331]:
+        - generic "Notifications" [ref=f102e332]:
+          - button "Notifications" [ref=f102e333] [cursor=pointer]:
+            - generic [ref=f102e595]: 
+        - 'generic "Layout: U.S." [ref=f102e335]':
+          - 'button "Layout: U.S." [ref=f102e336] [cursor=pointer]'
+        - 'generic "server-environment ICP: Stopped, Integration Control Plane is stopped. Click to start." [ref=f102e596]':
+          - 'button "server-environment ICP: Stopped, Integration Control Plane is stopped. Click to start." [ref=f102e597] [cursor=pointer]':
+            - generic [ref=f102e598]: 
+            - text: "ICP: Stopped"
+        - generic "Ballerina 2201.13.4 (Swan Lake Update 13)" [ref=f102e599]:
+          - button "Ballerina 2201.13.4 (Swan Lake Update 13)" [ref=f102e600] [cursor=pointer]
+        - generic "Copilot status" [ref=f102e337]:
+          - button "Copilot status" [ref=f102e338] [cursor=pointer]:
+            - generic [ref=f102e339]: 
+  - generic [ref=f102e633]:
+    - alert
+    - alert [ref=f102e685]: collapsed
+  - iframe [active] [ref=f102e431]:
+    - document [ref=f104e1]:
+      - iframe [active] [ref=f104e2]:
+        - document [active] [ref=f105e1]:
+          - generic [ref=f105e2]:
+            - generic [ref=f105e2580]:
+              - generic [ref=f105e2581]:
+                - generic [ref=f105e2582] [cursor=pointer]: 
+                - generic [ref=f105e2585]:
+                  - generic "Artifacts" [ref=f105e2587] [cursor=pointer]
+                  - generic [ref=f105e2588] [cursor=pointer]: 
+                  - generic "Automation" [ref=f105e2591]
+              - generic [ref=f105e2592]:
+                - generic [ref=f105e2593]:
+                  - generic [ref=f105e2594] [cursor=pointer]: 
+                  - heading "Automation" [level=2] [ref=f105e2598]
+                - generic [ref=f105e2599]:
+                  - generic [ref=f105e2600]:
+                    - generic "Icon Button" [ref=f105e2602] [cursor=pointer]:
+                      - button "Icon Button" [ref=f105e2603]:
+                        - generic [ref=f105e2604]: 
+                    - generic "Icon Button" [ref=f105e2606]:
+                      - button "Icon Button" [disabled] [ref=f105e2607]:
+                        - generic [ref=f105e2608]: 
+                  - button " Configure" [ref=f105e2612] [cursor=pointer]:
+                    - generic [ref=f105e2613]:
+                      - generic:
+                        - generic [ref=f105e2614]: 
+                        - text: Configure
+              - generic [ref=f105e2616]:
+                - generic [ref=f105e2617]: Flow
+                - generic [ref=f105e2620]: Sequence
+              - generic [ref=f105e2624]:
+                - generic [ref=f105e2625]:
+                  - generic [ref=f105e2626] [cursor=pointer]: 
+                  - generic [ref=f105e2629]:
+                    - generic [ref=f105e2630] [cursor=pointer]: 
+                    - generic [ref=f105e2633] [cursor=pointer]: 
+                - generic [ref=f105e2637]:
+                  - generic:
+                    - generic [ref=f105e2682] [cursor=pointer]:
+                      - generic [ref=f105e2683]: 
+                      - generic [ref=f105e2688]:
+                        - generic [ref=f105e2689]: Error Handler
+                        - generic "Icon Button" [ref=f105e2691]:
+                          - button "Icon Button" [ref=f105e2692]
+                    - generic [ref=f105e2696]: Start
+                    - generic [ref=f105e2703]: Select node from node panel.
+              - generic [ref=f105e2710]:
+                - generic [ref=f105e3084]:
+                  - generic [ref=f105e3085]:
+                    - generic "Icon Button" [ref=f105e3087] [cursor=pointer]:
+                      - button "Icon Button" [ref=f105e3088]
+                    - text: directionsClient → getRoute
+                  - generic "Icon Button" [ref=f105e3093] [cursor=pointer]:
+                    - button "Icon Button" [ref=f105e3094]
+                - generic [ref=f105e3099]:
+                  - paragraph [ref=f105e3103]: Calculate a route
+                  - generic [ref=f105e3104]:
+                    - generic [ref=f105e3107]:
+                      - generic [ref=f105e3109]:
+                        - generic [ref=f105e3110]:
+                          - generic [ref=f105e3111]: Headers
+                          - generic [ref=f105e3113]: Headers to be sent with the request
+                        - generic [ref=f105e3117]:
+                          - generic [ref=f105e3118] [cursor=pointer]: Map
+                          - generic [ref=f105e3119] [cursor=pointer]: Expression
+                      - generic "Icon Button" [ref=f105e3121] [cursor=pointer]:
+                        - button "Icon Button" [ref=f105e3122]:
+                          - generic [ref=f105e3123]:
+                            - generic:
+                              - generic [ref=f105e3124]: 
+                              - text: Initialize Map
+                    - generic [ref=f105e3128]:
+                      - generic [ref=f105e3129]:
+                        - generic [ref=f105e3131]:
+                          - generic [ref=f105e3132]: Elevation
+                          - text: "(Default: false)"
+                          - generic "boolean" [ref=f105e3134]
+                        - generic [ref=f105e3135]:
+                          - paragraph [ref=f105e3138]:
+                            - text: If
+                            - code [ref=f105e3139]: "true"
+                            - text: ", a third coordinate, the altitude, is included with all positions in the response. This changes the format of the"
+                            - code [ref=f105e3140]: points
+                            - text: and
+                            - code [ref=f105e3141]: snapped_waypoints
+                            - text: fields of the response, in both their encodings. Unless you switch off the
+                            - code [ref=f105e3142]: points_encoded
+                            - text: parameter, you need special code on the client side that can handle three-dimensional coordinates.
+                          - generic [ref=f105e3145]:
+                            - generic [ref=f105e3146] [cursor=pointer]: Boolean
+                            - generic [ref=f105e3147] [cursor=pointer]: Expression
+                      - combobox "undefined" [ref=f105e3154]:
+                        - generic [ref=f105e3155] [cursor=pointer]: "False"
+                        - generic: "True"
+                        - generic: "False"
+                        - generic: No Selection
+                    - generic [ref=f105e3164]:
+                      - generic [ref=f105e3165]:
+                        - generic [ref=f105e3167]:
+                          - generic [ref=f105e3168]: Instructions
+                          - text: "(Default: true)"
+                          - generic "boolean" [ref=f105e3170]
+                        - generic [ref=f105e3171]:
+                          - paragraph [ref=f105e3174]: If instructions should be calculated and returned.
+                          - generic [ref=f105e3177]:
+                            - generic [ref=f105e3178] [cursor=pointer]: Boolean
+                            - generic [ref=f105e3179] [cursor=pointer]: Expression
+                      - combobox "undefined" [ref=f105e3186]:
+                        - generic [ref=f105e3187] [cursor=pointer]: "True"
+                        - generic: "True"
+                        - generic: "False"
+                        - generic: No Selection
+                    - generic [ref=f105e3196]:
+                      - generic [ref=f105e3197]:
+                        - generic [ref=f105e3199]:
+                          - generic [ref=f105e3200]: Debug
+                          - text: "(Default: false)"
+                          - generic "boolean" [ref=f105e3202]
+                        - generic [ref=f105e3203]:
+                          - paragraph [ref=f105e3206]:
+                            - text: If
+                            - code [ref=f105e3207]: "true"
+                            - text: ", the output will be formatted."
+                          - generic [ref=f105e3210]:
+                            - generic [ref=f105e3211] [cursor=pointer]: Boolean
+                            - generic [ref=f105e3212] [cursor=pointer]: Expression
+                      - combobox "undefined" [ref=f105e3219]:
+                        - generic [ref=f105e3220] [cursor=pointer]: "False"
+                        - generic: "True"
+                        - generic: "False"
+                        - generic: No Selection
+                    - generic [ref=f105e3229]:
+                      - generic [ref=f105e3230]:
+                        - generic [ref=f105e3232]:
+                          - generic [ref=f105e3233]: Alternative Route Max Share Factor
+                          - text: "(Default: 0.6)"
+                          - generic "decimal" [ref=f105e3235]
+                        - generic [ref=f105e3236]:
+                          - paragraph [ref=f105e3239]:
+                            - text: If
+                            - code [ref=f105e3240]: algorithm=alternative_route
+                            - text: ", this parameter specifies how similar an alternative route can be to the optimal route. Increasing can lead to worse alternatives."
+                          - generic [ref=f105e3243]:
+                            - generic [ref=f105e3244] [cursor=pointer]: Number
+                            - generic [ref=f105e3245] [cursor=pointer]: Expression
+                      - textbox [ref=f105e3255]:
+                        - generic [ref=f105e3256]: 0.0d
+                    - generic [ref=f105e3259]:
+                      - generic [ref=f105e3260]:
+                        - generic [ref=f105e3262]:
+                          - generic [ref=f105e3263]: Pass Through
+                          - text: "(Default: false)"
+                          - generic "boolean" [ref=f105e3265]
+                        - generic [ref=f105e3266]:
+                          - paragraph [ref=f105e3269]:
+                            - text: If
+                            - code [ref=f105e3270]: "true"
+                            - text: ", u-turns are avoided at via-points with regard to the"
+                            - code [ref=f105e3271]: heading_penalty
+                            - text: . Requires
+                            - code [ref=f105e3272]: ch.disable=true
+                            - text: .
+                          - generic [ref=f105e3275]:
+                            - generic [ref=f105e3276] [cursor=pointer]: Boolean
+                            - generic [ref=f105e3277] [cursor=pointer]: Expression
+                      - combobox "undefined" [ref=f105e3284]:
+                        - generic [ref=f105e3285] [cursor=pointer]: "False"
+                        - generic: "True"
+                        - generic: "False"
+                        - generic: No Selection
+                    - generic [ref=f105e3294]:
+                      - generic [ref=f105e3295]:
+                        - generic [ref=f105e3297]:
+                          - generic [ref=f105e3298]: Locale
+                          - text: "(Default: \"en\")"
+                          - generic "string" [ref=f105e3300]
+                        - generic [ref=f105e3301]:
+                          - paragraph [ref=f105e3304]:
+                            - text: The locale of the resulting turn instructions. E.g.
+                            - code [ref=f105e3305]: pt_PT
+                            - text: for Portuguese or
+                            - code [ref=f105e3306]: de
+                            - text: for German.
+                          - generic [ref=f105e3309]:
+                            - generic [ref=f105e3310] [cursor=pointer]: Text
+                            - generic [ref=f105e3311] [cursor=pointer]: Expression
+                      - generic [ref=f105e3318]:
+                        - textbox [ref=f105e3322]
+                        - generic [ref=f105e3324]:
+                          - button "Open Helper Panel" [ref=f105e3325] [cursor=pointer]
+                          - button "Expand Editor" [ref=f105e3328] [cursor=pointer]
+                    - generic [ref=f105e3333]:
+                      - generic [ref=f105e3334]:
+                        - generic [ref=f105e3336]:
+                          - generic [ref=f105e3337]: Alternative Route Max Weight Factor
+                          - text: "(Default: 1.4)"
+                          - generic "decimal" [ref=f105e3339]
+                        - generic [ref=f105e3340]:
+                          - paragraph [ref=f105e3343]:
+                            - text: If
+                            - code [ref=f105e3344]: algorithm=alternative_route
+                            - text: ", this parameter sets the factor by which the alternatives routes can be longer than the optimal route. Increasing can lead to worse alternatives."
+                          - generic [ref=f105e3347]:
+                            - generic [ref=f105e3348] [cursor=pointer]: Number
+                            - generic [ref=f105e3349] [cursor=pointer]: Expression
+                      - textbox [ref=f105e3359]:
+                        - generic [ref=f105e3360]: 0.0d
+                    - generic [ref=f105e3363]:
+                      - generic [ref=f105e3364]:
+                        - generic [ref=f105e3366]:
+                          - generic [ref=f105e3367]: Points Encoded
+                          - text: "(Default: true)"
+                          - generic "boolean" [ref=f105e3369]
+                        - generic [ref=f105e3370]:
+                          - paragraph [ref=f105e3373]:
+                            - text: Allows changing the encoding of location data in the response. The default is polyline encoding, which is compact but requires special client code to unpack. (We provide it in our JavaScript client library!) Set this parameter to
+                            - code [ref=f105e3374]: "false"
+                            - text: to switch the encoding to simple coordinate pairs like
+                            - code [ref=f105e3375]: "[lon,lat]"
+                            - text: ", or"
+                            - code [ref=f105e3376]: "[lon,lat,elevation]"
+                            - text: . See the description of the response format for more information.
+                          - generic [ref=f105e3379]:
+                            - generic [ref=f105e3380] [cursor=pointer]: Boolean
+                            - generic [ref=f105e3381] [cursor=pointer]: Expression
+                      - combobox "undefined" [ref=f105e3388]:
+                        - generic [ref=f105e3389] [cursor=pointer]: "True"
+                        - generic: "True"
+                        - generic: "False"
+                        - generic: No Selection
+                    - generic [ref=f105e3668]:
+                      - generic [ref=f105e3669]:
+                        - generic [ref=f105e3671]:
+                          - generic [ref=f105e3672]: Point
+                          - text: "*"
+                          - generic "string[]" [ref=f105e3674]
+                        - generic [ref=f105e3675]:
+                          - paragraph [ref=f105e3678]:
+                            - text: "The points for which the route should be calculated. Format:"
+                            - code [ref=f105e3679]: latitude,longitude
+                            - text: . Specify at least an origin and a destination. Via points are possible. The maximum number depends on your plan.
+                          - generic [ref=f105e3682]:
+                            - generic [ref=f105e3683] [cursor=pointer]: Array
+                            - generic [ref=f105e3684] [cursor=pointer]: Expression
+                      - generic [ref=f105e3694]:
+                        - textbox [ref=f105e3698]:
+                          - generic [ref=f105e3699]: "[]"
+                        - generic [ref=f105e3700]:
+                          - button "Open Helper Panel" [ref=f105e3701] [cursor=pointer]
+                          - button "Expand Editor" [ref=f105e3704] [cursor=pointer]
+                    - generic [ref=f105e3419]:
+                      - generic [ref=f105e3420]:
+                        - generic [ref=f105e3422]:
+                          - generic [ref=f105e3423]: Optimize
+                          - text: "(Default: \"false\")"
+                          - generic "string" [ref=f105e3425]
+                        - generic [ref=f105e3426]:
+                          - paragraph [ref=f105e3429]:
+                            - text: Normally, the calculated route will visit the points in the order you specified them. If you have more than two points, you can set this parameter to
+                            - code [ref=f105e3430]: "\"true\""
+                            - text: and the points may be re-ordered to minimize the total travel time. Keep in mind that the limits on the number of locations of the Route Optimization API applies, and the request costs more credits. If you set it to "true" then it cannot be used with
+                            - code [ref=f105e3431]: "ch.disable: true"
+                            - text: . If you still want to use the custom model with route optimization, then you'll need to use the
+                            - link "Profiles API" [ref=f105e3432] [cursor=pointer]:
+                              - /url: "#tag/Custom-Profiles"
+                            - text: .
+                          - generic [ref=f105e3435]:
+                            - generic [ref=f105e3436] [cursor=pointer]: Text
+                            - generic [ref=f105e3437] [cursor=pointer]: Expression
+                      - generic [ref=f105e3444]:
+                        - textbox [ref=f105e3448]
+                        - generic [ref=f105e3450]:
+                          - button "Open Helper Panel" [ref=f105e3451] [cursor=pointer]
+                          - button "Expand Editor" [ref=f105e3454] [cursor=pointer]
+                    - generic [ref=f105e3459]:
+                      - generic [ref=f105e3460]:
+                        - generic [ref=f105e3462]:
+                          - generic [ref=f105e3463]: Ch Disable
+                          - text: "(Default: false)"
+                          - generic "boolean" [ref=f105e3465]
+                        - generic [ref=f105e3466]:
+                          - paragraph [ref=f105e3469]:
+                            - text: Use
+                            - code [ref=f105e3470]: "true"
+                            - text: to enable the flexible mode to use the
+                            - code [ref=f105e3471]: custom_model
+                            - text: or any of the following options below.
+                          - generic [ref=f105e3474]:
+                            - generic [ref=f105e3475] [cursor=pointer]: Boolean
+                            - generic [ref=f105e3476] [cursor=pointer]: Expression
+                      - combobox "undefined" [ref=f105e3483]:
+                        - generic [ref=f105e3484] [cursor=pointer]: "False"
+                        - generic: "True"
+                        - generic: "False"
+                        - generic: No Selection
+                    - generic [ref=f105e3493]:
+                      - generic [ref=f105e3494]:
+                        - generic [ref=f105e3496]:
+                          - generic [ref=f105e3497]: Round Trip Distance
+                          - text: "(Default: 10000)"
+                          - generic "int:Signed32" [ref=f105e3499]: Signed32
+                        - generic [ref=f105e3500]:
+                          - paragraph [ref=f105e3503]:
+                            - text: If
+                            - code [ref=f105e3504]: algorithm=round_trip
+                            - text: ", this parameter configures approximative length of the resulting round trip."
+                          - generic [ref=f105e3507]:
+                            - generic [ref=f105e3508] [cursor=pointer]: Number
+                            - generic [ref=f105e3509] [cursor=pointer]: Expression
+                      - textbox [ref=f105e3519]:
+                        - generic [ref=f105e3520]: "0"
+                    - generic [ref=f105e3523]:
+                      - generic [ref=f105e3524]:
+                        - generic [ref=f105e3526]:
+                          - generic [ref=f105e3527]: Calc Points
+                          - text: "(Default: true)"
+                          - generic "boolean" [ref=f105e3529]
+                        - generic [ref=f105e3530]:
+                          - paragraph [ref=f105e3533]: If the points for the route should be calculated at all.
+                          - generic [ref=f105e3536]:
+                            - generic [ref=f105e3537] [cursor=pointer]: Boolean
+                            - generic [ref=f105e3538] [cursor=pointer]: Expression
+                      - combobox "undefined" [ref=f105e3545]:
+                        - generic [ref=f105e3546] [cursor=pointer]: "True"
+                        - generic: "True"
+                        - generic: "False"
+                        - generic: No Selection
+                    - generic [ref=f105e3555]:
+                      - generic [ref=f105e3556]:
+                        - generic [ref=f105e3558]:
+                          - generic [ref=f105e3559]: Alternative Route Max Paths
+                          - text: "(Default: 2)"
+                          - generic "int:Signed32" [ref=f105e3561]: Signed32
+                        - generic [ref=f105e3562]:
+                          - paragraph [ref=f105e3565]:
+                            - text: If
+                            - code [ref=f105e3566]: algorithm=alternative_route
+                            - text: ", this parameter sets the number of maximum paths which should be calculated. Increasing can lead to worse alternatives."
+                          - generic [ref=f105e3569]:
+                            - generic [ref=f105e3570] [cursor=pointer]: Number
+                            - generic [ref=f105e3571] [cursor=pointer]: Expression
+                      - textbox [ref=f105e3581]:
+                        - generic [ref=f105e3582]: "0"
+                    - generic [ref=f105e3585]:
+                      - generic [ref=f105e3586]:
+                        - generic [ref=f105e3588]:
+                          - generic [ref=f105e3589]: Heading Penalty
+                          - text: "(Default: 300)"
+                          - generic "int:Signed32" [ref=f105e3591]: Signed32
+                        - generic [ref=f105e3592]:
+                          - paragraph [ref=f105e3595]:
+                            - text: Time penalty in seconds for not obeying a specified heading. Requires
+                            - code [ref=f105e3596]: ch.disable=true
+                            - text: .
+                          - generic [ref=f105e3599]:
+                            - generic [ref=f105e3600] [cursor=pointer]: Number
+                            - generic [ref=f105e3601] [cursor=pointer]: Expression
+                      - textbox [ref=f105e3611]:
+                        - generic [ref=f105e3612]: "0"
+                    - generic [ref=f105e3615]:
+                      - generic [ref=f105e3618]:
+                        - generic [ref=f105e3619]: Additional Values
+                        - generic [ref=f105e3621]: Capture key value pairs
+                      - generic "Icon Button" [ref=f105e3624] [cursor=pointer]:
+                        - button "Icon Button" [ref=f105e3625]:
+                          - generic [ref=f105e3626]:
+                            - generic:
+                              - generic [ref=f105e3627]: 
+                              - text: Initialize Map
+                    - separator [ref=f105e3629]
+                    - generic [ref=f105e3630]:
+                      - text: Advanced Configurations
+                      - generic [ref=f105e3632] [cursor=pointer]:
+                        - generic [ref=f105e3633]: 
+                        - text: Expand
+                  - generic [ref=f105e3635]:
+                    - generic "Result*Name of the result variable" [ref=f105e3639]:
+                      - generic [ref=f105e3640] [cursor=pointer]:
+                        - generic:
+                          - generic [ref=f105e3641]:
+                            - generic [ref=f105e3642]: Result
+                            - generic [ref=f105e3643]: "*"
+                          - generic [ref=f105e3644]: Name of the result variable
+                      - textbox "Result*Name of the result variable" [ref=f105e3646]: directionsRouteresponse
+                    - generic [ref=f105e3648]:
+                      - generic [ref=f105e3649]:
+                        - generic [ref=f105e3650]: Result Type
+                        - generic [ref=f105e3651]: "*"
+                      - generic [ref=f105e3652]: Type of the variable
+                      - generic [ref=f105e3653]:
+                        - generic [ref=f105e3654]: directions:RouteResponse
+                        - generic "Icon Button" [ref=f105e3658]:
+                          - button "Icon Button" [disabled] [ref=f105e3659]:
+                            - generic [ref=f105e3660]: 
+                  - button [ref=f105e3666] [cursor=pointer]
+            - button "Click to open the WSO2 Integrator Copilot mini chat, double-click for the chat panel, right-click to hide the orb" [ref=f105e2673]:
+              - generic [ref=f105e2674]: 

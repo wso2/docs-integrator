@@ -1,0 +1,303 @@
+- application [ref=f127e2]:
+  - generic [ref=f127e6]:
+    - generic [ref=f127e8]:
+      - toolbar [ref=f127e16]:
+        - button "Go Back (⌃-)" [disabled] [ref=f127e279]: 
+        - button "Go Forward (⌃⇧-)" [disabled] [ref=f127e280]: 
+        - listitem [ref=f127e281] [cursor=pointer]:
+          - toolbar [ref=f127e284]:
+            - button "webscraping.ai_connector_sample" [ref=f127e285]:
+              - generic [ref=f127e286]: 
+        - listitem [ref=f127e288] [cursor=pointer]:
+          - generic [ref=f127e290]:
+            - button [ref=f127e291]:
+              - button "Toggle Chat" [ref=f127e292]: 
+            - button "More Actions" [ref=f127e296]: 
+      - toolbar "Title actions" [ref=f127e39]:
+        - button "Customize Layout..." [ref=f127e40] [cursor=pointer]: 
+        - button "Toggle Primary Side Bar (⌘B)" [pressed] [ref=f127e41] [cursor=pointer]: 
+        - button "Toggle Panel (⌘J)" [ref=f127e42] [cursor=pointer]: 
+        - button "Toggle Secondary Side Bar (⌥⌘B)" [ref=f127e43] [cursor=pointer]: 
+    - generic [ref=f127e49]:
+      - generic [ref=f127e51]:
+        - menubar [ref=f127e52]:
+          - menuitem "Application Menu" [ref=f127e53]:
+            - generic [ref=f127e54] [cursor=pointer]: 
+        - tablist "Active View Switcher" [ref=f127e57]:
+          - tab "Explorer (⇧⌘E)" [ref=f127e58] [cursor=pointer]:
+            - generic "Explorer (⇧⌘E)" [ref=f127e59]: 
+          - tab "Search (⇧⌘F)" [ref=f127e60] [cursor=pointer]:
+            - generic "Search (⇧⌘F)" [ref=f127e61]: 
+          - tab "Source Control (⌃⇧G)" [ref=f127e62] [cursor=pointer]:
+            - generic "Source Control (⌃⇧G)" [ref=f127e63]: 
+          - tab "Run and Debug (⇧⌘D)" [ref=f127e64] [cursor=pointer]:
+            - generic "Run and Debug (⇧⌘D)" [ref=f127e65]: 
+          - tab "Extensions (⇧⌘X)" [ref=f127e66] [cursor=pointer]:
+            - generic "Extensions (⇧⌘X)" [ref=f127e67]: 
+          - tab "Testing" [ref=f127e68] [cursor=pointer]:
+            - generic "Testing" [ref=f127e69]: 
+          - tab "WSO2 Integrator" [expanded] [selected] [ref=f127e70] [cursor=pointer]
+        - toolbar "Manage" [ref=f127e74]:
+          - button "Accounts" [ref=f127e75] [cursor=pointer]:
+            - generic "Accounts" [ref=f127e76]: 
+          - button "Manage" [ref=f127e77] [cursor=pointer]:
+            - generic "Manage" [ref=f127e78]: 
+      - generic [ref=f127e79]:
+        - generic [ref=f127e80]:
+          - 'heading "WSO2 Integrator: webscraping.ai_connector_sample" [level=2] [ref=f127e82]'
+          - 'toolbar "WSO2 Integrator: webscraping.ai_connector_sample actions" [ref=f127e86]':
+            - button "Convert to Project" [ref=f127e334] [cursor=pointer]: 
+            - button "Open Overview" [ref=f127e335] [cursor=pointer]
+            - button "Refresh" [ref=f127e336] [cursor=pointer]: 
+          - generic:
+            - generic:
+              - generic:
+                - toolbar
+        - generic [ref=f127e96]:
+          - text:   
+          - tree "webscraping.ai_connector_sample" [ref=f127e100]:
+            - generic [ref=f127e101]:
+              - treeitem "WebscrapingAiSample" [expanded] [level=1] [selected] [ref=f127e102] [cursor=pointer]:
+                - generic [ref=f127e103]:
+                  - generic [ref=f127e104]: 
+                  - generic "WebscrapingAiSample" [ref=f127e106]:
+                    - generic [ref=f127e107]: 
+                    - toolbar [ref=f127e324]:
+                      - button "Force Update Artifacts" [ref=f127e337]: 
+                      - button "Show Visualizer" [ref=f127e338]
+              - treeitem "Entry Points" [expanded] [level=2] [ref=f127e111] [cursor=pointer]:
+                - generic [ref=f127e112]:
+                  - generic [ref=f127e113]: 
+                  - generic "Entry Points" [ref=f127e115]: 
+              - treeitem "Listeners" [expanded] [level=2] [ref=f127e120] [cursor=pointer]:
+                - generic [ref=f127e121]:
+                  - generic [ref=f127e122]: 
+                  - generic "Listeners" [ref=f127e124]
+              - treeitem "Connections" [expanded] [level=2] [ref=f127e129] [cursor=pointer]:
+                - generic [ref=f127e130]:
+                  - generic [ref=f127e131]: 
+                  - generic "Connections" [ref=f127e133]: 
+              - treeitem "Agents" [expanded] [level=2] [ref=f127e138] [cursor=pointer]:
+                - generic [ref=f127e139]:
+                  - generic [ref=f127e140]: 
+                  - generic "Agents" [ref=f127e142]: 
+              - treeitem "Types" [expanded] [level=2] [ref=f127e147] [cursor=pointer]:
+                - generic [ref=f127e148]:
+                  - generic [ref=f127e149]: 
+                  - generic "Types" [ref=f127e151]: 
+              - treeitem "Functions" [expanded] [level=2] [ref=f127e156] [cursor=pointer]:
+                - generic [ref=f127e157]:
+                  - generic [ref=f127e158]: 
+                  - generic "Functions" [ref=f127e160]: 
+              - treeitem "Data Mappers" [expanded] [level=2] [ref=f127e165] [cursor=pointer]:
+                - generic [ref=f127e166]:
+                  - generic [ref=f127e167]: 
+                  - generic "Data Mappers" [ref=f127e169]: 
+              - treeitem "Workflows" [level=2] [ref=f127e174] [cursor=pointer]:
+                - generic [ref=f127e175]:
+                  - generic [ref=f127e176]: 
+                  - generic "Workflows" [ref=f127e178]: 
+              - treeitem "Workflow Activities" [level=2] [ref=f127e183] [cursor=pointer]:
+                - generic [ref=f127e184]:
+                  - generic [ref=f127e185]: 
+                  - generic "Workflow Activities" [ref=f127e187]: 
+              - treeitem "Configurations" [level=2] [ref=f127e192] [cursor=pointer]:
+                - generic "Configurations" [ref=f127e196]: 
+      - main [ref=f127e209]:
+        - generic [ref=f127e219] [cursor=pointer]:
+          - tablist [ref=f127e220]:
+            - tab "WSO2 Integrator" [selected] [ref=f127e297]:
+              - toolbar "Tab actions" [ref=f127e227]:
+                - button "Close (⌘W)" [ref=f127e228]: 
+          - toolbar "Editor actions" [ref=f127e241]:
+            - button "Open Copilot" [ref=f127e327]
+            - button "Run Integration" [ref=f127e328]
+            - button "Debug Integration" [ref=f127e329]
+            - button "Split Editor Right (⌘\\) [⌥] Split Editor Down" [ref=f127e330]: 
+            - button "More Actions..." [ref=f127e333]: 
+    - status [ref=f127e251]:
+      - generic [ref=f127e252]:
+        - generic "remote" [ref=f127e253]:
+          - button "remote" [ref=f127e254] [cursor=pointer]:
+            - generic [ref=f127e255]: 
+        - generic "No Problems" [ref=f127e256]:
+          - button "No Problems" [ref=f127e257] [cursor=pointer]:
+            - generic [ref=f127e258]: 
+            - text: "0"
+            - generic [ref=f127e259]: 
+            - text: "0"
+        - generic "No Ports Forwarded" [ref=f127e260]:
+          - button "No Ports Forwarded" [ref=f127e261] [cursor=pointer]:
+            - generic [ref=f127e262]: 
+            - text: "0"
+      - generic [ref=f127e263]:
+        - generic "Notifications" [ref=f127e264]:
+          - button "Notifications" [ref=f127e265] [cursor=pointer]:
+            - generic [ref=f127e266]: 
+        - 'generic "Layout: U.S." [ref=f127e267]':
+          - 'button "Layout: U.S." [ref=f127e268] [cursor=pointer]'
+        - 'generic "server-environment ICP: Stopped, Integration Control Plane is stopped. Click to start." [ref=f127e269]':
+          - 'button "server-environment ICP: Stopped, Integration Control Plane is stopped. Click to start." [ref=f127e270] [cursor=pointer]':
+            - generic [ref=f127e271]: 
+            - text: "ICP: Stopped"
+        - generic "Ballerina 2201.13.4 (Swan Lake Update 13)" [ref=f127e272]:
+          - button "Ballerina 2201.13.4 (Swan Lake Update 13)" [ref=f127e273] [cursor=pointer]
+        - generic "Copilot status" [ref=f127e274]:
+          - button "Copilot status" [ref=f127e275] [cursor=pointer]:
+            - generic [ref=f127e276]: 
+  - generic:
+    - alert
+    - alert
+  - iframe [active] [ref=f127e278]:
+    - document [ref=f129e1]:
+      - iframe [active] [ref=f129e2]:
+        - document [active] [ref=f130e1]:
+          - generic [ref=f130e3]:
+            - generic [ref=f130e553]:
+              - generic [ref=f130e554]:
+                - generic "Icon Button" [ref=f130e556] [cursor=pointer]:
+                  - button "Icon Button" [ref=f130e557]:
+                    - generic [ref=f130e558]: 
+                - generic [ref=f130e561]:
+                  - heading "Configure WebScraping AI" [level=2] [ref=f130e562]
+                  - paragraph [ref=f130e563]: Configure connection settings for this connector
+                - generic "Icon Button" [ref=f130e565] [cursor=pointer]:
+                  - button "Icon Button" [ref=f130e566]:
+                    - generic [ref=f130e567]: 
+              - generic [ref=f130e570]:
+                - generic [ref=f130e574]:
+                  - paragraph [ref=f130e575]: WebScraping AI
+                  - paragraph [ref=f130e577]:
+                    - link "WebScraping.AI" [ref=f130e578] [cursor=pointer]:
+                      - /url: https://webscraping.ai
+                    - text: is a web scraping API that provides LLM-powered tools, Chromium JavaScript rendering, rotating proxies and built-in HTML parsing. This connector lets Ballerina applications fetch page HTML and Markdown text, select page areas with CSS selectors, ask questions about a page, extract structured fields, run search engine queries and read structured data from supported sites. It supports version 3.2.2 of the WebScraping.AI API.
+                - paragraph [ref=f130e580]: Standard
+              - generic [ref=f130e604]:
+                - generic [ref=f130e605]:
+                  - generic [ref=f130e606]:
+                    - generic [ref=f130e609]:
+                      - generic [ref=f130e610]:
+                        - generic [ref=f130e612]:
+                          - generic [ref=f130e613]: Api Key Config
+                          - text: "*"
+                          - generic "ai:ApiKeysConfig" [ref=f130e615]: ApiKeysConfig
+                        - generic [ref=f130e616]:
+                          - paragraph [ref=f130e619]: API keys for authorization .
+                          - generic [ref=f130e622]:
+                            - generic [ref=f130e623] [cursor=pointer]: Record
+                            - generic [ref=f130e624] [cursor=pointer]: Expression
+                      - textbox [ref=f130e636]:
+                        - /placeholder: "{apiKey: \"\"}"
+                        - text: "{ apiKey: \"\" }"
+                    - generic [ref=f130e639]:
+                      - generic [ref=f130e640]:
+                        - generic [ref=f130e642]:
+                          - generic [ref=f130e643]: Config
+                          - text: "(Default: {})"
+                          - generic "ai:ConnectionConfig" [ref=f130e645]: ConnectionConfig
+                        - generic [ref=f130e646]:
+                          - paragraph [ref=f130e649]:
+                            - text: The configurations to be used when initializing the
+                            - code [ref=f130e650]: connector
+                            - text: .
+                          - generic [ref=f130e653]:
+                            - generic [ref=f130e654] [cursor=pointer]: Record
+                            - generic [ref=f130e655] [cursor=pointer]: Expression
+                      - textbox [ref=f130e667]:
+                        - /placeholder: "{}"
+                    - generic [ref=f130e670]:
+                      - generic [ref=f130e671]:
+                        - generic [ref=f130e673]:
+                          - generic [ref=f130e674]: Service Url
+                          - text: "(Default: \"https://api.webscraping.ai\")"
+                          - generic "string" [ref=f130e676]
+                        - generic [ref=f130e677]:
+                          - paragraph [ref=f130e680]: URL of the target service .
+                          - generic [ref=f130e683]:
+                            - generic [ref=f130e684] [cursor=pointer]: Text
+                            - generic [ref=f130e685] [cursor=pointer]: Expression
+                      - generic [ref=f130e692]:
+                        - textbox [ref=f130e696]
+                        - generic [ref=f130e698]:
+                          - button "Open Helper Panel" [ref=f130e699] [cursor=pointer]
+                          - button "Expand Editor" [ref=f130e702] [cursor=pointer]
+                  - generic "Connection Name*Name of the connection" [ref=f130e709]:
+                    - generic [ref=f130e710] [cursor=pointer]:
+                      - generic:
+                        - generic [ref=f130e711]:
+                          - generic [ref=f130e712]: Connection Name
+                          - generic [ref=f130e713]: "*"
+                        - generic [ref=f130e714]: Name of the connection
+                    - textbox "Connection Name*Name of the connection" [ref=f130e716]: aiClient
+                - button [ref=f130e720] [cursor=pointer]
+            - generic [ref=f130e724]:
+              - banner [ref=f130e725]:
+                - heading "Record Configuration" [level=2] [ref=f130e726]
+                - generic "Icon Button" [ref=f130e729] [cursor=pointer]:
+                  - button "Icon Button" [ref=f130e730]:
+                    - generic [ref=f130e731]: 
+              - generic [ref=f130e736]:
+                - generic [ref=f130e737]:
+                  - generic [ref=f130e738]: Select fields to construct the record
+                  - generic [ref=f130e743]:
+                    - generic [ref=f130e744]:
+                      - checkbox "Checkbox" [checked] [ref=f130e745]
+                      - paragraph [ref=f130e750]: ApiKeysConfig
+                      - generic [ref=f130e751] [cursor=pointer]: 
+                    - generic [ref=f130e758]:
+                      - checkbox "Checkbox" [checked] [disabled] [ref=f130e759]
+                      - paragraph [ref=f130e764]: apiKey
+                      - paragraph [ref=f130e765]: string
+                      - generic [ref=f130e766] [cursor=pointer]: 
+                - generic [ref=f130e770]:
+                  - generic [ref=f130e771]:
+                    - generic [ref=f130e772]: Api Key Config
+                    - paragraph [ref=f130e774]: API keys for authorization
+                  - textbox [ref=f130e781]:
+                    - generic [ref=f130e782]: "{"
+                    - generic [ref=f130e783]: "apiKey: \"\""
+                    - generic [ref=f130e784]: "}"
+            - generic [ref=f130e856]:
+              - banner [ref=f130e857]:
+                - heading "New Configurable" [level=2] [ref=f130e858]
+                - generic [ref=f130e859] [cursor=pointer]: 
+              - generic [ref=f130e864]:
+                - paragraph [ref=f130e868]: Create a configurable variable
+                - generic [ref=f130e869]:
+                  - generic "Variable Name*Name of the variable" [ref=f130e874]:
+                    - generic [ref=f130e875] [cursor=pointer]:
+                      - generic:
+                        - generic [ref=f130e876]:
+                          - generic [ref=f130e877]: Variable Name
+                          - generic [ref=f130e878]: "*"
+                        - generic [ref=f130e879]: Name of the variable
+                    - textbox "Variable Name*Name of the variable" [ref=f130e881]: aiApiKey
+                  - generic [ref=f130e884]:
+                    - generic [ref=f130e888]:
+                      - generic [ref=f130e889]: Variable Type*
+                      - paragraph [ref=f130e891]: Type of the variable
+                    - generic [ref=f130e895]:
+                      - generic [ref=f130e896]: 
+                      - textbox [ref=f130e903]: string
+                  - generic [ref=f130e906]:
+                    - generic [ref=f130e907]:
+                      - generic [ref=f130e908]: Default Value
+                      - paragraph [ref=f130e915]: Default value of the variable.
+                    - generic [ref=f130e925]:
+                      - textbox [ref=f130e929]
+                      - generic [ref=f130e931]:
+                        - button "Open Helper Panel" [ref=f130e932] [cursor=pointer]
+                        - button "Expand Editor" [ref=f130e935] [cursor=pointer]
+                  - generic [ref=f130e940]:
+                    - generic [ref=f130e941]:
+                      - generic [ref=f130e942]: Documentation
+                      - paragraph [ref=f130e949]: Variable documentation in Markdown format.
+                    - generic [ref=f130e956]:
+                      - textbox [ref=f130e960]
+                      - generic [ref=f130e962]:
+                        - button "Open Helper Panel" [ref=f130e963] [cursor=pointer]
+                        - button "Expand Editor" [ref=f130e966] [cursor=pointer]
+                - button [disabled] [ref=f130e1235]:
+                  - generic [ref=f130e1236]:
+                    - alert "Loading" [ref=f130e1237]
+                    - text: Validating...

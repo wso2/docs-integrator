@@ -1,0 +1,255 @@
+- application [ref=f110e2]:
+  - generic [ref=f110e6]:
+    - generic [ref=f110e8]:
+      - toolbar [ref=f110e16]:
+        - button "Go Back (⌃-)" [disabled] [ref=f110e381]: 
+        - button "Go Forward (⌃⇧-)" [disabled] [ref=f110e382]: 
+        - listitem [ref=f110e383] [cursor=pointer]:
+          - toolbar [ref=f110e386]:
+            - button "spotify_connector_sample" [ref=f110e387]:
+              - generic [ref=f110e388]: 
+        - listitem [ref=f110e390] [cursor=pointer]:
+          - generic [ref=f110e392]:
+            - button [ref=f110e393]:
+              - button "Toggle Chat" [ref=f110e394]: 
+            - button "More Actions" [ref=f110e398]: 
+      - toolbar "Title actions" [ref=f110e39]:
+        - button "Customize Layout..." [ref=f110e408] [cursor=pointer]: 
+        - button "Toggle Primary Side Bar (⌘B)" [pressed] [ref=f110e409] [cursor=pointer]: 
+        - button "Toggle Panel (⌘J)" [ref=f110e410] [cursor=pointer]: 
+        - button "Toggle Secondary Side Bar (⌥⌘B)" [ref=f110e411] [cursor=pointer]: 
+    - generic [ref=f110e49]:
+      - generic [ref=f110e51]:
+        - menubar [ref=f110e52]:
+          - menuitem "Application Menu" [ref=f110e53]:
+            - generic [ref=f110e54] [cursor=pointer]: 
+        - tablist "Active View Switcher" [ref=f110e57]:
+          - tab "Explorer (⇧⌘E)" [ref=f110e58] [cursor=pointer]:
+            - generic "Explorer (⇧⌘E)" [ref=f110e59]: 
+          - tab "Search (⇧⌘F)" [ref=f110e60] [cursor=pointer]:
+            - generic "Search (⇧⌘F)" [ref=f110e61]: 
+          - tab "Source Control (⌃⇧G)" [ref=f110e62] [cursor=pointer]:
+            - generic "Source Control (⌃⇧G)" [ref=f110e63]: 
+          - tab "Run and Debug (⇧⌘D)" [ref=f110e64] [cursor=pointer]:
+            - generic "Run and Debug (⇧⌘D)" [ref=f110e65]: 
+          - tab "Extensions (⇧⌘X)" [ref=f110e66] [cursor=pointer]:
+            - generic "Extensions (⇧⌘X)" [ref=f110e67]: 
+          - tab "Testing" [ref=f110e68] [cursor=pointer]:
+            - generic "Testing" [ref=f110e69]: 
+          - tab "WSO2 Integrator" [expanded] [selected] [ref=f110e70] [cursor=pointer]
+        - toolbar "Manage" [ref=f110e74]:
+          - button "Accounts" [ref=f110e75] [cursor=pointer]:
+            - generic "Accounts" [ref=f110e76]: 
+          - button "Manage" [ref=f110e77] [cursor=pointer]:
+            - generic "Manage" [ref=f110e78]: 
+      - generic [ref=f110e79]:
+        - generic [ref=f110e80]:
+          - 'heading "WSO2 Integrator: spotify_connector_sample" [level=2] [ref=f110e82]'
+          - 'toolbar "WSO2 Integrator: spotify_connector_sample actions" [ref=f110e86]':
+            - button "Convert to Project" [ref=f110e480] [cursor=pointer]: 
+            - button "Open Overview" [ref=f110e481] [cursor=pointer]
+            - button "Refresh" [ref=f110e482] [cursor=pointer]: 
+          - generic:
+            - generic:
+              - generic:
+                - toolbar
+        - generic [ref=f110e96]:
+          - text:   
+          - tree "spotify_connector_sample" [ref=f110e100]:
+            - generic [ref=f110e101]:
+              - treeitem "SpotifySample" [expanded] [level=1] [ref=f110e483] [cursor=pointer]:
+                - generic [ref=f110e484]:
+                  - generic [ref=f110e485]: 
+                  - generic "SpotifySample" [ref=f110e487]:
+                    - generic [ref=f110e488]: 
+                    - text: 
+              - treeitem "Entry Points" [expanded] [level=2] [ref=f110e492] [cursor=pointer]:
+                - generic [ref=f110e103]:
+                  - generic [ref=f110e104]: 
+                  - generic "Entry Points" [ref=f110e493]: 
+              - treeitem "main" [level=3] [selected] [ref=f110e494] [cursor=pointer]:
+                - generic "main" [ref=f110e495]:
+                  - generic [ref=f110e117]: Automation
+                  - toolbar [ref=f110e498]:
+                    - button "Delete" [ref=f110e499]: 
+              - treeitem "Listeners" [expanded] [level=2] [ref=f110e120] [cursor=pointer]:
+                - generic [ref=f110e121]:
+                  - generic [ref=f110e122]: 
+                  - generic "Listeners" [ref=f110e124]
+              - treeitem "Connections" [level=2] [ref=f110e129] [cursor=pointer]:
+                - generic [ref=f110e130]:
+                  - generic [ref=f110e131]: 
+                  - generic "Connections" [ref=f110e133]:
+                    - toolbar [ref=f110e423]:
+                      - button "Add Connection" [ref=f110e500]: 
+              - treeitem "Agents" [expanded] [level=2] [ref=f110e138] [cursor=pointer]:
+                - generic [ref=f110e139]:
+                  - generic [ref=f110e140]: 
+                  - generic "Agents" [ref=f110e142]: 
+              - treeitem "Types" [expanded] [level=2] [ref=f110e147] [cursor=pointer]:
+                - generic [ref=f110e148]:
+                  - generic [ref=f110e149]: 
+                  - generic "Types" [ref=f110e151]: 
+              - treeitem "Functions" [expanded] [level=2] [ref=f110e156] [cursor=pointer]:
+                - generic [ref=f110e157]:
+                  - generic [ref=f110e158]: 
+                  - generic "Functions" [ref=f110e160]: 
+              - treeitem "Data Mappers" [expanded] [level=2] [ref=f110e165] [cursor=pointer]:
+                - generic [ref=f110e166]:
+                  - generic [ref=f110e167]: 
+                  - generic "Data Mappers" [ref=f110e169]: 
+              - treeitem "Workflows" [level=2] [ref=f110e174] [cursor=pointer]:
+                - generic [ref=f110e175]:
+                  - generic [ref=f110e176]: 
+                  - generic "Workflows" [ref=f110e178]: 
+              - treeitem "Workflow Activities" [level=2] [ref=f110e183] [cursor=pointer]:
+                - generic [ref=f110e184]:
+                  - generic [ref=f110e185]: 
+                  - generic "Workflow Activities" [ref=f110e187]: 
+              - treeitem "Configurations" [level=2] [ref=f110e192] [cursor=pointer]:
+                - generic "Configurations" [ref=f110e196]: 
+      - main [ref=f110e209]:
+        - generic [ref=f110e219] [cursor=pointer]:
+          - tablist [ref=f110e220]:
+            - tab "WSO2 Integrator" [selected] [ref=f110e399]:
+              - toolbar "Tab actions" [ref=f110e227]:
+                - button "Close (⌘W)" [ref=f110e228]: 
+          - toolbar "Editor actions" [ref=f110e241]:
+            - button "Run Integration" [ref=f110e501]
+            - button "Debug Integration" [ref=f110e502]
+            - button "Show Source" [ref=f110e503]: 
+            - button "Split Editor Right (⌘\\) [⌥] Split Editor Down" [ref=f110e504]: 
+            - button "More Actions..." [ref=f110e507]: 
+    - status [ref=f110e353]:
+      - generic [ref=f110e354]:
+        - generic "remote" [ref=f110e355]:
+          - button "remote" [ref=f110e356] [cursor=pointer]:
+            - generic [ref=f110e357]: 
+        - generic "No Problems" [ref=f110e358]:
+          - button "No Problems" [ref=f110e359] [cursor=pointer]:
+            - generic [ref=f110e360]: 
+            - text: "0"
+            - generic [ref=f110e361]: 
+            - text: "0"
+        - generic "No Ports Forwarded" [ref=f110e362]:
+          - button "No Ports Forwarded" [ref=f110e363] [cursor=pointer]:
+            - generic [ref=f110e364]: 
+            - text: "0"
+      - generic [ref=f110e365]:
+        - generic "Notifications" [ref=f110e366]:
+          - button "Notifications" [ref=f110e367] [cursor=pointer]:
+            - generic [ref=f110e368]: 
+        - 'generic "Layout: U.S." [ref=f110e369]':
+          - 'button "Layout: U.S." [ref=f110e370] [cursor=pointer]'
+        - 'generic "server-environment ICP: Stopped, Integration Control Plane is stopped. Click to start." [ref=f110e371]':
+          - 'button "server-environment ICP: Stopped, Integration Control Plane is stopped. Click to start." [ref=f110e372] [cursor=pointer]':
+            - generic [ref=f110e373]: 
+            - text: "ICP: Stopped"
+        - generic "Ballerina 2201.13.4 (Swan Lake Update 13)" [ref=f110e374]:
+          - button "Ballerina 2201.13.4 (Swan Lake Update 13)" [ref=f110e375] [cursor=pointer]
+        - generic "Copilot status" [ref=f110e376]:
+          - button "Copilot status" [ref=f110e377] [cursor=pointer]:
+            - generic [ref=f110e378]: 
+  - generic [ref=f110e413]:
+    - alert [ref=f110e414]: collapsed
+    - alert
+  - iframe [active] [ref=f110e380]:
+    - document [ref=f112e1]:
+      - iframe [active] [ref=f112e2]:
+        - document [active] [ref=f113e1]:
+          - generic [ref=f113e2]:
+            - generic [ref=f113e2508]:
+              - generic [ref=f113e2509]:
+                - generic [ref=f113e2510] [cursor=pointer]: 
+                - generic [ref=f113e2513]:
+                  - generic "Artifacts" [ref=f113e2515] [cursor=pointer]
+                  - generic [ref=f113e2516] [cursor=pointer]: 
+                  - generic "Automation" [ref=f113e2519]
+              - generic [ref=f113e2520]:
+                - generic [ref=f113e2521]:
+                  - generic [ref=f113e2522] [cursor=pointer]: 
+                  - heading "Automation" [level=2] [ref=f113e2526]
+                - generic [ref=f113e2527]:
+                  - generic [ref=f113e2528]:
+                    - generic "Icon Button" [ref=f113e2530] [cursor=pointer]:
+                      - button "Icon Button" [ref=f113e2531]:
+                        - generic [ref=f113e2532]: 
+                    - generic "Icon Button" [ref=f113e2534]:
+                      - button "Icon Button" [disabled] [ref=f113e2535]:
+                        - generic [ref=f113e2536]: 
+                  - button " Configure" [ref=f113e2540] [cursor=pointer]:
+                    - generic [ref=f113e2541]:
+                      - generic:
+                        - generic [ref=f113e2542]: 
+                        - text: Configure
+              - generic [ref=f113e2544]:
+                - generic [ref=f113e2545]: Flow
+                - generic [ref=f113e2548]: Sequence
+              - generic [ref=f113e2551]:
+                - progressbar [ref=f113e3311]
+                - generic [ref=f113e2552]:
+                  - generic [ref=f113e2553]:
+                    - generic [ref=f113e2554] [cursor=pointer]: 
+                    - generic [ref=f113e2557]:
+                      - generic [ref=f113e2558] [cursor=pointer]: 
+                      - generic [ref=f113e2561] [cursor=pointer]: 
+                  - generic [ref=f113e2565]:
+                    - generic:
+                      - generic [ref=f113e2609] [cursor=pointer]:
+                        - generic [ref=f113e2610]: 
+                        - generic [ref=f113e2615]:
+                          - generic [ref=f113e2616]: Error Handler
+                          - generic "Icon Button" [ref=f113e2618]:
+                            - button "Icon Button" [ref=f113e2619]
+                      - generic [ref=f113e2623]: Start
+                      - generic [ref=f113e2630]: Select node from node panel.
+              - generic [ref=f113e2637]:
+                - generic [ref=f113e3235]:
+                  - generic [ref=f113e3236]:
+                    - generic "Icon Button" [ref=f113e3238] [cursor=pointer]:
+                      - button "Icon Button" [ref=f113e3239]
+                    - text: spotifyClient → getCurrentUserProfile
+                  - generic "Icon Button" [ref=f113e3244] [cursor=pointer]:
+                    - button "Icon Button" [ref=f113e3245]
+                - generic [ref=f113e3250]:
+                  - paragraph [ref=f113e3254]: Get Current User's Profile
+                  - generic [ref=f113e3255]: This operation has no required parameters. Optional settings can be configured below.
+                  - generic [ref=f113e3259]:
+                    - generic [ref=f113e3261]:
+                      - generic [ref=f113e3262]:
+                        - generic [ref=f113e3263]: Headers
+                        - generic [ref=f113e3265]: Headers to be sent with the request
+                      - generic [ref=f113e3269]:
+                        - generic [ref=f113e3270] [cursor=pointer]: Map
+                        - generic [ref=f113e3271] [cursor=pointer]: Expression
+                    - generic "Icon Button" [ref=f113e3273] [cursor=pointer]:
+                      - button "Icon Button" [ref=f113e3274]:
+                        - generic [ref=f113e3275]:
+                          - generic:
+                            - generic [ref=f113e3276]: 
+                            - text: Initialize Map
+                  - generic [ref=f113e3278]:
+                    - generic "Result*Name of the result variable" [ref=f113e3282]:
+                      - generic [ref=f113e3283] [cursor=pointer]:
+                        - generic:
+                          - generic [ref=f113e3284]:
+                            - generic [ref=f113e3285]: Result
+                            - generic [ref=f113e3286]: "*"
+                          - generic [ref=f113e3287]: Name of the result variable
+                      - textbox "Result*Name of the result variable" [ref=f113e3289]: spotifyPrivateuserobject
+                    - generic [ref=f113e3291]:
+                      - generic [ref=f113e3292]:
+                        - generic [ref=f113e3293]: Result Type
+                        - generic [ref=f113e3294]: "*"
+                      - generic [ref=f113e3295]: Type of the variable
+                      - generic [ref=f113e3296]:
+                        - generic [ref=f113e3297]: spotify:PrivateUserObject
+                        - generic "Icon Button" [ref=f113e3301]:
+                          - button "Icon Button" [disabled] [ref=f113e3302]:
+                            - generic [ref=f113e3303]: 
+                  - button [disabled] [ref=f113e3313]:
+                    - generic [ref=f113e3314]:
+                      - alert "Loading" [ref=f113e3315]
+                      - text: Saving...
+            - button "Click to open the WSO2 Integrator Copilot mini chat, double-click for the chat panel, right-click to hide the orb" [ref=f113e2601]:
+              - generic [ref=f113e2602]: 

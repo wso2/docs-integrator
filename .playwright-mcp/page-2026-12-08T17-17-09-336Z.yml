@@ -1,0 +1,287 @@
+- application [ref=f98e2]:
+  - generic [ref=f98e6]:
+    - generic [ref=f98e8]:
+      - toolbar [ref=f98e16]:
+        - button "Go Back (⌃-)" [disabled] [ref=f98e598]: 
+        - button "Go Forward (⌃⇧-)" [disabled] [ref=f98e599]: 
+        - listitem [ref=f98e600] [cursor=pointer]:
+          - toolbar [ref=f98e603]:
+            - button "clever.data_connector_sample" [ref=f98e604]:
+              - generic [ref=f98e605]: 
+        - listitem [ref=f98e607] [cursor=pointer]:
+          - generic [ref=f98e609]:
+            - button [ref=f98e610]:
+              - button "Toggle Chat" [ref=f98e611]: 
+            - button "More Actions" [ref=f98e615]: 
+      - toolbar "Title actions" [ref=f98e39]:
+        - button "Customize Layout..." [ref=f98e625] [cursor=pointer]: 
+        - button "Toggle Primary Side Bar (⌘B)" [pressed] [ref=f98e626] [cursor=pointer]: 
+        - button "Toggle Panel (⌘J)" [ref=f98e627] [cursor=pointer]: 
+        - button "Toggle Secondary Side Bar (⌥⌘B)" [ref=f98e628] [cursor=pointer]: 
+    - generic [ref=f98e49]:
+      - generic [ref=f98e51]:
+        - menubar [ref=f98e52]:
+          - menuitem "Application Menu" [ref=f98e53]:
+            - generic [ref=f98e54] [cursor=pointer]: 
+        - tablist "Active View Switcher" [ref=f98e57]:
+          - tab "Explorer (⇧⌘E)" [ref=f98e58] [cursor=pointer]:
+            - generic "Explorer (⇧⌘E)" [ref=f98e59]: 
+          - tab "Search (⇧⌘F)" [ref=f98e60] [cursor=pointer]:
+            - generic "Search (⇧⌘F)" [ref=f98e61]: 
+          - tab "Source Control (⌃⇧G)" [ref=f98e62] [cursor=pointer]:
+            - generic "Source Control (⌃⇧G)" [ref=f98e63]: 
+          - tab "Run and Debug (⇧⌘D)" [ref=f98e64] [cursor=pointer]:
+            - generic "Run and Debug (⇧⌘D)" [ref=f98e65]: 
+          - tab "Extensions (⇧⌘X)" [ref=f98e66] [cursor=pointer]:
+            - generic "Extensions (⇧⌘X)" [ref=f98e67]: 
+          - tab "Testing" [ref=f98e447] [cursor=pointer]:
+            - generic "Testing" [ref=f98e448]: 
+          - tab "WSO2 Integrator" [expanded] [selected] [ref=f98e388] [cursor=pointer]
+        - toolbar "Manage" [ref=f98e70]:
+          - button "Accounts" [ref=f98e71] [cursor=pointer]:
+            - generic "Accounts" [ref=f98e72]: 
+          - button "Manage" [ref=f98e73] [cursor=pointer]:
+            - generic "Manage" [ref=f98e74]: 
+      - generic [ref=f98e75]:
+        - generic [ref=f98e76]:
+          - 'heading "WSO2 Integrator: clever.data_connector_sample" [level=2] [ref=f98e449]'
+          - 'toolbar "WSO2 Integrator: clever.data_connector_sample actions" [ref=f98e450]':
+            - button "Convert to Project" [ref=f98e451] [cursor=pointer]: 
+            - button "Open Overview" [ref=f98e452] [cursor=pointer]
+            - button "Refresh" [ref=f98e453] [cursor=pointer]: 
+          - generic:
+            - generic:
+              - generic:
+                - toolbar
+        - generic [ref=f98e459]:
+          - text:   
+          - tree "clever.data_connector_sample" [active] [ref=f98e463]:
+            - generic [ref=f98e464]:
+              - treeitem "CleverDataSample" [expanded] [level=1] [ref=f98e465] [cursor=pointer]:
+                - generic [ref=f98e466]:
+                  - generic [ref=f98e467]: 
+                  - generic "CleverDataSample" [ref=f98e469]:
+                    - generic [ref=f98e470]: 
+                    - text: 
+              - treeitem "Entry Points" [expanded] [level=2] [ref=f98e474] [cursor=pointer]:
+                - generic [ref=f98e475]:
+                  - generic [ref=f98e476]: 
+                  - generic "Entry Points" [ref=f98e478]: 
+              - treeitem "Listeners" [expanded] [level=2] [ref=f98e483] [cursor=pointer]:
+                - generic [ref=f98e484]:
+                  - generic [ref=f98e485]: 
+                  - generic "Listeners" [ref=f98e487]
+              - treeitem "Connections" [level=2] [selected] [ref=f98e492] [cursor=pointer]:
+                - generic [ref=f98e493]:
+                  - generic [ref=f98e494]: 
+                  - generic "Connections" [ref=f98e496]:
+                    - toolbar [ref=f98e640]:
+                      - button "Add Connection" [ref=f98e641]: 
+              - treeitem "Agents" [expanded] [level=2] [ref=f98e501] [cursor=pointer]:
+                - generic [ref=f98e502]:
+                  - generic [ref=f98e503]: 
+                  - generic "Agents" [ref=f98e505]: 
+              - treeitem "Types" [expanded] [level=2] [ref=f98e510] [cursor=pointer]:
+                - generic [ref=f98e511]:
+                  - generic [ref=f98e512]: 
+                  - generic "Types" [ref=f98e514]: 
+              - treeitem "Functions" [expanded] [level=2] [ref=f98e519] [cursor=pointer]:
+                - generic [ref=f98e520]:
+                  - generic [ref=f98e521]: 
+                  - generic "Functions" [ref=f98e523]: 
+              - treeitem "Data Mappers" [expanded] [level=2] [ref=f98e528] [cursor=pointer]:
+                - generic [ref=f98e529]:
+                  - generic [ref=f98e530]: 
+                  - generic "Data Mappers" [ref=f98e532]: 
+              - treeitem "Workflows" [level=2] [ref=f98e537] [cursor=pointer]:
+                - generic [ref=f98e538]:
+                  - generic [ref=f98e539]: 
+                  - generic "Workflows" [ref=f98e541]: 
+              - treeitem "Workflow Activities" [level=2] [ref=f98e546] [cursor=pointer]:
+                - generic [ref=f98e547]:
+                  - generic [ref=f98e548]: 
+                  - generic "Workflow Activities" [ref=f98e550]: 
+              - treeitem "Configurations" [level=2] [ref=f98e555] [cursor=pointer]:
+                - generic "Configurations" [ref=f98e559]: 
+      - main [ref=f98e125]:
+        - generic [ref=f98e135] [cursor=pointer]:
+          - tablist [ref=f98e136]:
+            - tab "WSO2 Integrator" [selected] [ref=f98e616]:
+              - toolbar "Tab actions" [ref=f98e143]:
+                - button "Close (⌘W)" [ref=f98e144]: 
+          - toolbar "Editor actions" [ref=f98e148]:
+            - button "Run Integration" [ref=f98e619]
+            - button "Debug Integration" [ref=f98e620]
+            - button "Split Editor Right (⌘\\) [⌥] Split Editor Down" [ref=f98e621]: 
+            - button "More Actions..." [ref=f98e624]: 
+    - status [ref=f98e313]:
+      - generic [ref=f98e314]:
+        - generic "remote" [ref=f98e315]:
+          - button "remote" [ref=f98e316] [cursor=pointer]:
+            - generic [ref=f98e317]: 
+        - generic "No Problems" [ref=f98e321]:
+          - button "No Problems" [ref=f98e322] [cursor=pointer]:
+            - generic [ref=f98e323]: 
+            - text: "0"
+            - generic [ref=f98e324]: 
+            - text: "0"
+        - generic "No Ports Forwarded" [ref=f98e325]:
+          - button "No Ports Forwarded" [ref=f98e326] [cursor=pointer]:
+            - generic [ref=f98e327]: 
+            - text: "0"
+      - generic [ref=f98e328]:
+        - generic "Notifications" [ref=f98e329]:
+          - button "Notifications" [ref=f98e330] [cursor=pointer]:
+            - generic [ref=f98e592]: 
+        - 'generic "Layout: U.S." [ref=f98e332]':
+          - 'button "Layout: U.S." [ref=f98e333] [cursor=pointer]'
+        - 'generic "server-environment ICP: Stopped, Integration Control Plane is stopped. Click to start." [ref=f98e593]':
+          - 'button "server-environment ICP: Stopped, Integration Control Plane is stopped. Click to start." [ref=f98e594] [cursor=pointer]':
+            - generic [ref=f98e595]: 
+            - text: "ICP: Stopped"
+        - generic "Ballerina 2201.13.4 (Swan Lake Update 13)" [ref=f98e596]:
+          - button "Ballerina 2201.13.4 (Swan Lake Update 13)" [ref=f98e597] [cursor=pointer]
+        - generic "Copilot status" [ref=f98e334]:
+          - button "Copilot status" [ref=f98e335] [cursor=pointer]:
+            - generic [ref=f98e336]: 
+  - generic [ref=f98e630]:
+    - alert [ref=f98e631]: collapsed
+    - alert
+  - iframe [ref=f98e428]:
+    - document [ref=f100e1]:
+      - iframe [ref=f100e2]:
+        - document [ref=f101e1]:
+          - generic [ref=f101e5]:
+            - generic [ref=f101e6]:
+              - generic [ref=f101e7]:
+                - button "Edit name" [ref=f101e9] [cursor=pointer]:
+                  - heading "CleverDataSample" [level=1] [ref=f101e10]
+                  - generic: 
+                - heading "Integration" [level=2] [ref=f101e13]
+              - generic [ref=f101e14]:
+                - generic [ref=f101e15]:
+                  - generic "Icon Button" [ref=f101e17]:
+                    - button "Icon Button" [disabled] [ref=f101e18]:
+                      - generic [ref=f101e19]: 
+                  - generic "Icon Button" [ref=f101e21]:
+                    - button "Icon Button" [disabled] [ref=f101e22]:
+                      - generic [ref=f101e23]: 
+                - generic "Icon Button" [ref=f101e25] [cursor=pointer]:
+                  - button "Icon Button" [ref=f101e26]:
+                    - generic [ref=f101e27]:
+                      - generic:
+                        - generic [ref=f101e28]: 
+                        - text: Configure
+                - generic "Icon Button" [ref=f101e31] [cursor=pointer]:
+                  - button "Icon Button" [ref=f101e32]:
+                    - generic [ref=f101e33]:
+                      - generic:
+                        - generic [ref=f101e34]: 
+                        - text: Run
+                - generic "Icon Button" [ref=f101e37] [cursor=pointer]:
+                  - button "Icon Button" [ref=f101e38]:
+                    - generic [ref=f101e39]:
+                      - generic:
+                        - generic [ref=f101e40]: 
+                        - text: Debug
+                - generic "Hide deployment panel" [ref=f101e43] [cursor=pointer]:
+                  - button "Hide deployment panel" [ref=f101e44]:
+                    - generic [ref=f101e45]:
+                      - generic:
+                        - generic [ref=f101e46]: 
+                        - generic: Deployment
+            - generic [ref=f101e48]:
+              - tabpanel [ref=f101e50]:
+                - tablist "Overview view" [ref=f101e52]:
+                  - tab "Design" [selected] [ref=f101e53]
+                  - tab "Readme" [ref=f101e54] [cursor=pointer]
+                - generic [ref=f101e58]:
+                  - button "Open WSO2 Integrator Copilot" [ref=f101e59] [cursor=pointer]:
+                    - generic [ref=f101e60]: 
+                  - generic [ref=f101e63]:
+                    - generic [ref=f101e64]: WSO2 Integrator Copilot
+                    - heading "What would you like to build?" [level=2] [ref=f101e65]
+                    - generic [ref=f101e68]:
+                      - textbox "Describe the integration you want to build" [ref=f101e69]:
+                        - /placeholder: Describe what you want to build…
+                      - generic [ref=f101e70]:
+                        - generic [ref=f101e71]:
+                          - generic [ref=f101e72]:
+                            - button " Edit" [ref=f101e73]:
+                              - generic [ref=f101e74]: 
+                              - text: Edit
+                            - button " Plan" [ref=f101e75] [cursor=pointer]:
+                              - generic [ref=f101e76]: 
+                              - text: Plan
+                          - button "More actions" [ref=f101e79] [cursor=pointer]:
+                            - generic [ref=f101e80]: 
+                        - generic [ref=f101e81]:
+                          - button "" [ref=f101e82] [cursor=pointer]
+                          - button "Send to WSO2 Integrator Copilot" [disabled] [ref=f101e85]:
+                            - generic [ref=f101e86] [cursor=pointer]: 
+                    - generic [ref=f101e88]:
+                      - generic [ref=f101e89]: Try one of these
+                      - generic [ref=f101e90]:
+                        - button " REST API Create and list orders over HTTP" [ref=f101e91] [cursor=pointer]:
+                          - generic [ref=f101e92]: 
+                          - generic [ref=f101e94]:
+                            - generic [ref=f101e95]: REST API
+                            - generic [ref=f101e96]: Create and list orders over HTTP
+                        - button " AI agent Answer questions from your docs" [ref=f101e97] [cursor=pointer]:
+                          - generic [ref=f101e98]: 
+                          - generic [ref=f101e100]:
+                            - generic [ref=f101e101]: AI agent
+                            - generic [ref=f101e102]: Answer questions from your docs
+                        - button " Connect Salesforce Sync new leads into a database" [ref=f101e103] [cursor=pointer]:
+                          - generic [ref=f101e104]: 
+                          - generic [ref=f101e106]:
+                            - generic [ref=f101e107]: Connect Salesforce
+                            - generic [ref=f101e108]: Sync new leads into a database
+                        - button " Transform data Map an order to an invoice" [ref=f101e109] [cursor=pointer]:
+                          - generic [ref=f101e110]: 
+                          - generic [ref=f101e112]:
+                            - generic [ref=f101e113]: Transform data
+                            - generic [ref=f101e114]: Map an order to an invoice
+                    - generic [ref=f101e115]:
+                      - text: or
+                      - button [ref=f101e118] [cursor=pointer]
+              - generic [ref=f101e120]:
+                - generic [ref=f101e121]:
+                  - heading "Deployment Options" [level=3] [ref=f101e122]
+                  - generic [ref=f101e123] [cursor=pointer]:
+                    - generic [ref=f101e124]:
+                      - generic [ref=f101e125]: 
+                      - heading "Deploy to WSO2 Cloud" [level=3] [ref=f101e127]
+                    - generic [ref=f101e128]:
+                      - paragraph [ref=f101e129]:
+                        - text: Deploy your integration to WSO2 Cloud.
+                        - generic [ref=f101e130]: Learn more
+                      - generic "No deployable integration found" [ref=f101e134]:
+                        - button [disabled] [ref=f101e135]
+                  - generic [ref=f101e137] [cursor=pointer]:
+                    - generic [ref=f101e138]:
+                      - generic [ref=f101e139]: 
+                      - heading "Deploy with Docker" [level=3] [ref=f101e141]
+                    - generic:
+                      - paragraph [ref=f101e142]: Create a Docker image of your integration and deploy it to any Docker-enabled system.
+                      - generic "No deployable integration found" [ref=f101e144]:
+                        - button [disabled] [ref=f101e145]
+                  - generic [ref=f101e147] [cursor=pointer]:
+                    - generic [ref=f101e148]:
+                      - generic [ref=f101e149]: 
+                      - heading "Deploy on a VM" [level=3] [ref=f101e151]
+                    - generic:
+                      - paragraph [ref=f101e152]: Create a self-contained Ballerina executable and run it on any system with Java installed.
+                      - generic "No deployable integration found" [ref=f101e154]:
+                        - button [disabled] [ref=f101e155]
+                - generic [ref=f101e158]:
+                  - heading "Integration Control Plane" [level=3] [ref=f101e159]
+                  - paragraph [ref=f101e160]:
+                    - text: Monitor and manage your integration deployments using a single enhanced interface, and streamline operations and increase efficiency.
+                    - generic [ref=f101e161] [cursor=pointer]: Learn More
+                  - checkbox "Enable ICP monitoring" [ref=f101e166]
+                - button " Publish to local ICP" [ref=f101e175] [cursor=pointer]:
+                  - generic [ref=f101e176]:
+                    - generic [ref=f101e177]: 
+                    - heading "Publish to local ICP" [level=3] [ref=f101e179]
+                  - generic: Start ICP Server

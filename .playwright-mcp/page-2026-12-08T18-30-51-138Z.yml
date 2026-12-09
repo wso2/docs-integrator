@@ -1,0 +1,232 @@
+- application [ref=f123e2]:
+  - generic [ref=f123e6]:
+    - generic [ref=f123e8]:
+      - toolbar [ref=f123e16]:
+        - button "Go Back (⌃-)" [disabled] [ref=f123e370]: 
+        - button "Go Forward (⌃⇧-)" [disabled] [ref=f123e371]: 
+        - listitem [ref=f123e372] [cursor=pointer]:
+          - toolbar [ref=f123e375]:
+            - button "webscraping.ai_connector_sample" [ref=f123e376]:
+              - generic [ref=f123e377]: 
+        - listitem [ref=f123e379] [cursor=pointer]:
+          - generic [ref=f123e381]:
+            - button [ref=f123e382]:
+              - button "Toggle Chat" [ref=f123e383]: 
+            - button "More Actions" [ref=f123e387]: 
+      - toolbar "Title actions" [ref=f123e39]:
+        - button "Customize Layout..." [ref=f123e388] [cursor=pointer]: 
+        - button "Toggle Primary Side Bar (⌘B)" [pressed] [ref=f123e389] [cursor=pointer]: 
+        - button "Toggle Panel (⌘J)" [ref=f123e390] [cursor=pointer]: 
+        - button "Toggle Secondary Side Bar (⌥⌘B)" [pressed] [ref=f123e391] [cursor=pointer]: 
+    - generic [ref=f123e49]:
+      - generic [ref=f123e51]:
+        - menubar [ref=f123e52]:
+          - menuitem "Application Menu" [ref=f123e53]:
+            - generic [ref=f123e54] [cursor=pointer]: 
+        - tablist "Active View Switcher" [ref=f123e57]:
+          - tab "Explorer (⇧⌘E)" [expanded] [selected] [ref=f123e58] [cursor=pointer]:
+            - generic "Explorer (⇧⌘E)" [ref=f123e59]: 
+          - tab "Search (⇧⌘F)" [ref=f123e60] [cursor=pointer]:
+            - generic "Search (⇧⌘F)" [ref=f123e61]: 
+          - tab "Source Control (⌃⇧G)" [ref=f123e62] [cursor=pointer]:
+            - generic "Source Control (⌃⇧G)" [ref=f123e63]: 
+          - tab "Run and Debug (⇧⌘D)" [ref=f123e64] [cursor=pointer]:
+            - generic "Run and Debug (⇧⌘D)" [ref=f123e65]: 
+          - tab "Extensions (⇧⌘X)" [ref=f123e66] [cursor=pointer]:
+            - generic "Extensions (⇧⌘X)" [ref=f123e67]: 
+          - tab "WSO2 Integrator" [ref=f123e392] [cursor=pointer]
+        - toolbar "Manage" [ref=f123e70]:
+          - button "Accounts" [ref=f123e71] [cursor=pointer]:
+            - generic "Accounts" [ref=f123e72]: 
+          - button "Manage" [ref=f123e73] [cursor=pointer]:
+            - generic "Manage" [ref=f123e74]: 
+      - generic [ref=f123e75]:
+        - generic [ref=f123e76]:
+          - heading "Explorer" [level=2] [ref=f123e78]
+          - toolbar "Explorer actions" [ref=f123e82]:
+            - button "Views and More Actions..." [ref=f123e396] [cursor=pointer]: 
+          - generic:
+            - generic:
+              - generic:
+                - toolbar
+        - generic [ref=f123e90]:
+          - generic [ref=f123e92]:
+            - 'button "Explorer Section: webscraping.ai_connector_sample" [expanded] [ref=f123e93] [cursor=pointer]':
+              - generic [ref=f123e94]: 
+              - text: 
+              - 'heading "Explorer Section: webscraping.ai_connector_sample" [level=3] [ref=f123e95]': webscraping.ai_connector_sample
+              - text:    
+            - tree "Files Explorer" [ref=f123e98]
+          - button "Outline Section" [ref=f123e102] [cursor=pointer]:
+            - generic [ref=f123e103]: 
+            - text: 
+            - heading "Outline" [level=3] [ref=f123e104]
+            - text:  
+          - button "Timeline Section" [ref=f123e107] [cursor=pointer]:
+            - generic [ref=f123e108]: 
+            - text: 
+            - heading "Timeline" [level=3] [ref=f123e109]
+            - text:    
+      - main [ref=f123e118]:
+        - generic [ref=f123e126]:
+          - generic [ref=f123e128] [cursor=pointer]:
+            - tablist [ref=f123e129]:
+              - tab "Welcome, preview" [selected] [ref=f123e130]:
+                - generic "Welcome" [ref=f123e131]
+                - toolbar "Tab actions" [ref=f123e136]:
+                  - button "Close (⌘W)" [ref=f123e137]: 
+            - toolbar "Editor actions" [ref=f123e141]:
+              - button "Split Editor Right (⌘\\) [⌥] Split Editor Down" [ref=f123e397]: 
+              - button "More Actions..." [ref=f123e400]: 
+          - document "Overview of how to get up to speed with your editor." [ref=f123e148]:
+            - generic [ref=f123e149]:
+              - generic [ref=f123e151]:
+                - generic [ref=f123e152]:
+                  - heading "code-server" [level=1] [ref=f123e153]
+                  - paragraph [ref=f123e154]: Editing evolved
+                - generic [ref=f123e155]:
+                  - generic [ref=f123e156]:
+                    - heading "Start" [level=2] [ref=f123e157]
+                    - list [ref=f123e158]:
+                      - listitem [ref=f123e401]:
+                        - button " New File..." [ref=f123e402] [cursor=pointer]:
+                          - generic [ref=f123e403]: 
+                          - text: New File...
+                      - listitem [ref=f123e404]:
+                        - button " Open File..." [ref=f123e405] [cursor=pointer]:
+                          - generic [ref=f123e406]: 
+                          - text: Open File...
+                      - listitem [ref=f123e407]:
+                        - button " Clone Git Repository..." [ref=f123e408] [cursor=pointer]:
+                          - generic [ref=f123e409]: 
+                          - text: Clone Git Repository...
+                  - generic [ref=f123e165]:
+                    - heading "Recent" [level=2] [ref=f123e166]
+                    - list [ref=f123e167]:
+                      - listitem [ref=f123e168]:
+                        - button "Open folder interzoid.weatherzip_connector_sample with path ~/Documents/1.Repository/Connectors/artifacts/ballerinax-interzoid-weatherzip/sample" [ref=f123e169] [cursor=pointer]: interzoid.weatherzip_connector_sample
+                        - generic "~/Documents/1.Repository/Connectors/artifacts/ballerinax-interzoid-weatherzip/sample/interzoid.weatherzip_connector_sample" [ref=f123e170]: ~/Documents/1.Repository/Connectors/artifacts/ballerinax-interzoid-weatherzip/sample
+                      - listitem [ref=f123e171]:
+                        - button "Open folder themoviedb_connector_sample with path ~/Documents/1.Repository/Connectors/artifacts/ballerinax-themoviedb/sample" [ref=f123e172] [cursor=pointer]: themoviedb_connector_sample
+                        - generic "~/Documents/1.Repository/Connectors/artifacts/ballerinax-themoviedb/sample/themoviedb_connector_sample" [ref=f123e173]: ~/Documents/1.Repository/Connectors/artifacts/ballerinax-themoviedb/sample
+                      - listitem [ref=f123e174]:
+                        - button "Open folder spotify_connector_sample with path ~/Documents/1.Repository/Connectors/artifacts/ballerinax-spotify/sample" [ref=f123e175] [cursor=pointer]: spotify_connector_sample
+                        - generic "~/Documents/1.Repository/Connectors/artifacts/ballerinax-spotify/sample/spotify_connector_sample" [ref=f123e176]: ~/Documents/1.Repository/Connectors/artifacts/ballerinax-spotify/sample
+                      - listitem [ref=f123e177]:
+                        - button "Open folder sample with path ~/Documents/1.Repository/Connectors/artifacts/ballerinax-spotify" [ref=f123e178] [cursor=pointer]: sample
+                        - generic "~/Documents/1.Repository/Connectors/artifacts/ballerinax-spotify/sample" [ref=f123e179]: ~/Documents/1.Repository/Connectors/artifacts/ballerinax-spotify
+                      - listitem [ref=f123e180]:
+                        - button "Open folder graphhopper.directions_connector_sample with path ~/Documents/1.Repository/Connectors/artifacts/ballerinax-graphhopper-directions/sample" [ref=f123e181] [cursor=pointer]: graphhopper.directions_connector_sample
+                        - generic "~/Documents/1.Repository/Connectors/artifacts/ballerinax-graphhopper-directions/sample/graphhopper.directions_connector_sample" [ref=f123e182]: ~/Documents/1.Repository/Connectors/artifacts/ballerinax-graphhopper-directions/sample
+                      - button "More..." [ref=f123e184] [cursor=pointer]
+                - generic [ref=f123e185]:
+                  - generic [ref=f123e186]:
+                    - heading "Next Up" [level=2] [ref=f123e187]
+                    - link [ref=f123e188] [cursor=pointer]:
+                      - /url: https://cdr.co/code-server-to-coder
+                      - button "Deploy code-server for your team Provision software development environments on your infrastructure with Coder. Coder is a self-service portal which provisions via Terraform—Linux, macOS, Windows, x86, ARM, and, of course, Kubernetes based infrastructure. Get started " [ref=f123e189]:
+                        - heading "Deploy code-server for your team" [level=3] [ref=f123e190]
+                        - paragraph [ref=f123e191]: Provision software development environments on your infrastructure with Coder.
+                        - paragraph [ref=f123e192]: Coder is a self-service portal which provisions via Terraform—Linux, macOS, Windows, x86, ARM, and, of course, Kubernetes based infrastructure.
+                        - paragraph [ref=f123e193]:
+                          - text: Get started
+                          - generic [ref=f123e194]: 
+                  - generic [ref=f123e195]:
+                    - heading "Walkthroughs" [level=2] [ref=f123e196]
+                    - list [ref=f123e197]:
+                      - button " Get Started with VS Code for the Web Customize your editor, learn the basics, and start coding" [ref=f123e198]:
+                        - generic: 
+                        - heading "Get Started with VS Code for the Web" [level=3] [ref=f123e202]
+                        - generic [ref=f123e203]: Customize your editor, learn the basics, and start coding
+                      - button " Learn the Fundamentals" [ref=f123e204]:
+                        - generic [ref=f123e205]:
+                          - generic [ref=f123e206]: 
+                          - heading "Learn the Fundamentals" [level=3] [ref=f123e207]
+                - paragraph [ref=f123e209]:
+                  - checkbox "When checked, this page will be shown on startup." [checked] [ref=f123e210] [cursor=pointer]: 
+                  - generic [ref=f123e211] [cursor=pointer]: Show welcome page on startup
+              - generic [ref=f123e212]: 
+      - generic [ref=f123e214]:
+        - generic [ref=f123e215]:
+          - tablist "Active View Switcher" [ref=f123e219]:
+            - tab "Chat (⌃⌘I)" [expanded] [selected] [ref=f123e220] [cursor=pointer]:
+              - generic "Chat (⌃⌘I)" [ref=f123e221]: Chat
+          - toolbar "Chat actions" [ref=f123e225]:
+            - button "New Chat (⌘N)" [ref=f123e411] [cursor=pointer]: 
+            - button "New Chat" [ref=f123e415] [cursor=pointer]: 
+            - button "Configure Chat" [ref=f123e418] [cursor=pointer]: 
+            - button "Views and More Actions..." [ref=f123e421] [cursor=pointer]: 
+          - toolbar [ref=f123e242]:
+            - button "Maximize Secondary Side Bar" [ref=f123e423] [cursor=pointer]: 
+            - button "Hide Secondary Side Bar (⌥⌘B)" [ref=f123e424] [cursor=pointer]: 
+        - generic [ref=f123e251]:
+          - text:      
+          - generic [ref=f123e252]:
+            - text:    
+            - generic [ref=f123e253]:
+              - text:  
+              - generic [ref=f123e254]:
+                - generic [ref=f123e256]:
+                  - generic [ref=f123e257]: 
+                  - generic [ref=f123e259]: Build with Agent
+                  - paragraph [ref=f123e262]: AI responses may be inaccurate
+                  - paragraph [ref=f123e265]:
+                    - link "Generate Agent Instructions" [ref=f123e266] [cursor=pointer]:
+                      - /url: ""
+                    - text: to onboard AI onto your codebase.
+                - text: 
+                - generic [ref=f123e267]:
+                  - generic:  
+                  - generic [ref=f123e269]:
+                    - code [ref=f123e272]:
+                      - generic [ref=f123e273]:
+                        - textbox "Chat Input (Agent), edit files in your workspace. Press Enter to send out the request. Use ⌥F1 for Chat Accessibility Help." [active] [ref=f123e274]
+                        - textbox [ref=f123e275]
+                        - generic [ref=f123e276]: Describe what to build
+                    - generic [ref=f123e282]:
+                      - toolbar [ref=f123e285]:
+                        - button "Add Context... (⌘/)" [ref=f123e286] [cursor=pointer]: 
+                        - button "Set Agent (⌘.) - Open Agent Picker" [ref=f123e289] [cursor=pointer]:
+                          - generic [ref=f123e290]: 
+                        - button "Pick Model, Auto" [ref=f123e291] [cursor=pointer]:
+                          - generic [ref=f123e292]: Auto
+                          - generic [ref=f123e293]: 
+                        - button "Configure Tools..." [ref=f123e294] [cursor=pointer]: 
+                      - toolbar [ref=f123e297]:
+                        - button "Send [⌥] Send to New Chat (⇧⌘Enter)" [disabled] [ref=f123e298]: 
+                  - toolbar [ref=f123e302]:
+                    - button "Set Session Target - Local" [ref=f123e305] [cursor=pointer]:
+                      - generic [ref=f123e306]: 
+                      - generic [ref=f123e307]: Local
+                      - generic [ref=f123e308]: 
+                    - button "Set Permissions - Default Approvals" [ref=f123e311] [cursor=pointer]:
+                      - generic [ref=f123e312]: 
+                      - generic [ref=f123e313]: Default Approvals
+                      - generic [ref=f123e314]: 
+    - status [ref=f123e317]:
+      - generic [ref=f123e318]:
+        - generic "remote" [ref=f123e319]:
+          - button "remote" [ref=f123e320] [cursor=pointer]:
+            - generic [ref=f123e321]: 
+        - generic "No Problems" [ref=f123e325]:
+          - button "No Problems" [ref=f123e326] [cursor=pointer]:
+            - generic [ref=f123e327]: 
+            - text: "0"
+            - generic [ref=f123e328]: 
+            - text: "0"
+        - generic "No Ports Forwarded" [ref=f123e329]:
+          - button "No Ports Forwarded" [ref=f123e330] [cursor=pointer]:
+            - generic [ref=f123e331]: 
+            - text: "0"
+      - generic [ref=f123e332]:
+        - generic "Notifications" [ref=f123e333]:
+          - button "Notifications" [ref=f123e334] [cursor=pointer]:
+            - generic [ref=f123e335]: 
+        - 'generic "Layout: U.S." [ref=f123e336]':
+          - 'button "Layout: U.S." [ref=f123e337] [cursor=pointer]'
+        - generic "Copilot status" [ref=f123e338]:
+          - button "Copilot status" [ref=f123e339] [cursor=pointer]:
+            - generic [ref=f123e340]: 
+  - generic:
+    - alert
+    - alert

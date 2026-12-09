@@ -1,0 +1,272 @@
+- application [ref=f98e2]:
+  - generic [ref=f98e6]:
+    - generic [ref=f98e8]:
+      - toolbar [ref=f98e16]:
+        - button "Go Back (⌃-)" [disabled] [ref=f98e598]: 
+        - button "Go Forward (⌃⇧-)" [disabled] [ref=f98e599]: 
+        - listitem [ref=f98e600] [cursor=pointer]:
+          - toolbar [ref=f98e603]:
+            - button "clever.data_connector_sample" [ref=f98e604]:
+              - generic [ref=f98e605]: 
+        - listitem [ref=f98e607] [cursor=pointer]:
+          - generic [ref=f98e609]:
+            - button [ref=f98e610]:
+              - button "Toggle Chat" [ref=f98e611]: 
+            - button "More Actions" [ref=f98e615]: 
+      - toolbar "Title actions" [ref=f98e39]:
+        - button "Customize Layout..." [ref=f98e625] [cursor=pointer]: 
+        - button "Toggle Primary Side Bar (⌘B)" [pressed] [ref=f98e626] [cursor=pointer]: 
+        - button "Toggle Panel (⌘J)" [ref=f98e627] [cursor=pointer]: 
+        - button "Toggle Secondary Side Bar (⌥⌘B)" [ref=f98e628] [cursor=pointer]: 
+    - generic [ref=f98e49]:
+      - generic [ref=f98e51]:
+        - menubar [ref=f98e52]:
+          - menuitem "Application Menu" [ref=f98e53]:
+            - generic [ref=f98e54] [cursor=pointer]: 
+        - tablist "Active View Switcher" [ref=f98e57]:
+          - tab "Explorer (⇧⌘E)" [ref=f98e58] [cursor=pointer]:
+            - generic "Explorer (⇧⌘E)" [ref=f98e59]: 
+          - tab "Search (⇧⌘F)" [ref=f98e60] [cursor=pointer]:
+            - generic "Search (⇧⌘F)" [ref=f98e61]: 
+          - tab "Source Control (⌃⇧G)" [ref=f98e62] [cursor=pointer]:
+            - generic "Source Control (⌃⇧G)" [ref=f98e63]: 
+          - tab "Run and Debug (⇧⌘D)" [ref=f98e64] [cursor=pointer]:
+            - generic "Run and Debug (⇧⌘D)" [ref=f98e65]: 
+          - tab "Extensions (⇧⌘X)" [ref=f98e66] [cursor=pointer]:
+            - generic "Extensions (⇧⌘X)" [ref=f98e67]: 
+          - tab "Testing" [ref=f98e447] [cursor=pointer]:
+            - generic "Testing" [ref=f98e448]: 
+          - tab "WSO2 Integrator" [expanded] [selected] [ref=f98e388] [cursor=pointer]
+        - toolbar "Manage" [ref=f98e70]:
+          - button "Accounts" [ref=f98e71] [cursor=pointer]:
+            - generic "Accounts" [ref=f98e72]: 
+          - button "Manage" [ref=f98e73] [cursor=pointer]:
+            - generic "Manage" [ref=f98e74]: 
+      - generic [ref=f98e75]:
+        - generic [ref=f98e76]:
+          - 'heading "WSO2 Integrator: clever.data_connector_sample" [level=2] [ref=f98e449]'
+          - 'toolbar "WSO2 Integrator: clever.data_connector_sample actions" [ref=f98e450]':
+            - button "Convert to Project" [ref=f98e697] [cursor=pointer]: 
+            - button "Open Overview" [ref=f98e698] [cursor=pointer]
+            - button "Refresh" [ref=f98e699] [cursor=pointer]: 
+          - generic:
+            - generic:
+              - generic:
+                - toolbar
+        - generic [ref=f98e459]:
+          - text:   
+          - tree "clever.data_connector_sample" [ref=f98e463]:
+            - generic [ref=f98e464]:
+              - treeitem "CleverDataSample" [expanded] [level=1] [ref=f98e700] [cursor=pointer]:
+                - generic [ref=f98e701]:
+                  - generic [ref=f98e702]: 
+                  - generic "CleverDataSample" [ref=f98e704]:
+                    - generic [ref=f98e705]: 
+                    - text: 
+              - treeitem "Entry Points" [expanded] [level=2] [ref=f98e709] [cursor=pointer]:
+                - generic [ref=f98e466]:
+                  - generic [ref=f98e467]: 
+                  - generic "Entry Points" [ref=f98e710]: 
+              - treeitem "main" [level=3] [selected] [ref=f98e711] [cursor=pointer]:
+                - generic "main" [ref=f98e712]:
+                  - generic [ref=f98e480]: Automation
+                  - toolbar [ref=f98e715]:
+                    - button "Delete" [ref=f98e716]: 
+              - treeitem "Listeners" [expanded] [level=2] [ref=f98e483] [cursor=pointer]:
+                - generic [ref=f98e484]:
+                  - generic [ref=f98e485]: 
+                  - generic "Listeners" [ref=f98e487]
+              - treeitem "Connections" [level=2] [ref=f98e492] [cursor=pointer]:
+                - generic [ref=f98e493]:
+                  - generic [ref=f98e494]: 
+                  - generic "Connections" [ref=f98e496]:
+                    - toolbar [ref=f98e640]:
+                      - button "Add Connection" [ref=f98e717]: 
+              - treeitem "Agents" [expanded] [level=2] [ref=f98e501] [cursor=pointer]:
+                - generic [ref=f98e502]:
+                  - generic [ref=f98e503]: 
+                  - generic "Agents" [ref=f98e505]: 
+              - treeitem "Types" [expanded] [level=2] [ref=f98e510] [cursor=pointer]:
+                - generic [ref=f98e511]:
+                  - generic [ref=f98e512]: 
+                  - generic "Types" [ref=f98e514]: 
+              - treeitem "Functions" [expanded] [level=2] [ref=f98e519] [cursor=pointer]:
+                - generic [ref=f98e520]:
+                  - generic [ref=f98e521]: 
+                  - generic "Functions" [ref=f98e523]: 
+              - treeitem "Data Mappers" [expanded] [level=2] [ref=f98e528] [cursor=pointer]:
+                - generic [ref=f98e529]:
+                  - generic [ref=f98e530]: 
+                  - generic "Data Mappers" [ref=f98e532]: 
+              - treeitem "Workflows" [level=2] [ref=f98e537] [cursor=pointer]:
+                - generic [ref=f98e538]:
+                  - generic [ref=f98e539]: 
+                  - generic "Workflows" [ref=f98e541]: 
+              - treeitem "Workflow Activities" [level=2] [ref=f98e546] [cursor=pointer]:
+                - generic [ref=f98e547]:
+                  - generic [ref=f98e548]: 
+                  - generic "Workflow Activities" [ref=f98e550]: 
+              - treeitem "Configurations" [level=2] [ref=f98e555] [cursor=pointer]:
+                - generic "Configurations" [ref=f98e559]: 
+      - main [ref=f98e125]:
+        - generic [ref=f98e135] [cursor=pointer]:
+          - tablist [ref=f98e136]:
+            - tab "WSO2 Integrator" [selected] [ref=f98e616]:
+              - toolbar "Tab actions" [ref=f98e143]:
+                - button "Close (⌘W)" [ref=f98e144]: 
+          - toolbar "Editor actions" [ref=f98e148]:
+            - button "Run Integration" [ref=f98e718]
+            - button "Debug Integration" [ref=f98e719]
+            - button "Show Source" [ref=f98e720]: 
+            - button "Split Editor Right (⌘\\) [⌥] Split Editor Down" [ref=f98e721]: 
+            - button "More Actions..." [ref=f98e724]: 
+    - status [ref=f98e313]:
+      - generic [ref=f98e314]:
+        - generic "remote" [ref=f98e315]:
+          - button "remote" [ref=f98e316] [cursor=pointer]:
+            - generic [ref=f98e317]: 
+        - generic "No Problems" [ref=f98e321]:
+          - button "No Problems" [ref=f98e322] [cursor=pointer]:
+            - generic [ref=f98e323]: 
+            - text: "0"
+            - generic [ref=f98e324]: 
+            - text: "0"
+        - generic "No Ports Forwarded" [ref=f98e325]:
+          - button "No Ports Forwarded" [ref=f98e326] [cursor=pointer]:
+            - generic [ref=f98e327]: 
+            - text: "0"
+      - generic [ref=f98e328]:
+        - generic "Notifications" [ref=f98e329]:
+          - button "Notifications" [ref=f98e330] [cursor=pointer]:
+            - generic [ref=f98e592]: 
+        - 'generic "Layout: U.S." [ref=f98e332]':
+          - 'button "Layout: U.S." [ref=f98e333] [cursor=pointer]'
+        - 'generic "server-environment ICP: Stopped, Integration Control Plane is stopped. Click to start." [ref=f98e593]':
+          - 'button "server-environment ICP: Stopped, Integration Control Plane is stopped. Click to start." [ref=f98e594] [cursor=pointer]':
+            - generic [ref=f98e595]: 
+            - text: "ICP: Stopped"
+        - generic "Ballerina 2201.13.4 (Swan Lake Update 13)" [ref=f98e596]:
+          - button "Ballerina 2201.13.4 (Swan Lake Update 13)" [ref=f98e597] [cursor=pointer]
+        - generic "Copilot status" [ref=f98e334]:
+          - button "Copilot status" [ref=f98e335] [cursor=pointer]:
+            - generic [ref=f98e336]: 
+  - generic [ref=f98e630]:
+    - alert [ref=f98e631]: collapsed
+    - alert
+  - iframe [active] [ref=f98e428]:
+    - document [ref=f100e1]:
+      - iframe [active] [ref=f100e2]:
+        - document [active] [ref=f101e1]:
+          - generic [ref=f101e2]:
+            - generic [ref=f101e2436]:
+              - generic [ref=f101e2437]:
+                - generic [ref=f101e2438] [cursor=pointer]: 
+                - generic [ref=f101e2441]:
+                  - generic "Artifacts" [ref=f101e2443] [cursor=pointer]
+                  - generic [ref=f101e2444] [cursor=pointer]: 
+                  - generic "Automation" [ref=f101e2447]
+              - generic [ref=f101e2448]:
+                - generic [ref=f101e2449]:
+                  - generic [ref=f101e2450] [cursor=pointer]: 
+                  - heading "Automation" [level=2] [ref=f101e2454]
+                - generic [ref=f101e2455]:
+                  - generic [ref=f101e2456]:
+                    - generic "Icon Button" [ref=f101e2458] [cursor=pointer]:
+                      - button "Icon Button" [ref=f101e2459]:
+                        - generic [ref=f101e2460]: 
+                    - generic "Icon Button" [ref=f101e2462]:
+                      - button "Icon Button" [disabled] [ref=f101e2463]:
+                        - generic [ref=f101e2464]: 
+                  - button " Configure" [ref=f101e2468] [cursor=pointer]:
+                    - generic [ref=f101e2469]:
+                      - generic:
+                        - generic [ref=f101e2470]: 
+                        - text: Configure
+              - generic [ref=f101e2472]:
+                - generic [ref=f101e2473]: Flow
+                - generic [ref=f101e2476]: Sequence
+              - generic [ref=f101e2479]:
+                - progressbar [ref=f101e3301]
+                - generic [ref=f101e2480]:
+                  - generic [ref=f101e2481]:
+                    - generic [ref=f101e2482] [cursor=pointer]: 
+                    - generic [ref=f101e2485]:
+                      - generic [ref=f101e2486] [cursor=pointer]: 
+                      - generic [ref=f101e2489] [cursor=pointer]: 
+                  - generic [ref=f101e2493]:
+                    - generic:
+                      - generic [ref=f101e2537] [cursor=pointer]:
+                        - generic [ref=f101e2538]: 
+                        - generic [ref=f101e2543]:
+                          - generic [ref=f101e2544]: Error Handler
+                          - generic "Icon Button" [ref=f101e2546]:
+                            - button "Icon Button" [ref=f101e2547]
+                      - generic [ref=f101e2551]: Start
+                      - generic [ref=f101e2558]: Select node from node panel.
+              - generic [ref=f101e2565]:
+                - generic [ref=f101e3203]:
+                  - generic [ref=f101e3204]:
+                    - generic "Icon Button" [ref=f101e3206] [cursor=pointer]:
+                      - button "Icon Button" [ref=f101e3207]
+                    - text: dataClient → getDistricts
+                  - generic "Icon Button" [ref=f101e3212] [cursor=pointer]:
+                    - button "Icon Button" [ref=f101e3213]
+                - generic [ref=f101e3218]:
+                  - paragraph [ref=f101e3222]: List districts
+                  - generic [ref=f101e3223]: This operation has no required parameters. Optional settings can be configured below.
+                  - generic [ref=f101e3224]:
+                    - generic [ref=f101e3227]:
+                      - generic [ref=f101e3229]:
+                        - generic [ref=f101e3230]:
+                          - generic [ref=f101e3231]: Headers
+                          - generic [ref=f101e3233]: Headers to be sent with the request
+                        - generic [ref=f101e3237]:
+                          - generic [ref=f101e3238] [cursor=pointer]: Map
+                          - generic [ref=f101e3239] [cursor=pointer]: Expression
+                      - generic "Icon Button" [ref=f101e3241] [cursor=pointer]:
+                        - button "Icon Button" [ref=f101e3242]:
+                          - generic [ref=f101e3243]:
+                            - generic:
+                              - generic [ref=f101e3244]: 
+                              - text: Initialize Map
+                    - generic [ref=f101e3248]:
+                      - generic [ref=f101e3251]:
+                        - generic [ref=f101e3252]: Additional Values
+                        - generic [ref=f101e3254]: Capture key value pairs
+                      - generic "Icon Button" [ref=f101e3257] [cursor=pointer]:
+                        - button "Icon Button" [ref=f101e3258]:
+                          - generic [ref=f101e3259]:
+                            - generic:
+                              - generic [ref=f101e3260]: 
+                              - text: Initialize Map
+                    - separator [ref=f101e3262]
+                    - generic [ref=f101e3263]:
+                      - text: Advanced Configurations
+                      - generic [ref=f101e3265] [cursor=pointer]:
+                        - generic [ref=f101e3266]: 
+                        - text: Expand
+                  - generic [ref=f101e3268]:
+                    - generic "Result*Name of the result variable" [ref=f101e3272]:
+                      - generic [ref=f101e3273] [cursor=pointer]:
+                        - generic:
+                          - generic [ref=f101e3274]:
+                            - generic [ref=f101e3275]: Result
+                            - generic [ref=f101e3276]: "*"
+                          - generic [ref=f101e3277]: Name of the result variable
+                      - textbox "Result*Name of the result variable" [ref=f101e3279]: dataDistrictsresponse
+                    - generic [ref=f101e3281]:
+                      - generic [ref=f101e3282]:
+                        - generic [ref=f101e3283]: Result Type
+                        - generic [ref=f101e3284]: "*"
+                      - generic [ref=f101e3285]: Type of the variable
+                      - generic [ref=f101e3286]:
+                        - generic [ref=f101e3287]: data:DistrictsResponse
+                        - generic "Icon Button" [ref=f101e3291]:
+                          - button "Icon Button" [disabled] [ref=f101e3292]:
+                            - generic [ref=f101e3293]: 
+                  - button [disabled] [ref=f101e3303]:
+                    - generic [ref=f101e3304]:
+                      - alert "Loading" [ref=f101e3305]
+                      - text: Saving...
+            - button "Click to open the WSO2 Integrator Copilot mini chat, double-click for the chat panel, right-click to hide the orb" [ref=f101e2529]:
+              - generic [ref=f101e2530]: 

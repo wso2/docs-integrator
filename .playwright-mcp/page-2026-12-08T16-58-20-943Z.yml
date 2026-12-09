@@ -1,0 +1,246 @@
+- application [ref=f94e2]:
+  - generic [ref=f94e6]:
+    - generic [ref=f94e8]:
+      - toolbar [ref=f94e16]:
+        - button "Go Back (⌃-)" [disabled] [ref=f94e270]: 
+        - button "Go Forward (⌃⇧-)" [disabled] [ref=f94e271]: 
+        - listitem [ref=f94e272] [cursor=pointer]:
+          - toolbar [ref=f94e275]:
+            - button "avaza_connector_sample" [ref=f94e276]:
+              - generic [ref=f94e277]: 
+        - listitem [ref=f94e279] [cursor=pointer]:
+          - generic [ref=f94e281]:
+            - button [ref=f94e282]:
+              - button "Toggle Chat" [ref=f94e283]: 
+            - button "More Actions" [ref=f94e287]: 
+      - toolbar "Title actions" [ref=f94e33]:
+        - button "Customize Layout..." [ref=f94e288] [cursor=pointer]: 
+        - button "Toggle Primary Side Bar (⌘B)" [pressed] [ref=f94e289] [cursor=pointer]: 
+        - button "Toggle Panel (⌘J)" [ref=f94e290] [cursor=pointer]: 
+        - button "Toggle Secondary Side Bar (⌥⌘B)" [pressed] [ref=f94e291] [cursor=pointer]: 
+    - generic [ref=f94e43]:
+      - generic [ref=f94e45]:
+        - menubar [ref=f94e46]:
+          - menuitem "Application Menu" [ref=f94e47]:
+            - generic [ref=f94e48] [cursor=pointer]: 
+        - tablist "Active View Switcher" [ref=f94e51]:
+          - tab "Explorer (⇧⌘E)" [expanded] [selected] [ref=f94e52] [cursor=pointer]:
+            - generic "Explorer (⇧⌘E)" [ref=f94e53]: 
+          - tab "Search (⇧⌘F)" [ref=f94e54] [cursor=pointer]:
+            - generic "Search (⇧⌘F)" [ref=f94e55]: 
+          - tab "Source Control (⌃⇧G)" [ref=f94e56] [cursor=pointer]:
+            - generic "Source Control (⌃⇧G)" [ref=f94e57]: 
+          - tab "Run and Debug (⇧⌘D)" [ref=f94e58] [cursor=pointer]:
+            - generic "Run and Debug (⇧⌘D)" [ref=f94e59]: 
+          - tab "Extensions (⇧⌘X)" [ref=f94e60] [cursor=pointer]:
+            - generic "Extensions (⇧⌘X)" [ref=f94e61]: 
+        - toolbar "Manage" [ref=f94e66]:
+          - button "Accounts" [ref=f94e67] [cursor=pointer]:
+            - generic "Accounts" [ref=f94e68]: 
+          - button "Manage" [ref=f94e69] [cursor=pointer]:
+            - generic "Manage" [ref=f94e70]: 
+      - generic [ref=f94e71]:
+        - generic [ref=f94e72]:
+          - heading "Explorer" [level=2] [ref=f94e74]
+          - toolbar "Explorer actions" [ref=f94e78]:
+            - button "Views and More Actions..." [ref=f94e294] [cursor=pointer]: 
+          - generic:
+            - generic:
+              - generic:
+                - toolbar
+        - generic [ref=f94e83]:
+          - generic [ref=f94e85]:
+            - 'button "Explorer Section: avaza_connector_sample" [expanded] [ref=f94e86] [cursor=pointer]':
+              - generic [ref=f94e87]: 
+              - text: 
+              - 'heading "Explorer Section: avaza_connector_sample" [level=3] [ref=f94e88]': avaza_connector_sample
+              - text:    
+            - tree "Files Explorer" [ref=f94e91]:
+              - treeitem "Ballerina.toml" [level=1] [ref=f94e295] [cursor=pointer]:
+                - generic "~/Documents/1.Repository/Connectors/artifacts/ballerinax-avaza/sample/avaza_connector_sample/Ballerina.toml" [ref=f94e298]:
+                  - text: 
+                  - generic [ref=f94e299]: Ballerina.toml
+          - button "Outline Section" [ref=f94e95] [cursor=pointer]:
+            - generic [ref=f94e96]: 
+            - text: 
+            - heading "Outline" [level=3] [ref=f94e97]
+            - text:  
+          - button "Timeline Section" [ref=f94e100] [cursor=pointer]:
+            - generic [ref=f94e101]: 
+            - text: 
+            - heading "Timeline" [level=3] [ref=f94e102]
+            - text:    
+      - main [ref=f94e111]:
+        - generic [ref=f94e302]:
+          - generic [ref=f94e304] [cursor=pointer]:
+            - tablist [ref=f94e305]:
+              - tab "Welcome, preview" [selected] [ref=f94e306]:
+                - generic "Welcome" [ref=f94e307]
+                - toolbar "Tab actions" [ref=f94e312]:
+                  - button "Close (⌘W)" [ref=f94e313]: 
+            - toolbar "Editor actions" [ref=f94e317]:
+              - button "Split Editor Right (⌘\\) [⌥] Split Editor Down" [ref=f94e318]: 
+              - button "More Actions..." [ref=f94e321]: 
+          - document "Overview of how to get up to speed with your editor." [ref=f94e324]:
+            - generic [ref=f94e325]:
+              - generic [ref=f94e327]:
+                - generic [ref=f94e328]:
+                  - heading "code-server" [level=1] [ref=f94e329]
+                  - paragraph [ref=f94e330]: Editing evolved
+                - generic [ref=f94e331]:
+                  - generic [ref=f94e332]:
+                    - heading "Start" [level=2] [ref=f94e333]
+                    - list [ref=f94e334]:
+                      - listitem [ref=f94e335]:
+                        - button " New File..." [ref=f94e336] [cursor=pointer]:
+                          - generic [ref=f94e337]: 
+                          - text: New File...
+                      - listitem [ref=f94e338]:
+                        - button " Open File..." [ref=f94e339] [cursor=pointer]:
+                          - generic [ref=f94e340]: 
+                          - text: Open File...
+                  - generic [ref=f94e341]:
+                    - heading "Recent" [level=2] [ref=f94e342]
+                    - list [ref=f94e343]:
+                      - listitem [ref=f94e344]:
+                        - button "Open folder ebay.metadata_connector_sample with path ~/Documents/1.Repository/Connectors/artifacts/ballerinax-ebay-metadata/sample" [ref=f94e345] [cursor=pointer]: ebay.metadata_connector_sample
+                        - generic "~/Documents/1.Repository/Connectors/artifacts/ballerinax-ebay-metadata/sample/ebay.metadata_connector_sample" [ref=f94e346]: ~/Documents/1.Repository/Connectors/artifacts/ballerinax-ebay-metadata/sample
+                - generic [ref=f94e347]:
+                  - generic [ref=f94e348]:
+                    - heading "Next Up" [level=2] [ref=f94e349]
+                    - link [ref=f94e350] [cursor=pointer]:
+                      - /url: https://cdr.co/code-server-to-coder
+                      - button "Deploy code-server for your team Provision software development environments on your infrastructure with Coder. Coder is a self-service portal which provisions via Terraform—Linux, macOS, Windows, x86, ARM, and, of course, Kubernetes based infrastructure. Get started " [ref=f94e351]:
+                        - heading "Deploy code-server for your team" [level=3] [ref=f94e352]
+                        - paragraph [ref=f94e353]: Provision software development environments on your infrastructure with Coder.
+                        - paragraph [ref=f94e354]: Coder is a self-service portal which provisions via Terraform—Linux, macOS, Windows, x86, ARM, and, of course, Kubernetes based infrastructure.
+                        - paragraph [ref=f94e355]:
+                          - text: Get started
+                          - generic [ref=f94e356]: 
+                  - generic [ref=f94e357]:
+                    - heading "Walkthroughs" [level=2] [ref=f94e358]
+                    - list [ref=f94e359]:
+                      - button " Get Started with VS Code for the Web Customize your editor, learn the basics, and start coding" [ref=f94e360]:
+                        - generic: 
+                        - heading "Get Started with VS Code for the Web" [level=3] [ref=f94e364]
+                        - generic [ref=f94e365]: Customize your editor, learn the basics, and start coding
+                      - button " Learn the Fundamentals" [ref=f94e366]:
+                        - generic [ref=f94e367]:
+                          - generic [ref=f94e368]: 
+                          - heading "Learn the Fundamentals" [level=3] [ref=f94e369]
+                - paragraph [ref=f94e371]:
+                  - checkbox "When checked, this page will be shown on startup." [checked] [ref=f94e372] [cursor=pointer]: 
+                  - generic [ref=f94e373] [cursor=pointer]: Show welcome page on startup
+              - generic [ref=f94e374]: 
+      - generic [ref=f94e146]:
+        - generic [ref=f94e147]:
+          - tablist "Active View Switcher" [ref=f94e151]:
+            - tab "Chat (⌃⌘I)" [expanded] [selected] [ref=f94e152] [cursor=pointer]:
+              - generic "Chat (⌃⌘I)" [ref=f94e153]: Chat
+          - toolbar "Chat actions" [ref=f94e157]:
+            - button "New Chat (⌘N)" [ref=f94e377] [cursor=pointer]: 
+            - button "New Chat" [ref=f94e381] [cursor=pointer]: 
+            - button "Configure Chat" [ref=f94e384] [cursor=pointer]: 
+            - button "Views and More Actions..." [ref=f94e387] [cursor=pointer]: 
+          - toolbar [ref=f94e174]:
+            - button "Maximize Secondary Side Bar" [ref=f94e389] [cursor=pointer]: 
+            - button "Hide Secondary Side Bar (⌥⌘B)" [ref=f94e390] [cursor=pointer]: 
+        - generic [ref=f94e183]:
+          - text:      
+          - generic [ref=f94e184]:
+            - text:    
+            - generic [ref=f94e185]:
+              - text:  
+              - generic [ref=f94e186]:
+                - generic [ref=f94e391]:
+                  - generic [ref=f94e392]: 
+                  - generic [ref=f94e394]: Build with Agent
+                  - paragraph [ref=f94e397]: AI responses may be inaccurate
+                  - paragraph [ref=f94e400]:
+                    - link "Generate Agent Instructions" [ref=f94e401] [cursor=pointer]:
+                      - /url: ""
+                    - text: to onboard AI onto your codebase.
+                - text: 
+                - generic [ref=f94e195]:
+                  - generic:  
+                  - generic [ref=f94e197]:
+                    - code [ref=f94e200]:
+                      - generic [ref=f94e201]:
+                        - textbox "Chat Input (Agent), edit files in your workspace. Press Enter to send out the request. Use ⌥F1 for Chat Accessibility Help." [ref=f94e202]
+                        - textbox [ref=f94e203]
+                        - generic [ref=f94e204]: Describe what to build
+                    - generic [ref=f94e211]:
+                      - toolbar [ref=f94e214]:
+                        - button "Add Context... (⌘/)" [ref=f94e402] [cursor=pointer]: 
+                        - button "Set Agent (⌘.) - Open Agent Picker" [ref=f94e405] [cursor=pointer]:
+                          - generic [ref=f94e406]: 
+                        - button "Pick Model, Auto" [ref=f94e407] [cursor=pointer]:
+                          - generic [ref=f94e408]: Auto
+                          - generic [ref=f94e409]: 
+                        - button "Configure Tools..." [ref=f94e410] [cursor=pointer]: 
+                      - toolbar [ref=f94e226]:
+                        - button "Send [⌥] Send to New Chat (⇧⌘Enter)" [disabled] [ref=f94e227]: 
+                  - toolbar [ref=f94e231]:
+                    - button "Set Session Target - Local" [ref=f94e234] [cursor=pointer]:
+                      - generic [ref=f94e235]: 
+                      - generic [ref=f94e236]: Local
+                      - generic [ref=f94e237]: 
+                    - button "Set Permissions - Default Approvals" [ref=f94e240] [cursor=pointer]:
+                      - generic [ref=f94e241]: 
+                      - generic [ref=f94e242]: Default Approvals
+                      - generic [ref=f94e243]: 
+    - status [ref=f94e246]:
+      - generic [ref=f94e247]:
+        - generic "remote" [ref=f94e248]:
+          - button "remote" [ref=f94e249] [cursor=pointer]:
+            - generic [ref=f94e250]: 
+        - 'generic "Restricted Mode: Some features are disabled because this folder is not trusted." [ref=f94e251]':
+          - 'button "Restricted Mode: Some features are disabled because this folder is not trusted." [ref=f94e252] [cursor=pointer]':
+            - generic [ref=f94e253]: 
+            - text: Restricted Mode
+        - generic "No Problems" [ref=f94e254]:
+          - button "No Problems" [ref=f94e255] [cursor=pointer]:
+            - generic [ref=f94e256]: 
+            - text: "0"
+            - generic [ref=f94e257]: 
+            - text: "0"
+        - generic "No Ports Forwarded" [ref=f94e258]:
+          - button "No Ports Forwarded" [ref=f94e259] [cursor=pointer]:
+            - generic [ref=f94e260]: 
+            - text: "0"
+      - generic [ref=f94e261]:
+        - generic "Notifications" [ref=f94e262]:
+          - button "Notifications" [ref=f94e263] [cursor=pointer]:
+            - generic [ref=f94e264]: 
+        - 'generic "Layout: U.S." [ref=f94e265]':
+          - 'button "Layout: U.S." [ref=f94e266] [cursor=pointer]'
+        - generic "Copilot status" [ref=f94e267]:
+          - button "Copilot status" [ref=f94e268] [cursor=pointer]:
+            - generic [ref=f94e269]: 
+  - generic:
+    - alert
+    - alert
+  - dialog "Info Do you trust the authors of the files in this folder?" [ref=f94e413]:
+    - generic [ref=f94e415]:
+      - generic [ref=f94e416]:
+        - button "No, I don't trust the authors" [ref=f94e417] [cursor=pointer]
+        - generic [ref=f94e418]: Open folder in restricted mode
+      - generic [ref=f94e419]:
+        - button "Yes, I trust the authors" [active] [ref=f94e420] [cursor=pointer]
+        - generic [ref=f94e421]: Trust folder and enable all features
+    - generic [ref=f94e422]:
+      - generic "Info" [ref=f94e423]: 
+      - generic [ref=f94e424]:
+        - generic [ref=f94e425]: Do you trust the authors of the files in this folder?
+        - generic [ref=f94e427]:
+          - paragraph [ref=f94e429]: code-server provides features that may automatically execute files in this folder.
+          - paragraph [ref=f94e431]:
+            - text: If you don't trust the authors of these files, we recommend to continue in restricted mode as the files may be malicious. See
+            - link "our docs" [ref=f94e432] [cursor=pointer]:
+              - /url: ""
+            - text: to learn more.
+          - paragraph [ref=f94e434]:
+            - code [ref=f94e435]: ~/Documents/1.Repository/Connectors/artifacts/ballerinax-avaza/sample/avaza_connector_sample
+        - generic [ref=f94e436]:
+          - checkbox "Trust the authors of all files in the parent folder 'sample'" [ref=f94e437] [cursor=pointer]
+          - generic [ref=f94e438] [cursor=pointer]: Trust the authors of all files in the parent folder 'sample'

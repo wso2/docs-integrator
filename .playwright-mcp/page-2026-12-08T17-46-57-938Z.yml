@@ -1,0 +1,157 @@
+- application [ref=f106e2]:
+  - generic [ref=f106e6]:
+    - generic [ref=f106e8]:
+      - toolbar [ref=f106e16]:
+        - button "Go Back (⌃-)" [disabled] [ref=f106e373]: 
+        - button "Go Forward (⌃⇧-)" [disabled] [ref=f106e374]: 
+        - listitem [ref=f106e375] [cursor=pointer]:
+          - toolbar [ref=f106e378]:
+            - button "sample" [ref=f106e379]:
+              - generic [ref=f106e380]: 
+        - listitem [ref=f106e382] [cursor=pointer]:
+          - generic [ref=f106e384]:
+            - button [ref=f106e385]:
+              - button "Toggle Chat" [ref=f106e386]: 
+            - button "More Actions" [ref=f106e390]: 
+      - toolbar "Title actions" [ref=f106e39]:
+        - button "Customize Layout..." [ref=f106e429] [cursor=pointer]: 
+        - button "Toggle Primary Side Bar (⌘B)" [pressed] [ref=f106e430] [cursor=pointer]: 
+        - button "Toggle Panel (⌘J)" [ref=f106e431] [cursor=pointer]: 
+        - button "Toggle Secondary Side Bar (⌥⌘B)" [ref=f106e432] [cursor=pointer]: 
+    - generic [ref=f106e49]:
+      - generic [ref=f106e51]:
+        - menubar [ref=f106e52]:
+          - menuitem "Application Menu" [ref=f106e53]:
+            - generic [ref=f106e54] [cursor=pointer]: 
+        - tablist "Active View Switcher" [ref=f106e57]:
+          - tab "Explorer (⇧⌘E)" [ref=f106e58] [cursor=pointer]:
+            - generic "Explorer (⇧⌘E)" [ref=f106e59]: 
+          - tab "Search (⇧⌘F)" [ref=f106e60] [cursor=pointer]:
+            - generic "Search (⇧⌘F)" [ref=f106e61]: 
+          - tab "Source Control (⌃⇧G)" [ref=f106e62] [cursor=pointer]:
+            - generic "Source Control (⌃⇧G)" [ref=f106e63]: 
+          - tab "Run and Debug (⇧⌘D)" [ref=f106e64] [cursor=pointer]:
+            - generic "Run and Debug (⇧⌘D)" [ref=f106e65]: 
+          - tab "Extensions (⇧⌘X)" [ref=f106e66] [cursor=pointer]:
+            - generic "Extensions (⇧⌘X)" [ref=f106e67]: 
+          - tab "Testing" [ref=f106e507] [cursor=pointer]:
+            - generic "Testing" [ref=f106e508]: 
+          - tab "WSO2 Integrator" [expanded] [selected] [ref=f106e395] [cursor=pointer]
+        - toolbar "Manage" [ref=f106e70]:
+          - button "Accounts" [ref=f106e71] [cursor=pointer]:
+            - generic "Accounts" [ref=f106e72]: 
+          - button "Manage" [ref=f106e73] [cursor=pointer]:
+            - generic "Manage" [ref=f106e74]: 
+      - generic [ref=f106e75]:
+        - generic [ref=f106e76]:
+          - 'heading "WSO2 Integrator: Integrations" [level=2] [ref=f106e462]'
+          - 'toolbar "WSO2 Integrator: Integrations actions" [ref=f106e463]':
+            - button "Refresh" [ref=f106e516] [cursor=pointer]: 
+          - generic:
+            - generic:
+              - generic:
+                - toolbar
+        - generic [ref=f106e470]:
+          - text:  
+          - region "Welcome" [ref=f106e473]:
+            - paragraph [ref=f106e474]:
+              - generic [ref=f106e475]: 
+              - text: Build integration solutions with WSO2 Integrator.
+            - paragraph [ref=f106e476]: Use the welcome page to create a new project, explore samples, import external integrations, and manage profile settings.
+            - paragraph [ref=f106e477]: Open an integration project folder to see your artifacts in this panel.
+            - button "Get Started" [ref=f106e479] [cursor=pointer]
+      - main [ref=f106e126]:
+        - generic [ref=f106e136] [cursor=pointer]:
+          - tablist [ref=f106e137]:
+            - tab "Welcome" [selected] [ref=f106e489]:
+              - toolbar "Tab actions" [ref=f106e496]:
+                - button "Close (⌘W)" [ref=f106e497]: 
+          - toolbar "Editor actions" [ref=f106e149]:
+            - button "Split Editor Right (⌘\\) [⌥] Split Editor Down" [ref=f106e498]: 
+            - button "More Actions..." [ref=f106e501]: 
+    - status [ref=f106e320]:
+      - generic [ref=f106e321]:
+        - generic "remote" [ref=f106e322]:
+          - button "remote" [ref=f106e323] [cursor=pointer]:
+            - generic [ref=f106e324]: 
+        - generic "No Problems" [ref=f106e328]:
+          - button "No Problems" [ref=f106e329] [cursor=pointer]:
+            - generic [ref=f106e330]: 
+            - text: "0"
+            - generic [ref=f106e331]: 
+            - text: "0"
+        - generic "No Ports Forwarded" [ref=f106e332]:
+          - button "No Ports Forwarded" [ref=f106e333] [cursor=pointer]:
+            - generic [ref=f106e334]: 
+            - text: "0"
+      - generic [ref=f106e335]:
+        - generic "Notifications" [ref=f106e336]:
+          - button "Notifications" [ref=f106e337] [cursor=pointer]:
+            - generic [ref=f106e510]: 
+        - 'generic "Layout: U.S." [ref=f106e339]':
+          - 'button "Layout: U.S." [ref=f106e340] [cursor=pointer]'
+        - 'generic "server-environment ICP: Stopped, Integration Control Plane is stopped. Click to start." [ref=f106e511]':
+          - 'button "server-environment ICP: Stopped, Integration Control Plane is stopped. Click to start." [ref=f106e512] [cursor=pointer]':
+            - generic [ref=f106e513]: 
+            - text: "ICP: Stopped"
+        - generic "Ballerina 2201.13.4 (Swan Lake Update 13)" [ref=f106e514]:
+          - button "Ballerina 2201.13.4 (Swan Lake Update 13)" [ref=f106e515] [cursor=pointer]
+        - generic "Copilot status" [ref=f106e341]:
+          - button "Copilot status" [ref=f106e342] [cursor=pointer]:
+            - generic [ref=f106e343]: 
+  - generic [ref=f106e434]:
+    - alert [ref=f106e435]: Secondary Side Bar hidden
+    - alert
+  - iframe [active] [ref=f106e506]:
+    - document [ref=f108e1]:
+      - iframe [active] [ref=f108e2]:
+        - document [active] [ref=f109e1]:
+          - generic [ref=f109e3]:
+            - generic [ref=f109e79]:
+              - generic [ref=f109e81]:
+                - button "Sign In" [ref=f109e82] [cursor=pointer]
+                - button " Configure" [ref=f109e83] [cursor=pointer]:
+                  - generic [ref=f109e84]: 
+                  - generic [ref=f109e86]: Configure
+              - generic [ref=f109e87]: Get Started
+              - heading "WSO2 Integrator" [level=1] [ref=f109e88]
+              - paragraph [ref=f109e89]: Build and connect integrations, long-running workflows, MCP servers, and AI agents with the 100% open source WSO2 Integrator.
+            - generic [ref=f109e90]:
+              - generic [ref=f109e91]:
+                - generic [ref=f109e92]:
+                  - generic [ref=f109e93]: 
+                  - generic [ref=f109e94]:
+                    - heading "Create a Project" [level=3] [ref=f109e95]
+                    - paragraph [ref=f109e96]: Create a new project for your integrations, long-running workflows, MCP servers and AI agents, or open an existing project.
+                    - generic [ref=f109e97]:
+                      - button "Create" [ref=f109e98] [cursor=pointer]
+                      - button "Open Existing" [ref=f109e100] [cursor=pointer]
+                - generic [ref=f109e102] [cursor=pointer]:
+                  - generic [ref=f109e103]: 
+                  - generic [ref=f109e104]:
+                    - heading "Pre-built Integrations and Samples" [level=3] [ref=f109e105]
+                    - paragraph [ref=f109e106]: Get started faster with pre-built integrations and samples.
+                    - button "Explore" [ref=f109e107]
+              - button "More Actions " [ref=f109e111] [cursor=pointer]:
+                - generic [ref=f109e112]: More Actions
+                - generic [ref=f109e113]: 
+            - generic [ref=f109e117]:
+              - generic [ref=f109e118]:
+                - heading "Recent Projects" [level=3] [ref=f109e119]
+                - button "See more" [ref=f109e120] [cursor=pointer]
+              - generic [ref=f109e121]:
+                - button "sample /Users/dimuthu/Documents/1.Repository/Connectors/artifacts/ballerinax-spotify/sample" [ref=f109e122] [cursor=pointer]:
+                  - generic [ref=f109e123]: sample
+                  - generic [ref=f109e124]: /Users/dimuthu/Documents/1.Repository/Connectors/artifacts/ballerinax-spotify/sample
+                - button "graphhopper.directions_connector_sample /Users/dimuthu/Documents/1.Repository/Connectors/artifacts/ballerinax-graphhopper-directions/sample/graphhopper.directions_connector_sample" [ref=f109e125] [cursor=pointer]:
+                  - generic [ref=f109e126]: graphhopper.directions_connector_sample
+                  - generic [ref=f109e127]: /Users/dimuthu/Documents/1.Repository/Connectors/artifacts/ballerinax-graphhopper-directions/sample/graphhopper.directions_connector_sample
+                - button "clever.data_connector_sample /Users/dimuthu/Documents/1.Repository/Connectors/artifacts/ballerinax-clever-data/sample/clever.data_connector_sample" [ref=f109e128] [cursor=pointer]:
+                  - generic [ref=f109e129]: clever.data_connector_sample
+                  - generic [ref=f109e130]: /Users/dimuthu/Documents/1.Repository/Connectors/artifacts/ballerinax-clever-data/sample/clever.data_connector_sample
+                - button "avaza_connector_sample /Users/dimuthu/Documents/1.Repository/Connectors/artifacts/ballerinax-avaza/sample/avaza_connector_sample" [ref=f109e131] [cursor=pointer]:
+                  - generic [ref=f109e132]: avaza_connector_sample
+                  - generic [ref=f109e133]: /Users/dimuthu/Documents/1.Repository/Connectors/artifacts/ballerinax-avaza/sample/avaza_connector_sample
+                - button "ebay.metadata_connector_sample /Users/dimuthu/Documents/1.Repository/Connectors/artifacts/ballerinax-ebay-metadata/sample/ebay.metadata_connector_sample" [ref=f109e134] [cursor=pointer]:
+                  - generic [ref=f109e135]: ebay.metadata_connector_sample
+                  - generic [ref=f109e136]: /Users/dimuthu/Documents/1.Repository/Connectors/artifacts/ballerinax-ebay-metadata/sample/ebay.metadata_connector_sample

@@ -1,0 +1,361 @@
+- application [ref=f98e2]:
+  - generic [ref=f98e6]:
+    - generic [ref=f98e8]:
+      - toolbar [ref=f98e16]:
+        - button "Go Back (⌃-)" [disabled] [ref=f98e598]: 
+        - button "Go Forward (⌃⇧-)" [disabled] [ref=f98e599]: 
+        - listitem [ref=f98e600] [cursor=pointer]:
+          - toolbar [ref=f98e603]:
+            - button "clever.data_connector_sample" [ref=f98e604]:
+              - generic [ref=f98e605]: 
+        - listitem [ref=f98e607] [cursor=pointer]:
+          - generic [ref=f98e609]:
+            - button [ref=f98e610]:
+              - button "Toggle Chat" [ref=f98e611]: 
+            - button "More Actions" [ref=f98e615]: 
+      - toolbar "Title actions" [ref=f98e39]:
+        - button "Customize Layout..." [ref=f98e625] [cursor=pointer]: 
+        - button "Toggle Primary Side Bar (⌘B)" [pressed] [ref=f98e626] [cursor=pointer]: 
+        - button "Toggle Panel (⌘J)" [ref=f98e627] [cursor=pointer]: 
+        - button "Toggle Secondary Side Bar (⌥⌘B)" [ref=f98e628] [cursor=pointer]: 
+    - generic [ref=f98e49]:
+      - generic [ref=f98e51]:
+        - menubar [ref=f98e52]:
+          - menuitem "Application Menu" [ref=f98e53]:
+            - generic [ref=f98e54] [cursor=pointer]: 
+        - tablist "Active View Switcher" [ref=f98e57]:
+          - tab "Explorer (⇧⌘E)" [ref=f98e58] [cursor=pointer]:
+            - generic "Explorer (⇧⌘E)" [ref=f98e59]: 
+          - tab "Search (⇧⌘F)" [ref=f98e60] [cursor=pointer]:
+            - generic "Search (⇧⌘F)" [ref=f98e61]: 
+          - tab "Source Control (⌃⇧G)" [ref=f98e62] [cursor=pointer]:
+            - generic "Source Control (⌃⇧G)" [ref=f98e63]: 
+          - tab "Run and Debug (⇧⌘D)" [ref=f98e64] [cursor=pointer]:
+            - generic "Run and Debug (⇧⌘D)" [ref=f98e65]: 
+          - tab "Extensions (⇧⌘X)" [ref=f98e66] [cursor=pointer]:
+            - generic "Extensions (⇧⌘X)" [ref=f98e67]: 
+          - tab "Testing" [ref=f98e447] [cursor=pointer]:
+            - generic "Testing" [ref=f98e448]: 
+          - tab "WSO2 Integrator" [expanded] [selected] [ref=f98e388] [cursor=pointer]
+        - toolbar "Manage" [ref=f98e70]:
+          - button "Accounts" [ref=f98e71] [cursor=pointer]:
+            - generic "Accounts" [ref=f98e72]: 
+          - button "Manage" [ref=f98e73] [cursor=pointer]:
+            - generic "Manage" [ref=f98e74]: 
+      - generic [ref=f98e75]:
+        - generic [ref=f98e76]:
+          - 'heading "WSO2 Integrator: clever.data_connector_sample" [level=2] [ref=f98e449]'
+          - 'toolbar "WSO2 Integrator: clever.data_connector_sample actions" [ref=f98e450]':
+            - button "Convert to Project" [ref=f98e654] [cursor=pointer]: 
+            - button "Open Overview" [ref=f98e655] [cursor=pointer]
+            - button "Refresh" [ref=f98e656] [cursor=pointer]: 
+          - generic:
+            - generic:
+              - generic:
+                - toolbar
+        - generic [ref=f98e459]:
+          - text:   
+          - tree "clever.data_connector_sample" [ref=f98e463]:
+            - generic [ref=f98e464]:
+              - treeitem "CleverDataSample" [expanded] [level=1] [selected] [ref=f98e465] [cursor=pointer]:
+                - generic [ref=f98e466]:
+                  - generic [ref=f98e467]: 
+                  - generic "CleverDataSample" [ref=f98e469]:
+                    - generic [ref=f98e470]: 
+                    - toolbar [ref=f98e644]:
+                      - button "Force Update Artifacts" [ref=f98e657]: 
+                      - button "Show Visualizer" [ref=f98e658]
+              - treeitem "Entry Points" [expanded] [level=2] [ref=f98e474] [cursor=pointer]:
+                - generic [ref=f98e475]:
+                  - generic [ref=f98e476]: 
+                  - generic "Entry Points" [ref=f98e478]: 
+              - treeitem "Listeners" [expanded] [level=2] [ref=f98e483] [cursor=pointer]:
+                - generic [ref=f98e484]:
+                  - generic [ref=f98e485]: 
+                  - generic "Listeners" [ref=f98e487]
+              - treeitem "Connections" [level=2] [ref=f98e492] [cursor=pointer]:
+                - generic [ref=f98e493]:
+                  - generic [ref=f98e494]: 
+                  - generic "Connections" [ref=f98e496]:
+                    - toolbar [ref=f98e640]:
+                      - button "Add Connection" [ref=f98e659]: 
+              - treeitem "Agents" [expanded] [level=2] [ref=f98e501] [cursor=pointer]:
+                - generic [ref=f98e502]:
+                  - generic [ref=f98e503]: 
+                  - generic "Agents" [ref=f98e505]: 
+              - treeitem "Types" [expanded] [level=2] [ref=f98e510] [cursor=pointer]:
+                - generic [ref=f98e511]:
+                  - generic [ref=f98e512]: 
+                  - generic "Types" [ref=f98e514]: 
+              - treeitem "Functions" [expanded] [level=2] [ref=f98e519] [cursor=pointer]:
+                - generic [ref=f98e520]:
+                  - generic [ref=f98e521]: 
+                  - generic "Functions" [ref=f98e523]: 
+              - treeitem "Data Mappers" [expanded] [level=2] [ref=f98e528] [cursor=pointer]:
+                - generic [ref=f98e529]:
+                  - generic [ref=f98e530]: 
+                  - generic "Data Mappers" [ref=f98e532]: 
+              - treeitem "Workflows" [level=2] [ref=f98e537] [cursor=pointer]:
+                - generic [ref=f98e538]:
+                  - generic [ref=f98e539]: 
+                  - generic "Workflows" [ref=f98e541]: 
+              - treeitem "Workflow Activities" [level=2] [ref=f98e546] [cursor=pointer]:
+                - generic [ref=f98e547]:
+                  - generic [ref=f98e548]: 
+                  - generic "Workflow Activities" [ref=f98e550]: 
+              - treeitem "Configurations" [level=2] [ref=f98e555] [cursor=pointer]:
+                - generic "Configurations" [ref=f98e559]: 
+      - main [ref=f98e125]:
+        - generic [ref=f98e135] [cursor=pointer]:
+          - tablist [ref=f98e136]:
+            - tab "WSO2 Integrator" [selected] [ref=f98e616]:
+              - toolbar "Tab actions" [ref=f98e143]:
+                - button "Close (⌘W)" [ref=f98e144]: 
+          - toolbar "Editor actions" [ref=f98e148]:
+            - button "Open Copilot" [ref=f98e647]
+            - button "Run Integration" [ref=f98e648]
+            - button "Debug Integration" [ref=f98e649]
+            - button "Split Editor Right (⌘\\) [⌥] Split Editor Down" [ref=f98e650]: 
+            - button "More Actions..." [ref=f98e653]: 
+    - status [ref=f98e313]:
+      - generic [ref=f98e314]:
+        - generic "remote" [ref=f98e315]:
+          - button "remote" [ref=f98e316] [cursor=pointer]:
+            - generic [ref=f98e317]: 
+        - generic "No Problems" [ref=f98e321]:
+          - button "No Problems" [ref=f98e322] [cursor=pointer]:
+            - generic [ref=f98e323]: 
+            - text: "0"
+            - generic [ref=f98e324]: 
+            - text: "0"
+        - generic "No Ports Forwarded" [ref=f98e325]:
+          - button "No Ports Forwarded" [ref=f98e326] [cursor=pointer]:
+            - generic [ref=f98e327]: 
+            - text: "0"
+      - generic [ref=f98e328]:
+        - generic "Notifications" [ref=f98e329]:
+          - button "Notifications" [ref=f98e330] [cursor=pointer]:
+            - generic [ref=f98e592]: 
+        - 'generic "Layout: U.S." [ref=f98e332]':
+          - 'button "Layout: U.S." [ref=f98e333] [cursor=pointer]'
+        - 'generic "server-environment ICP: Stopped, Integration Control Plane is stopped. Click to start." [ref=f98e593]':
+          - 'button "server-environment ICP: Stopped, Integration Control Plane is stopped. Click to start." [ref=f98e594] [cursor=pointer]':
+            - generic [ref=f98e595]: 
+            - text: "ICP: Stopped"
+        - generic "Ballerina 2201.13.4 (Swan Lake Update 13)" [ref=f98e596]:
+          - button "Ballerina 2201.13.4 (Swan Lake Update 13)" [ref=f98e597] [cursor=pointer]
+        - generic "Copilot status" [ref=f98e334]:
+          - button "Copilot status" [ref=f98e335] [cursor=pointer]:
+            - generic [ref=f98e336]: 
+  - generic [ref=f98e630]:
+    - alert [ref=f98e631]: collapsed
+    - alert
+  - iframe [active] [ref=f98e428]:
+    - document [ref=f100e1]:
+      - iframe [active] [ref=f100e2]:
+        - document [ref=f101e1]:
+          - generic [ref=f101e3]:
+            - generic [ref=f101e559]:
+              - generic [ref=f101e560]:
+                - generic "Icon Button" [ref=f101e562] [cursor=pointer]:
+                  - button "Icon Button" [ref=f101e563]:
+                    - generic [ref=f101e564]: 
+                - generic [ref=f101e567]:
+                  - heading "Configure Clever Data" [level=2] [ref=f101e568]
+                  - paragraph [ref=f101e569]: Configure connection settings for this connector
+                - generic "Icon Button" [ref=f101e571] [cursor=pointer]:
+                  - button "Icon Button" [ref=f101e572]:
+                    - generic [ref=f101e573]: 
+              - generic [ref=f101e576]:
+                - generic [ref=f101e580]:
+                  - paragraph [ref=f101e581]: Clever Data
+                  - paragraph [ref=f101e583]:
+                    - link "Clever" [ref=f101e584] [cursor=pointer]:
+                      - /url: https://clever.com
+                    - text: is a platform that securely connects education applications with the roster data held by school districts. The Clever Data connector lets Ballerina programs read and manage that data through the Clever Data API, and supports version 3.1 of the API.
+                - paragraph [ref=f101e586]: Standard
+              - generic [ref=f101e603]:
+                - generic [ref=f101e604]:
+                  - generic [ref=f101e605]:
+                    - generic [ref=f101e608]:
+                      - generic [ref=f101e609]:
+                        - generic [ref=f101e611]:
+                          - generic [ref=f101e612]: Config
+                          - text: "*"
+                          - generic "data:ConnectionConfig" [ref=f101e614]: ConnectionConfig
+                        - generic [ref=f101e615]:
+                          - paragraph [ref=f101e618]:
+                            - text: The configurations to be used when initializing the
+                            - code [ref=f101e619]: connector
+                            - text: .
+                          - generic [ref=f101e622]:
+                            - generic [ref=f101e623] [cursor=pointer]: Record
+                            - generic [ref=f101e624] [cursor=pointer]: Expression
+                      - textbox [ref=f101e636]:
+                        - /placeholder: "{auth: {token: \"\"}}"
+                    - generic [ref=f101e639]:
+                      - generic [ref=f101e640]:
+                        - generic [ref=f101e642]:
+                          - generic [ref=f101e643]: Service Url
+                          - text: "(Default: \"https://api.clever.com/v3.1\")"
+                          - generic "string" [ref=f101e645]
+                        - generic [ref=f101e646]:
+                          - paragraph [ref=f101e649]: URL of the target service .
+                          - generic [ref=f101e652]:
+                            - generic [ref=f101e653] [cursor=pointer]: Text
+                            - generic [ref=f101e654] [cursor=pointer]: Expression
+                      - generic [ref=f101e661]:
+                        - textbox [ref=f101e665]
+                        - generic [ref=f101e667]:
+                          - button "Open Helper Panel" [ref=f101e875] [cursor=pointer]
+                          - button "Expand Editor" [ref=f101e671] [cursor=pointer]
+                  - generic "Connection Name*Name of the connection" [ref=f101e678]:
+                    - generic [ref=f101e679] [cursor=pointer]:
+                      - generic:
+                        - generic [ref=f101e680]:
+                          - generic [ref=f101e681]: Connection Name
+                          - generic [ref=f101e682]: "*"
+                        - generic [ref=f101e683]: Name of the connection
+                    - textbox "Connection Name*Name of the connection" [ref=f101e685]: dataClient
+                - button [disabled] [ref=f101e689]
+            - generic [ref=f101e755]:
+              - banner [ref=f101e756]:
+                - heading "New Configurable" [level=2] [ref=f101e757]
+                - generic [ref=f101e758] [cursor=pointer]: 
+              - generic [ref=f101e763]:
+                - paragraph [ref=f101e767]: Create a configurable variable
+                - generic [ref=f101e768]:
+                  - generic "Variable Name*Name of the variable" [ref=f101e773]:
+                    - generic [ref=f101e774] [cursor=pointer]:
+                      - generic:
+                        - generic [ref=f101e775]:
+                          - generic [ref=f101e776]: Variable Name
+                          - generic [ref=f101e777]: "*"
+                        - generic [ref=f101e778]: Name of the variable
+                    - textbox "Variable Name*Name of the variable" [ref=f101e780]: cleverDataServiceUrl
+                  - generic [ref=f101e783]:
+                    - generic [ref=f101e787]:
+                      - generic [ref=f101e788]: Variable Type*
+                      - paragraph [ref=f101e790]: Type of the variable
+                    - generic [ref=f101e794]:
+                      - generic [ref=f101e795]: 
+                      - textbox [ref=f101e802]
+                  - generic [ref=f101e805]:
+                    - generic [ref=f101e806]:
+                      - generic [ref=f101e807]: Default Value
+                      - paragraph [ref=f101e814]: Default value of the variable.
+                    - generic [ref=f101e824]:
+                      - textbox [ref=f101e828]
+                      - generic [ref=f101e830]:
+                        - button "Open Helper Panel" [ref=f101e831] [cursor=pointer]
+                        - button "Expand Editor" [ref=f101e834] [cursor=pointer]
+                  - generic [ref=f101e839]:
+                    - generic [ref=f101e840]:
+                      - generic [ref=f101e841]: Documentation
+                      - paragraph [ref=f101e848]: Variable documentation in Markdown format.
+                    - generic [ref=f101e855]:
+                      - textbox [ref=f101e859]
+                      - generic [ref=f101e861]:
+                        - button "Open Helper Panel" [ref=f101e862] [cursor=pointer]
+                        - button "Expand Editor" [ref=f101e865] [cursor=pointer]
+                - button [disabled] [ref=f101e871]
+          - generic [ref=f101e884]:
+            - generic "Text field" [ref=f101e887]:
+              - generic [ref=f101e888]:
+                - generic [ref=f101e889]: 
+                - textbox "Text field" [ref=f101e893]:
+                  - /placeholder: Search
+            - generic [ref=f101e894]:
+              - generic [ref=f101e896]:
+                - generic [ref=f101e897]: Primitive Types
+                - generic [ref=f101e898]:
+                  - generic [ref=f101e903] [cursor=pointer]:
+                    - generic [ref=f101e904]: 
+                    - generic "string" [ref=f101e906]
+                  - generic [ref=f101e911] [cursor=pointer]:
+                    - generic [ref=f101e912]: 
+                    - generic "int" [ref=f101e914]
+                  - generic [ref=f101e919] [cursor=pointer]:
+                    - generic [ref=f101e920]: 
+                    - generic "float" [ref=f101e922]
+                  - generic [ref=f101e927] [cursor=pointer]:
+                    - generic [ref=f101e928]: 
+                    - generic "decimal" [ref=f101e930]
+                  - generic [ref=f101e935] [cursor=pointer]:
+                    - generic [ref=f101e936]: 
+                    - generic "boolean" [ref=f101e938]
+                  - generic [ref=f101e943] [cursor=pointer]:
+                    - generic [ref=f101e944]: 
+                    - generic "()" [ref=f101e946]
+                  - generic [ref=f101e951] [cursor=pointer]:
+                    - generic [ref=f101e952]: 
+                    - generic "byte" [ref=f101e954]
+              - generic [ref=f101e956]:
+                - generic [ref=f101e957]: Data Types
+                - generic [ref=f101e958]:
+                  - generic [ref=f101e963] [cursor=pointer]:
+                    - generic [ref=f101e964]: 
+                    - generic "json" [ref=f101e966]
+                  - generic [ref=f101e971] [cursor=pointer]:
+                    - generic [ref=f101e972]: 
+                    - generic "xml" [ref=f101e974]
+                  - generic [ref=f101e979] [cursor=pointer]:
+                    - generic [ref=f101e980]: 
+                    - generic "anydata" [ref=f101e982]
+              - generic [ref=f101e984]:
+                - generic [ref=f101e985]: Structural Types
+                - generic [ref=f101e986]:
+                  - generic [ref=f101e991] [cursor=pointer]:
+                    - generic [ref=f101e992]: 
+                    - generic "byte[]" [ref=f101e994]
+                  - generic [ref=f101e999] [cursor=pointer]:
+                    - generic [ref=f101e1000]: 
+                    - generic "map<json>" [ref=f101e1002]
+                  - generic [ref=f101e1007] [cursor=pointer]:
+                    - generic [ref=f101e1008]: 
+                    - generic "map<string>" [ref=f101e1010]
+                  - generic [ref=f101e1015] [cursor=pointer]:
+                    - generic [ref=f101e1016]: 
+                    - generic "json[]" [ref=f101e1018]
+                  - generic [ref=f101e1023] [cursor=pointer]:
+                    - generic [ref=f101e1024]: 
+                    - generic "string[]" [ref=f101e1026]
+              - generic [ref=f101e1028]:
+                - generic [ref=f101e1029]: Error Types
+                - generic [ref=f101e1035] [cursor=pointer]:
+                  - generic [ref=f101e1036]: 
+                  - generic "error" [ref=f101e1038]
+              - generic [ref=f101e1040]:
+                - generic [ref=f101e1041]: Behaviour Types
+                - generic [ref=f101e1042]:
+                  - generic [ref=f101e1047] [cursor=pointer]:
+                    - generic [ref=f101e1048]: 
+                    - generic "function" [ref=f101e1050]
+                  - generic [ref=f101e1055] [cursor=pointer]:
+                    - generic [ref=f101e1056]: 
+                    - generic "future" [ref=f101e1058]
+                  - generic [ref=f101e1063] [cursor=pointer]:
+                    - generic [ref=f101e1064]: 
+                    - generic "typedesc" [ref=f101e1066]
+                  - generic [ref=f101e1071] [cursor=pointer]:
+                    - generic [ref=f101e1072]: 
+                    - generic "handle" [ref=f101e1074]
+                  - generic [ref=f101e1079] [cursor=pointer]:
+                    - generic [ref=f101e1080]: 
+                    - generic "stream" [ref=f101e1082]
+              - generic [ref=f101e1084]:
+                - generic [ref=f101e1085]: Other Types
+                - generic [ref=f101e1086]:
+                  - generic [ref=f101e1091] [cursor=pointer]:
+                    - generic [ref=f101e1092]: 
+                    - generic "any" [ref=f101e1094]
+                  - generic [ref=f101e1099] [cursor=pointer]:
+                    - generic [ref=f101e1100]: 
+                    - generic "readonly" [ref=f101e1102]
+            - generic [ref=f101e1104]:
+              - button " Create New Type" [ref=f101e1106] [cursor=pointer]:
+                - generic [ref=f101e1107]: 
+                - generic [ref=f101e1109]: Create New Type
+              - button " Open Type Browser" [ref=f101e1111] [cursor=pointer]:
+                - generic [ref=f101e1112]: 
+                - generic [ref=f101e1114]: Open Type Browser

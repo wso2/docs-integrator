@@ -1,0 +1,288 @@
+- application [ref=f114e2]:
+  - generic [ref=f114e6]:
+    - generic [ref=f114e8]:
+      - toolbar [ref=f114e16]:
+        - button "Go Back (⌃-)" [disabled] [ref=f114e616]: 
+        - button "Go Forward (⌃⇧-)" [disabled] [ref=f114e617]: 
+        - listitem [ref=f114e618] [cursor=pointer]:
+          - toolbar [ref=f114e621]:
+            - button "themoviedb_connector_sample" [ref=f114e622]:
+              - generic [ref=f114e623]: 
+        - listitem [ref=f114e625] [cursor=pointer]:
+          - generic [ref=f114e627]:
+            - button [ref=f114e628]:
+              - button "Toggle Chat" [ref=f114e629]: 
+            - button "More Actions" [ref=f114e633]: 
+      - toolbar "Title actions" [ref=f114e39]:
+        - button "Customize Layout..." [ref=f114e643] [cursor=pointer]: 
+        - button "Toggle Primary Side Bar (⌘B)" [pressed] [ref=f114e644] [cursor=pointer]: 
+        - button "Toggle Panel (⌘J)" [ref=f114e645] [cursor=pointer]: 
+        - button "Toggle Secondary Side Bar (⌥⌘B)" [ref=f114e646] [cursor=pointer]: 
+    - generic [ref=f114e49]:
+      - generic [ref=f114e51]:
+        - menubar [ref=f114e52]:
+          - menuitem "Application Menu" [ref=f114e53]:
+            - generic [ref=f114e54] [cursor=pointer]: 
+        - tablist "Active View Switcher" [ref=f114e57]:
+          - tab "Explorer (⇧⌘E)" [ref=f114e58] [cursor=pointer]:
+            - generic "Explorer (⇧⌘E)" [ref=f114e59]: 
+          - tab "Search (⇧⌘F)" [ref=f114e60] [cursor=pointer]:
+            - generic "Search (⇧⌘F)" [ref=f114e61]: 
+          - tab "Source Control (⌃⇧G)" [ref=f114e62] [cursor=pointer]:
+            - generic "Source Control (⌃⇧G)" [ref=f114e63]: 
+          - tab "Run and Debug (⇧⌘D)" [ref=f114e64] [cursor=pointer]:
+            - generic "Run and Debug (⇧⌘D)" [ref=f114e65]: 
+          - tab "Extensions (⇧⌘X)" [ref=f114e66] [cursor=pointer]:
+            - generic "Extensions (⇧⌘X)" [ref=f114e67]: 
+          - tab "Testing" [ref=f114e465] [cursor=pointer]:
+            - generic "Testing" [ref=f114e466]: 
+          - tab "WSO2 Integrator" [expanded] [selected] [ref=f114e406] [cursor=pointer]
+        - toolbar "Manage" [ref=f114e70]:
+          - button "Accounts" [ref=f114e71] [cursor=pointer]:
+            - generic "Accounts" [ref=f114e72]: 
+          - button "Manage" [ref=f114e73] [cursor=pointer]:
+            - generic "Manage" [ref=f114e74]: 
+      - generic [ref=f114e75]:
+        - generic [ref=f114e76]:
+          - 'heading "WSO2 Integrator: themoviedb_connector_sample" [level=2] [ref=f114e467]'
+          - 'toolbar "WSO2 Integrator: themoviedb_connector_sample actions" [ref=f114e468]':
+            - button "Convert to Project" [ref=f114e746] [cursor=pointer]: 
+            - button "Open Overview" [ref=f114e747] [cursor=pointer]
+            - button "Refresh" [ref=f114e748] [cursor=pointer]: 
+          - generic:
+            - generic:
+              - generic:
+                - toolbar
+        - generic [ref=f114e477]:
+          - text:   
+          - tree "themoviedb_connector_sample" [ref=f114e481]:
+            - generic [ref=f114e482]:
+              - treeitem "ThemoviedbSample" [expanded] [level=1] [ref=f114e712] [cursor=pointer]:
+                - generic [ref=f114e713]:
+                  - generic [ref=f114e714]: 
+                  - generic "ThemoviedbSample" [ref=f114e716]:
+                    - generic [ref=f114e717]: 
+                    - text: 
+              - treeitem "Entry Points" [expanded] [level=2] [ref=f114e721] [cursor=pointer]:
+                - generic [ref=f114e484]:
+                  - generic [ref=f114e485]: 
+                  - generic "Entry Points" [ref=f114e722]: 
+              - treeitem "main" [level=3] [selected] [ref=f114e723] [cursor=pointer]:
+                - generic "main" [ref=f114e724]:
+                  - generic [ref=f114e498]: Automation
+                  - toolbar [ref=f114e727]:
+                    - button "Delete" [ref=f114e749]: 
+              - treeitem "Listeners" [expanded] [level=2] [ref=f114e501] [cursor=pointer]:
+                - generic [ref=f114e502]:
+                  - generic [ref=f114e503]: 
+                  - generic "Listeners" [ref=f114e505]
+              - treeitem "Connections" [level=2] [ref=f114e510] [cursor=pointer]:
+                - generic [ref=f114e511]:
+                  - generic [ref=f114e512]: 
+                  - generic "Connections" [ref=f114e514]:
+                    - toolbar [ref=f114e652]:
+                      - button "Add Connection" [ref=f114e750]: 
+              - treeitem "Agents" [expanded] [level=2] [ref=f114e519] [cursor=pointer]:
+                - generic [ref=f114e520]:
+                  - generic [ref=f114e521]: 
+                  - generic "Agents" [ref=f114e523]: 
+              - treeitem "Types" [expanded] [level=2] [ref=f114e528] [cursor=pointer]:
+                - generic [ref=f114e529]:
+                  - generic [ref=f114e530]: 
+                  - generic "Types" [ref=f114e532]: 
+              - treeitem "Functions" [expanded] [level=2] [ref=f114e537] [cursor=pointer]:
+                - generic [ref=f114e538]:
+                  - generic [ref=f114e539]: 
+                  - generic "Functions" [ref=f114e541]: 
+              - treeitem "Data Mappers" [expanded] [level=2] [ref=f114e546] [cursor=pointer]:
+                - generic [ref=f114e547]:
+                  - generic [ref=f114e548]: 
+                  - generic "Data Mappers" [ref=f114e550]: 
+              - treeitem "Workflows" [level=2] [ref=f114e555] [cursor=pointer]:
+                - generic [ref=f114e556]:
+                  - generic [ref=f114e557]: 
+                  - generic "Workflows" [ref=f114e559]: 
+              - treeitem "Workflow Activities" [level=2] [ref=f114e564] [cursor=pointer]:
+                - generic [ref=f114e565]:
+                  - generic [ref=f114e566]: 
+                  - generic "Workflow Activities" [ref=f114e568]: 
+              - treeitem "Configurations" [level=2] [ref=f114e573] [cursor=pointer]:
+                - generic "Configurations" [ref=f114e577]: 
+      - main [ref=f114e132]:
+        - generic [ref=f114e142] [cursor=pointer]:
+          - tablist [ref=f114e143]:
+            - tab "WSO2 Integrator" [selected] [ref=f114e634]:
+              - toolbar "Tab actions" [ref=f114e150]:
+                - button "Close (⌘W)" [ref=f114e151]: 
+          - toolbar "Editor actions" [ref=f114e155]:
+            - button "Run Integration" [ref=f114e730]
+            - button "Debug Integration" [ref=f114e731]
+            - button "Show Source" [ref=f114e732]: 
+            - button "Split Editor Right (⌘\\) [⌥] Split Editor Down" [ref=f114e733]: 
+            - button "More Actions..." [ref=f114e736]: 
+    - status [ref=f114e331]:
+      - generic [ref=f114e332]:
+        - generic "remote" [ref=f114e333]:
+          - button "remote" [ref=f114e334] [cursor=pointer]:
+            - generic [ref=f114e335]: 
+        - 'generic "Warnings: 1" [ref=f114e742]':
+          - 'button "Warnings: 1" [ref=f114e743] [cursor=pointer]':
+            - generic [ref=f114e744]: 
+            - text: "0"
+            - generic [ref=f114e745]: 
+            - text: "1"
+        - generic "No Ports Forwarded" [ref=f114e343]:
+          - button "No Ports Forwarded" [ref=f114e344] [cursor=pointer]:
+            - generic [ref=f114e345]: 
+            - text: "0"
+      - generic [ref=f114e346]:
+        - generic "Notifications" [ref=f114e347]:
+          - button "Notifications" [ref=f114e348] [cursor=pointer]:
+            - generic [ref=f114e610]: 
+        - 'generic "Layout: U.S." [ref=f114e350]':
+          - 'button "Layout: U.S." [ref=f114e351] [cursor=pointer]'
+        - 'generic "server-environment ICP: Stopped, Integration Control Plane is stopped. Click to start." [ref=f114e611]':
+          - 'button "server-environment ICP: Stopped, Integration Control Plane is stopped. Click to start." [ref=f114e612] [cursor=pointer]':
+            - generic [ref=f114e613]: 
+            - text: "ICP: Stopped"
+        - generic "Ballerina 2201.13.4 (Swan Lake Update 13)" [ref=f114e614]:
+          - button "Ballerina 2201.13.4 (Swan Lake Update 13)" [ref=f114e615] [cursor=pointer]
+        - generic "Copilot status" [ref=f114e352]:
+          - button "Copilot status" [ref=f114e353] [cursor=pointer]:
+            - generic [ref=f114e354]: 
+  - generic [ref=f114e648]:
+    - alert [ref=f114e649]: collapsed
+    - alert
+  - iframe [active] [ref=f114e446]:
+    - document [ref=f116e1]:
+      - iframe [active] [ref=f116e2]:
+        - document [active] [ref=f117e1]:
+          - generic [ref=f117e2]:
+            - generic [ref=f117e2815]:
+              - generic [ref=f117e2816]:
+                - generic [ref=f117e2817] [cursor=pointer]: 
+                - generic [ref=f117e2820]:
+                  - generic "Artifacts" [ref=f117e2822] [cursor=pointer]
+                  - generic [ref=f117e2823] [cursor=pointer]: 
+                  - generic "Automation" [ref=f117e2826]
+              - generic [ref=f117e2827]:
+                - generic [ref=f117e2828]:
+                  - generic [ref=f117e2829] [cursor=pointer]: 
+                  - heading "Automation" [level=2] [ref=f117e2833]
+                - generic [ref=f117e2834]:
+                  - generic [ref=f117e5239]:
+                    - generic "Icon Button" [ref=f117e5241] [cursor=pointer]:
+                      - button "Icon Button" [ref=f117e5242]:
+                        - generic [ref=f117e5243]: 
+                    - generic "Icon Button" [ref=f117e5245]:
+                      - button "Icon Button" [disabled] [ref=f117e5246]:
+                        - generic [ref=f117e5247]: 
+                  - button " Configure" [ref=f117e4629] [cursor=pointer]:
+                    - generic [ref=f117e4630]:
+                      - generic:
+                        - generic [ref=f117e4631]: 
+                        - text: Configure
+              - generic [ref=f117e4633]:
+                - generic [ref=f117e4634]: Flow
+                - generic [ref=f117e4637]: Sequence
+              - generic [ref=f117e2858]:
+                - progressbar [ref=f117e5251]
+                - generic [ref=f117e2859]:
+                  - generic [ref=f117e2860]:
+                    - generic [ref=f117e2861] [cursor=pointer]: 
+                    - generic [ref=f117e2864]:
+                      - generic [ref=f117e2865] [cursor=pointer]: 
+                      - generic [ref=f117e2868] [cursor=pointer]: 
+                  - generic [ref=f117e2872]:
+                    - generic:
+                      - generic [ref=f117e4700] [cursor=pointer]:
+                        - generic [ref=f117e4701]: 
+                        - generic [ref=f117e4706]:
+                          - generic [ref=f117e4707]: Error Handler
+                          - generic "Icon Button" [ref=f117e4709]:
+                            - button "Icon Button" [ref=f117e4710]
+                      - generic [ref=f117e4714]: Start
+                      - generic [ref=f117e4719]:
+                        - generic [ref=f117e4726]:
+                          - generic [ref=f117e4727]:
+                            - generic [ref=f117e4728]: "themoviedb : getConfiguration"
+                            - generic [ref=f117e4729]: themoviedbGetconfigurationresponse
+                          - generic "Icon Button" [ref=f117e4732]:
+                            - button "Icon Button" [ref=f117e4733]
+                        - img [ref=f117e4737]:
+                          - generic [ref=f117e4739]: themoviedbClient
+                      - generic [ref=f117e4744]: Select node from node panel.
+              - generic [ref=f117e4751]:
+                - generic [ref=f117e4964]:
+                  - generic [ref=f117e4965]:
+                    - generic "Icon Button" [ref=f117e4967] [cursor=pointer]:
+                      - button "Icon Button" [ref=f117e4968]
+                    - text: "log : printInfo"
+                  - generic "Icon Button" [ref=f117e4973] [cursor=pointer]:
+                    - button "Icon Button" [ref=f117e4974]
+                - generic [ref=f117e4979]:
+                  - paragraph [ref=f117e4983]: Prints info logs.
+                  - generic [ref=f117e4984]:
+                    - generic [ref=f117e5143]:
+                      - generic [ref=f117e5144]:
+                        - generic [ref=f117e5146]:
+                          - generic [ref=f117e5147]: Msg
+                          - text: "*"
+                          - generic "string" [ref=f117e5149]
+                        - generic [ref=f117e5150]:
+                          - paragraph [ref=f117e5153]: The message to be logged.
+                          - generic [ref=f117e5156]:
+                            - generic [ref=f117e5157] [cursor=pointer]: Text
+                            - generic [ref=f117e5158] [cursor=pointer]: Expression
+                      - generic [ref=f117e5168]:
+                        - textbox [ref=f117e5172]:
+                          - generic [ref=f117e5173]:
+                            - generic [ref=f117e5253] [cursor=pointer]:
+                              - generic [ref=f117e5254]: 
+                              - generic [ref=f117e5255]: themoviedbGetconfigurationresponse
+                            - text: .toString()
+                        - generic [ref=f117e5174]:
+                          - button "Open Helper Panel" [ref=f117e5248] [cursor=pointer]
+                          - button "Expand Editor" [ref=f117e5178] [cursor=pointer]
+                    - generic [ref=f117e5024]:
+                      - generic [ref=f117e5025]:
+                        - generic [ref=f117e5027]:
+                          - generic [ref=f117e5028]: Error
+                          - generic "error?" [ref=f117e5030]
+                        - paragraph [ref=f117e5034]: The error struct to be logged.
+                      - generic [ref=f117e5044]:
+                        - textbox [ref=f117e5048]:
+                          - generic [ref=f117e5049]: ()
+                        - generic [ref=f117e5050]:
+                          - button "Open Helper Panel" [ref=f117e5051] [cursor=pointer]
+                          - button "Expand Editor" [ref=f117e5054] [cursor=pointer]
+                    - generic [ref=f117e5059]:
+                      - generic [ref=f117e5061]:
+                        - generic [ref=f117e5062]:
+                          - generic [ref=f117e5063]: Stack Trace
+                          - generic [ref=f117e5065]: The error stack trace to be logged
+                        - generic [ref=f117e5069]:
+                          - generic [ref=f117e5070] [cursor=pointer]: Array
+                          - generic [ref=f117e5071] [cursor=pointer]: Expression
+                      - generic "Icon Button" [ref=f117e5073] [cursor=pointer]:
+                        - button "Icon Button" [ref=f117e5074]:
+                          - generic [ref=f117e5075]:
+                            - generic:
+                              - generic [ref=f117e5076]: 
+                              - text: Initialize Array
+                    - generic [ref=f117e5080]:
+                      - generic [ref=f117e5083]:
+                        - generic [ref=f117e5084]: Additional Values
+                        - generic [ref=f117e5086]: Capture key value pairs
+                      - generic "Icon Button" [ref=f117e5089] [cursor=pointer]:
+                        - button "Icon Button" [ref=f117e5090]:
+                          - generic [ref=f117e5091]:
+                            - generic:
+                              - generic [ref=f117e5092]: 
+                              - text: Initialize Map
+                  - button [disabled] [ref=f117e5256]:
+                    - generic [ref=f117e5257]:
+                      - alert "Loading" [ref=f117e5258]
+                      - text: Saving...
+            - button "Click to open the WSO2 Integrator Copilot mini chat, double-click for the chat panel, right-click to hide the orb" [ref=f117e2908]:
+              - generic [ref=f117e2909]: 

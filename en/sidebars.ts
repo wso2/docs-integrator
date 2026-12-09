@@ -133,6 +133,16 @@ const sidebars: SidebarsConfig = {
         },
         {
           type: 'category',
+          label: 'Avaza',
+          link: { type: 'doc', id: 'catalog/productivity-collaboration/avaza/overview' },
+          items: [
+            'catalog/productivity-collaboration/avaza/setup-guide',
+            'catalog/productivity-collaboration/avaza/action-reference',
+            'catalog/productivity-collaboration/avaza/example',
+          ],
+        },
+        {
+          type: 'category',
           label: 'AWS DynamoDB',
           link: { type: 'doc', id: 'catalog/database/aws.dynamodb/connector-overview' },
           items: [
@@ -405,6 +415,16 @@ const sidebars: SidebarsConfig = {
         },
         {
           type: 'category',
+          label: 'Clever Data',
+          link: { type: 'doc', id: 'catalog/productivity-collaboration/clever.data/overview' },
+          items: [
+            'catalog/productivity-collaboration/clever.data/setup-guide',
+            'catalog/productivity-collaboration/clever.data/action-reference',
+            'catalog/productivity-collaboration/clever.data/example',
+          ],
+        },
+        {
+          type: 'category',
           label: 'Cloudmersive Security',
           link: { type: 'doc', id: 'catalog/security-identity/cloudmersive.security/overview' },
           items: [
@@ -643,6 +663,16 @@ const sidebars: SidebarsConfig = {
             'catalog/productivity-collaboration/googleapis.sheets/setup-guide',
             'catalog/productivity-collaboration/googleapis.sheets/actions',
             'catalog/productivity-collaboration/googleapis.sheets/example',
+          ],
+        },
+        {
+          type: 'category',
+          label: 'GraphHopper Directions',
+          link: { type: 'doc', id: 'catalog/developer-tools/graphhopper.directions/overview' },
+          items: [
+            'catalog/developer-tools/graphhopper.directions/setup-guide',
+            'catalog/developer-tools/graphhopper.directions/action-reference',
+            'catalog/developer-tools/graphhopper.directions/example',
           ],
         },
         {
@@ -1101,6 +1131,16 @@ const sidebars: SidebarsConfig = {
             'catalog/finance-accounting/interzoid.currencyrate/setup-guide',
             'catalog/finance-accounting/interzoid.currencyrate/action-reference',
             'catalog/finance-accounting/interzoid.currencyrate/example',
+          ],
+        },
+        {
+          type: 'category',
+          label: 'Interzoid Weatherzip',
+          link: { type: 'doc', id: 'catalog/developer-tools/interzoid.weatherzip/overview' },
+          items: [
+            'catalog/developer-tools/interzoid.weatherzip/setup-guide',
+            'catalog/developer-tools/interzoid.weatherzip/action-reference',
+            'catalog/developer-tools/interzoid.weatherzip/example',
           ],
         },
         {
@@ -2392,6 +2432,16 @@ const sidebars: SidebarsConfig = {
         },
         {
           type: 'category',
+          label: 'Spotify',
+          link: { type: 'doc', id: 'catalog/productivity-collaboration/spotify/overview' },
+          items: [
+            'catalog/productivity-collaboration/spotify/setup-guide',
+            'catalog/productivity-collaboration/spotify/action-reference',
+            'catalog/productivity-collaboration/spotify/example',
+          ],
+        },
+        {
+          type: 'category',
           label: 'Square',
           link: { type: 'doc', id: 'catalog/finance-accounting/square/overview' },
           items: [
@@ -2443,6 +2493,16 @@ const sidebars: SidebarsConfig = {
         },
         {
           type: 'category',
+          label: 'The Movie DB',
+          link: { type: 'doc', id: 'catalog/marketing-social/themoviedb/overview' },
+          items: [
+            'catalog/marketing-social/themoviedb/setup-guide',
+            'catalog/marketing-social/themoviedb/action-reference',
+            'catalog/marketing-social/themoviedb/example',
+          ],
+        },
+        {
+          type: 'category',
           label: 'Trello',
           link: { type: 'doc', id: 'catalog/productivity-collaboration/trello/connector-overview' },
           items: [
@@ -2482,6 +2542,16 @@ const sidebars: SidebarsConfig = {
             'catalog/network-protocols/udp/action-reference',
             'catalog/network-protocols/udp/trigger-reference',
             'catalog/network-protocols/udp/example',
+          ],
+        },
+        {
+          type: 'category',
+          label: 'WebScraping AI',
+          link: { type: 'doc', id: 'catalog/developer-tools/webscraping.ai/overview' },
+          items: [
+            'catalog/developer-tools/webscraping.ai/setup-guide',
+            'catalog/developer-tools/webscraping.ai/action-reference',
+            'catalog/developer-tools/webscraping.ai/example',
           ],
         },
         {

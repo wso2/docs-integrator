@@ -1,0 +1,183 @@
+- application [ref=f94e2]:
+  - generic [ref=f94e6]:
+    - generic [ref=f94e8]:
+      - toolbar [ref=f94e16]:
+        - button "Go Back (⌃-)" [disabled] [ref=f94e440]: 
+        - button "Go Forward (⌃⇧-)" [disabled] [ref=f94e441]: 
+        - listitem [ref=f94e442] [cursor=pointer]:
+          - toolbar [ref=f94e445]:
+            - button "avaza_connector_sample" [ref=f94e446]:
+              - generic [ref=f94e447]: 
+        - listitem [ref=f94e449] [cursor=pointer]:
+          - generic [ref=f94e451]:
+            - button [ref=f94e452]:
+              - button "Toggle Chat" [ref=f94e453]: 
+            - button "More Actions" [ref=f94e457]: 
+      - toolbar "Title actions" [ref=f94e33]:
+        - button "Customize Layout..." [ref=f94e458] [cursor=pointer]: 
+        - button "Toggle Primary Side Bar (⌘B)" [pressed] [ref=f94e459] [cursor=pointer]: 
+        - button "Toggle Panel (⌘J)" [ref=f94e460] [cursor=pointer]: 
+        - button "Toggle Secondary Side Bar (⌥⌘B)" [pressed] [ref=f94e461] [cursor=pointer]: 
+    - generic [ref=f94e43]:
+      - generic [ref=f94e45]:
+        - menubar [ref=f94e46]:
+          - menuitem "Application Menu" [ref=f94e47]:
+            - generic [ref=f94e48] [cursor=pointer]: 
+        - tablist "Active View Switcher" [ref=f94e51]:
+          - tab "Explorer (⇧⌘E)" [expanded] [selected] [ref=f94e52] [cursor=pointer]:
+            - generic "Explorer (⇧⌘E)" [ref=f94e53]: 
+          - tab "Search (⇧⌘F)" [ref=f94e54] [cursor=pointer]:
+            - generic "Search (⇧⌘F)" [ref=f94e55]: 
+          - tab "Source Control (⌃⇧G)" [ref=f94e56] [cursor=pointer]:
+            - generic "Source Control (⌃⇧G)" [ref=f94e57]: 
+          - tab "Run and Debug (⇧⌘D)" [ref=f94e58] [cursor=pointer]:
+            - generic "Run and Debug (⇧⌘D)" [ref=f94e59]: 
+          - tab "Extensions (⇧⌘X)" [ref=f94e60] [cursor=pointer]:
+            - generic "Extensions (⇧⌘X)" [ref=f94e61]: 
+          - tab "WSO2 Integrator" [ref=f94e462] [cursor=pointer]
+        - toolbar "Manage" [ref=f94e66]:
+          - button "Accounts" [ref=f94e67] [cursor=pointer]:
+            - generic "Accounts" [ref=f94e68]: 
+          - button "Manage" [ref=f94e69] [cursor=pointer]:
+            - generic "Manage" [ref=f94e70]: 
+      - generic [ref=f94e71]:
+        - generic [ref=f94e72]:
+          - heading "Explorer" [level=2] [ref=f94e74]
+          - toolbar "Explorer actions" [ref=f94e78]:
+            - button "Views and More Actions..." [ref=f94e466] [cursor=pointer]: 
+          - generic:
+            - generic:
+              - generic:
+                - toolbar
+        - generic [ref=f94e83]:
+          - generic [ref=f94e85]:
+            - 'button "Explorer Section: avaza_connector_sample" [expanded] [ref=f94e86] [cursor=pointer]':
+              - generic [ref=f94e87]: 
+              - text: 
+              - 'heading "Explorer Section: avaza_connector_sample" [level=3] [ref=f94e88]': avaza_connector_sample
+              - text:    
+            - tree "Files Explorer" [ref=f94e91]:
+              - treeitem "Ballerina.toml" [level=1] [ref=f94e295] [cursor=pointer]:
+                - generic "~/Documents/1.Repository/Connectors/artifacts/ballerinax-avaza/sample/avaza_connector_sample/Ballerina.toml" [ref=f94e298]:
+                  - text: 
+                  - generic [ref=f94e299]: Ballerina.toml
+          - button "Outline Section" [ref=f94e95] [cursor=pointer]:
+            - generic [ref=f94e96]: 
+            - text: 
+            - heading "Outline" [level=3] [ref=f94e97]
+            - text:  
+          - button "Timeline Section" [ref=f94e100] [cursor=pointer]:
+            - generic [ref=f94e101]: 
+            - text: 
+            - heading "Timeline" [level=3] [ref=f94e102]
+            - text:    
+      - main [ref=f94e111]:
+        - generic [ref=f94e304] [cursor=pointer]:
+          - tablist [ref=f94e305]:
+            - tab "Welcome, preview" [ref=f94e306]:
+              - generic "Welcome" [ref=f94e307]
+              - toolbar "Tab actions" [ref=f94e312]:
+                - button "Close (⌘W)" [ref=f94e313]: 
+            - tab "WSO2 Integrator" [selected] [ref=f94e467]:
+              - toolbar "Tab actions" [ref=f94e474]:
+                - button "Close (⌘W)" [ref=f94e475]: 
+          - toolbar "Editor actions" [ref=f94e317]:
+            - button "Open Copilot" [ref=f94e476]
+            - button "Run Integration" [ref=f94e477]
+            - button "Debug Integration" [ref=f94e478]
+            - button "Split Editor Right (⌘\\) [⌥] Split Editor Down" [ref=f94e479]: 
+            - button "More Actions..." [ref=f94e482]: 
+      - generic [ref=f94e146]:
+        - generic [ref=f94e147]:
+          - tablist "Active View Switcher" [ref=f94e151]:
+            - tab "Chat (⌃⌘I)" [expanded] [selected] [ref=f94e152] [cursor=pointer]:
+              - generic "Chat (⌃⌘I)" [ref=f94e153]: Chat
+          - toolbar "Chat actions" [ref=f94e157]:
+            - button "New Chat (⌘N)" [ref=f94e485] [cursor=pointer]: 
+            - button "New Chat" [ref=f94e489] [cursor=pointer]: 
+            - button "Configure Chat" [ref=f94e492] [cursor=pointer]: 
+            - button "Views and More Actions..." [ref=f94e495] [cursor=pointer]: 
+          - toolbar [ref=f94e174]:
+            - button "Maximize Secondary Side Bar" [ref=f94e497] [cursor=pointer]: 
+            - button "Hide Secondary Side Bar (⌥⌘B)" [ref=f94e498] [cursor=pointer]: 
+        - generic [ref=f94e183]:
+          - text:      
+          - generic [ref=f94e184]:
+            - text:    
+            - generic [ref=f94e185]:
+              - text:  
+              - generic [ref=f94e186]:
+                - generic [ref=f94e391]:
+                  - generic [ref=f94e392]: 
+                  - generic [ref=f94e394]: Build with Agent
+                  - paragraph [ref=f94e397]: AI responses may be inaccurate
+                  - paragraph [ref=f94e400]:
+                    - link "Generate Agent Instructions" [ref=f94e401] [cursor=pointer]:
+                      - /url: ""
+                    - text: to onboard AI onto your codebase.
+                - text: 
+                - generic [ref=f94e195]:
+                  - generic:  
+                  - generic [ref=f94e197]:
+                    - code [ref=f94e200]:
+                      - generic [ref=f94e201]:
+                        - textbox "Chat Input (Agent), edit files in your workspace. Press Enter to send out the request. Use ⌥F1 for Chat Accessibility Help." [active] [ref=f94e202]
+                        - textbox [ref=f94e203]
+                        - generic [ref=f94e204]: Describe what to build
+                    - generic [ref=f94e211]:
+                      - toolbar [ref=f94e214]:
+                        - button "Add Context... (⌘/)" [ref=f94e402] [cursor=pointer]: 
+                        - button "Set Agent (⌘.) - Open Agent Picker" [ref=f94e405] [cursor=pointer]:
+                          - generic [ref=f94e406]: 
+                        - button "Pick Model, Auto" [ref=f94e407] [cursor=pointer]:
+                          - generic [ref=f94e408]: Auto
+                          - generic [ref=f94e409]: 
+                        - button "Configure Tools..." [ref=f94e410] [cursor=pointer]: 
+                      - toolbar [ref=f94e226]:
+                        - button "Send [⌥] Send to New Chat (⇧⌘Enter)" [disabled] [ref=f94e227]: 
+                  - toolbar [ref=f94e231]:
+                    - button "Set Session Target - Local" [ref=f94e234] [cursor=pointer]:
+                      - generic [ref=f94e235]: 
+                      - generic [ref=f94e236]: Local
+                      - generic [ref=f94e237]: 
+                    - button "Set Permissions - Default Approvals" [ref=f94e240] [cursor=pointer]:
+                      - generic [ref=f94e241]: 
+                      - generic [ref=f94e242]: Default Approvals
+                      - generic [ref=f94e243]: 
+    - status [ref=f94e246]:
+      - generic [ref=f94e247]:
+        - generic "remote" [ref=f94e248]:
+          - button "remote" [ref=f94e249] [cursor=pointer]:
+            - generic [ref=f94e250]: 
+        - generic "No Problems" [ref=f94e254]:
+          - button "No Problems" [ref=f94e255] [cursor=pointer]:
+            - generic [ref=f94e256]: 
+            - text: "0"
+            - generic [ref=f94e257]: 
+            - text: "0"
+        - generic "No Ports Forwarded" [ref=f94e258]:
+          - button "No Ports Forwarded" [ref=f94e259] [cursor=pointer]:
+            - generic [ref=f94e260]: 
+            - text: "0"
+      - generic [ref=f94e261]:
+        - generic "Notifications" [ref=f94e262]:
+          - button "Notifications" [ref=f94e263] [cursor=pointer]:
+            - generic [ref=f94e264]: 
+        - 'generic "Layout: U.S." [ref=f94e265]':
+          - 'button "Layout: U.S." [ref=f94e266] [cursor=pointer]'
+        - generic "Ballerina Detecting" [ref=f94e499]:
+          - button "Ballerina Detecting" [ref=f94e500] [cursor=pointer]
+        - generic "Copilot status" [ref=f94e267]:
+          - button "Copilot status" [ref=f94e268] [cursor=pointer]:
+            - generic [ref=f94e269]: 
+  - generic:
+    - alert
+    - alert
+  - iframe [ref=f94e502]:
+    - document [ref=f96e1]:
+      - iframe [ref=f96e2]:
+        - document [ref=f97e1]:
+          - generic [ref=f97e4]:
+            - alert "Loading" [ref=f97e5]
+            - heading "WSO2 Integrator" [level=1] [ref=f97e10]
+            - paragraph [ref=f97e11]: Your project is being prepared. This may take a few moments.

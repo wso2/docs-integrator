@@ -1,0 +1,181 @@
+- application [ref=f127e2]:
+  - generic [ref=f127e6]:
+    - generic [ref=f127e8]:
+      - toolbar [ref=f127e16]:
+        - button "Go Back (⌃-)" [disabled] [ref=f127e279]: 
+        - button "Go Forward (⌃⇧-)" [disabled] [ref=f127e280]: 
+        - listitem [ref=f127e281] [cursor=pointer]:
+          - toolbar [ref=f127e284]:
+            - button "webscraping.ai_connector_sample" [ref=f127e285]:
+              - generic [ref=f127e286]: 
+        - listitem [ref=f127e288] [cursor=pointer]:
+          - generic [ref=f127e290]:
+            - button [ref=f127e291]:
+              - button "Toggle Chat" [ref=f127e292]: 
+            - button "More Actions" [ref=f127e296]: 
+      - toolbar "Title actions" [ref=f127e39]:
+        - button "Customize Layout..." [ref=f127e40] [cursor=pointer]: 
+        - button "Toggle Primary Side Bar (⌘B)" [pressed] [ref=f127e41] [cursor=pointer]: 
+        - button "Toggle Panel (⌘J)" [ref=f127e42] [cursor=pointer]: 
+        - button "Toggle Secondary Side Bar (⌥⌘B)" [ref=f127e43] [cursor=pointer]: 
+    - generic [ref=f127e49]:
+      - generic [ref=f127e51]:
+        - menubar [ref=f127e52]:
+          - menuitem "Application Menu" [ref=f127e53]:
+            - generic [ref=f127e54] [cursor=pointer]: 
+        - tablist "Active View Switcher" [ref=f127e57]:
+          - tab "Explorer (⇧⌘E)" [ref=f127e58] [cursor=pointer]:
+            - generic "Explorer (⇧⌘E)" [ref=f127e59]: 
+          - tab "Search (⇧⌘F)" [ref=f127e60] [cursor=pointer]:
+            - generic "Search (⇧⌘F)" [ref=f127e61]: 
+          - tab "Source Control (⌃⇧G)" [ref=f127e62] [cursor=pointer]:
+            - generic "Source Control (⌃⇧G)" [ref=f127e63]: 
+          - tab "Run and Debug (⇧⌘D)" [ref=f127e64] [cursor=pointer]:
+            - generic "Run and Debug (⇧⌘D)" [ref=f127e65]: 
+          - tab "Extensions (⇧⌘X)" [ref=f127e66] [cursor=pointer]:
+            - generic "Extensions (⇧⌘X)" [ref=f127e67]: 
+          - tab "Testing" [ref=f127e68] [cursor=pointer]:
+            - generic "Testing" [ref=f127e69]: 
+          - tab "WSO2 Integrator" [expanded] [selected] [ref=f127e70] [cursor=pointer]
+        - toolbar "Manage" [ref=f127e74]:
+          - button "Accounts" [ref=f127e75] [cursor=pointer]:
+            - generic "Accounts" [ref=f127e76]: 
+          - button "Manage" [ref=f127e77] [cursor=pointer]:
+            - generic "Manage" [ref=f127e78]: 
+      - generic [ref=f127e79]:
+        - generic [ref=f127e80]:
+          - 'heading "WSO2 Integrator: webscraping.ai_connector_sample" [level=2] [ref=f127e82]'
+          - 'toolbar "WSO2 Integrator: webscraping.ai_connector_sample actions" [ref=f127e86]':
+            - button "Convert to Project" [ref=f127e375] [cursor=pointer]: 
+            - button "Open Overview" [ref=f127e376] [cursor=pointer]
+            - button "Refresh" [ref=f127e377] [cursor=pointer]: 
+          - generic:
+            - generic:
+              - generic:
+                - toolbar
+        - generic [ref=f127e96]:
+          - text:   
+          - tree "webscraping.ai_connector_sample" [ref=f127e100]:
+            - generic [ref=f127e101]:
+              - treeitem "WebscrapingAiSample" [expanded] [level=1] [selected] [ref=f127e347] [cursor=pointer]:
+                - generic [ref=f127e348]:
+                  - generic [ref=f127e349]: 
+                  - generic "WebscrapingAiSample" [ref=f127e351]:
+                    - generic [ref=f127e352]: 
+                    - toolbar [ref=f127e358]:
+                      - button "Force Update Artifacts" [ref=f127e378]: 
+                      - button "Show Visualizer" [ref=f127e379]
+              - treeitem "Entry Points" [expanded] [level=2] [ref=f127e361] [cursor=pointer]:
+                - generic [ref=f127e103]:
+                  - generic [ref=f127e104]: 
+                  - generic "Entry Points" [ref=f127e362]: 
+              - treeitem "Listeners" [expanded] [level=2] [ref=f127e363] [cursor=pointer]:
+                - generic [ref=f127e112]:
+                  - generic [ref=f127e113]: 
+                  - generic "Listeners" [ref=f127e364]
+              - treeitem "Connections" [expanded] [level=2] [ref=f127e365] [cursor=pointer]:
+                - generic [ref=f127e121]:
+                  - generic [ref=f127e122]: 
+                  - generic "Connections" [ref=f127e366]: 
+              - treeitem "aiClient" [level=3] [ref=f127e367] [cursor=pointer]:
+                - generic "aiClient" [ref=f127e368]: 
+              - treeitem "Agents" [expanded] [level=2] [ref=f127e138] [cursor=pointer]:
+                - generic [ref=f127e139]:
+                  - generic [ref=f127e140]: 
+                  - generic "Agents" [ref=f127e142]: 
+              - treeitem "Types" [expanded] [level=2] [ref=f127e147] [cursor=pointer]:
+                - generic [ref=f127e148]:
+                  - generic [ref=f127e149]: 
+                  - generic "Types" [ref=f127e151]: 
+              - treeitem "Functions" [expanded] [level=2] [ref=f127e156] [cursor=pointer]:
+                - generic [ref=f127e157]:
+                  - generic [ref=f127e158]: 
+                  - generic "Functions" [ref=f127e160]: 
+              - treeitem "Data Mappers" [expanded] [level=2] [ref=f127e165] [cursor=pointer]:
+                - generic [ref=f127e166]:
+                  - generic [ref=f127e167]: 
+                  - generic "Data Mappers" [ref=f127e169]: 
+              - treeitem "Workflows" [level=2] [ref=f127e174] [cursor=pointer]:
+                - generic [ref=f127e175]:
+                  - generic [ref=f127e176]: 
+                  - generic "Workflows" [ref=f127e178]: 
+              - treeitem "Workflow Activities" [level=2] [ref=f127e183] [cursor=pointer]:
+                - generic [ref=f127e184]:
+                  - generic [ref=f127e185]: 
+                  - generic "Workflow Activities" [ref=f127e187]: 
+              - treeitem "Configurations" [level=2] [ref=f127e192] [cursor=pointer]:
+                - generic "Configurations" [ref=f127e196]: 
+      - main [ref=f127e209]:
+        - generic [ref=f127e219] [cursor=pointer]:
+          - tablist [ref=f127e220]:
+            - tab "WSO2 Integrator" [selected] [ref=f127e297]:
+              - toolbar "Tab actions" [ref=f127e227]:
+                - button "Close (⌘W)" [ref=f127e228]: 
+          - toolbar "Editor actions" [ref=f127e241]:
+            - button "Open Copilot" [ref=f127e380]
+            - button "Run Integration" [ref=f127e381]
+            - button "Debug Integration" [ref=f127e382]
+            - button "Split Editor Right (⌘\\) [⌥] Split Editor Down" [ref=f127e383]: 
+            - button "More Actions..." [ref=f127e386]: 
+    - status [ref=f127e251]:
+      - generic [ref=f127e252]:
+        - generic "remote" [ref=f127e253]:
+          - button "remote" [ref=f127e254] [cursor=pointer]:
+            - generic [ref=f127e255]: 
+        - generic "No Problems" [ref=f127e256]:
+          - button "No Problems" [ref=f127e257] [cursor=pointer]:
+            - generic [ref=f127e258]: 
+            - text: "0"
+            - generic [ref=f127e259]: 
+            - text: "0"
+        - generic "No Ports Forwarded" [ref=f127e260]:
+          - button "No Ports Forwarded" [ref=f127e261] [cursor=pointer]:
+            - generic [ref=f127e262]: 
+            - text: "0"
+      - generic [ref=f127e263]:
+        - generic "Notifications" [ref=f127e264]:
+          - button "Notifications" [ref=f127e265] [cursor=pointer]:
+            - generic [ref=f127e266]: 
+        - 'generic "Layout: U.S." [ref=f127e267]':
+          - 'button "Layout: U.S." [ref=f127e268] [cursor=pointer]'
+        - 'generic "server-environment ICP: Stopped, Integration Control Plane is stopped. Click to start." [ref=f127e269]':
+          - 'button "server-environment ICP: Stopped, Integration Control Plane is stopped. Click to start." [ref=f127e270] [cursor=pointer]':
+            - generic [ref=f127e271]: 
+            - text: "ICP: Stopped"
+        - generic "Ballerina 2201.13.4 (Swan Lake Update 13)" [ref=f127e272]:
+          - button "Ballerina 2201.13.4 (Swan Lake Update 13)" [ref=f127e273] [cursor=pointer]
+        - generic "Copilot status" [ref=f127e274]:
+          - button "Copilot status" [ref=f127e275] [cursor=pointer]:
+            - generic [ref=f127e276]: 
+  - generic:
+    - alert
+    - alert
+  - iframe [active] [ref=f127e278]:
+    - document [ref=f129e1]:
+      - iframe [active] [ref=f129e2]:
+        - document [active] [ref=f130e1]:
+          - generic [ref=f130e1886]:
+            - generic [ref=f130e1887]:
+              - generic [ref=f130e1888] [cursor=pointer]: 
+              - generic [ref=f130e1891]:
+                - generic "Artifacts" [ref=f130e1893] [cursor=pointer]
+                - generic [ref=f130e1894] [cursor=pointer]: 
+                - generic "Automation" [ref=f130e1897]
+            - generic [ref=f130e1899]:
+              - generic [ref=f130e1900] [cursor=pointer]: 
+              - generic [ref=f130e1903]:
+                - heading "Automation" [level=2] [ref=f130e1904]
+                - generic [ref=f130e1905]: An automation that can be invoked periodically or manually
+            - generic [ref=f130e1907]:
+              - generic [ref=f130e1908]:
+                - heading "Create New Automation" [level=3] [ref=f130e1909]
+                - paragraph [ref=f130e1910]: Periodic invocation should be scheduled in an external system such as cronjob, k8s, or WSO2 Cloud
+              - generic [ref=f130e1913]:
+                - generic [ref=f130e1914]:
+                  - separator [ref=f130e1915]
+                  - generic [ref=f130e1916]:
+                    - text: Advanced Configurations
+                    - generic [ref=f130e1918] [cursor=pointer]:
+                      - generic [ref=f130e1919]: 
+                      - text: Expand
+                - button [ref=f130e1924] [cursor=pointer]

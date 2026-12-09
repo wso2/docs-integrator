@@ -1,0 +1,352 @@
+- application [ref=f127e2]:
+  - generic [ref=f127e6]:
+    - generic [ref=f127e8]:
+      - toolbar [ref=f127e16]:
+        - button "Go Back (⌃-)" [disabled] [ref=f127e279]: 
+        - button "Go Forward (⌃⇧-)" [disabled] [ref=f127e280]: 
+        - listitem [ref=f127e281] [cursor=pointer]:
+          - toolbar [ref=f127e284]:
+            - button "webscraping.ai_connector_sample" [ref=f127e285]:
+              - generic [ref=f127e286]: 
+        - listitem [ref=f127e288] [cursor=pointer]:
+          - generic [ref=f127e290]:
+            - button [ref=f127e291]:
+              - button "Toggle Chat" [ref=f127e292]: 
+            - button "More Actions" [ref=f127e296]: 
+      - toolbar "Title actions" [ref=f127e39]:
+        - button "Customize Layout..." [ref=f127e40] [cursor=pointer]: 
+        - button "Toggle Primary Side Bar (⌘B)" [pressed] [ref=f127e41] [cursor=pointer]: 
+        - button "Toggle Panel (⌘J)" [ref=f127e42] [cursor=pointer]: 
+        - button "Toggle Secondary Side Bar (⌥⌘B)" [ref=f127e43] [cursor=pointer]: 
+    - generic [ref=f127e49]:
+      - generic [ref=f127e51]:
+        - menubar [ref=f127e52]:
+          - menuitem "Application Menu" [ref=f127e53]:
+            - generic [ref=f127e54] [cursor=pointer]: 
+        - tablist "Active View Switcher" [ref=f127e57]:
+          - tab "Explorer (⇧⌘E)" [ref=f127e58] [cursor=pointer]:
+            - generic "Explorer (⇧⌘E)" [ref=f127e59]: 
+          - tab "Search (⇧⌘F)" [ref=f127e60] [cursor=pointer]:
+            - generic "Search (⇧⌘F)" [ref=f127e61]: 
+          - tab "Source Control (⌃⇧G)" [ref=f127e62] [cursor=pointer]:
+            - generic "Source Control (⌃⇧G)" [ref=f127e63]: 
+          - tab "Run and Debug (⇧⌘D)" [ref=f127e64] [cursor=pointer]:
+            - generic "Run and Debug (⇧⌘D)" [ref=f127e65]: 
+          - tab "Extensions (⇧⌘X)" [ref=f127e66] [cursor=pointer]:
+            - generic "Extensions (⇧⌘X)" [ref=f127e67]: 
+          - tab "Testing" [ref=f127e68] [cursor=pointer]:
+            - generic "Testing" [ref=f127e69]: 
+          - tab "WSO2 Integrator" [expanded] [selected] [ref=f127e70] [cursor=pointer]
+        - toolbar "Manage" [ref=f127e74]:
+          - button "Accounts" [ref=f127e75] [cursor=pointer]:
+            - generic "Accounts" [ref=f127e76]: 
+          - button "Manage" [ref=f127e77] [cursor=pointer]:
+            - generic "Manage" [ref=f127e78]: 
+      - generic [ref=f127e79]:
+        - generic [ref=f127e80]:
+          - 'heading "WSO2 Integrator: webscraping.ai_connector_sample" [level=2] [ref=f127e82]'
+          - 'toolbar "WSO2 Integrator: webscraping.ai_connector_sample actions" [ref=f127e86]':
+            - button "Convert to Project" [ref=f127e87] [cursor=pointer]: 
+            - button "Open Overview" [ref=f127e88] [cursor=pointer]
+            - button "Refresh" [ref=f127e89] [cursor=pointer]: 
+          - generic:
+            - generic:
+              - generic:
+                - toolbar
+        - generic [ref=f127e96]:
+          - text:   
+          - tree "webscraping.ai_connector_sample" [ref=f127e100]:
+            - generic [ref=f127e101]:
+              - treeitem "WebscrapingAiSample" [expanded] [level=1] [selected] [ref=f127e102] [cursor=pointer]:
+                - generic [ref=f127e103]:
+                  - generic [ref=f127e104]: 
+                  - generic "WebscrapingAiSample" [ref=f127e106]:
+                    - generic [ref=f127e107]: 
+                    - toolbar [ref=f127e324]:
+                      - button "Force Update Artifacts" [ref=f127e325]: 
+                      - button "Show Visualizer" [ref=f127e326]
+              - treeitem "Entry Points" [expanded] [level=2] [ref=f127e111] [cursor=pointer]:
+                - generic [ref=f127e112]:
+                  - generic [ref=f127e113]: 
+                  - generic "Entry Points" [ref=f127e115]: 
+              - treeitem "Listeners" [expanded] [level=2] [ref=f127e120] [cursor=pointer]:
+                - generic [ref=f127e121]:
+                  - generic [ref=f127e122]: 
+                  - generic "Listeners" [ref=f127e124]
+              - treeitem "Connections" [expanded] [level=2] [ref=f127e129] [cursor=pointer]:
+                - generic [ref=f127e130]:
+                  - generic [ref=f127e131]: 
+                  - generic "Connections" [ref=f127e133]:
+                    - toolbar [ref=f127e314]:
+                      - button "Add Connection" [ref=f127e315]: 
+              - treeitem "Agents" [expanded] [level=2] [ref=f127e138] [cursor=pointer]:
+                - generic [ref=f127e139]:
+                  - generic [ref=f127e140]: 
+                  - generic "Agents" [ref=f127e142]: 
+              - treeitem "Types" [expanded] [level=2] [ref=f127e147] [cursor=pointer]:
+                - generic [ref=f127e148]:
+                  - generic [ref=f127e149]: 
+                  - generic "Types" [ref=f127e151]: 
+              - treeitem "Functions" [expanded] [level=2] [ref=f127e156] [cursor=pointer]:
+                - generic [ref=f127e157]:
+                  - generic [ref=f127e158]: 
+                  - generic "Functions" [ref=f127e160]: 
+              - treeitem "Data Mappers" [expanded] [level=2] [ref=f127e165] [cursor=pointer]:
+                - generic [ref=f127e166]:
+                  - generic [ref=f127e167]: 
+                  - generic "Data Mappers" [ref=f127e169]: 
+              - treeitem "Workflows" [level=2] [ref=f127e174] [cursor=pointer]:
+                - generic [ref=f127e175]:
+                  - generic [ref=f127e176]: 
+                  - generic "Workflows" [ref=f127e178]: 
+              - treeitem "Workflow Activities" [level=2] [ref=f127e183] [cursor=pointer]:
+                - generic [ref=f127e184]:
+                  - generic [ref=f127e185]: 
+                  - generic "Workflow Activities" [ref=f127e187]: 
+              - treeitem "Configurations" [level=2] [ref=f127e192] [cursor=pointer]:
+                - generic "Configurations" [ref=f127e196]: 
+      - main [ref=f127e209]:
+        - generic [ref=f127e219] [cursor=pointer]:
+          - tablist [ref=f127e220]:
+            - tab "WSO2 Integrator" [selected] [ref=f127e297]:
+              - toolbar "Tab actions" [ref=f127e227]:
+                - button "Close (⌘W)" [ref=f127e228]: 
+          - toolbar "Editor actions" [ref=f127e241]:
+            - button "Open Copilot" [ref=f127e327]
+            - button "Run Integration" [ref=f127e328]
+            - button "Debug Integration" [ref=f127e329]
+            - button "Split Editor Right (⌘\\) [⌥] Split Editor Down" [ref=f127e330]: 
+            - button "More Actions..." [ref=f127e333]: 
+    - status [ref=f127e251]:
+      - generic [ref=f127e252]:
+        - generic "remote" [ref=f127e253]:
+          - button "remote" [ref=f127e254] [cursor=pointer]:
+            - generic [ref=f127e255]: 
+        - generic "No Problems" [ref=f127e256]:
+          - button "No Problems" [ref=f127e257] [cursor=pointer]:
+            - generic [ref=f127e258]: 
+            - text: "0"
+            - generic [ref=f127e259]: 
+            - text: "0"
+        - generic "No Ports Forwarded" [ref=f127e260]:
+          - button "No Ports Forwarded" [ref=f127e261] [cursor=pointer]:
+            - generic [ref=f127e262]: 
+            - text: "0"
+      - generic [ref=f127e263]:
+        - generic "Notifications" [ref=f127e264]:
+          - button "Notifications" [ref=f127e265] [cursor=pointer]:
+            - generic [ref=f127e266]: 
+        - 'generic "Layout: U.S." [ref=f127e267]':
+          - 'button "Layout: U.S." [ref=f127e268] [cursor=pointer]'
+        - 'generic "server-environment ICP: Stopped, Integration Control Plane is stopped. Click to start." [ref=f127e269]':
+          - 'button "server-environment ICP: Stopped, Integration Control Plane is stopped. Click to start." [ref=f127e270] [cursor=pointer]':
+            - generic [ref=f127e271]: 
+            - text: "ICP: Stopped"
+        - generic "Ballerina 2201.13.4 (Swan Lake Update 13)" [ref=f127e272]:
+          - button "Ballerina 2201.13.4 (Swan Lake Update 13)" [ref=f127e273] [cursor=pointer]
+        - generic "Copilot status" [ref=f127e274]:
+          - button "Copilot status" [ref=f127e275] [cursor=pointer]:
+            - generic [ref=f127e276]: 
+  - generic:
+    - alert
+    - alert
+  - iframe [active] [ref=f127e278]:
+    - document [ref=f129e1]:
+      - iframe [active] [ref=f129e2]:
+        - document [active] [ref=f130e1]:
+          - generic [ref=f130e181]:
+            - generic [ref=f130e182]:
+              - heading "Add Connection" [level=2] [ref=f130e183]
+              - generic "Icon Button" [ref=f130e185] [cursor=pointer]:
+                - button "Icon Button" [ref=f130e186]:
+                  - generic [ref=f130e187]: 
+            - generic [ref=f130e190]:
+              - paragraph [ref=f130e191]:
+                - generic [ref=f130e192] [cursor=pointer]: Deploy integration
+                - text: or
+                - generic [ref=f130e195] [cursor=pointer]: associate workspace
+                - text: with a WSO2 Cloud project in order to connect with cloud dependencies
+              - paragraph [ref=f130e198]: To establish your connection, first define a connector. You may create a custom connector using an API specification or by introspecting a database. Alternatively, you can select one of the pre-built connectors below. You will then be guided to provide the required details to complete the connection setup.
+              - generic "Text field" [ref=f130e201]:
+                - generic [ref=f130e202]:
+                  - generic [ref=f130e203]: 
+                  - textbox "Text field" [ref=f130e207]:
+                    - /placeholder: Search connectors...
+              - generic [ref=f130e208]:
+                - heading "Create New Connector" [level=4] [ref=f130e209]
+                - generic [ref=f130e210]:
+                  - generic [ref=f130e211] [cursor=pointer]:
+                    - generic [ref=f130e212]: 
+                    - generic [ref=f130e215]:
+                      - paragraph [ref=f130e216]: Connect via API Specification
+                      - paragraph [ref=f130e217]: Import an OpenAPI or WSDL file to create a connector
+                      - generic [ref=f130e218]:
+                        - paragraph [ref=f130e219]: OpenAPI
+                        - paragraph [ref=f130e220]: WSDL
+                    - generic [ref=f130e221]: 
+                  - generic [ref=f130e224] [cursor=pointer]:
+                    - generic [ref=f130e225]: 
+                    - generic [ref=f130e228]:
+                      - paragraph [ref=f130e230]: Connect to a Database
+                      - paragraph [ref=f130e231]: Enter credentials to introspect and discover database tables
+                      - generic [ref=f130e232]:
+                        - paragraph [ref=f130e233]: MySQL
+                        - paragraph [ref=f130e234]: MSSQL
+                        - paragraph [ref=f130e235]: PostgreSQL
+                    - generic [ref=f130e236]: 
+              - generic [ref=f130e239]:
+                - generic [ref=f130e240]:
+                  - heading "Pre-built Connectors" [level=4] [ref=f130e241]
+                  - generic [ref=f130e242]:
+                    - button "All" [ref=f130e243] [cursor=pointer]
+                    - button "Standard" [ref=f130e244] [cursor=pointer]
+                    - button "Organization" [ref=f130e245] [cursor=pointer]
+                - generic [ref=f130e246]:
+                  - button " HTTP ballerina / http" [ref=f130e248] [cursor=pointer]:
+                    - generic [ref=f130e249]:
+                      - generic [ref=f130e250]: 
+                      - generic [ref=f130e253]:
+                        - paragraph [ref=f130e254]: HTTP
+                        - paragraph [ref=f130e255]: ballerina / http
+                  - button [ref=f130e257] [cursor=pointer]:
+                    - generic [ref=f130e261]:
+                      - paragraph [ref=f130e262]: GraphQL
+                      - paragraph [ref=f130e263]: ballerina / graphql
+                  - button [ref=f130e265] [cursor=pointer]:
+                    - generic [ref=f130e269]:
+                      - paragraph [ref=f130e270]: WebSocket
+                      - paragraph [ref=f130e271]: ballerina / websocket
+                  - button [ref=f130e273] [cursor=pointer]:
+                    - generic [ref=f130e277]:
+                      - paragraph [ref=f130e278]: TCP
+                      - paragraph [ref=f130e279]: ballerina / tcp
+                  - button [ref=f130e281] [cursor=pointer]:
+                    - generic [ref=f130e285]:
+                      - paragraph [ref=f130e286]: UDP
+                      - paragraph [ref=f130e287]: ballerina / udp
+                  - button [ref=f130e289] [cursor=pointer]:
+                    - generic [ref=f130e293]:
+                      - paragraph [ref=f130e294]: FTP
+                      - paragraph [ref=f130e295]: ballerina / ftp
+                  - button [ref=f130e297] [cursor=pointer]:
+                    - generic [ref=f130e301]:
+                      - paragraph [ref=f130e302]: MySQL
+                      - paragraph [ref=f130e303]: ballerinax / mysql
+                  - button [ref=f130e305] [cursor=pointer]:
+                    - generic [ref=f130e309]:
+                      - paragraph [ref=f130e310]: MongoDB
+                      - paragraph [ref=f130e311]: ballerinax / mongodb
+                  - button [ref=f130e313] [cursor=pointer]:
+                    - generic [ref=f130e317]:
+                      - paragraph [ref=f130e318]: PostgreSQL
+                      - paragraph [ref=f130e319]: ballerinax / postgresql
+                  - button [ref=f130e321] [cursor=pointer]:
+                    - generic [ref=f130e325]:
+                      - paragraph [ref=f130e326]: MS SQL
+                      - paragraph [ref=f130e327]: ballerinax / mssql
+                  - button [ref=f130e329] [cursor=pointer]:
+                    - generic [ref=f130e333]:
+                      - paragraph [ref=f130e334]: Redis
+                      - paragraph [ref=f130e335]: ballerinax / redis
+                  - button [ref=f130e337] [cursor=pointer]:
+                    - generic [ref=f130e341]:
+                      - paragraph [ref=f130e342]: Kafka Consumer
+                      - paragraph [ref=f130e343]: ballerinax / kafka
+                  - button [ref=f130e345] [cursor=pointer]:
+                    - generic [ref=f130e349]:
+                      - paragraph [ref=f130e350]: Kafka Producer
+                      - paragraph [ref=f130e351]: ballerinax / kafka
+                  - button [ref=f130e353] [cursor=pointer]:
+                    - generic [ref=f130e357]:
+                      - paragraph [ref=f130e358]: RabbitMQ
+                      - paragraph [ref=f130e359]: ballerinax / rabbitmq
+                  - button [ref=f130e361] [cursor=pointer]:
+                    - generic [ref=f130e365]:
+                      - paragraph [ref=f130e366]: AWS S3
+                      - paragraph [ref=f130e367]: ballerinax / aws.s3
+                  - button [ref=f130e369] [cursor=pointer]:
+                    - generic [ref=f130e373]:
+                      - paragraph [ref=f130e374]: AWS SQS
+                      - paragraph [ref=f130e375]: ballerinax / aws.sqs
+                  - button [ref=f130e377] [cursor=pointer]:
+                    - generic [ref=f130e381]:
+                      - paragraph [ref=f130e382]: AWS DynamoDB
+                      - paragraph [ref=f130e383]: ballerinax / aws.dynamodb
+                  - button [ref=f130e385] [cursor=pointer]:
+                    - generic [ref=f130e389]:
+                      - paragraph [ref=f130e390]: Gmail
+                      - paragraph [ref=f130e391]: ballerinax / googleapis.gmail
+                  - button [ref=f130e393] [cursor=pointer]:
+                    - generic [ref=f130e397]:
+                      - paragraph [ref=f130e398]: Google Calendar
+                      - paragraph [ref=f130e399]: ballerinax / googleapis.gcalendar
+                  - button [ref=f130e401] [cursor=pointer]:
+                    - generic [ref=f130e405]:
+                      - paragraph [ref=f130e406]: Salesforce
+                      - paragraph [ref=f130e407]: ballerinax / salesforce
+                  - button [ref=f130e409] [cursor=pointer]:
+                    - generic [ref=f130e413]:
+                      - paragraph [ref=f130e414]: Slack
+                      - paragraph [ref=f130e415]: ballerinax / slack
+                  - button [ref=f130e417] [cursor=pointer]:
+                    - generic [ref=f130e421]:
+                      - paragraph [ref=f130e422]: Twilio
+                      - paragraph [ref=f130e423]: ballerinax / twilio
+                  - button [ref=f130e425] [cursor=pointer]:
+                    - generic [ref=f130e429]:
+                      - paragraph [ref=f130e430]: GitHub
+                      - paragraph [ref=f130e431]: ballerinax / github
+                  - button [ref=f130e433] [cursor=pointer]:
+                    - generic [ref=f130e437]:
+                      - paragraph [ref=f130e438]: Stripe
+                      - paragraph [ref=f130e439]: ballerinax / stripe
+                  - button [ref=f130e441] [cursor=pointer]:
+                    - generic [ref=f130e445]:
+                      - paragraph [ref=f130e446]: Azure OpenAI Chat
+                      - paragraph [ref=f130e447]: ballerinax / azure.openai.chat
+                  - button [ref=f130e449] [cursor=pointer]:
+                    - generic [ref=f130e453]:
+                      - paragraph [ref=f130e454]: Azure OpenAI Embeddings
+                      - paragraph [ref=f130e455]: ballerinax / azure.openai.embeddings
+                  - button [ref=f130e457] [cursor=pointer]:
+                    - generic [ref=f130e461]:
+                      - paragraph [ref=f130e462]: OpenAI Chat
+                      - paragraph [ref=f130e463]: ballerinax / openai.chat
+                  - button [ref=f130e465] [cursor=pointer]:
+                    - generic [ref=f130e469]:
+                      - paragraph [ref=f130e470]: OpenAI Embeddings
+                      - paragraph [ref=f130e471]: ballerinax / openai.embeddings
+                  - button [ref=f130e473] [cursor=pointer]:
+                    - generic [ref=f130e477]:
+                      - paragraph [ref=f130e478]: Stability AI
+                      - paragraph [ref=f130e479]: ballerinax / stabilityai
+                  - button [ref=f130e481] [cursor=pointer]:
+                    - generic [ref=f130e485]:
+                      - paragraph [ref=f130e486]: Mistral
+                      - paragraph [ref=f130e487]: ballerinax / mistral
+                  - button " MCP Streamable HTTP ballerina / mcp" [ref=f130e489] [cursor=pointer]:
+                    - generic [ref=f130e490]:
+                      - generic [ref=f130e491]: 
+                      - generic [ref=f130e494]:
+                        - paragraph [ref=f130e495]: MCP Streamable HTTP
+                        - paragraph [ref=f130e496]: ballerina / mcp
+                  - button [ref=f130e498] [cursor=pointer]:
+                    - generic [ref=f130e502]:
+                      - paragraph [ref=f130e503]: WebScraping AI
+                      - paragraph [ref=f130e504]: ballerinax / webscraping.ai
+                  - button [ref=f130e506] [cursor=pointer]:
+                    - generic [ref=f130e510]:
+                      - paragraph [ref=f130e511]: Pinecone Vector
+                      - paragraph [ref=f130e512]: ballerinax / pinecone.vector
+                  - button [ref=f130e514] [cursor=pointer]:
+                    - generic [ref=f130e518]:
+                      - paragraph [ref=f130e519]: Pinecone Index
+                      - paragraph [ref=f130e520]: ballerinax / pinecone.index
+                  - button [ref=f130e522] [cursor=pointer]:
+                    - generic [ref=f130e526]:
+                      - paragraph [ref=f130e527]: Weaviate
+                      - paragraph [ref=f130e528]: ballerinax / weaviate
+                  - button [ref=f130e530] [cursor=pointer]:
+                    - generic [ref=f130e534]:
+                      - paragraph [ref=f130e535]: Milvus
+                      - paragraph [ref=f130e536]: ballerinax / milvus

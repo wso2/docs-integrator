@@ -1,0 +1,288 @@
+- application [ref=f98e2]:
+  - generic [ref=f98e6]:
+    - generic [ref=f98e8]:
+      - toolbar [ref=f98e16]:
+        - button "Go Back (⌃-)" [ref=f98e734] [cursor=pointer]: 
+        - button "Go Forward (⌃⇧-)" [disabled] [ref=f98e735]: 
+        - listitem [ref=f98e736] [cursor=pointer]:
+          - toolbar [ref=f98e739]:
+            - button "clever.data_connector_sample" [ref=f98e740]:
+              - generic [ref=f98e741]: 
+        - listitem [ref=f98e743] [cursor=pointer]:
+          - generic [ref=f98e745]:
+            - button [ref=f98e746]:
+              - button "Toggle Chat" [ref=f98e747]: 
+            - button "More Actions" [ref=f98e751]: 
+      - toolbar "Title actions" [ref=f98e39]:
+        - button "Customize Layout..." [ref=f98e625] [cursor=pointer]: 
+        - button "Toggle Primary Side Bar (⌘B)" [pressed] [ref=f98e626] [cursor=pointer]: 
+        - button "Toggle Panel (⌘J)" [ref=f98e627] [cursor=pointer]: 
+        - button "Toggle Secondary Side Bar (⌥⌘B)" [ref=f98e628] [cursor=pointer]: 
+    - generic [ref=f98e49]:
+      - generic [ref=f98e51]:
+        - menubar [ref=f98e52]:
+          - menuitem "Application Menu" [ref=f98e53]:
+            - generic [ref=f98e54] [cursor=pointer]: 
+        - tablist "Active View Switcher" [ref=f98e57]:
+          - tab "Explorer (⇧⌘E)" [ref=f98e58] [cursor=pointer]:
+            - generic "Explorer (⇧⌘E)" [ref=f98e59]: 
+          - tab "Search (⇧⌘F)" [ref=f98e60] [cursor=pointer]:
+            - generic "Search (⇧⌘F)" [ref=f98e61]: 
+          - tab "Source Control (⌃⇧G)" [ref=f98e62] [cursor=pointer]:
+            - generic "Source Control (⌃⇧G)" [ref=f98e63]: 
+          - tab "Run and Debug (⇧⌘D)" [ref=f98e64] [cursor=pointer]:
+            - generic "Run and Debug (⇧⌘D)" [ref=f98e65]: 
+          - tab "Extensions (⇧⌘X)" [ref=f98e66] [cursor=pointer]:
+            - generic "Extensions (⇧⌘X)" [ref=f98e67]: 
+          - tab "Testing" [ref=f98e447] [cursor=pointer]:
+            - generic "Testing" [ref=f98e448]: 
+          - tab "WSO2 Integrator" [expanded] [selected] [ref=f98e388] [cursor=pointer]
+        - toolbar "Manage" [ref=f98e70]:
+          - button "Accounts" [ref=f98e71] [cursor=pointer]:
+            - generic "Accounts" [ref=f98e72]: 
+          - button "Manage" [ref=f98e73] [cursor=pointer]:
+            - generic "Manage" [ref=f98e74]: 
+      - generic [ref=f98e75]:
+        - generic [ref=f98e76]:
+          - 'heading "WSO2 Integrator: clever.data_connector_sample" [level=2] [ref=f98e449]'
+          - 'toolbar "WSO2 Integrator: clever.data_connector_sample actions" [ref=f98e450]':
+            - button "Convert to Project" [ref=f98e752] [cursor=pointer]: 
+            - button "Open Overview" [ref=f98e753] [cursor=pointer]
+            - button "Refresh" [ref=f98e754] [cursor=pointer]: 
+          - generic:
+            - generic:
+              - generic:
+                - toolbar
+        - generic [ref=f98e459]:
+          - text:   
+          - tree "clever.data_connector_sample" [ref=f98e463]:
+            - generic [ref=f98e464]:
+              - treeitem "CleverDataSample" [expanded] [level=1] [ref=f98e700] [cursor=pointer]:
+                - generic [ref=f98e701]:
+                  - generic [ref=f98e702]: 
+                  - generic "CleverDataSample" [ref=f98e704]:
+                    - generic [ref=f98e705]: 
+                    - text: 
+              - treeitem "Entry Points" [expanded] [level=2] [ref=f98e709] [cursor=pointer]:
+                - generic [ref=f98e466]:
+                  - generic [ref=f98e467]: 
+                  - generic "Entry Points" [ref=f98e710]: 
+              - treeitem "main" [level=3] [selected] [ref=f98e711] [cursor=pointer]:
+                - generic "main" [ref=f98e712]:
+                  - generic [ref=f98e480]: Automation
+                  - toolbar [ref=f98e715]:
+                    - button "Delete" [ref=f98e755]: 
+              - treeitem "Listeners" [expanded] [level=2] [ref=f98e483] [cursor=pointer]:
+                - generic [ref=f98e484]:
+                  - generic [ref=f98e485]: 
+                  - generic "Listeners" [ref=f98e487]
+              - treeitem "Connections" [level=2] [ref=f98e492] [cursor=pointer]:
+                - generic [ref=f98e493]:
+                  - generic [ref=f98e494]: 
+                  - generic "Connections" [ref=f98e496]:
+                    - toolbar [ref=f98e640]:
+                      - button "Add Connection" [ref=f98e756]: 
+              - treeitem "Agents" [expanded] [level=2] [ref=f98e501] [cursor=pointer]:
+                - generic [ref=f98e502]:
+                  - generic [ref=f98e503]: 
+                  - generic "Agents" [ref=f98e505]: 
+              - treeitem "Types" [expanded] [level=2] [ref=f98e510] [cursor=pointer]:
+                - generic [ref=f98e511]:
+                  - generic [ref=f98e512]: 
+                  - generic "Types" [ref=f98e514]: 
+              - treeitem "Functions" [expanded] [level=2] [ref=f98e519] [cursor=pointer]:
+                - generic [ref=f98e520]:
+                  - generic [ref=f98e521]: 
+                  - generic "Functions" [ref=f98e523]: 
+              - treeitem "Data Mappers" [expanded] [level=2] [ref=f98e528] [cursor=pointer]:
+                - generic [ref=f98e529]:
+                  - generic [ref=f98e530]: 
+                  - generic "Data Mappers" [ref=f98e532]: 
+              - treeitem "Workflows" [level=2] [ref=f98e537] [cursor=pointer]:
+                - generic [ref=f98e538]:
+                  - generic [ref=f98e539]: 
+                  - generic "Workflows" [ref=f98e541]: 
+              - treeitem "Workflow Activities" [level=2] [ref=f98e546] [cursor=pointer]:
+                - generic [ref=f98e547]:
+                  - generic [ref=f98e548]: 
+                  - generic "Workflow Activities" [ref=f98e550]: 
+              - treeitem "Configurations" [level=2] [ref=f98e555] [cursor=pointer]:
+                - generic "Configurations" [ref=f98e559]: 
+      - main [ref=f98e125]:
+        - generic [ref=f98e761]:
+          - generic [ref=f98e133]:
+            - text: 
+            - generic [ref=f98e135] [cursor=pointer]:
+              - tablist [ref=f98e136]:
+                - tab "WSO2 Integrator" [selected] [ref=f98e616]:
+                  - toolbar "Tab actions" [ref=f98e143]:
+                    - button "Close (⌘W)" [ref=f98e144]: 
+              - toolbar "Editor actions" [ref=f98e148]:
+                - button "More Actions..." [ref=f98e765]: 
+          - generic [ref=f98e767]:
+            - text: 
+            - generic [ref=f98e768] [cursor=pointer]:
+              - generic [ref=f98e769]:
+                - tablist [ref=f98e770]:
+                  - tab "automation.bal, preview, Editor Group 2" [selected] [ref=f98e771]:
+                    - generic "automation.bal" [ref=f98e772]
+                    - toolbar "Tab actions" [ref=f98e777]:
+                      - button "Close (⌘W)" [ref=f98e778]: 
+                - toolbar "Editor actions" [ref=f98e782]:
+                  - button "Open Copilot" [ref=f98e783]
+                  - button "Run" [ref=f98e784]
+                  - button "Debug" [ref=f98e785]: 
+                  - button "Show Visualizer" [ref=f98e786]
+                  - button "Split Editor Right (⌘\\) [⌥] Split Editor Down" [ref=f98e787]: 
+                  - button "More Actions..." [ref=f98e790]: 
+              - list [ref=f98e793]:
+                - listitem [ref=f98e794]:
+                  - generic "~/Documents/1.Repository/Connectors/artifacts/ballerinax-clever-data/sample/clever.data_connector_sample/automation.bal" [ref=f98e795]: automation.bal
+                  - generic [ref=f98e798]: 
+                - listitem [ref=f98e799]:
+                  - generic [ref=f98e800]: 
+                  - generic "main (function)" [ref=f98e801]: main
+                  - text: 
+            - generic "automation.bal, preview, Editor Group 2" [ref=f98e806]:
+              - code [ref=f98e807]:
+                - generic [ref=f98e808]:
+                  - textbox "automation.bal, preview, Editor Group 2" [active]
+                  - textbox [ref=f98e809]
+                  - generic [ref=f98e812]:
+                    - generic [ref=f98e813]: "1"
+                    - generic [ref=f98e815]: "2"
+                    - generic [ref=f98e817]: "3"
+                    - generic [ref=f98e819]: "4"
+                    - generic [ref=f98e821]: "5"
+                    - generic [ref=f98e823]: "6"
+                    - generic [ref=f98e825]: "7"
+                    - generic [ref=f98e827]: "8"
+                    - generic [ref=f98e829]: "9"
+                    - generic [ref=f98e831]: "10"
+                    - generic [ref=f98e833]: "11"
+                    - generic [ref=f98e836]: "12"
+                    - generic [ref=f98e838]: "13"
+                  - generic [ref=f98e840]:
+                    - generic [ref=f98e952]:
+                      - generic [ref=f98e953]: import ballerina/log;
+                      - generic [ref=f98e955]: import ballerinax/clever.data;
+                      - generic [ref=f98e958]: "public function main() returns error? {"
+                      - generic [ref=f98e960]: "do {"
+                      - generic [ref=f98e962]: data:DistrictsResponse dataDistrictsresponse = check dataClient->getDistricts();
+                      - generic [ref=f98e964]: log:printInfo(dataDistrictsresponse.toString());
+                      - generic [ref=f98e966]: "} on fail error e {"
+                      - generic [ref=f98e968]: log:printError("Error occurred", 'error = e);
+                      - generic [ref=f98e970]: return e;
+                      - generic [ref=f98e972]: "}"
+                      - generic [ref=f98e974]: "}"
+                    - 'listbox "Run: Modify" [ref=f98e977]': 
+    - status [ref=f98e313]:
+      - generic [ref=f98e314]:
+        - generic "remote" [ref=f98e315]:
+          - button "remote" [ref=f98e316] [cursor=pointer]:
+            - generic [ref=f98e317]: 
+        - generic "No Problems" [ref=f98e984]:
+          - button "No Problems" [ref=f98e985] [cursor=pointer]:
+            - generic [ref=f98e986]: 
+            - text: "0"
+            - generic [ref=f98e987]: 
+            - text: "0"
+        - generic "No Ports Forwarded" [ref=f98e325]:
+          - button "No Ports Forwarded" [ref=f98e326] [cursor=pointer]:
+            - generic [ref=f98e327]: 
+            - text: "0"
+      - generic [ref=f98e328]:
+        - generic "Notifications" [ref=f98e329]:
+          - button "Notifications" [ref=f98e330] [cursor=pointer]:
+            - generic [ref=f98e592]: 
+        - 'generic "Layout: U.S." [ref=f98e332]':
+          - 'button "Layout: U.S." [ref=f98e333] [cursor=pointer]'
+        - 'generic "server-environment ICP: Stopped, Integration Control Plane is stopped. Click to start." [ref=f98e593]':
+          - 'button "server-environment ICP: Stopped, Integration Control Plane is stopped. Click to start." [ref=f98e594] [cursor=pointer]':
+            - generic [ref=f98e595]: 
+            - text: "ICP: Stopped"
+        - generic "2201.13.4 (Swan Lake Update 13)" [ref=f98e988]:
+          - button "2201.13.4 (Swan Lake Update 13)" [ref=f98e989] [cursor=pointer]
+        - generic "Copilot status" [ref=f98e334]:
+          - button "Copilot status" [ref=f98e335] [cursor=pointer]:
+            - generic [ref=f98e336]: 
+        - generic "Ballerina" [ref=f98e990]:
+          - button "Ballerina" [ref=f98e991] [cursor=pointer]
+        - 'generic "Editor Language Status: $(copilot) No inline suggestion available, Inline suggestions" [ref=f98e992]':
+          - 'button "Editor Language Status: $(copilot) No inline suggestion available, Inline suggestions" [ref=f98e993] [cursor=pointer]':
+            - generic [ref=f98e994]: 
+        - generic "LF" [ref=f98e995]:
+          - button "LF" [ref=f98e996] [cursor=pointer]
+        - generic "UTF-8" [ref=f98e997]:
+          - button "UTF-8" [ref=f98e998] [cursor=pointer]
+        - 'generic "Spaces: 4" [ref=f98e999]':
+          - 'button "Spaces: 4" [ref=f98e1000] [cursor=pointer]'
+        - generic "Ln 11, Col 2 (292 selected)" [ref=f98e1001]:
+          - button "Ln 11, Col 2 (292 selected)" [ref=f98e1002] [cursor=pointer]
+  - generic [ref=f98e630]:
+    - alert [ref=f98e631]: collapsed
+    - alert
+  - iframe [ref=f98e428]:
+    - document [ref=f100e1]:
+      - iframe [ref=f100e2]:
+        - document [ref=f101e1]:
+          - generic [ref=f101e2]:
+            - generic [ref=f101e2436]:
+              - generic [ref=f101e2437]:
+                - generic [ref=f101e2438] [cursor=pointer]: 
+                - generic [ref=f101e2441]:
+                  - generic "Artifacts" [ref=f101e2443] [cursor=pointer]
+                  - generic [ref=f101e2444] [cursor=pointer]: 
+                  - generic "Automation" [ref=f101e2447]
+              - generic [ref=f101e2448]:
+                - generic [ref=f101e2449]:
+                  - generic [ref=f101e2450] [cursor=pointer]: 
+                  - heading "Automation" [level=2] [ref=f101e2454]
+                - generic [ref=f101e2455]:
+                  - generic [ref=f101e3547]:
+                    - generic "Icon Button" [ref=f101e3549] [cursor=pointer]:
+                      - button "Icon Button" [ref=f101e3550]:
+                        - generic [ref=f101e3551]: 
+                    - generic "Icon Button" [ref=f101e3553]:
+                      - button "Icon Button" [disabled] [ref=f101e3554]:
+                        - generic [ref=f101e3555]: 
+                  - button " Configure" [ref=f101e3559] [cursor=pointer]:
+                    - generic [ref=f101e3560]:
+                      - generic:
+                        - generic [ref=f101e3561]: 
+                        - text: Configure
+              - generic [ref=f101e3563]:
+                - generic [ref=f101e3564]: Flow
+                - generic [ref=f101e3567]: Sequence
+              - generic [ref=f101e2480]:
+                - generic [ref=f101e2481]:
+                  - generic [ref=f101e2482] [cursor=pointer]: 
+                  - generic [ref=f101e2485]:
+                    - generic [ref=f101e2486] [cursor=pointer]: 
+                    - generic [ref=f101e2489] [cursor=pointer]: 
+                - generic [ref=f101e2493]:
+                  - generic:
+                    - generic [ref=f101e3580] [cursor=pointer]:
+                      - generic [ref=f101e3581]: 
+                      - generic [ref=f101e3586]:
+                        - generic [ref=f101e3587]: Error Handler
+                        - generic "Icon Button" [ref=f101e3589]:
+                          - button "Icon Button" [ref=f101e3590]
+                    - generic [ref=f101e3594]: Start
+                    - generic [ref=f101e3599] [cursor=pointer]:
+                      - generic [ref=f101e3606]:
+                        - generic [ref=f101e3607]:
+                          - generic [ref=f101e3608]: "data : getDistricts"
+                          - generic [ref=f101e3609]: dataDistrictsresponse
+                        - generic "Icon Button" [ref=f101e3612]:
+                          - button "Icon Button" [ref=f101e3613]
+                      - img [ref=f101e3617]:
+                        - generic [ref=f101e3619]: dataClient
+                    - generic [ref=f101e3630] [cursor=pointer]:
+                      - generic [ref=f101e3631]:
+                        - generic [ref=f101e3632]: "log : printInfo"
+                        - generic [ref=f101e3633]: dataDistrictsresponse.toString()
+                      - generic "Icon Button" [ref=f101e3636]:
+                        - button "Icon Button" [ref=f101e3637]
+            - button "Click to open the WSO2 Integrator Copilot mini chat, double-click for the chat panel, right-click to hide the orb" [ref=f101e2529]:
+              - generic [ref=f101e2530]: 

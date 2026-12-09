@@ -1,0 +1,432 @@
+- application [ref=f114e2]:
+  - generic [ref=f114e6]:
+    - generic [ref=f114e8]:
+      - toolbar [ref=f114e16]:
+        - button "Go Back (⌃-)" [disabled] [ref=f114e616]: 
+        - button "Go Forward (⌃⇧-)" [disabled] [ref=f114e617]: 
+        - listitem [ref=f114e618] [cursor=pointer]:
+          - toolbar [ref=f114e621]:
+            - button "themoviedb_connector_sample" [ref=f114e622]:
+              - generic [ref=f114e623]: 
+        - listitem [ref=f114e625] [cursor=pointer]:
+          - generic [ref=f114e627]:
+            - button [ref=f114e628]:
+              - button "Toggle Chat" [ref=f114e629]: 
+            - button "More Actions" [ref=f114e633]: 
+      - toolbar "Title actions" [ref=f114e39]:
+        - button "Customize Layout..." [ref=f114e643] [cursor=pointer]: 
+        - button "Toggle Primary Side Bar (⌘B)" [pressed] [ref=f114e644] [cursor=pointer]: 
+        - button "Toggle Panel (⌘J)" [ref=f114e645] [cursor=pointer]: 
+        - button "Toggle Secondary Side Bar (⌥⌘B)" [ref=f114e646] [cursor=pointer]: 
+    - generic [ref=f114e49]:
+      - generic [ref=f114e51]:
+        - menubar [ref=f114e52]:
+          - menuitem "Application Menu" [ref=f114e53]:
+            - generic [ref=f114e54] [cursor=pointer]: 
+        - tablist "Active View Switcher" [ref=f114e57]:
+          - tab "Explorer (⇧⌘E)" [ref=f114e58] [cursor=pointer]:
+            - generic "Explorer (⇧⌘E)" [ref=f114e59]: 
+          - tab "Search (⇧⌘F)" [ref=f114e60] [cursor=pointer]:
+            - generic "Search (⇧⌘F)" [ref=f114e61]: 
+          - tab "Source Control (⌃⇧G)" [ref=f114e62] [cursor=pointer]:
+            - generic "Source Control (⌃⇧G)" [ref=f114e63]: 
+          - tab "Run and Debug (⇧⌘D)" [ref=f114e64] [cursor=pointer]:
+            - generic "Run and Debug (⇧⌘D)" [ref=f114e65]: 
+          - tab "Extensions (⇧⌘X)" [ref=f114e66] [cursor=pointer]:
+            - generic "Extensions (⇧⌘X)" [ref=f114e67]: 
+          - tab "Testing" [ref=f114e465] [cursor=pointer]:
+            - generic "Testing" [ref=f114e466]: 
+          - tab "WSO2 Integrator" [expanded] [selected] [ref=f114e406] [cursor=pointer]
+        - toolbar "Manage" [ref=f114e70]:
+          - button "Accounts" [ref=f114e71] [cursor=pointer]:
+            - generic "Accounts" [ref=f114e72]: 
+          - button "Manage" [ref=f114e73] [cursor=pointer]:
+            - generic "Manage" [ref=f114e74]: 
+      - generic [ref=f114e75]:
+        - generic [ref=f114e76]:
+          - 'heading "WSO2 Integrator: themoviedb_connector_sample" [level=2] [ref=f114e467]'
+          - 'toolbar "WSO2 Integrator: themoviedb_connector_sample actions" [ref=f114e468]':
+            - button "Convert to Project" [ref=f114e709] [cursor=pointer]: 
+            - button "Open Overview" [ref=f114e710] [cursor=pointer]
+            - button "Refresh" [ref=f114e711] [cursor=pointer]: 
+          - generic:
+            - generic:
+              - generic:
+                - toolbar
+        - generic [ref=f114e477]:
+          - text:   
+          - tree "themoviedb_connector_sample" [ref=f114e481]:
+            - generic [ref=f114e482]:
+              - treeitem "ThemoviedbSample" [expanded] [level=1] [ref=f114e712] [cursor=pointer]:
+                - generic [ref=f114e713]:
+                  - generic [ref=f114e714]: 
+                  - generic "ThemoviedbSample" [ref=f114e716]:
+                    - generic [ref=f114e717]: 
+                    - text: 
+              - treeitem "Entry Points" [expanded] [level=2] [ref=f114e721] [cursor=pointer]:
+                - generic [ref=f114e484]:
+                  - generic [ref=f114e485]: 
+                  - generic "Entry Points" [ref=f114e722]: 
+              - treeitem "main" [level=3] [selected] [ref=f114e723] [cursor=pointer]:
+                - generic "main" [ref=f114e724]:
+                  - generic [ref=f114e498]: Automation
+                  - toolbar [ref=f114e727]:
+                    - button "Delete" [ref=f114e728]: 
+              - treeitem "Listeners" [expanded] [level=2] [ref=f114e501] [cursor=pointer]:
+                - generic [ref=f114e502]:
+                  - generic [ref=f114e503]: 
+                  - generic "Listeners" [ref=f114e505]
+              - treeitem "Connections" [level=2] [ref=f114e510] [cursor=pointer]:
+                - generic [ref=f114e511]:
+                  - generic [ref=f114e512]: 
+                  - generic "Connections" [ref=f114e514]:
+                    - toolbar [ref=f114e652]:
+                      - button "Add Connection" [ref=f114e729]: 
+              - treeitem "Agents" [expanded] [level=2] [ref=f114e519] [cursor=pointer]:
+                - generic [ref=f114e520]:
+                  - generic [ref=f114e521]: 
+                  - generic "Agents" [ref=f114e523]: 
+              - treeitem "Types" [expanded] [level=2] [ref=f114e528] [cursor=pointer]:
+                - generic [ref=f114e529]:
+                  - generic [ref=f114e530]: 
+                  - generic "Types" [ref=f114e532]: 
+              - treeitem "Functions" [expanded] [level=2] [ref=f114e537] [cursor=pointer]:
+                - generic [ref=f114e538]:
+                  - generic [ref=f114e539]: 
+                  - generic "Functions" [ref=f114e541]: 
+              - treeitem "Data Mappers" [expanded] [level=2] [ref=f114e546] [cursor=pointer]:
+                - generic [ref=f114e547]:
+                  - generic [ref=f114e548]: 
+                  - generic "Data Mappers" [ref=f114e550]: 
+              - treeitem "Workflows" [level=2] [ref=f114e555] [cursor=pointer]:
+                - generic [ref=f114e556]:
+                  - generic [ref=f114e557]: 
+                  - generic "Workflows" [ref=f114e559]: 
+              - treeitem "Workflow Activities" [level=2] [ref=f114e564] [cursor=pointer]:
+                - generic [ref=f114e565]:
+                  - generic [ref=f114e566]: 
+                  - generic "Workflow Activities" [ref=f114e568]: 
+              - treeitem "Configurations" [level=2] [ref=f114e573] [cursor=pointer]:
+                - generic "Configurations" [ref=f114e577]: 
+      - main [ref=f114e132]:
+        - generic [ref=f114e142] [cursor=pointer]:
+          - tablist [ref=f114e143]:
+            - tab "WSO2 Integrator" [selected] [ref=f114e634]:
+              - toolbar "Tab actions" [ref=f114e150]:
+                - button "Close (⌘W)" [ref=f114e151]: 
+          - toolbar "Editor actions" [ref=f114e155]:
+            - button "Run Integration" [ref=f114e730]
+            - button "Debug Integration" [ref=f114e731]
+            - button "Show Source" [ref=f114e732]: 
+            - button "Split Editor Right (⌘\\) [⌥] Split Editor Down" [ref=f114e733]: 
+            - button "More Actions..." [ref=f114e736]: 
+    - status [ref=f114e331]:
+      - generic [ref=f114e332]:
+        - generic "remote" [ref=f114e333]:
+          - button "remote" [ref=f114e334] [cursor=pointer]:
+            - generic [ref=f114e335]: 
+        - generic "No Problems" [ref=f114e339]:
+          - button "No Problems" [ref=f114e340] [cursor=pointer]:
+            - generic [ref=f114e341]: 
+            - text: "0"
+            - generic [ref=f114e342]: 
+            - text: "0"
+        - generic "No Ports Forwarded" [ref=f114e343]:
+          - button "No Ports Forwarded" [ref=f114e344] [cursor=pointer]:
+            - generic [ref=f114e345]: 
+            - text: "0"
+      - generic [ref=f114e346]:
+        - generic "Notifications" [ref=f114e347]:
+          - button "Notifications" [ref=f114e348] [cursor=pointer]:
+            - generic [ref=f114e610]: 
+        - 'generic "Layout: U.S." [ref=f114e350]':
+          - 'button "Layout: U.S." [ref=f114e351] [cursor=pointer]'
+        - 'generic "server-environment ICP: Stopped, Integration Control Plane is stopped. Click to start." [ref=f114e611]':
+          - 'button "server-environment ICP: Stopped, Integration Control Plane is stopped. Click to start." [ref=f114e612] [cursor=pointer]':
+            - generic [ref=f114e613]: 
+            - text: "ICP: Stopped"
+        - generic "Ballerina 2201.13.4 (Swan Lake Update 13)" [ref=f114e614]:
+          - button "Ballerina 2201.13.4 (Swan Lake Update 13)" [ref=f114e615] [cursor=pointer]
+        - generic "Copilot status" [ref=f114e352]:
+          - button "Copilot status" [ref=f114e353] [cursor=pointer]:
+            - generic [ref=f114e354]: 
+  - generic [ref=f114e648]:
+    - alert [ref=f114e649]: collapsed
+    - alert
+  - iframe [active] [ref=f114e446]:
+    - document [ref=f116e1]:
+      - iframe [active] [ref=f116e2]:
+        - document [active] [ref=f117e1]:
+          - generic [ref=f117e2]:
+            - generic [ref=f117e2815]:
+              - generic [ref=f117e2816]:
+                - generic [ref=f117e2817] [cursor=pointer]: 
+                - generic [ref=f117e2820]:
+                  - generic "Artifacts" [ref=f117e2822] [cursor=pointer]
+                  - generic [ref=f117e2823] [cursor=pointer]: 
+                  - generic "Automation" [ref=f117e2826]
+              - generic [ref=f117e2827]:
+                - generic [ref=f117e2828]:
+                  - generic [ref=f117e2829] [cursor=pointer]: 
+                  - heading "Automation" [level=2] [ref=f117e2833]
+                - generic [ref=f117e2834]:
+                  - generic [ref=f117e2835]:
+                    - generic "Icon Button" [ref=f117e2837] [cursor=pointer]:
+                      - button "Icon Button" [ref=f117e2838]:
+                        - generic [ref=f117e2839]: 
+                    - generic "Icon Button" [ref=f117e2841]:
+                      - button "Icon Button" [disabled] [ref=f117e2842]:
+                        - generic [ref=f117e2843]: 
+                  - button " Configure" [ref=f117e2847] [cursor=pointer]:
+                    - generic [ref=f117e2848]:
+                      - generic:
+                        - generic [ref=f117e2849]: 
+                        - text: Configure
+              - generic [ref=f117e2851]:
+                - generic [ref=f117e2852]: Flow
+                - generic [ref=f117e2855]: Sequence
+              - generic [ref=f117e2859]:
+                - generic [ref=f117e2860]:
+                  - generic [ref=f117e2861] [cursor=pointer]: 
+                  - generic [ref=f117e2864]:
+                    - generic [ref=f117e2865] [cursor=pointer]: 
+                    - generic [ref=f117e2868] [cursor=pointer]: 
+                - generic [ref=f117e2872]:
+                  - generic:
+                    - generic [ref=f117e2916] [cursor=pointer]:
+                      - generic [ref=f117e2917]: 
+                      - generic [ref=f117e2922]:
+                        - generic [ref=f117e2923]: Error Handler
+                        - generic "Icon Button" [ref=f117e2925]:
+                          - button "Icon Button" [ref=f117e2926]
+                    - generic [ref=f117e2930]: Start
+                    - generic [ref=f117e2937]: Select node from node panel.
+              - generic [ref=f117e2946]:
+                - generic [ref=f117e2947]:
+                  - generic "Icon Button" [ref=f117e2949] [cursor=pointer]:
+                    - button "Icon Button" [ref=f117e2950]
+                  - generic "Text field" [ref=f117e2956]:
+                    - generic [ref=f117e2957]:
+                      - generic [ref=f117e2958]: 
+                      - textbox "Text field" [ref=f117e2962]:
+                        - /placeholder: Search
+                - generic [ref=f117e2963]:
+                  - generic [ref=f117e2965]:
+                    - generic [ref=f117e2967]:
+                      - generic [ref=f117e2968]: Connections
+                      - generic [ref=f117e2969]:
+                        - generic "Icon Button" [ref=f117e2972] [cursor=pointer]:
+                          - button "Icon Button" [ref=f117e2973]:
+                            - generic [ref=f117e2974]: 
+                        - generic "Icon Button" [ref=f117e2979] [cursor=pointer]:
+                          - button "Icon Button" [ref=f117e2980]:
+                            - generic [ref=f117e2981]: 
+                    - generic [ref=f117e2985]:
+                      - generic [ref=f117e2986] [cursor=pointer]:
+                        - generic [ref=f117e2989]: themoviedbClient
+                        - generic [ref=f117e2990]: 
+                      - generic [ref=f117e3157]:
+                        - generic [ref=f117e3158] [cursor=pointer]: Validate API Key
+                        - generic [ref=f117e3166] [cursor=pointer]: Get Account Details
+                        - generic [ref=f117e3174] [cursor=pointer]: Add Favorite
+                        - generic [ref=f117e3182] [cursor=pointer]: Add To Watchlist
+                        - generic [ref=f117e3190] [cursor=pointer]: List Favorite Movies
+                        - generic [ref=f117e3198] [cursor=pointer]: List Favorite Tv Series
+                        - generic [ref=f117e3206] [cursor=pointer]: List Account Lists
+                        - generic [ref=f117e3214] [cursor=pointer]: List Rated Movies
+                        - generic [ref=f117e3222] [cursor=pointer]: List Rated Tv Series
+                        - generic [ref=f117e3230] [cursor=pointer]: List Rated Tv Episodes
+                        - generic [ref=f117e3238] [cursor=pointer]: List Watchlist Movies
+                        - generic [ref=f117e3246] [cursor=pointer]: List Watchlist Tv Series
+                        - generic [ref=f117e3254] [cursor=pointer]: Create Guest Session
+                        - generic [ref=f117e3262] [cursor=pointer]: Create Request Token
+                        - generic [ref=f117e3270] [cursor=pointer]: Create Session
+                        - generic [ref=f117e3278] [cursor=pointer]: Create Session From V4 Token
+                        - generic [ref=f117e3286] [cursor=pointer]: Validate Token With Login
+                        - generic [ref=f117e3294] [cursor=pointer]: Delete Session
+                        - generic [ref=f117e3302] [cursor=pointer]: List Movie Certifications
+                        - generic [ref=f117e3310] [cursor=pointer]: List Tv Certifications
+                        - generic [ref=f117e3318] [cursor=pointer]: List Movie Changes
+                        - generic [ref=f117e3326] [cursor=pointer]: List Person Changes
+                        - generic [ref=f117e3334] [cursor=pointer]: List Tv Changes
+                        - generic [ref=f117e3342] [cursor=pointer]: Get Collection Details
+                        - generic [ref=f117e3350] [cursor=pointer]: Get Collection Images
+                        - generic [ref=f117e3358] [cursor=pointer]: Get Collection Translations
+                        - generic [ref=f117e3366] [cursor=pointer]: Get Company Details
+                        - generic [ref=f117e3374] [cursor=pointer]: Get Company Alternative Names
+                        - generic [ref=f117e3382] [cursor=pointer]: Get Company Images
+                        - generic [ref=f117e3390] [cursor=pointer]: Get Configuration
+                        - generic [ref=f117e3398] [cursor=pointer]: List Configuration Countries
+                        - generic [ref=f117e3406] [cursor=pointer]: List Configuration Jobs
+                        - generic [ref=f117e3414] [cursor=pointer]: List Configuration Languages
+                        - generic [ref=f117e3422] [cursor=pointer]: List Primary Translations
+                        - generic [ref=f117e3430] [cursor=pointer]: List Configuration Timezones
+                        - generic [ref=f117e3438] [cursor=pointer]: Get Credit Details
+                        - generic [ref=f117e3446] [cursor=pointer]: Discover Movies
+                        - generic [ref=f117e3454] [cursor=pointer]: Discover Tv Series
+                        - generic [ref=f117e3462] [cursor=pointer]: Find By External ID
+                        - generic [ref=f117e3470] [cursor=pointer]: List Movie Genres
+                        - generic [ref=f117e3478] [cursor=pointer]: List Tv Genres
+                        - generic [ref=f117e3486] [cursor=pointer]: List Guest Rated Movies
+                        - generic [ref=f117e3494] [cursor=pointer]: List Guest Rated Tv Series
+                        - generic [ref=f117e3502] [cursor=pointer]: List Guest Rated Tv Episodes
+                        - generic [ref=f117e3510] [cursor=pointer]: Get Keyword Details
+                        - generic [ref=f117e3518] [cursor=pointer]: List Keyword Movies
+                        - generic [ref=f117e3526] [cursor=pointer]: Add Movie To List
+                        - generic [ref=f117e3534] [cursor=pointer]: Check List Item Status
+                        - generic [ref=f117e3542] [cursor=pointer]: Clear List
+                        - generic [ref=f117e3550] [cursor=pointer]: Create List
+                        - generic [ref=f117e3558] [cursor=pointer]: Get List Details
+                        - generic [ref=f117e3566] [cursor=pointer]: Delete List
+                        - generic [ref=f117e3574] [cursor=pointer]: Remove Movie From List
+                        - generic [ref=f117e3582] [cursor=pointer]: List Now Playing Movies
+                        - generic [ref=f117e3590] [cursor=pointer]: List Popular Movies
+                        - generic [ref=f117e3598] [cursor=pointer]: List Top Rated Movies
+                        - generic [ref=f117e3606] [cursor=pointer]: List Upcoming Movies
+                        - generic [ref=f117e3614] [cursor=pointer]: Get Movie Details
+                        - generic [ref=f117e3622] [cursor=pointer]: Get Movie Account States
+                        - generic [ref=f117e3630] [cursor=pointer]: Get Movie Alternative Titles
+                        - generic [ref=f117e3638] [cursor=pointer]: Get Movie Changes
+                        - generic [ref=f117e3646] [cursor=pointer]: Get Movie Credits
+                        - generic [ref=f117e3654] [cursor=pointer]: Get Movie External Ids
+                        - generic [ref=f117e3662] [cursor=pointer]: Get Movie Images
+                        - generic [ref=f117e3670] [cursor=pointer]: Get Movie Keywords
+                        - generic [ref=f117e3678] [cursor=pointer]: Get Latest Movie
+                        - generic [ref=f117e3686] [cursor=pointer]: Get Movie Lists
+                        - generic [ref=f117e3694] [cursor=pointer]: Get Movie Recommendations
+                        - generic [ref=f117e3702] [cursor=pointer]: Get Movie Release Dates
+                        - generic [ref=f117e3710] [cursor=pointer]: Get Movie Reviews
+                        - generic [ref=f117e3718] [cursor=pointer]: Get Similar Movies
+                        - generic [ref=f117e3726] [cursor=pointer]: Get Movie Translations
+                        - generic [ref=f117e3734] [cursor=pointer]: Get Movie Videos
+                        - generic [ref=f117e3742] [cursor=pointer]: Get Movie Watch Providers
+                        - generic [ref=f117e3750] [cursor=pointer]: Add Movie Rating
+                        - generic [ref=f117e3758] [cursor=pointer]: Delete Movie Rating
+                        - generic [ref=f117e3766] [cursor=pointer]: Get Network Details
+                        - generic [ref=f117e3774] [cursor=pointer]: Get Network Alternative Names
+                        - generic [ref=f117e3782] [cursor=pointer]: Get Network Images
+                        - generic [ref=f117e3790] [cursor=pointer]: List Popular People
+                        - generic [ref=f117e3798] [cursor=pointer]: Get Person Details
+                        - generic [ref=f117e3806] [cursor=pointer]: Get Person Changes
+                        - generic [ref=f117e3814] [cursor=pointer]: Get Person Combined Credits
+                        - generic [ref=f117e3822] [cursor=pointer]: Get Person External Ids
+                        - generic [ref=f117e3830] [cursor=pointer]: Get Person Images
+                        - generic [ref=f117e3838] [cursor=pointer]: Get Latest Person
+                        - generic [ref=f117e3846] [cursor=pointer]: Get Person Movie Credits
+                        - generic [ref=f117e3854] [cursor=pointer]: Get Person Tv Credits
+                        - generic [ref=f117e3862] [cursor=pointer]: Get Person Tagged Images
+                        - generic [ref=f117e3870] [cursor=pointer]: Get Person Translations
+                        - generic [ref=f117e3878] [cursor=pointer]: Get Review Details
+                        - generic [ref=f117e3886] [cursor=pointer]: Search Collections
+                        - generic [ref=f117e3894] [cursor=pointer]: Search Companies
+                        - generic [ref=f117e3902] [cursor=pointer]: Search Keywords
+                        - generic [ref=f117e3910] [cursor=pointer]: Search Movies
+                        - generic [ref=f117e3918] [cursor=pointer]: Search Multi
+                        - generic [ref=f117e3926] [cursor=pointer]: Search People
+                        - generic [ref=f117e3934] [cursor=pointer]: Search Tv Series
+                        - generic [ref=f117e3942] [cursor=pointer]: List Trending All
+                        - generic [ref=f117e3950] [cursor=pointer]: List Trending Movies
+                        - generic [ref=f117e3958] [cursor=pointer]: List Trending People
+                        - generic [ref=f117e3966] [cursor=pointer]: List Trending Tv Series
+                        - generic [ref=f117e3974] [cursor=pointer]: List Tv Series Airing Today
+                        - generic [ref=f117e3982] [cursor=pointer]: List Tv Series On The Air
+                        - generic [ref=f117e3990] [cursor=pointer]: List Popular Tv Series
+                        - generic [ref=f117e3998] [cursor=pointer]: List Top Rated Tv Series
+                        - generic [ref=f117e4006] [cursor=pointer]: Get Tv Series Details
+                        - generic [ref=f117e4014] [cursor=pointer]: Get Tv Series Account States
+                        - generic [ref=f117e4022] [cursor=pointer]: Get Tv Series Aggregate Credits
+                        - generic [ref=f117e4030] [cursor=pointer]: Get Tv Series Alternative Titles
+                        - generic [ref=f117e4038] [cursor=pointer]: Get Tv Series Changes
+                        - generic [ref=f117e4046] [cursor=pointer]: Get Tv Series Content Ratings
+                        - generic [ref=f117e4054] [cursor=pointer]: Get Tv Series Credits
+                        - generic [ref=f117e4062] [cursor=pointer]: Get Tv Series Episode Groups
+                        - generic [ref=f117e4070] [cursor=pointer]: Get Tv Series External Ids
+                        - generic [ref=f117e4078] [cursor=pointer]: Get Tv Series Images
+                        - generic [ref=f117e4086] [cursor=pointer]: Get Tv Series Keywords
+                        - generic [ref=f117e4094] [cursor=pointer]: Get Latest Tv Series
+                        - generic [ref=f117e4102] [cursor=pointer]: Get Tv Series Lists
+                        - generic [ref=f117e4110] [cursor=pointer]: Get Tv Series Recommendations
+                        - generic [ref=f117e4118] [cursor=pointer]: Get Tv Series Reviews
+                        - generic [ref=f117e4126] [cursor=pointer]: Get Tv Series Screened Theatrically
+                        - generic [ref=f117e4134] [cursor=pointer]: Get Similar Tv Series
+                        - generic [ref=f117e4142] [cursor=pointer]: Get Tv Series Translations
+                        - generic [ref=f117e4150] [cursor=pointer]: Get Tv Series Videos
+                        - generic [ref=f117e4158] [cursor=pointer]: Get Tv Series Watch Providers
+                        - generic [ref=f117e4166] [cursor=pointer]: Add Tv Series Rating
+                        - generic [ref=f117e4174] [cursor=pointer]: Delete Tv Series Rating
+                        - generic [ref=f117e4182] [cursor=pointer]: Get Tv Season Details
+                        - generic [ref=f117e4190] [cursor=pointer]: Get Tv Season Account States
+                        - generic [ref=f117e4198] [cursor=pointer]: Get Tv Season Aggregate Credits
+                        - generic [ref=f117e4206] [cursor=pointer]: Get Tv Season Changes
+                        - generic [ref=f117e4214] [cursor=pointer]: Get Tv Season Credits
+                        - generic [ref=f117e4222] [cursor=pointer]: Get Tv Season External Ids
+                        - generic [ref=f117e4230] [cursor=pointer]: Get Tv Season Images
+                        - generic [ref=f117e4238] [cursor=pointer]: Get Tv Season Translations
+                        - generic [ref=f117e4246] [cursor=pointer]: Get Tv Season Videos
+                        - generic [ref=f117e4254] [cursor=pointer]: Get Tv Season Watch Providers
+                        - generic [ref=f117e4262] [cursor=pointer]: Get Tv Episode Details
+                        - generic [ref=f117e4270] [cursor=pointer]: Get Tv Episode Account States
+                        - generic [ref=f117e4278] [cursor=pointer]: Get Tv Episode Changes
+                        - generic [ref=f117e4286] [cursor=pointer]: Get Tv Episode Credits
+                        - generic [ref=f117e4294] [cursor=pointer]: Get Tv Episode External Ids
+                        - generic [ref=f117e4302] [cursor=pointer]: Get Tv Episode Images
+                        - generic [ref=f117e4310] [cursor=pointer]: Get Tv Episode Translations
+                        - generic [ref=f117e4318] [cursor=pointer]: Get Tv Episode Videos
+                        - generic [ref=f117e4326] [cursor=pointer]: Add Tv Episode Rating
+                        - generic [ref=f117e4334] [cursor=pointer]: Delete Tv Episode Rating
+                        - generic [ref=f117e4342] [cursor=pointer]: Get Tv Episode Group Details
+                        - generic [ref=f117e4350] [cursor=pointer]: List Watch Provider Regions
+                        - generic [ref=f117e4358] [cursor=pointer]: List Movie Watch Providers
+                        - generic [ref=f117e4366] [cursor=pointer]: List Tv Watch Providers
+                  - generic [ref=f117e2995]:
+                    - generic [ref=f117e2997] [cursor=pointer]:
+                      - generic [ref=f117e2998]: Statement
+                      - generic [ref=f117e2999]: 
+                    - generic [ref=f117e3004]:
+                      - generic "Declare Variable" [ref=f117e3011] [cursor=pointer]
+                      - generic [ref=f117e3012] [cursor=pointer]: Update Variable
+                      - generic [ref=f117e3019] [cursor=pointer]: Call Function
+                      - generic [ref=f117e3027] [cursor=pointer]:
+                        - generic [ref=f117e3028]: 
+                        - generic "Map Data" [ref=f117e3032]
+                  - generic [ref=f117e3034]:
+                    - generic [ref=f117e3036] [cursor=pointer]:
+                      - generic [ref=f117e3037]: Control
+                      - generic [ref=f117e3038]: 
+                    - generic [ref=f117e3043]:
+                      - generic [ref=f117e3044] [cursor=pointer]: If
+                      - generic [ref=f117e3052] [cursor=pointer]:
+                        - generic [ref=f117e3053]: 
+                        - generic [ref=f117e3057]: Match
+                      - generic [ref=f117e3059] [cursor=pointer]:
+                        - generic [ref=f117e3060]: 
+                        - generic [ref=f117e3064]: While
+                      - generic [ref=f117e3066] [cursor=pointer]:
+                        - generic [ref=f117e3067]: 
+                        - generic [ref=f117e3071]: Foreach
+                      - generic "Return" [ref=f117e3078] [cursor=pointer]
+                  - generic [ref=f117e3082] [cursor=pointer]:
+                    - generic [ref=f117e3083]: AI
+                    - generic [ref=f117e3084]: 
+                  - generic [ref=f117e3092] [cursor=pointer]:
+                    - generic [ref=f117e3093]: Error Handling
+                    - generic [ref=f117e3094]: 
+                  - generic [ref=f117e3102] [cursor=pointer]:
+                    - generic [ref=f117e3103]: Concurrency
+                    - generic [ref=f117e3104]: 
+                  - generic [ref=f117e3110]:
+                    - generic [ref=f117e3112] [cursor=pointer]:
+                      - generic [ref=f117e3113]: Logging
+                      - generic [ref=f117e3114]: 
+                    - generic [ref=f117e3119]:
+                      - generic [ref=f117e3120] [cursor=pointer]: Log Info
+                      - generic [ref=f117e3127] [cursor=pointer]: Log Error
+                      - generic [ref=f117e3134] [cursor=pointer]: Log Warn
+                      - generic [ref=f117e3141] [cursor=pointer]: Log Debug
+                  - generic [ref=f117e3149] [cursor=pointer]:
+                    - generic [ref=f117e3150]: Show More Functions
+                    - generic "Icon Button" [ref=f117e3152]:
+                      - button "Icon Button" [ref=f117e3153]:
+                        - generic [ref=f117e3154]: 
+            - button "Click to open the WSO2 Integrator Copilot mini chat, double-click for the chat panel, right-click to hide the orb" [ref=f117e2908]:
+              - generic [ref=f117e2909]: 

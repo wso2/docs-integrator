@@ -1,0 +1,328 @@
+- application [ref=f110e2]:
+  - generic [ref=f110e6]:
+    - generic [ref=f110e8]:
+      - toolbar [ref=f110e16]:
+        - button "Go Back (⌃-)" [disabled] [ref=f110e381]: 
+        - button "Go Forward (⌃⇧-)" [disabled] [ref=f110e382]: 
+        - listitem [ref=f110e383] [cursor=pointer]:
+          - toolbar [ref=f110e386]:
+            - button "spotify_connector_sample" [ref=f110e387]:
+              - generic [ref=f110e388]: 
+        - listitem [ref=f110e390] [cursor=pointer]:
+          - generic [ref=f110e392]:
+            - button [ref=f110e393]:
+              - button "Toggle Chat" [ref=f110e394]: 
+            - button "More Actions" [ref=f110e398]: 
+      - toolbar "Title actions" [ref=f110e39]:
+        - button "Customize Layout..." [ref=f110e408] [cursor=pointer]: 
+        - button "Toggle Primary Side Bar (⌘B)" [pressed] [ref=f110e409] [cursor=pointer]: 
+        - button "Toggle Panel (⌘J)" [ref=f110e410] [cursor=pointer]: 
+        - button "Toggle Secondary Side Bar (⌥⌘B)" [ref=f110e411] [cursor=pointer]: 
+    - generic [ref=f110e49]:
+      - generic [ref=f110e51]:
+        - menubar [ref=f110e52]:
+          - menuitem "Application Menu" [ref=f110e53]:
+            - generic [ref=f110e54] [cursor=pointer]: 
+        - tablist "Active View Switcher" [ref=f110e57]:
+          - tab "Explorer (⇧⌘E)" [ref=f110e58] [cursor=pointer]:
+            - generic "Explorer (⇧⌘E)" [ref=f110e59]: 
+          - tab "Search (⇧⌘F)" [ref=f110e60] [cursor=pointer]:
+            - generic "Search (⇧⌘F)" [ref=f110e61]: 
+          - tab "Source Control (⌃⇧G)" [ref=f110e62] [cursor=pointer]:
+            - generic "Source Control (⌃⇧G)" [ref=f110e63]: 
+          - tab "Run and Debug (⇧⌘D)" [ref=f110e64] [cursor=pointer]:
+            - generic "Run and Debug (⇧⌘D)" [ref=f110e65]: 
+          - tab "Extensions (⇧⌘X)" [ref=f110e66] [cursor=pointer]:
+            - generic "Extensions (⇧⌘X)" [ref=f110e67]: 
+          - tab "Testing" [ref=f110e68] [cursor=pointer]:
+            - generic "Testing" [ref=f110e69]: 
+          - tab "WSO2 Integrator" [expanded] [selected] [ref=f110e70] [cursor=pointer]
+        - toolbar "Manage" [ref=f110e74]:
+          - button "Accounts" [ref=f110e75] [cursor=pointer]:
+            - generic "Accounts" [ref=f110e76]: 
+          - button "Manage" [ref=f110e77] [cursor=pointer]:
+            - generic "Manage" [ref=f110e78]: 
+      - generic [ref=f110e79]:
+        - generic [ref=f110e80]:
+          - 'heading "WSO2 Integrator: spotify_connector_sample" [level=2] [ref=f110e82]'
+          - 'toolbar "WSO2 Integrator: spotify_connector_sample actions" [ref=f110e86]':
+            - button "Convert to Project" [ref=f110e480] [cursor=pointer]: 
+            - button "Open Overview" [ref=f110e481] [cursor=pointer]
+            - button "Refresh" [ref=f110e482] [cursor=pointer]: 
+          - generic:
+            - generic:
+              - generic:
+                - toolbar
+        - generic [ref=f110e96]:
+          - text:   
+          - tree "spotify_connector_sample" [ref=f110e100]:
+            - generic [ref=f110e101]:
+              - treeitem "SpotifySample" [expanded] [level=1] [ref=f110e483] [cursor=pointer]:
+                - generic [ref=f110e484]:
+                  - generic [ref=f110e485]: 
+                  - generic "SpotifySample" [ref=f110e487]:
+                    - generic [ref=f110e488]: 
+                    - text: 
+              - treeitem "Entry Points" [expanded] [level=2] [ref=f110e492] [cursor=pointer]:
+                - generic [ref=f110e103]:
+                  - generic [ref=f110e104]: 
+                  - generic "Entry Points" [ref=f110e493]: 
+              - treeitem "main" [level=3] [selected] [ref=f110e494] [cursor=pointer]:
+                - generic "main" [ref=f110e495]:
+                  - generic [ref=f110e117]: Automation
+                  - toolbar [ref=f110e498]:
+                    - button "Delete" [ref=f110e499]: 
+              - treeitem "Listeners" [expanded] [level=2] [ref=f110e120] [cursor=pointer]:
+                - generic [ref=f110e121]:
+                  - generic [ref=f110e122]: 
+                  - generic "Listeners" [ref=f110e124]
+              - treeitem "Connections" [level=2] [ref=f110e129] [cursor=pointer]:
+                - generic [ref=f110e130]:
+                  - generic [ref=f110e131]: 
+                  - generic "Connections" [ref=f110e133]:
+                    - toolbar [ref=f110e423]:
+                      - button "Add Connection" [ref=f110e500]: 
+              - treeitem "Agents" [expanded] [level=2] [ref=f110e138] [cursor=pointer]:
+                - generic [ref=f110e139]:
+                  - generic [ref=f110e140]: 
+                  - generic "Agents" [ref=f110e142]: 
+              - treeitem "Types" [expanded] [level=2] [ref=f110e147] [cursor=pointer]:
+                - generic [ref=f110e148]:
+                  - generic [ref=f110e149]: 
+                  - generic "Types" [ref=f110e151]: 
+              - treeitem "Functions" [expanded] [level=2] [ref=f110e156] [cursor=pointer]:
+                - generic [ref=f110e157]:
+                  - generic [ref=f110e158]: 
+                  - generic "Functions" [ref=f110e160]: 
+              - treeitem "Data Mappers" [expanded] [level=2] [ref=f110e165] [cursor=pointer]:
+                - generic [ref=f110e166]:
+                  - generic [ref=f110e167]: 
+                  - generic "Data Mappers" [ref=f110e169]: 
+              - treeitem "Workflows" [level=2] [ref=f110e174] [cursor=pointer]:
+                - generic [ref=f110e175]:
+                  - generic [ref=f110e176]: 
+                  - generic "Workflows" [ref=f110e178]: 
+              - treeitem "Workflow Activities" [level=2] [ref=f110e183] [cursor=pointer]:
+                - generic [ref=f110e184]:
+                  - generic [ref=f110e185]: 
+                  - generic "Workflow Activities" [ref=f110e187]: 
+              - treeitem "Configurations" [level=2] [ref=f110e192] [cursor=pointer]:
+                - generic "Configurations" [ref=f110e196]: 
+      - main [ref=f110e209]:
+        - generic [ref=f110e219] [cursor=pointer]:
+          - tablist [ref=f110e220]:
+            - tab "WSO2 Integrator" [selected] [ref=f110e399]:
+              - toolbar "Tab actions" [ref=f110e227]:
+                - button "Close (⌘W)" [ref=f110e228]: 
+          - toolbar "Editor actions" [ref=f110e241]:
+            - button "Run Integration" [ref=f110e501]
+            - button "Debug Integration" [ref=f110e502]
+            - button "Show Source" [ref=f110e503]: 
+            - button "Split Editor Right (⌘\\) [⌥] Split Editor Down" [ref=f110e504]: 
+            - button "More Actions..." [ref=f110e507]: 
+    - status [ref=f110e353]:
+      - generic [ref=f110e354]:
+        - generic "remote" [ref=f110e355]:
+          - button "remote" [ref=f110e356] [cursor=pointer]:
+            - generic [ref=f110e357]: 
+        - generic "No Problems" [ref=f110e358]:
+          - button "No Problems" [ref=f110e359] [cursor=pointer]:
+            - generic [ref=f110e360]: 
+            - text: "0"
+            - generic [ref=f110e361]: 
+            - text: "0"
+        - generic "No Ports Forwarded" [ref=f110e362]:
+          - button "No Ports Forwarded" [ref=f110e363] [cursor=pointer]:
+            - generic [ref=f110e364]: 
+            - text: "0"
+      - generic [ref=f110e365]:
+        - generic "Notifications" [ref=f110e366]:
+          - button "Notifications" [ref=f110e367] [cursor=pointer]:
+            - generic [ref=f110e368]: 
+        - 'generic "Layout: U.S." [ref=f110e369]':
+          - 'button "Layout: U.S." [ref=f110e370] [cursor=pointer]'
+        - 'generic "server-environment ICP: Stopped, Integration Control Plane is stopped. Click to start." [ref=f110e371]':
+          - 'button "server-environment ICP: Stopped, Integration Control Plane is stopped. Click to start." [ref=f110e372] [cursor=pointer]':
+            - generic [ref=f110e373]: 
+            - text: "ICP: Stopped"
+        - generic "Ballerina 2201.13.4 (Swan Lake Update 13)" [ref=f110e374]:
+          - button "Ballerina 2201.13.4 (Swan Lake Update 13)" [ref=f110e375] [cursor=pointer]
+        - generic "Copilot status" [ref=f110e376]:
+          - button "Copilot status" [ref=f110e377] [cursor=pointer]:
+            - generic [ref=f110e378]: 
+  - generic [ref=f110e413]:
+    - alert [ref=f110e414]: collapsed
+    - alert
+  - iframe [active] [ref=f110e380]:
+    - document [ref=f112e1]:
+      - iframe [active] [ref=f112e2]:
+        - document [active] [ref=f113e1]:
+          - generic [ref=f113e2]:
+            - generic [ref=f113e2508]:
+              - generic [ref=f113e2509]:
+                - generic [ref=f113e2510] [cursor=pointer]: 
+                - generic [ref=f113e2513]:
+                  - generic "Artifacts" [ref=f113e2515] [cursor=pointer]
+                  - generic [ref=f113e2516] [cursor=pointer]: 
+                  - generic "Automation" [ref=f113e2519]
+              - generic [ref=f113e2520]:
+                - generic [ref=f113e2521]:
+                  - generic [ref=f113e2522] [cursor=pointer]: 
+                  - heading "Automation" [level=2] [ref=f113e2526]
+                - generic [ref=f113e2527]:
+                  - generic [ref=f113e2528]:
+                    - generic "Icon Button" [ref=f113e2530] [cursor=pointer]:
+                      - button "Icon Button" [ref=f113e2531]:
+                        - generic [ref=f113e2532]: 
+                    - generic "Icon Button" [ref=f113e2534]:
+                      - button "Icon Button" [disabled] [ref=f113e2535]:
+                        - generic [ref=f113e2536]: 
+                  - button " Configure" [ref=f113e2540] [cursor=pointer]:
+                    - generic [ref=f113e2541]:
+                      - generic:
+                        - generic [ref=f113e2542]: 
+                        - text: Configure
+              - generic [ref=f113e2544]:
+                - generic [ref=f113e2545]: Flow
+                - generic [ref=f113e2548]: Sequence
+              - generic [ref=f113e2552]:
+                - generic [ref=f113e2553]:
+                  - generic [ref=f113e2554] [cursor=pointer]: 
+                  - generic [ref=f113e2557]:
+                    - generic [ref=f113e2558] [cursor=pointer]: 
+                    - generic [ref=f113e2561] [cursor=pointer]: 
+                - generic [ref=f113e2565]:
+                  - generic:
+                    - generic [ref=f113e2609] [cursor=pointer]:
+                      - generic [ref=f113e2610]: 
+                      - generic [ref=f113e2615]:
+                        - generic [ref=f113e2616]: Error Handler
+                        - generic "Icon Button" [ref=f113e2618]:
+                          - button "Icon Button" [ref=f113e2619]
+                    - generic [ref=f113e2623]: Start
+                    - generic [ref=f113e2630]: Select node from node panel.
+              - generic [ref=f113e2639]:
+                - generic [ref=f113e2640]:
+                  - generic "Icon Button" [ref=f113e2642] [cursor=pointer]:
+                    - button "Icon Button" [ref=f113e2643]
+                  - generic "Text field" [ref=f113e2649]:
+                    - generic [ref=f113e2650]:
+                      - generic [ref=f113e2651]: 
+                      - textbox "Text field" [ref=f113e2655]:
+                        - /placeholder: Search
+                - generic [ref=f113e2656]:
+                  - generic [ref=f113e2658]:
+                    - generic [ref=f113e2660]:
+                      - generic [ref=f113e2661]: Connections
+                      - generic [ref=f113e2662]:
+                        - generic "Icon Button" [ref=f113e2665] [cursor=pointer]:
+                          - button "Icon Button" [ref=f113e2666]:
+                            - generic [ref=f113e2667]: 
+                        - generic "Icon Button" [ref=f113e2672] [cursor=pointer]:
+                          - button "Icon Button" [ref=f113e2673]:
+                            - generic [ref=f113e2674]: 
+                    - generic [ref=f113e2678]:
+                      - generic [ref=f113e2679] [cursor=pointer]:
+                        - generic [ref=f113e2682]: spotifyClient
+                        - generic [ref=f113e2683]: 
+                      - generic [ref=f113e2850]:
+                        - generic [ref=f113e2851] [cursor=pointer]: Get Album
+                        - generic [ref=f113e2859] [cursor=pointer]: List Album Tracks
+                        - generic [ref=f113e2867] [cursor=pointer]: Get Artist
+                        - generic [ref=f113e2875] [cursor=pointer]: List Artist Albums
+                        - generic [ref=f113e2883] [cursor=pointer]: Get Show
+                        - generic [ref=f113e2891] [cursor=pointer]: List Show Episodes
+                        - generic [ref=f113e2899] [cursor=pointer]: Get Episode
+                        - generic [ref=f113e2907] [cursor=pointer]: Get Audiobook
+                        - generic [ref=f113e2915] [cursor=pointer]: List Audiobook Chapters
+                        - generic [ref=f113e2923] [cursor=pointer]: List Saved Audiobooks
+                        - generic [ref=f113e2931] [cursor=pointer]: Get Chapter
+                        - generic [ref=f113e2939] [cursor=pointer]: Get Track
+                        - generic [ref=f113e2947] [cursor=pointer]: Search Items
+                        - generic [ref=f113e2955] [cursor=pointer]: Get Current User Profile
+                        - generic [ref=f113e2963] [cursor=pointer]: Get Playlist
+                        - generic [ref=f113e2971] [cursor=pointer]: Update Playlist Details
+                        - generic [ref=f113e2979] [cursor=pointer]: List Playlist Items
+                        - generic [ref=f113e2987] [cursor=pointer]: Update Playlist Items
+                        - generic [ref=f113e2995] [cursor=pointer]: Add Items To Playlist
+                        - generic [ref=f113e3003] [cursor=pointer]: Remove Playlist Items
+                        - generic [ref=f113e3011] [cursor=pointer]: List Current User Playlists
+                        - generic [ref=f113e3019] [cursor=pointer]: Create Playlist
+                        - generic [ref=f113e3027] [cursor=pointer]: Save Library Items
+                        - generic [ref=f113e3035] [cursor=pointer]: Remove Library Items
+                        - generic [ref=f113e3043] [cursor=pointer]: Check Saved Library Items
+                        - generic [ref=f113e3051] [cursor=pointer]: List Saved Albums
+                        - generic [ref=f113e3059] [cursor=pointer]: List Saved Tracks
+                        - generic [ref=f113e3067] [cursor=pointer]: List Saved Episodes
+                        - generic [ref=f113e3075] [cursor=pointer]: List Saved Shows
+                        - generic [ref=f113e3083] [cursor=pointer]: List Top Items
+                        - generic [ref=f113e3091] [cursor=pointer]: Get Playlist Cover Image
+                        - generic [ref=f113e3099] [cursor=pointer]: Upload Playlist Cover Image
+                        - generic [ref=f113e3107] [cursor=pointer]: List Followed Artists
+                        - generic [ref=f113e3115] [cursor=pointer]: Get Playback State
+                        - generic [ref=f113e3123] [cursor=pointer]: Transfer Playback
+                        - generic [ref=f113e3131] [cursor=pointer]: List Devices
+                        - generic [ref=f113e3139] [cursor=pointer]: Get Currently Playing
+                        - generic [ref=f113e3147] [cursor=pointer]: Start Playback
+                        - generic [ref=f113e3155] [cursor=pointer]: Pause Playback
+                        - generic [ref=f113e3163] [cursor=pointer]: Skip To Next
+                        - generic [ref=f113e3171] [cursor=pointer]: Skip To Previous
+                        - generic [ref=f113e3179] [cursor=pointer]: Seek To Position
+                        - generic [ref=f113e3187] [cursor=pointer]: Set Repeat Mode
+                        - generic [ref=f113e3195] [cursor=pointer]: Set Playback Volume
+                        - generic [ref=f113e3203] [cursor=pointer]: Set Shuffle
+                        - generic [ref=f113e3211] [cursor=pointer]: List Recently Played
+                        - generic [ref=f113e3219] [cursor=pointer]: Get Queue
+                        - generic [ref=f113e3227] [cursor=pointer]: Add To Queue
+                  - generic [ref=f113e2688]:
+                    - generic [ref=f113e2690] [cursor=pointer]:
+                      - generic [ref=f113e2691]: Statement
+                      - generic [ref=f113e2692]: 
+                    - generic [ref=f113e2697]:
+                      - generic "Declare Variable" [ref=f113e2704] [cursor=pointer]
+                      - generic [ref=f113e2705] [cursor=pointer]: Update Variable
+                      - generic [ref=f113e2712] [cursor=pointer]: Call Function
+                      - generic [ref=f113e2720] [cursor=pointer]:
+                        - generic [ref=f113e2721]: 
+                        - generic "Map Data" [ref=f113e2725]
+                  - generic [ref=f113e2727]:
+                    - generic [ref=f113e2729] [cursor=pointer]:
+                      - generic [ref=f113e2730]: Control
+                      - generic [ref=f113e2731]: 
+                    - generic [ref=f113e2736]:
+                      - generic [ref=f113e2737] [cursor=pointer]: If
+                      - generic [ref=f113e2745] [cursor=pointer]:
+                        - generic [ref=f113e2746]: 
+                        - generic [ref=f113e2750]: Match
+                      - generic [ref=f113e2752] [cursor=pointer]:
+                        - generic [ref=f113e2753]: 
+                        - generic [ref=f113e2757]: While
+                      - generic [ref=f113e2759] [cursor=pointer]:
+                        - generic [ref=f113e2760]: 
+                        - generic [ref=f113e2764]: Foreach
+                      - generic "Return" [ref=f113e2771] [cursor=pointer]
+                  - generic [ref=f113e2775] [cursor=pointer]:
+                    - generic [ref=f113e2776]: AI
+                    - generic [ref=f113e2777]: 
+                  - generic [ref=f113e2785] [cursor=pointer]:
+                    - generic [ref=f113e2786]: Error Handling
+                    - generic [ref=f113e2787]: 
+                  - generic [ref=f113e2795] [cursor=pointer]:
+                    - generic [ref=f113e2796]: Concurrency
+                    - generic [ref=f113e2797]: 
+                  - generic [ref=f113e2803]:
+                    - generic [ref=f113e2805] [cursor=pointer]:
+                      - generic [ref=f113e2806]: Logging
+                      - generic [ref=f113e2807]: 
+                    - generic [ref=f113e2812]:
+                      - generic [ref=f113e2813] [cursor=pointer]: Log Info
+                      - generic [ref=f113e2820] [cursor=pointer]: Log Error
+                      - generic [ref=f113e2827] [cursor=pointer]: Log Warn
+                      - generic [ref=f113e2834] [cursor=pointer]: Log Debug
+                  - generic [ref=f113e2842] [cursor=pointer]:
+                    - generic [ref=f113e2843]: Show More Functions
+                    - generic "Icon Button" [ref=f113e2845]:
+                      - button "Icon Button" [ref=f113e2846]:
+                        - generic [ref=f113e2847]: 
+            - button "Click to open the WSO2 Integrator Copilot mini chat, double-click for the chat panel, right-click to hide the orb" [ref=f113e2601]:
+              - generic [ref=f113e2602]: 

@@ -1,0 +1,296 @@
+- application [ref=f102e2]:
+  - generic [ref=f102e6]:
+    - generic [ref=f102e8]:
+      - toolbar [ref=f102e16]:
+        - button "Go Back (⌃-)" [disabled] [ref=f102e601]: 
+        - button "Go Forward (⌃⇧-)" [disabled] [ref=f102e602]: 
+        - listitem [ref=f102e603] [cursor=pointer]:
+          - toolbar [ref=f102e606]:
+            - button "graphhopper.directions_connector_sample" [ref=f102e607]:
+              - generic [ref=f102e608]: 
+        - listitem [ref=f102e610] [cursor=pointer]:
+          - generic [ref=f102e612]:
+            - button [ref=f102e613]:
+              - button "Toggle Chat" [ref=f102e614]: 
+            - button "More Actions" [ref=f102e618]: 
+      - toolbar "Title actions" [ref=f102e39]:
+        - button "Customize Layout..." [ref=f102e628] [cursor=pointer]: 
+        - button "Toggle Primary Side Bar (⌘B)" [pressed] [ref=f102e629] [cursor=pointer]: 
+        - button "Toggle Panel (⌘J)" [ref=f102e630] [cursor=pointer]: 
+        - button "Toggle Secondary Side Bar (⌥⌘B)" [ref=f102e631] [cursor=pointer]: 
+    - generic [ref=f102e49]:
+      - generic [ref=f102e51]:
+        - menubar [ref=f102e52]:
+          - menuitem "Application Menu" [ref=f102e53]:
+            - generic [ref=f102e54] [cursor=pointer]: 
+        - tablist "Active View Switcher" [ref=f102e57]:
+          - tab "Explorer (⇧⌘E)" [ref=f102e58] [cursor=pointer]:
+            - generic "Explorer (⇧⌘E)" [ref=f102e59]: 
+          - tab "Search (⇧⌘F)" [ref=f102e60] [cursor=pointer]:
+            - generic "Search (⇧⌘F)" [ref=f102e61]: 
+          - tab "Source Control (⌃⇧G)" [ref=f102e62] [cursor=pointer]:
+            - generic "Source Control (⌃⇧G)" [ref=f102e63]: 
+          - tab "Run and Debug (⇧⌘D)" [ref=f102e64] [cursor=pointer]:
+            - generic "Run and Debug (⇧⌘D)" [ref=f102e65]: 
+          - tab "Extensions (⇧⌘X)" [ref=f102e66] [cursor=pointer]:
+            - generic "Extensions (⇧⌘X)" [ref=f102e67]: 
+          - tab "Testing" [ref=f102e450] [cursor=pointer]:
+            - generic "Testing" [ref=f102e451]: 
+          - tab "WSO2 Integrator" [expanded] [selected] [ref=f102e391] [cursor=pointer]
+        - toolbar "Manage" [ref=f102e70]:
+          - button "Accounts" [ref=f102e71] [cursor=pointer]:
+            - generic "Accounts" [ref=f102e72]: 
+          - button "Manage" [ref=f102e73] [cursor=pointer]:
+            - generic "Manage" [ref=f102e74]: 
+      - generic [ref=f102e75]:
+        - generic [ref=f102e76]:
+          - 'heading "WSO2 Integrator: graphhopper.directions_connector_sample" [level=2] [ref=f102e452]'
+          - 'toolbar "WSO2 Integrator: graphhopper.directions_connector_sample actions" [ref=f102e453]':
+            - button "Convert to Project" [ref=f102e657] [cursor=pointer]: 
+            - button "Open Overview" [ref=f102e658] [cursor=pointer]
+            - button "Refresh" [ref=f102e659] [cursor=pointer]: 
+          - generic:
+            - generic:
+              - generic:
+                - toolbar
+        - generic [ref=f102e462]:
+          - text:   
+          - tree "graphhopper.directions_connector_sample" [ref=f102e466]:
+            - generic [ref=f102e467]:
+              - treeitem "GraphHopperDirectionsSample" [expanded] [level=1] [selected] [ref=f102e468] [cursor=pointer]:
+                - generic [ref=f102e469]:
+                  - generic [ref=f102e470]: 
+                  - generic "GraphHopperDirectionsSample" [ref=f102e472]:
+                    - generic [ref=f102e473]: 
+                    - toolbar [ref=f102e641]:
+                      - button "Force Update Artifacts" [ref=f102e660]: 
+                      - button "Show Visualizer" [ref=f102e661]
+              - treeitem "Entry Points" [expanded] [level=2] [ref=f102e477] [cursor=pointer]:
+                - generic [ref=f102e478]:
+                  - generic [ref=f102e479]: 
+                  - generic "Entry Points" [ref=f102e481]: 
+              - treeitem "Listeners" [expanded] [level=2] [ref=f102e486] [cursor=pointer]:
+                - generic [ref=f102e487]:
+                  - generic [ref=f102e488]: 
+                  - generic "Listeners" [ref=f102e490]
+              - treeitem "Connections" [level=2] [ref=f102e495] [cursor=pointer]:
+                - generic [ref=f102e496]:
+                  - generic [ref=f102e497]: 
+                  - generic "Connections" [ref=f102e499]:
+                    - toolbar [ref=f102e637]:
+                      - button "Add Connection" [ref=f102e662]: 
+              - treeitem "Agents" [expanded] [level=2] [ref=f102e504] [cursor=pointer]:
+                - generic [ref=f102e505]:
+                  - generic [ref=f102e506]: 
+                  - generic "Agents" [ref=f102e508]: 
+              - treeitem "Types" [expanded] [level=2] [ref=f102e513] [cursor=pointer]:
+                - generic [ref=f102e514]:
+                  - generic [ref=f102e515]: 
+                  - generic "Types" [ref=f102e517]: 
+              - treeitem "Functions" [expanded] [level=2] [ref=f102e522] [cursor=pointer]:
+                - generic [ref=f102e523]:
+                  - generic [ref=f102e524]: 
+                  - generic "Functions" [ref=f102e526]: 
+              - treeitem "Data Mappers" [expanded] [level=2] [ref=f102e531] [cursor=pointer]:
+                - generic [ref=f102e532]:
+                  - generic [ref=f102e533]: 
+                  - generic "Data Mappers" [ref=f102e535]: 
+              - treeitem "Workflows" [level=2] [ref=f102e540] [cursor=pointer]:
+                - generic [ref=f102e541]:
+                  - generic [ref=f102e542]: 
+                  - generic "Workflows" [ref=f102e544]: 
+              - treeitem "Workflow Activities" [level=2] [ref=f102e549] [cursor=pointer]:
+                - generic [ref=f102e550]:
+                  - generic [ref=f102e551]: 
+                  - generic "Workflow Activities" [ref=f102e553]: 
+              - treeitem "Configurations" [level=2] [ref=f102e558] [cursor=pointer]:
+                - generic "Configurations" [ref=f102e562]: 
+      - main [ref=f102e125]:
+        - generic [ref=f102e135] [cursor=pointer]:
+          - tablist [ref=f102e136]:
+            - tab "WSO2 Integrator" [selected] [ref=f102e619]:
+              - toolbar "Tab actions" [ref=f102e143]:
+                - button "Close (⌘W)" [ref=f102e144]: 
+          - toolbar "Editor actions" [ref=f102e148]:
+            - button "Open Copilot" [ref=f102e644]
+            - button "Run Integration" [ref=f102e645]
+            - button "Debug Integration" [ref=f102e646]
+            - button "Split Editor Right (⌘\\) [⌥] Split Editor Down" [ref=f102e647]: 
+            - button "More Actions..." [ref=f102e650]: 
+    - status [ref=f102e316]:
+      - generic [ref=f102e317]:
+        - generic "remote" [ref=f102e318]:
+          - button "remote" [ref=f102e319] [cursor=pointer]:
+            - generic [ref=f102e320]: 
+        - generic "No Problems" [ref=f102e324]:
+          - button "No Problems" [ref=f102e325] [cursor=pointer]:
+            - generic [ref=f102e326]: 
+            - text: "0"
+            - generic [ref=f102e327]: 
+            - text: "0"
+        - generic "No Ports Forwarded" [ref=f102e328]:
+          - button "No Ports Forwarded" [ref=f102e329] [cursor=pointer]:
+            - generic [ref=f102e330]: 
+            - text: "0"
+      - generic [ref=f102e331]:
+        - generic "Notifications" [ref=f102e332]:
+          - button "Notifications" [ref=f102e333] [cursor=pointer]:
+            - generic [ref=f102e595]: 
+        - 'generic "Layout: U.S." [ref=f102e335]':
+          - 'button "Layout: U.S." [ref=f102e336] [cursor=pointer]'
+        - 'generic "server-environment ICP: Stopped, Integration Control Plane is stopped. Click to start." [ref=f102e596]':
+          - 'button "server-environment ICP: Stopped, Integration Control Plane is stopped. Click to start." [ref=f102e597] [cursor=pointer]':
+            - generic [ref=f102e598]: 
+            - text: "ICP: Stopped"
+        - generic "Ballerina 2201.13.4 (Swan Lake Update 13)" [ref=f102e599]:
+          - button "Ballerina 2201.13.4 (Swan Lake Update 13)" [ref=f102e600] [cursor=pointer]
+        - generic "Copilot status" [ref=f102e337]:
+          - button "Copilot status" [ref=f102e338] [cursor=pointer]:
+            - generic [ref=f102e339]: 
+  - generic [ref=f102e633]:
+    - alert [ref=f102e634]: collapsed
+    - alert
+  - iframe [active] [ref=f102e431]:
+    - document [ref=f104e1]:
+      - iframe [active] [ref=f104e2]:
+        - document [ref=f105e1]:
+          - generic [ref=f105e12]:
+            - generic [ref=f105e568]:
+              - generic [ref=f105e569]:
+                - generic "Icon Button" [ref=f105e571] [cursor=pointer]:
+                  - button "Icon Button" [ref=f105e572]:
+                    - generic [ref=f105e573]: 
+                - generic [ref=f105e576]:
+                  - heading "Configure Graphhopper Directions" [level=2] [ref=f105e577]
+                  - paragraph [ref=f105e578]: Configure connection settings for this connector
+                - generic "Icon Button" [ref=f105e580] [cursor=pointer]:
+                  - button "Icon Button" [ref=f105e581]:
+                    - generic [ref=f105e582]: 
+              - generic [ref=f105e585]:
+                - generic [ref=f105e589]:
+                  - paragraph [ref=f105e590]: Graphhopper Directions
+                  - paragraph [ref=f105e592]:
+                    - link "GraphHopper Directions API" [ref=f105e593] [cursor=pointer]:
+                      - /url: https://docs.graphhopper.com/
+                    - text: provides route planning, turn-by-turn navigation, route optimization, isochrone calculation, geocoding, matrix calculation, map matching, location clustering and custom routing profiles for building location-aware applications.
+                - paragraph [ref=f105e595]: Standard
+              - generic [ref=f105e608]:
+                - generic [ref=f105e609]:
+                  - generic [ref=f105e610]:
+                    - generic [ref=f105e613]:
+                      - generic [ref=f105e614]:
+                        - generic [ref=f105e616]:
+                          - generic [ref=f105e617]: Api Key Config
+                          - text: "*"
+                          - generic "directions:ApiKeysConfig" [ref=f105e619]: ApiKeysConfig
+                        - generic [ref=f105e620]:
+                          - paragraph [ref=f105e623]: API keys for authorization .
+                          - generic [ref=f105e626]:
+                            - generic [ref=f105e627] [cursor=pointer]: Record
+                            - generic [ref=f105e628] [cursor=pointer]: Expression
+                      - textbox [ref=f105e640]:
+                        - /placeholder: "{'key: \"\"}"
+                        - text: "{'key: graphhopperDirectionsApiKey}"
+                    - generic [ref=f105e643]:
+                      - generic [ref=f105e644]:
+                        - generic [ref=f105e646]:
+                          - generic [ref=f105e647]: Config
+                          - text: "(Default: {})"
+                          - generic "directions:ConnectionConfig" [ref=f105e649]: ConnectionConfig
+                        - generic [ref=f105e650]:
+                          - paragraph [ref=f105e653]:
+                            - text: The configurations to be used when initializing the
+                            - code [ref=f105e654]: connector
+                            - text: .
+                          - generic [ref=f105e657]:
+                            - generic [ref=f105e658] [cursor=pointer]: Record
+                            - generic [ref=f105e659] [cursor=pointer]: Expression
+                      - textbox [ref=f105e671]:
+                        - /placeholder: "{}"
+                    - generic [ref=f105e1359]:
+                      - generic [ref=f105e1360]:
+                        - generic [ref=f105e1362]:
+                          - generic [ref=f105e1363]: Service Url
+                          - text: "(Default: \"https://graphhopper.com/api/1\")"
+                          - generic "string" [ref=f105e1365]
+                        - generic [ref=f105e1366]:
+                          - paragraph [ref=f105e1369]: URL of the target service .
+                          - generic [ref=f105e1372]:
+                            - generic [ref=f105e1373] [cursor=pointer]: Text
+                            - generic [ref=f105e1374] [cursor=pointer]: Expression
+                      - generic [ref=f105e1384]:
+                        - textbox [ref=f105e1388]
+                        - generic [ref=f105e1390]:
+                          - button "Open Helper Panel" [ref=f105e1624] [cursor=pointer]
+                          - button "Expand Editor" [ref=f105e1394] [cursor=pointer]
+                  - generic "Connection Name*Name of the connection" [ref=f105e713]:
+                    - generic [ref=f105e714] [cursor=pointer]:
+                      - generic:
+                        - generic [ref=f105e715]:
+                          - generic [ref=f105e716]: Connection Name
+                          - generic [ref=f105e717]: "*"
+                        - generic [ref=f105e718]: Name of the connection
+                    - textbox "Connection Name*Name of the connection" [ref=f105e720]: directionsClient
+                - button [ref=f105e1459] [cursor=pointer]
+            - generic [ref=f105e1506]:
+              - banner [ref=f105e1507]:
+                - heading "New Configurable" [level=2] [ref=f105e1508]
+                - generic [ref=f105e1509] [cursor=pointer]: 
+              - generic [ref=f105e1514]:
+                - paragraph [ref=f105e1518]: Create a configurable variable
+                - generic [ref=f105e1519]:
+                  - generic "Variable Name*Name of the variable" [ref=f105e1524]:
+                    - generic [ref=f105e1525] [cursor=pointer]:
+                      - generic:
+                        - generic [ref=f105e1526]:
+                          - generic [ref=f105e1527]: Variable Name
+                          - generic [ref=f105e1528]: "*"
+                        - generic [ref=f105e1529]: Name of the variable
+                    - textbox "Variable Name*Name of the variable" [ref=f105e1531]: graphhopperDirectionsServiceUrl
+                  - generic [ref=f105e1534]:
+                    - generic [ref=f105e1538]:
+                      - generic [ref=f105e1539]: Variable Type*
+                      - paragraph [ref=f105e1541]: Type of the variable
+                    - generic [ref=f105e1545]:
+                      - generic [ref=f105e1546]: 
+                      - textbox [ref=f105e1553]: string
+                  - generic [ref=f105e1556]:
+                    - generic [ref=f105e1557]:
+                      - generic [ref=f105e1558]: Default Value
+                      - paragraph [ref=f105e1565]: Default value of the variable.
+                    - generic [ref=f105e1575]:
+                      - textbox [active] [ref=f105e1579]
+                      - generic [ref=f105e1910]:
+                        - generic [ref=f105e1912] [cursor=pointer]:
+                          - generic [ref=f105e1915]:
+                            - generic [ref=f105e1916]: 
+                            - paragraph [ref=f105e1918]: Inputs
+                          - generic [ref=f105e1919]: 
+                        - generic [ref=f105e1923] [cursor=pointer]:
+                          - generic [ref=f105e1926]:
+                            - generic [ref=f105e1927]: 
+                            - paragraph [ref=f105e1929]: Variables
+                          - generic [ref=f105e1930]: 
+                        - generic [ref=f105e1934] [cursor=pointer]:
+                          - generic [ref=f105e1938]:
+                            - generic [ref=f105e1939]: 
+                            - paragraph [ref=f105e1941]: Configurables
+                          - generic [ref=f105e1942]: 
+                        - generic [ref=f105e1946] [cursor=pointer]:
+                          - generic [ref=f105e1949]:
+                            - generic [ref=f105e1950]: 
+                            - paragraph [ref=f105e1952]: Functions
+                          - generic [ref=f105e1953]: 
+                      - generic [ref=f105e1581]:
+                        - button "Close Helper Panel" [ref=f105e1956] [cursor=pointer]
+                        - button "Expand Editor" [ref=f105e1585] [cursor=pointer]
+                  - generic [ref=f105e1590]:
+                    - generic [ref=f105e1591]:
+                      - generic [ref=f105e1592]: Documentation
+                      - paragraph [ref=f105e1599]: Variable documentation in Markdown format.
+                    - generic [ref=f105e1606]:
+                      - textbox [ref=f105e1610]
+                      - generic [ref=f105e1612]:
+                        - button "Open Helper Panel" [ref=f105e1613] [cursor=pointer]
+                        - button "Expand Editor" [ref=f105e1616] [cursor=pointer]
+                - button [ref=f105e1622] [cursor=pointer]
