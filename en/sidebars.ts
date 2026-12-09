@@ -554,6 +554,16 @@ const sidebars: SidebarsConfig = {
         },
         {
           type: 'category',
+          label: 'eBay Negotiation',
+          link: { type: 'doc', id: 'catalog/ecommerce/ebay.negotiation/overview' },
+          items: [
+            'catalog/ecommerce/ebay.negotiation/setup-guide',
+            'catalog/ecommerce/ebay.negotiation/action-reference',
+            'catalog/ecommerce/ebay.negotiation/example',
+          ],
+        },
+        {
+          type: 'category',
           label: 'Elastic Cloud',
           link: { type: 'doc', id: 'catalog/cloud-infrastructure/elastic.elasticcloud/elastic-cloud-connector-overview' },
           items: [
