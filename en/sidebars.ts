@@ -16,7 +16,7 @@ const sidebars: SidebarsConfig = {
       type: 'category',
       label: 'Connector Catalog',
       className: 'catalog-pinned-row',
-      customProps: { badge: '237', collapseOwnPage: true },
+      customProps: { badge: '264', collapseOwnPage: true },
       collapsed: true,
       link: { type: 'doc', id: 'catalog/index' },
       items: [
@@ -73,6 +73,26 @@ const sidebars: SidebarsConfig = {
         },
         {
           type: 'category',
+          label: 'Amadeus Flight Offers Search',
+          link: { type: 'doc', id: 'catalog/ecommerce/amadeus.flightofferssearch/overview' },
+          items: [
+            'catalog/ecommerce/amadeus.flightofferssearch/setup-guide',
+            'catalog/ecommerce/amadeus.flightofferssearch/action-reference',
+            'catalog/ecommerce/amadeus.flightofferssearch/example',
+          ],
+        },
+        {
+          type: 'category',
+          label: 'Amadeus Flight Offers Price',
+          link: { type: 'doc', id: 'catalog/ecommerce/amadeus.flightoffersprice/overview' },
+          items: [
+            'catalog/ecommerce/amadeus.flightoffersprice/setup-guide',
+            'catalog/ecommerce/amadeus.flightoffersprice/action-reference',
+            'catalog/ecommerce/amadeus.flightoffersprice/example',
+          ],
+        },
+        {
+          type: 'category',
           label: 'AMP',
           link: { type: 'doc', id: 'catalog/developer-tools/amp/connector-overview' },
           items: [
@@ -92,12 +112,42 @@ const sidebars: SidebarsConfig = {
         },
         {
           type: 'category',
+          label: 'Apideck Accounting',
+          link: { type: 'doc', id: 'catalog/finance-accounting/apideck.accounting/overview' },
+          items: [
+            'catalog/finance-accounting/apideck.accounting/setup-guide',
+            'catalog/finance-accounting/apideck.accounting/action-reference',
+            'catalog/finance-accounting/apideck.accounting/example',
+          ],
+        },
+        {
+          type: 'category',
           label: 'Apple App Store',
           link: { type: 'doc', id: 'catalog/developer-tools/apple.appstore/overview' },
           items: [
             'catalog/developer-tools/apple.appstore/setup-guide',
             'catalog/developer-tools/apple.appstore/action-reference',
             'catalog/developer-tools/apple.appstore/example',
+          ],
+        },
+        {
+          type: 'category',
+          label: 'Reckon One',
+          link: { type: 'doc', id: 'catalog/finance-accounting/reckon.one/overview' },
+          items: [
+            'catalog/finance-accounting/reckon.one/setup-guide',
+            'catalog/finance-accounting/reckon.one/action-reference',
+            'catalog/finance-accounting/reckon.one/example',
+          ],
+        },
+        {
+          type: 'category',
+          label: 'Apideck Proxy',
+          link: { type: 'doc', id: 'catalog/developer-tools/apideck.proxy/overview' },
+          items: [
+            'catalog/developer-tools/apideck.proxy/setup-guide',
+            'catalog/developer-tools/apideck.proxy/action-reference',
+            'catalog/developer-tools/apideck.proxy/example',
           ],
         },
         {
@@ -425,12 +475,32 @@ const sidebars: SidebarsConfig = {
         },
         {
           type: 'category',
+          label: 'Commercetools Audit Log',
+          link: { type: 'doc', id: 'catalog/ecommerce/commercetools.auditlog/overview' },
+          items: [
+            'catalog/ecommerce/commercetools.auditlog/setup-guide',
+            'catalog/ecommerce/commercetools.auditlog/action-reference',
+            'catalog/ecommerce/commercetools.auditlog/example',
+          ],
+        },
+        {
+          type: 'category',
           label: 'Cloudmersive Security',
           link: { type: 'doc', id: 'catalog/security-identity/cloudmersive.security/overview' },
           items: [
             'catalog/security-identity/cloudmersive.security/setup-guide',
             'catalog/security-identity/cloudmersive.security/action-reference',
             'catalog/security-identity/cloudmersive.security/example',
+          ],
+        },
+        {
+          type: 'category',
+          label: 'Commercetools Customize Data',
+          link: { type: 'doc', id: 'catalog/ecommerce/commercetools.customizedata/overview' },
+          items: [
+            'catalog/ecommerce/commercetools.customizedata/setup-guide',
+            'catalog/ecommerce/commercetools.customizedata/action-reference',
+            'catalog/ecommerce/commercetools.customizedata/example',
           ],
         },
         {
@@ -451,6 +521,16 @@ const sidebars: SidebarsConfig = {
             'catalog/security-identity/cloudmersive.virusscan/setup-guide',
             'catalog/security-identity/cloudmersive.virusscan/action-reference',
             'catalog/security-identity/cloudmersive.virusscan/example',
+          ],
+        },
+        {
+          type: 'category',
+          label: 'Commercetools Pricing Discount',
+          link: { type: 'doc', id: 'catalog/ecommerce/commercetools.pricingdiscount/overview' },
+          items: [
+            'catalog/ecommerce/commercetools.pricingdiscount/setup-guide',
+            'catalog/ecommerce/commercetools.pricingdiscount/action-reference',
+            'catalog/ecommerce/commercetools.pricingdiscount/example',
           ],
         },
         {
@@ -514,6 +594,16 @@ const sidebars: SidebarsConfig = {
         },
         {
           type: 'category',
+          label: 'DocuSign eSignature',
+          link: { type: 'doc', id: 'catalog/productivity-collaboration/docusign.dsesign/overview' },
+          items: [
+            'catalog/productivity-collaboration/docusign.dsesign/setup-guide',
+            'catalog/productivity-collaboration/docusign.dsesign/action-reference',
+            'catalog/productivity-collaboration/docusign.dsesign/example',
+          ],
+        },
+        {
+          type: 'category',
           label: 'DocuSign Monitor',
           link: { type: 'doc', id: 'catalog/productivity-collaboration/docusign.monitor/overview' },
           items: [
@@ -534,12 +624,32 @@ const sidebars: SidebarsConfig = {
         },
         {
           type: 'category',
+          label: 'eBay Inventory',
+          link: { type: 'doc', id: 'catalog/ecommerce/ebay.inventory/overview' },
+          items: [
+            'catalog/ecommerce/ebay.inventory/setup-guide',
+            'catalog/ecommerce/ebay.inventory/action-reference',
+            'catalog/ecommerce/ebay.inventory/example',
+          ],
+        },
+        {
+          type: 'category',
           label: 'eBay Finances',
           link: { type: 'doc', id: 'catalog/finance-accounting/ebay.finances/overview' },
           items: [
             'catalog/finance-accounting/ebay.finances/setup-guide',
             'catalog/finance-accounting/ebay.finances/action-reference',
             'catalog/finance-accounting/ebay.finances/example',
+          ],
+        },
+        {
+          type: 'category',
+          label: 'eBay Account',
+          link: { type: 'doc', id: 'catalog/ecommerce/ebay.account/overview' },
+          items: [
+            'catalog/ecommerce/ebay.account/setup-guide',
+            'catalog/ecommerce/ebay.account/action-reference',
+            'catalog/ecommerce/ebay.account/example',
           ],
         },
         {
@@ -554,12 +664,41 @@ const sidebars: SidebarsConfig = {
         },
         {
           type: 'category',
+          label: 'eBay Logistics',
+          link: { type: 'doc', id: 'catalog/ecommerce/ebay.logistics/overview' },
+          items: [
+            'catalog/ecommerce/ebay.logistics/setup-guide',
+            'catalog/ecommerce/ebay.logistics/action-reference',
+            'catalog/ecommerce/ebay.logistics/example',
+          ],
+        },
+        { type: 'category',
+          label: 'eBay Browse',
+          link: { type: 'doc', id: 'catalog/ecommerce/ebay.browse/overview' },
+          items: [
+            'catalog/ecommerce/ebay.browse/setup-guide',
+            'catalog/ecommerce/ebay.browse/action-reference',
+            'catalog/ecommerce/ebay.browse/example',
+          ],
+        },
+        {
+          type: 'category',
           label: 'eBay Negotiation',
           link: { type: 'doc', id: 'catalog/ecommerce/ebay.negotiation/overview' },
           items: [
             'catalog/ecommerce/ebay.negotiation/setup-guide',
             'catalog/ecommerce/ebay.negotiation/action-reference',
             'catalog/ecommerce/ebay.negotiation/example',
+          ],
+        },
+        {
+          type: 'category',
+          label: 'eBay Listing',
+          link: { type: 'doc', id: 'catalog/ecommerce/ebay.listing/overview' },
+          items: [
+            'catalog/ecommerce/ebay.listing/setup-guide',
+            'catalog/ecommerce/ebay.listing/action-reference',
+            'catalog/ecommerce/ebay.listing/example',
           ],
         },
         {
@@ -1115,6 +1254,16 @@ const sidebars: SidebarsConfig = {
         },
         {
           type: 'category',
+          label: 'IBM Db2',
+          link: { type: 'doc', id: 'catalog/database/ibm.db2/connector-overview' },
+          items: [
+            'catalog/database/ibm.db2/setup-guide',
+            'catalog/database/ibm.db2/actions',
+            'catalog/database/ibm.db2/example',
+          ],
+        },
+        {
+          type: 'category',
           label: 'IBM MQ',
           link: { type: 'doc', id: 'catalog/messaging/ibm.ibmmq/ibm-mq-connector-overview' },
           items: [
@@ -1275,6 +1424,16 @@ const sidebars: SidebarsConfig = {
         },
         {
           type: 'category',
+          label: 'Microsoft OneNote',
+          link: { type: 'doc', id: 'catalog/productivity-collaboration/microsoft.onenote/overview' },
+          items: [
+            'catalog/productivity-collaboration/microsoft.onenote/setup-guide',
+            'catalog/productivity-collaboration/microsoft.onenote/action-reference',
+            'catalog/productivity-collaboration/microsoft.onenote/example',
+          ],
+        },
+        {
+          type: 'category',
           label: 'Microsoft Outlook Calendar',
           link: { type: 'doc', id: 'catalog/productivity-collaboration/microsoft.outlook.calendar/overview' },
           items: [
@@ -1398,6 +1557,16 @@ const sidebars: SidebarsConfig = {
         },
         {
           type: 'category',
+          label: '1Password',
+          link: { type: 'doc', id: 'catalog/security-identity/onepassword/overview' },
+          items: [
+            'catalog/security-identity/onepassword/setup-guide',
+            'catalog/security-identity/onepassword/action-reference',
+            'catalog/security-identity/onepassword/example',
+          ],
+        },
+        {
+          type: 'category',
 
           label: 'OpenAI',
           link: { type: 'doc', id: 'catalog/ai-ml/openai/connector-overview' },
@@ -1437,6 +1606,16 @@ const sidebars: SidebarsConfig = {
             'catalog/database/oracledb/actions',
             'catalog/database/oracledb/triggers',
             'catalog/database/oracledb/example',
+          ],
+        },
+        {
+          type: 'category',
+          label: 'PandaDoc',
+          link: { type: 'doc', id: 'catalog/productivity-collaboration/pandadoc/overview' },
+          items: [
+            'catalog/productivity-collaboration/pandadoc/setup-guide',
+            'catalog/productivity-collaboration/pandadoc/action-reference',
+            'catalog/productivity-collaboration/pandadoc/example',
           ],
         },
         {
@@ -2367,6 +2546,16 @@ const sidebars: SidebarsConfig = {
         },
         {
           type: 'category',
+          label: 'Shortcut',
+          link: { type: 'doc', id: 'catalog/productivity-collaboration/shortcut/overview' },
+          items: [
+            'catalog/productivity-collaboration/shortcut/setup-guide',
+            'catalog/productivity-collaboration/shortcut/action-reference',
+            'catalog/productivity-collaboration/shortcut/example',
+          ],
+        },
+        {
+          type: 'category',
           label: 'Slack',
           link: { type: 'doc', id: 'catalog/communication/slack/connector-overview' },
           items: [
@@ -2566,6 +2755,16 @@ const sidebars: SidebarsConfig = {
         },
         {
           type: 'category',
+          label: 'Weaviate',
+          link: { type: 'doc', id: 'catalog/ai-ml/weaviate/overview' },
+          items: [
+            'catalog/ai-ml/weaviate/setup-guide',
+            'catalog/ai-ml/weaviate/action-reference',
+            'catalog/ai-ml/weaviate/example',
+          ],
+        },
+        {
+          type: 'category',
           label: 'WSO2 APIM Catalog',
           link: { type: 'doc', id: 'catalog/developer-tools/wso2.apim.catalog/apim-catalog-connector-overview' },
           items: [
@@ -2634,6 +2833,16 @@ const sidebars: SidebarsConfig = {
             'catalog/finance-accounting/xero.appstore/setup-guide',
             'catalog/finance-accounting/xero.appstore/action-reference',
             'catalog/finance-accounting/xero.appstore/example',
+          ],
+        },
+        {
+          type: 'category',
+          label: 'Xero Assets',
+          link: { type: 'doc', id: 'catalog/finance-accounting/xero.assets/overview' },
+          items: [
+            'catalog/finance-accounting/xero.assets/setup-guide',
+            'catalog/finance-accounting/xero.assets/action-reference',
+            'catalog/finance-accounting/xero.assets/example',
           ],
         },
         {
