@@ -1,6 +1,6 @@
 ---
 sidebar_position: 10
-title: "Bridge Post-quantum cryptography (PQC) and Non-PQC Services"
+title: "Bridge Post-quantum cryptography (PQC) and Non-PQC with WSO2 Integrator"
 description: Use WSO2 Integrator to connect services that only support classical TLS with services that require post-quantum (PQC) TLS, using four bridge patterns and a local test setup.
 slug: /guides/how-to-guides/bridge-non-pqc-and-pqc-services
 card_icon: security
@@ -8,13 +8,13 @@ card_summary: Connect classical TLS and post-quantum TLS services through WSO2 I
 card_keywords: [pqc, post-quantum, tls, x25519mlkem768, ml-kem, hybrid key exchange, legacy, openssl, harvest now decrypt later]
 ---
 
-# Bridge Post-quantum cryptography (PQC) and Non-PQC Services with WSO2 Integrator
+# Bridge Post-quantum cryptography (PQC) and Non-PQC with WSO2 Integrator
 
 **Time:** 30 minutes | **What you'll build:** Four patterns of bridging between classical and post-quantum services, and testing them locally with OpenSSL.
 
 ## Introduction
 
-Large-scale quantum computers are expected to break the public-key algorithms that most systems use today, such as RSA and elliptic-curve cryptography. An attacker can record encrypted traffic now and decrypt it later when a quantum computer is available. This is known as a harvest-now, decrypt-later attack.
+Large-scale quantum computers are expected to break the public-key algorithms that most systems use today, such as RSA and elliptic-curve cryptography. An attacker can record encrypted traffic now and decrypt it later or forge signatures when such a cryptographically relevant quantum computer is available. This is known as a harvest-now, decrypt-later or trust now, forge later attack.
 
 Only a few organizations can upgrade every client and server at once to use post-quantum cryptography (PQC). A bridge lets the PQC-ready parts of a system use post-quantum protection now while legacy parts catch up. By deploying WSO2 Integrator closely with a non-PQC component, such as in proxy mode or as a sidecar, you effectively transform that non-PQC actor into a PQC-compliant actor.
 
