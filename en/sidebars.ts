@@ -63,6 +63,16 @@ const sidebars: SidebarsConfig = {
         },
         {
           type: 'category',
+          label: 'Amadeus Flight Create Orders',
+          link: { type: 'doc', id: 'catalog/ecommerce/amadeus.flightcreateorders/overview' },
+          items: [
+            'catalog/ecommerce/amadeus.flightcreateorders/setup-guide',
+            'catalog/ecommerce/amadeus.flightcreateorders/action-reference',
+            'catalog/ecommerce/amadeus.flightcreateorders/example',
+          ],
+        },
+        {
+          type: 'category',
           label: 'Amadeus Flight Offers Search',
           link: { type: 'doc', id: 'catalog/ecommerce/amadeus.flightofferssearch/overview' },
           items: [
@@ -92,12 +102,32 @@ const sidebars: SidebarsConfig = {
         },
         {
           type: 'category',
+          label: 'Apideck Lead',
+          link: { type: 'doc', id: 'catalog/crm-sales/apideck.lead/overview' },
+          items: [
+            'catalog/crm-sales/apideck.lead/setup-guide',
+            'catalog/crm-sales/apideck.lead/action-reference',
+            'catalog/crm-sales/apideck.lead/example',
+          ],
+        },
+        {
+          type: 'category',
           label: 'Apideck Accounting',
           link: { type: 'doc', id: 'catalog/finance-accounting/apideck.accounting/overview' },
           items: [
             'catalog/finance-accounting/apideck.accounting/setup-guide',
             'catalog/finance-accounting/apideck.accounting/action-reference',
             'catalog/finance-accounting/apideck.accounting/example',
+          ],
+        },
+        {
+          type: 'category',
+          label: 'Apple App Store',
+          link: { type: 'doc', id: 'catalog/developer-tools/apple.appstore/overview' },
+          items: [
+            'catalog/developer-tools/apple.appstore/setup-guide',
+            'catalog/developer-tools/apple.appstore/action-reference',
+            'catalog/developer-tools/apple.appstore/example',
           ],
         },
         {
@@ -149,6 +179,16 @@ const sidebars: SidebarsConfig = {
             'catalog/security-identity/authzen/setup-guide',
             'catalog/security-identity/authzen/actions',
             'catalog/security-identity/authzen/example',
+          ],
+        },
+        {
+          type: 'category',
+          label: 'Avaza',
+          link: { type: 'doc', id: 'catalog/productivity-collaboration/avaza/overview' },
+          items: [
+            'catalog/productivity-collaboration/avaza/setup-guide',
+            'catalog/productivity-collaboration/avaza/action-reference',
+            'catalog/productivity-collaboration/avaza/example',
           ],
         },
         {
@@ -377,6 +417,26 @@ const sidebars: SidebarsConfig = {
         },
         {
           type: 'category',
+          label: 'Bitly',
+          link: { type: 'doc', id: 'catalog/marketing-social/bitly/overview' },
+          items: [
+            'catalog/marketing-social/bitly/setup-guide',
+            'catalog/marketing-social/bitly/action-reference',
+            'catalog/marketing-social/bitly/example',
+          ],
+        },
+        {
+          type: 'category',
+          label: 'Botify',
+          link: { type: 'doc', id: 'catalog/marketing-social/botify/overview' },
+          items: [
+            'catalog/marketing-social/botify/setup-guide',
+            'catalog/marketing-social/botify/action-reference',
+            'catalog/marketing-social/botify/example',
+          ],
+        },
+        {
+          type: 'category',
           label: 'Box',
           link: { type: 'doc', id: 'catalog/storage-file/box/overview' },
           items: [
@@ -405,6 +465,16 @@ const sidebars: SidebarsConfig = {
         },
         {
           type: 'category',
+          label: 'Clever Data',
+          link: { type: 'doc', id: 'catalog/productivity-collaboration/clever.data/overview' },
+          items: [
+            'catalog/productivity-collaboration/clever.data/setup-guide',
+            'catalog/productivity-collaboration/clever.data/action-reference',
+            'catalog/productivity-collaboration/clever.data/example',
+          ],
+        },
+        {
+          type: 'category',
           label: 'Commercetools Audit Log',
           link: { type: 'doc', id: 'catalog/ecommerce/commercetools.auditlog/overview' },
           items: [
@@ -415,12 +485,42 @@ const sidebars: SidebarsConfig = {
         },
         {
           type: 'category',
+          label: 'Cloudmersive Security',
+          link: { type: 'doc', id: 'catalog/security-identity/cloudmersive.security/overview' },
+          items: [
+            'catalog/security-identity/cloudmersive.security/setup-guide',
+            'catalog/security-identity/cloudmersive.security/action-reference',
+            'catalog/security-identity/cloudmersive.security/example',
+          ],
+        },
+        {
+          type: 'category',
           label: 'Commercetools Customize Data',
           link: { type: 'doc', id: 'catalog/ecommerce/commercetools.customizedata/overview' },
           items: [
             'catalog/ecommerce/commercetools.customizedata/setup-guide',
             'catalog/ecommerce/commercetools.customizedata/action-reference',
             'catalog/ecommerce/commercetools.customizedata/example',
+          ],
+        },
+        {
+          type: 'category',
+          label: 'Cloudmersive Validate',
+          link: { type: 'doc', id: 'catalog/developer-tools/cloudmersive.validate/overview' },
+          items: [
+            'catalog/developer-tools/cloudmersive.validate/setup-guide',
+            'catalog/developer-tools/cloudmersive.validate/action-reference',
+            'catalog/developer-tools/cloudmersive.validate/example',
+          ],
+        },
+        {
+          type: 'category',
+          label: 'Cloudmersive Virus Scan',
+          link: { type: 'doc', id: 'catalog/security-identity/cloudmersive.virusscan/overview' },
+          items: [
+            'catalog/security-identity/cloudmersive.virusscan/setup-guide',
+            'catalog/security-identity/cloudmersive.virusscan/action-reference',
+            'catalog/security-identity/cloudmersive.virusscan/example',
           ],
         },
         {
@@ -514,6 +614,16 @@ const sidebars: SidebarsConfig = {
         },
         {
           type: 'category',
+          label: 'eBay Analytics',
+          link: { type: 'doc', id: 'catalog/ecommerce/ebay.analytics/overview' },
+          items: [
+            'catalog/ecommerce/ebay.analytics/setup-guide',
+            'catalog/ecommerce/ebay.analytics/action-reference',
+            'catalog/ecommerce/ebay.analytics/example',
+          ],
+        },
+        {
+          type: 'category',
           label: 'eBay Inventory',
           link: { type: 'doc', id: 'catalog/ecommerce/ebay.inventory/overview' },
           items: [
@@ -524,12 +634,32 @@ const sidebars: SidebarsConfig = {
         },
         {
           type: 'category',
+          label: 'eBay Finances',
+          link: { type: 'doc', id: 'catalog/finance-accounting/ebay.finances/overview' },
+          items: [
+            'catalog/finance-accounting/ebay.finances/setup-guide',
+            'catalog/finance-accounting/ebay.finances/action-reference',
+            'catalog/finance-accounting/ebay.finances/example',
+          ],
+        },
+        {
+          type: 'category',
           label: 'eBay Account',
           link: { type: 'doc', id: 'catalog/ecommerce/ebay.account/overview' },
           items: [
             'catalog/ecommerce/ebay.account/setup-guide',
             'catalog/ecommerce/ebay.account/action-reference',
             'catalog/ecommerce/ebay.account/example',
+          ],
+        },
+        {
+          type: 'category',
+          label: 'eBay Metadata',
+          link: { type: 'doc', id: 'catalog/ecommerce/ebay.metadata/overview' },
+          items: [
+            'catalog/ecommerce/ebay.metadata/setup-guide',
+            'catalog/ecommerce/ebay.metadata/action-reference',
+            'catalog/ecommerce/ebay.metadata/example',
           ],
         },
         {
@@ -549,6 +679,16 @@ const sidebars: SidebarsConfig = {
             'catalog/ecommerce/ebay.browse/setup-guide',
             'catalog/ecommerce/ebay.browse/action-reference',
             'catalog/ecommerce/ebay.browse/example',
+          ],
+        },
+        {
+          type: 'category',
+          label: 'eBay Negotiation',
+          link: { type: 'doc', id: 'catalog/ecommerce/ebay.negotiation/overview' },
+          items: [
+            'catalog/ecommerce/ebay.negotiation/setup-guide',
+            'catalog/ecommerce/ebay.negotiation/action-reference',
+            'catalog/ecommerce/ebay.negotiation/example',
           ],
         },
         {
@@ -672,6 +812,16 @@ const sidebars: SidebarsConfig = {
             'catalog/productivity-collaboration/googleapis.sheets/setup-guide',
             'catalog/productivity-collaboration/googleapis.sheets/actions',
             'catalog/productivity-collaboration/googleapis.sheets/example',
+          ],
+        },
+        {
+          type: 'category',
+          label: 'GraphHopper Directions',
+          link: { type: 'doc', id: 'catalog/developer-tools/graphhopper.directions/overview' },
+          items: [
+            'catalog/developer-tools/graphhopper.directions/setup-guide',
+            'catalog/developer-tools/graphhopper.directions/action-reference',
+            'catalog/developer-tools/graphhopper.directions/example',
           ],
         },
         {
@@ -1134,6 +1284,26 @@ const sidebars: SidebarsConfig = {
         },
         {
           type: 'category',
+          label: 'Interzoid Currency Rate',
+          link: { type: 'doc', id: 'catalog/finance-accounting/interzoid.currencyrate/overview' },
+          items: [
+            'catalog/finance-accounting/interzoid.currencyrate/setup-guide',
+            'catalog/finance-accounting/interzoid.currencyrate/action-reference',
+            'catalog/finance-accounting/interzoid.currencyrate/example',
+          ],
+        },
+        {
+          type: 'category',
+          label: 'Interzoid Weatherzip',
+          link: { type: 'doc', id: 'catalog/developer-tools/interzoid.weatherzip/overview' },
+          items: [
+            'catalog/developer-tools/interzoid.weatherzip/setup-guide',
+            'catalog/developer-tools/interzoid.weatherzip/action-reference',
+            'catalog/developer-tools/interzoid.weatherzip/example',
+          ],
+        },
+        {
+          type: 'category',
           label: 'Java JDBC',
           link: { type: 'doc', id: 'catalog/database/java.jdbc/java-jdbc-connector-overview' },
           items: [
@@ -1182,6 +1352,16 @@ const sidebars: SidebarsConfig = {
             'catalog/messaging/kafka/actions',
             'catalog/messaging/kafka/triggers',
             'catalog/messaging/kafka/example',
+          ],
+        },
+        {
+          type: 'category',
+          label: 'Karbon',
+          link: { type: 'doc', id: 'catalog/erp-business/karbon/overview' },
+          items: [
+            'catalog/erp-business/karbon/setup-guide',
+            'catalog/erp-business/karbon/action-reference',
+            'catalog/erp-business/karbon/example',
           ],
         },
         {
@@ -1589,6 +1769,16 @@ const sidebars: SidebarsConfig = {
             'catalog/marketing-social/rudderstack/setup-guide',
             'catalog/marketing-social/rudderstack/actions',
             'catalog/marketing-social/rudderstack/example',
+          ],
+        },
+        {
+          type: 'category',
+          label: 'Sakari Sms',
+          link: { type: 'doc', id: 'catalog/communication/sakari.sms/overview' },
+          items: [
+            'catalog/communication/sakari.sms/setup-guide',
+            'catalog/communication/sakari.sms/action-reference',
+            'catalog/communication/sakari.sms/example',
           ],
         },
         {
@@ -2335,6 +2525,16 @@ const sidebars: SidebarsConfig = {
         },
         {
           type: 'category',
+          label: 'Shipwire Receivings',
+          link: { type: 'doc', id: 'catalog/erp-business/shipwire.receivings/overview' },
+          items: [
+            'catalog/erp-business/shipwire.receivings/setup-guide',
+            'catalog/erp-business/shipwire.receivings/action-reference',
+            'catalog/erp-business/shipwire.receivings/example',
+          ],
+        },
+        {
+          type: 'category',
           label: 'Shopify Admin',
           link: { type: 'doc', id: 'catalog/ecommerce/shopify.admin/shopify-admin-connector-overview' },
           items: [
@@ -2431,12 +2631,32 @@ const sidebars: SidebarsConfig = {
         },
         {
           type: 'category',
+          label: 'Spotify',
+          link: { type: 'doc', id: 'catalog/productivity-collaboration/spotify/overview' },
+          items: [
+            'catalog/productivity-collaboration/spotify/setup-guide',
+            'catalog/productivity-collaboration/spotify/action-reference',
+            'catalog/productivity-collaboration/spotify/example',
+          ],
+        },
+        {
+          type: 'category',
           label: 'Square',
           link: { type: 'doc', id: 'catalog/finance-accounting/square/overview' },
           items: [
             'catalog/finance-accounting/square/setup-guide',
             'catalog/finance-accounting/square/action-reference',
             'catalog/finance-accounting/square/example',
+          ],
+        },
+        {
+          type: 'category',
+          label: 'Storecove',
+          link: { type: 'doc', id: 'catalog/finance-accounting/storecove/overview' },
+          items: [
+            'catalog/finance-accounting/storecove/setup-guide',
+            'catalog/finance-accounting/storecove/action-reference',
+            'catalog/finance-accounting/storecove/example',
           ],
         },
         {
@@ -2468,6 +2688,16 @@ const sidebars: SidebarsConfig = {
             'catalog/communication/telegram/actions',
             'catalog/communication/telegram/triggers',
             'catalog/communication/telegram/example',
+          ],
+        },
+        {
+          type: 'category',
+          label: 'The Movie DB',
+          link: { type: 'doc', id: 'catalog/marketing-social/themoviedb/overview' },
+          items: [
+            'catalog/marketing-social/themoviedb/setup-guide',
+            'catalog/marketing-social/themoviedb/action-reference',
+            'catalog/marketing-social/themoviedb/example',
           ],
         },
         {
@@ -2511,6 +2741,16 @@ const sidebars: SidebarsConfig = {
             'catalog/network-protocols/udp/action-reference',
             'catalog/network-protocols/udp/trigger-reference',
             'catalog/network-protocols/udp/example',
+          ],
+        },
+        {
+          type: 'category',
+          label: 'WebScraping AI',
+          link: { type: 'doc', id: 'catalog/developer-tools/webscraping.ai/overview' },
+          items: [
+            'catalog/developer-tools/webscraping.ai/setup-guide',
+            'catalog/developer-tools/webscraping.ai/action-reference',
+            'catalog/developer-tools/webscraping.ai/example',
           ],
         },
         {
