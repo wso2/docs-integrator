@@ -2,7 +2,7 @@
 connector: true
 connector_name: "ibm.db2"
 title: "IBM Db2"
-description: "Overview of the ballerinax/ibm.db2 connector for Choreo Integrator."
+description: "Overview of the Choreo Lab's ibm.db2 connector for Choreo Integrator."
 ---
 
 # Overview
@@ -40,7 +40,7 @@ See the **[Action Reference](actions.md)** for the full list of operations, para
 
 ## How to contribute
 
-As an open source project, WSO2 welcomes contributions from the community.
+As an open source project, Choreo Lab welcomes contributions from the community.
 
 To contribute to the code for this connector, please create a pull request in the following repository.
 
