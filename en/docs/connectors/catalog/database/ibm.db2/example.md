@@ -13,7 +13,7 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 
 ## What you'll build
 
-Build an IBM Db2 integration using the IBM Db2 connector in WSO2 Integrator's low-code canvas. The integration establishes a Db2 connection with configurable variables and executes a SQL INSERT statement to add a record to a database table.
+Build an IBM Db2 integration using the IBM Db2 connector in Choreo Integrator's low-code canvas. The integration establishes a Db2 connection with configurable variables and executes a SQL INSERT statement to add a record to a database table.
 
 **Operations used:**
 - **Execute**: Runs a SQL INSERT statement against the Db2 database and returns an execution result.
@@ -43,7 +43,7 @@ flowchart LR
 
 ## Setting up the IBM Db2 integration
 
-> **New to WSO2 Integrator?** Follow the [Create a New Integration](product://integrator/develop-and-test/create-workspace) guide to set up your integration first, then return here to add the connector.
+> **New to Choreo Integrator?** Follow the [Create a New Integration](product://integrator/develop-and-test/create-workspace) guide to set up your integration first, then return here to add the connector.
 
 ### Add the IBM JDBC driver
 
@@ -188,7 +188,7 @@ message="{\"affectedRowCount\":1,\"lastInsertId\":1}"
 
 ## Try it yourself
 
-Try this sample in WSO2 Integration Platform.
+Try this sample in Choreo Integration Platform.
 
 [![Deploy to Devant](https://openindevant.choreoapps.dev/images/DeployDevant-White.svg)](https://console.devant.dev/new?gh=wso2/integration-samples/tree/main/integrator-default-profile/connectors/ibm.db2_connector_sample)
 

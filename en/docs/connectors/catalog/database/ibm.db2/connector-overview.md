@@ -2,12 +2,12 @@
 connector: true
 connector_name: "ibm.db2"
 title: "IBM Db2"
-description: "Overview of the ballerinax/ibm.db2 connector for WSO2 Integrator."
+description: "Overview of the Choreo Lab's ibm.db2 connector for Choreo Integrator."
 ---
 
 # Overview
 
-IBM Db2 is a relational database management system used for transactional and analytical workloads on Linux, UNIX, Windows, z/OS and IBM i. The `ballerinax/ibm.db2` connector (v1.0.0) provides programmatic access to Db2 databases through SQL queries, parameterized statements, batch operations and stored procedure calls, enabling you to integrate Db2 data into your WSO2 Integrator integrations.
+IBM Db2 is a relational database management system used for transactional and analytical workloads on Linux, UNIX, Windows, z/OS and IBM i. The Choreo Lab's ibm.db2 connector (v1.0.0) provides programmatic access to Db2 databases through SQL queries, parameterized statements, batch operations and stored procedure calls, enabling you to integrate Db2 data into your Choreo Integrator integrations.
 
 ## Key features
 
@@ -40,7 +40,7 @@ See the **[Action Reference](actions.md)** for the full list of operations, para
 
 ## How to contribute
 
-As an open source project, WSO2 welcomes contributions from the community.
+As an open source project, Choreo Lab welcomes contributions from the community.
 
 To contribute to the code for this connector, please create a pull request in the following repository.
 
