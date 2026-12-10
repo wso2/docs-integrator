@@ -170,20 +170,20 @@ The voice listener only accepts calls once it's deployed. Select the **VoiceAgen
     }}
 />
 
-Select **Deploy** at the top right. The **Deploy** panel lists the deployment targets (**Choreo Agent Manager**, **Choreo Cloud**, **Docker Image**, and **Virtual Machine**) and the **Management** options (**Agent Manager Observability** and **Integration Control Plane**).
+Select **Deploy** at the top right. The **Deploy** panel lists the deployment targets (**Choreo Cloud**, **Self-Hosted Agent Manager**, **Docker Image**, and **Virtual Machine**) and the **Management** options (**Agent Manager Observability** and **Integration Control Plane**).
 
 <ThemedImage
-    alt="Deploy panel next to the overview canvas, with Choreo Agent Manager expanded, listing Choreo Agent Manager, Choreo Cloud, Docker Image, and Virtual Machine under Deploy, and Agent Manager Observability and Integration Control Plane under Management."
+    alt="Deploy panel next to the overview canvas, with Self-Hosted Agent Manager expanded, listing Choreo Cloud, Self-Hosted Agent Manager, Docker Image, and Virtual Machine under Deploy, and Agent Manager Observability and Integration Control Plane under Management."
     sources={{
         light: useBaseUrl('/img/genai/develop/voice-chat-v1.0/09-deploy-panel-v1.0.png'),
         dark: useBaseUrl('/img/genai/develop/voice-chat-v1.0/09-deploy-panel-v1.0.png'),
     }}
 />
 
-Expand **Choreo Cloud** and select **Deploy to Choreo Cloud**. Pick the organization and project, and connect a Git remote if the project doesn't have one yet. See [Deploy to Choreo Cloud from Choreo Integrator](product://integrator/deploy-and-run/deploy-to-choreo-cloud/push-from-ide) for the full walkthrough.
+Expand **Choreo Cloud**. If you aren't signed in, select **Sign In to Choreo Cloud** first. Then select **Deploy to Choreo Cloud**. Pick the organization and project, and connect a Git remote if the project doesn't have one yet. See [Deploy to Choreo Cloud from Choreo Integrator](product://integrator/deploy-and-run/deploy-to-choreo-cloud/push-from-ide) for the full walkthrough.
 
 <ThemedImage
-    alt="Deploy panel with Choreo Cloud expanded, describing it as a fully managed platform, with a Deploy to Choreo Cloud button."
+    alt="Deploy panel with Choreo Cloud expanded, describing it as a fully managed platform, with a Sign In to Choreo Cloud button."
     sources={{
         light: useBaseUrl('/img/genai/develop/voice-chat-v1.0/10-deploy-to-choreo-cloud-v1.0.png'),
         dark: useBaseUrl('/img/genai/develop/voice-chat-v1.0/10-deploy-to-choreo-cloud-v1.0.png'),
