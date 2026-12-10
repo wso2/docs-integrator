@@ -28,15 +28,15 @@ Each `Retrieve` result has the matched chunk and a `similarityScore`.
 
 ## Where to find knowledge bases
 
-You add a knowledge base from an agent. Click **+** on the **AI Agent** node to open the **Add Tool** panel, then select **Knowledge Base**. The agent gets a **Retrieve** tool for the knowledge base you pick or create. See [Tools](../agents/tools.md).
+You add a knowledge base from an agent. Click **+** on the **AI Agent** node to open the **Add Tool** panel, then select **Use Knowledge Base**. The agent gets a **Retrieve** tool for the knowledge base you pick or create. See [Tools](../agents/tools.md).
 
-The following animation shows how to open the **Add Tool** panel from an agent:
+The following image shows the **Add Tool** panel opened from an agent:
 
 <ThemedImage
-    alt="Opening the Add Tool panel from an AI Agent node and selecting Knowledge Base."
+    alt="Add Tool panel opened from an AI Agent node, with Add Tool and Use Knowledge Base highlighted."
     sources={{
-        light: useBaseUrl('/img/genai/develop/components-v5.1/knowledge-bases/01-panel-empty-v1.0.gif'),
-        dark: useBaseUrl('/img/genai/develop/components-v5.1/knowledge-bases/01-panel-empty-v1.0.gif'),
+        light: useBaseUrl('/img/genai/develop/components-v5.1/knowledge-bases/01-panel-empty-v1.0.png'),
+        dark: useBaseUrl('/img/genai/develop/components-v5.1/knowledge-bases/01-panel-empty-v1.0.png'),
     }}
 />
 
