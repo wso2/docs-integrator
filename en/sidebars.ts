@@ -132,6 +132,106 @@ const sidebars: SidebarsConfig = {
         },
         {
           type: 'category',
+          label: 'Bintable',
+          link: { type: 'doc', id: 'catalog/finance-accounting/bintable/overview' },
+          items: [
+            'catalog/finance-accounting/bintable/setup-guide',
+            'catalog/finance-accounting/bintable/action-reference',
+            'catalog/finance-accounting/bintable/example',
+          ],
+        },
+        {
+          type: 'category',
+          label: 'Cloudmersive Barcode',
+          link: { type: 'doc', id: 'catalog/developer-tools/cloudmersive.barcode/overview' },
+          items: [
+            'catalog/developer-tools/cloudmersive.barcode/setup-guide',
+            'catalog/developer-tools/cloudmersive.barcode/action-reference',
+            'catalog/developer-tools/cloudmersive.barcode/example',
+          ],
+        },
+        {
+          type: 'category',
+          label: 'Cloudmersive Currency',
+          link: { type: 'doc', id: 'catalog/finance-accounting/cloudmersive.currency/overview' },
+          items: [
+            'catalog/finance-accounting/cloudmersive.currency/setup-guide',
+            'catalog/finance-accounting/cloudmersive.currency/action-reference',
+            'catalog/finance-accounting/cloudmersive.currency/example',
+          ],
+        },
+        {
+          type: 'category',
+          label: 'Ebay Recommendation',
+          link: { type: 'doc', id: 'catalog/ecommerce/ebay.recommendation/overview' },
+          items: [
+            'catalog/ecommerce/ebay.recommendation/setup-guide',
+            'catalog/ecommerce/ebay.recommendation/action-reference',
+            'catalog/ecommerce/ebay.recommendation/example',
+          ],
+        },
+        {
+          type: 'category',
+          label: 'Flatapi',
+          link: { type: 'doc', id: 'catalog/productivity-collaboration/flatapi/overview' },
+          items: [
+            'catalog/productivity-collaboration/flatapi/setup-guide',
+            'catalog/productivity-collaboration/flatapi/action-reference',
+            'catalog/productivity-collaboration/flatapi/example',
+          ],
+        },
+        {
+          type: 'category',
+          label: 'Interzoid Email Info',
+          link: { type: 'doc', id: 'catalog/marketing-social/interzoid.emailinfo/overview' },
+          items: [
+            'catalog/marketing-social/interzoid.emailinfo/setup-guide',
+            'catalog/marketing-social/interzoid.emailinfo/action-reference',
+            'catalog/marketing-social/interzoid.emailinfo/example',
+          ],
+        },
+        {
+          type: 'category',
+          label: 'Interzoid Global Number Info',
+          link: { type: 'doc', id: 'catalog/communication/interzoid.globalnumberinfo/overview' },
+          items: [
+            'catalog/communication/interzoid.globalnumberinfo/setup-guide',
+            'catalog/communication/interzoid.globalnumberinfo/action-reference',
+            'catalog/communication/interzoid.globalnumberinfo/example',
+          ],
+        },
+        {
+          type: 'category',
+          label: 'Interzoid Statedata',
+          link: { type: 'doc', id: 'catalog/crm-sales/interzoid.statedata/overview' },
+          items: [
+            'catalog/crm-sales/interzoid.statedata/setup-guide',
+            'catalog/crm-sales/interzoid.statedata/action-reference',
+            'catalog/crm-sales/interzoid.statedata/example',
+          ],
+        },
+        {
+          type: 'category',
+          label: 'Listen Notes',
+          link: { type: 'doc', id: 'catalog/communication/listennotes/overview' },
+          items: [
+            'catalog/communication/listennotes/setup-guide',
+            'catalog/communication/listennotes/action-reference',
+            'catalog/communication/listennotes/example',
+          ],
+        },
+        {
+          type: 'category',
+          label: 'Pocketsmith',
+          link: { type: 'doc', id: 'catalog/finance-accounting/pocketsmith/overview' },
+          items: [
+            'catalog/finance-accounting/pocketsmith/setup-guide',
+            'catalog/finance-accounting/pocketsmith/action-reference',
+            'catalog/finance-accounting/pocketsmith/example',
+          ],
+        },
+        {
+          type: 'category',
           label: 'Reckon One',
           link: { type: 'doc', id: 'catalog/finance-accounting/reckon.one/overview' },
           items: [
@@ -1773,6 +1873,16 @@ const sidebars: SidebarsConfig = {
         },
         {
           type: 'category',
+          label: 'Runzero',
+          link: { type: 'doc', id: 'catalog/security-identity/runzero/overview' },
+          items: [
+            'catalog/security-identity/runzero/setup-guide',
+            'catalog/security-identity/runzero/action-reference',
+            'catalog/security-identity/runzero/example',
+          ],
+        },
+        {
+          type: 'category',
           label: 'Sakari Sms',
           link: { type: 'doc', id: 'catalog/communication/sakari.sms/overview' },
           items: [
@@ -2631,6 +2741,16 @@ const sidebars: SidebarsConfig = {
         },
         {
           type: 'category',
+          label: 'Soundcloud',
+          link: { type: 'doc', id: 'catalog/marketing-social/soundcloud/overview' },
+          items: [
+            'catalog/marketing-social/soundcloud/setup-guide',
+            'catalog/marketing-social/soundcloud/action-reference',
+            'catalog/marketing-social/soundcloud/example',
+          ],
+        },
+        {
+          type: 'category',
           label: 'Spotify',
           link: { type: 'doc', id: 'catalog/productivity-collaboration/spotify/overview' },
           items: [
@@ -2883,6 +3003,16 @@ const sidebars: SidebarsConfig = {
             'catalog/finance-accounting/xero.finance/setup-guide',
             'catalog/finance-accounting/xero.finance/action-reference',
             'catalog/finance-accounting/xero.finance/example',
+          ],
+        },
+        {
+          type: 'category',
+          label: 'Ynab',
+          link: { type: 'doc', id: 'catalog/finance-accounting/ynab/overview' },
+          items: [
+            'catalog/finance-accounting/ynab/setup-guide',
+            'catalog/finance-accounting/ynab/action-reference',
+            'catalog/finance-accounting/ynab/example',
           ],
         },
         {
