@@ -78,7 +78,7 @@ When the integration is built, a warning that `jcc` conflicts with `lz4-java` ca
 
 ## Configure SSL/TLS (optional)
 
-To encrypt connections between your WSO2 Integrator runtime and Db2:
+To encrypt connections between your Choreo Integrator runtime and Db2:
 
 1. Enable TLS on the Db2 server and note the TLS port. See the TLS configuration topics in the [IBM Db2 documentation](https://www.ibm.com/docs/en/db2/12.1.x).
 2. Export the certificate of the certificate authority that signed the server certificate, and import it into a trust store:
