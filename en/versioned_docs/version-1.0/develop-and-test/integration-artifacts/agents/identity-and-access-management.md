@@ -95,7 +95,7 @@ If you plan to use [Choreo IAM](https://wso2.com/asgardeo/docs/get-started/creat
 
 3. In the same form, go to **Tools to Include** and select **Selected**.
 
-4. Navigate to **Available Tools**, select the required tools, and click on the **Secure Access (Shield)** icon of the specific tool and add the scopes.
+4. Navigate to **Available Tools** and select the required tools.
 
 <ThemedImage
     alt="Add scopes"

@@ -112,15 +112,37 @@ A logpoint prints a message to the **Debug Console** without pausing execution. 
 
 Click **Debug** on the [editor toolbar](../../editor/editor-window.md#editor-toolbar), or open the **Run and Debug** view from the [activity bar](../../editor/editor-window.md#activity-bar) and select **Ballerina Debug**. Either path works for most integrations.
 
-<ThemedImage
-    alt="Debug session paused at a breakpoint"
-    sources={{
-        light: useBaseUrl('/img/develop/troubleshooting/editor-debugging/debug-session.gif'),
-        dark: useBaseUrl('/img/develop/troubleshooting/editor-debugging/debug-session.gif'),
-    }}
-/>
+The following steps show a debug session for an HTTP service resource:
 
-Execution pauses at the first breakpoint it hits. Output streams to the **Debug Console**.
+1. Start the debug session. The integration builds and starts, and the **Debug Console** shows **Running executable**. When Choreo Agent Builder asks whether to test the service with the Try It client, select **Test**.
+
+    <ThemedImage
+        alt="The POST scores resource flow with breakpoints on the first two Declare Variable nodes, Debug highlighted on the editor toolbar, Running executable in the Debug Console, and the prompt asking to test the service with the Try It client highlighted."
+        sources={{
+            light: useBaseUrl('/img/develop/troubleshooting/editor-debugging/debug-session-01-start.png'),
+            dark: useBaseUrl('/img/develop/troubleshooting/editor-debugging/debug-session-01-start.png'),
+        }}
+    />
+
+2. In the **TryIt.hurl** file that opens, edit the request payload, then select the run icon next to the request.
+
+    <ThemedImage
+        alt="The TryIt.hurl file next to the resource flow, with the edited JSON payload for POST /scores and the run icon highlighted."
+        sources={{
+            light: useBaseUrl('/img/develop/troubleshooting/editor-debugging/debug-session-02-send-request.png'),
+            dark: useBaseUrl('/img/develop/troubleshooting/editor-debugging/debug-session-02-send-request.png'),
+        }}
+    />
+
+3. Execution pauses at the first breakpoint it hits. The paused node is highlighted in the flow, and the matching line is highlighted in the code. Output streams to the **Debug Console**.
+
+    <ThemedImage
+        alt="Debug session paused at a breakpoint, with the first Declare Variable node highlighted in the flow and line 12 highlighted in main.bal."
+        sources={{
+            light: useBaseUrl('/img/develop/troubleshooting/editor-debugging/debug-session-03-paused.png'),
+            dark: useBaseUrl('/img/develop/troubleshooting/editor-debugging/debug-session-03-paused.png'),
+        }}
+    />
 
 ## Stepping through code
 

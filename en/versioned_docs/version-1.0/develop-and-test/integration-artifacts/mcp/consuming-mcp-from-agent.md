@@ -22,7 +22,7 @@ An [AI agent](../agents/agents.md) in Choreo Agent Builder can use any MCP serve
 On the agent canvas, select **Add Tool** at the bottom-right corner of the **AI Agent** node, then select **Use MCP Server**. In the **Add Tool - Use MCP Server** panel, select **Connect Manually** to enter a server URL. To use an MCP server that your organization added to Choreo Agent Manager, select **Choreo Agent Manager** instead. The manual connection form opens:
 
 <ThemedImage
-    alt="The agent canvas with the Add Tool - Use MCP Server panel open, showing Server Url (http://localhost:8080/mcp), a Requires Authentication checkbox, Tools to Include set to Selected, the Available Tools list (3 of 3 selected: getTextStatistics, getReadabilityScore, and analyzeStructure, each with a Read more link) with a Deselect All button, a collapsed Advanced Configurations section, and Result (default aiMcpbasetoolkit)."
+    alt="The agent canvas with the Add Tool - Use MCP Server panel open, showing ServerUrl (http://localhost:8080/mcp), a Requires Authentication checkbox, Tools to Include set to Selected, the Available Tools list (3 of 3 selected: analyzeStructure, getReadabilityScore, and getTextStatistics, each with a Read more link) with a Deselect All button, a collapsed Advanced Configurations section, and Result (default blogToolsMcpServer)."
     sources={{
         light: useBaseUrl('/img/genai/develop/agents-v5.1/consuming-mcp-from-agent/01-add-mcp-server-v1.0.png'),
         dark: useBaseUrl('/img/genai/develop/agents-v5.1/consuming-mcp-from-agent/01-add-mcp-server-v1.0.png'),
@@ -31,7 +31,7 @@ On the agent canvas, select **Add Tool** at the bottom-right corner of the **AI 
 
 | Field | What it does |
 |---|---|
-| **Server Url** | The MCP endpoint, for example `http://localhost:8080/mcp`. |
+| **ServerUrl** | The MCP endpoint, for example `http://localhost:8080/mcp`. |
 | **Requires Authentication** | Select this if the server requires authentication. The panel then shows the authentication fields. |
 | **Tools to Include** | `All` to expose every tool the server advertises, or `Selected` to expose only some. |
 | **Available Tools** (shown when **Selected**) | Lists every tool the server advertises, with its description and a **Read more** link. Select the tools the agent can use. **Select All** and **Deselect All** change every tool at once. |
@@ -40,7 +40,7 @@ On the agent canvas, select **Add Tool** at the bottom-right corner of the **AI 
 | **Advanced Configurations** > **HTTP1 / HTTP2 Settings** | Protocol tuning such as keep-alive, header sizes, and frame sizes. |
 | **Advanced Configurations** > **Timeout** | Per-call timeout. Defaults to 30 seconds. Increase it for slow tools. |
 | **Advanced Configurations** > **Forwarded** | Whether to add `Forwarded` or `X-Forwarded-For` headers when the agent runs behind a proxy. |
-| **Result** | The variable name for the generated toolkit instance (for example, `aiMcpbasetoolkit`). |
+| **Result** | The variable name for the generated toolkit instance (for example, `blogToolsMcpServer`). |
 
 After you select **Save**, the toolkit appears on the canvas, connected to the **AI Agent** node by a dashed line. The agent's LLM sees the selected MCP tools the same way it sees any other tool.
 
@@ -111,7 +111,7 @@ When an MCP server exposes many tools, include only the ones the agent needs.
 In the **Edit MCP Server** panel, set **Tools to Include** to **Selected** and select the tools the agent can use. The panel queries the server and lists every tool it advertises under **Available Tools**, with a **Select All** / **Deselect All** shortcut and a running count (for example, "1 of 3 selected").
 
 <ThemedImage
-    alt="The Edit MCP Server panel with Tools to Include set to Selected, showing the Available Tools list (1 of 3 selected) with getTextStatistics checked and getReadabilityScore and analyzeStructure unchecked, each with a Read more link. On the canvas, aiMcpbasetoolkit connects to the AI Agent node with a dashed line."
+    alt="The Edit MCP Server panel with Tools to Include set to Selected, showing the Available Tools list (1 of 3 selected) with analyzeStructure and getReadabilityScore unchecked and getTextStatistics checked. On the canvas, the Blog Tools MCP Server node connects to the AI Agent node with a dashed line."
     sources={{
         light: useBaseUrl('/img/genai/develop/agents-v5.1/consuming-mcp-from-agent/02-mcp-filter-tools-v1.0.png'),
         dark: useBaseUrl('/img/genai/develop/agents-v5.1/consuming-mcp-from-agent/02-mcp-filter-tools-v1.0.png'),
