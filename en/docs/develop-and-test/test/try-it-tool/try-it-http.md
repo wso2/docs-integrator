@@ -23,34 +23,36 @@ Access the Try-It tool from any of the following entry points:
 
 ## Try it with the UI
 
+The examples on this page use an expense validation service, an agentic integration where an HTTP service passes each expense to an AI agent that checks it against company policy and returns a decision.
+
 The UI Try-It tool opens a **TryIt.hurl** file that lists all resources defined in your service. Each resource appears under a heading showing its HTTP method and path, with a request you can edit before sending.
 
 1. In the Service Designer, select the dropdown arrow next to the **Configure** button in the service header toolbar, then select **Try It**.
 2. If the service isn't running, Choreo Agent Builder asks whether to run the integration. Select **Run Integration**. The service starts in the terminal.
 
     <ThemedImage
-        alt="The Service Designer for HTTP Service - /bookstore with Try It highlighted in the header toolbar, and the prompt asking to run the integration with Run Integration highlighted."
+        alt="The Service Designer for HTTP Service - /expenses with Try It highlighted in the header toolbar, and the prompt asking to run the integration with Run Integration highlighted."
         sources={{
             light: useBaseUrl('/img/develop/test/try-it/http-try-it-01-run-integration.png'),
             dark: useBaseUrl('/img/develop/test/try-it/http-try-it-01-run-integration.png'),
         }}
     />
 
-3. The **TryIt.hurl** file opens beside the Service Designer, with one request for each resource, for example `GET /books` and `POST /books`.
+3. The **TryIt.hurl** file opens beside the Service Designer, with one request for each resource, for example `POST /{employeeId}/validate`.
 
     <ThemedImage
-        alt="The TryIt.hurl file open beside the Service Designer, highlighted, listing requests for GET /books, POST /books, GET /books/{bookId}, and PUT /books/{bookId}, with the service running in the terminal below."
+        alt="The TryIt.hurl file open beside the Service Designer, highlighted, showing the POST /{employeeId}/validate request with its employeeId path parameter, X-Department header, and a sample JSON body, with the service running in the terminal below."
         sources={{
             light: useBaseUrl('/img/develop/test/try-it/http-try-it-02-tryit-file.png'),
             dark: useBaseUrl('/img/develop/test/try-it/http-try-it-02-tryit-file.png'),
         }}
     />
 
-4. Edit the request if needed, for example to set a path parameter.
+4. Edit the request if needed, for example to set a path parameter, a header value, or the request body.
 5. Select the run icon to the left of the request.
 
     <ThemedImage
-        alt="The TryIt.hurl file with the run icon to the left of the GET /books request highlighted."
+        alt="The TryIt.hurl file with the POST /expenses/EMP-1084/validate request filled in with an X-Department header and an expense JSON body, and the run icon to the left of the request highlighted."
         sources={{
             light: useBaseUrl('/img/develop/test/try-it/http-try-it-03-run-request.png'),
             dark: useBaseUrl('/img/develop/test/try-it/http-try-it-03-run-request.png'),
@@ -60,7 +62,7 @@ The UI Try-It tool opens a **TryIt.hurl** file that lists all resources defined 
 6. The response appears under the request, with the status code (for example, `200 OK`), the response body, and the time the request took.
 
     <ThemedImage
-        alt="The GET /books request in the TryIt.hurl file with its response highlighted: Status 200 OK, a JSON array of five books, and Request (71ms)."
+        alt="The POST request in the TryIt.hurl file with its response highlighted: Status 200 OK, a JSON body with the decision APPROVED, a risk score of 0.1, the policy code POL-TRV-01, and a reason, and Request (4684ms)."
         sources={{
             light: useBaseUrl('/img/develop/test/try-it/http-try-it-04-response.png'),
             dark: useBaseUrl('/img/develop/test/try-it/http-try-it-04-response.png'),
@@ -90,7 +92,7 @@ Select the run icon next to the endpoint to dispatch the request.
 Choreo Agent Builder Copilot can test your HTTP service for you. Open the Copilot panel and describe the endpoint you want to test in natural language. For example, tell Copilot which method you want to try and it compiles the service, sends the request, and presents the response directly in the chat.
 
 <ThemedImage
-    alt="Copilot testing a bookstore GET endpoint and displaying results in the chat"
+    alt="Copilot testing the POST /expenses/{employeeId}/validate endpoint beside the project overview, showing one HTTP request with a 200 response, the request and response bodies, and a summary of the agent's APPROVED decision."
     sources={{
         light: useBaseUrl('/img/develop/test/try-it/http-ai-try-it.png'),
         dark: useBaseUrl('/img/develop/test/try-it/http-ai-try-it.png'),
