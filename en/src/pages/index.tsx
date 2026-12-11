@@ -17,7 +17,7 @@ const quickLinks = [
 ];
 
 const steps = [
-  { title: 'Set up', sub: <Link to="/get-started/setup">
+  { title: 'Set up', sub: <Link href="https://choreolabs.com/products/downloads/?product=wso2integrator">
             Install WSO2 Integrator <span aria-hidden="true">→</span>
           </Link> },
   { title: 'Pick a quickstart', sub: 'Choose a style below ↓', active: true },
