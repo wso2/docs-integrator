@@ -294,7 +294,7 @@ Scrolling to the bottom shows **Knowledge Base Name** and **Result Type**:
 
 ## Choreo Cloud Knowledge Base
 
-A Knowledge Base that's deployed in Choreo Cloud. If you don't already have a Choreo Cloud Knowledge Base deployed in your organization, create the knowledge base and ingest documents in Choreo Cloud first. It is provisioned and managed there. See [Knowledge bases in Choreo Cloud](product://saas/manage/rag-ingestion/knowledge-bases).
+A Knowledge Base that's deployed in Choreo Cloud. If you don't already have a Choreo Cloud Knowledge Base deployed in your organization, create the knowledge base and ingest documents in Choreo Cloud first. It is provisioned and managed there. See [Create a knowledge base in Choreo Cloud](https://choreolabs.com/documentation/integration/cloud/manage/managed-ai-services/knowledge-bases/create-knowledge-base/).
 
 ### Connect to an existing knowledge base
 
@@ -311,7 +311,7 @@ After you select the **Retrieve** action, click **Create knowledge base** when t
 Selecting **Choreo Cloud Knowledge Base** lists the knowledge bases available in your Choreo Cloud organization, above a **Manually Config Choreo Cloud Knowledge Base** card. You need to be signed in to Choreo Cloud with a project selected for the list to appear; if none exist yet, only the manual-config card is shown:
 
 <ThemedImage
-    alt="Choreo Cloud Knowledge Bases picker with a search bar and a Manually Config Choreo Cloud Knowledge Base card ('Add configurations for the Knowledge Base...'). No existing knowledge bases are listed in this organization."
+    alt="Choreo Cloud Knowledge Bases picker with a Configure manually section holding the Manually Config Choreo Cloud Knowledge Base card, and an Existing in Choreo Cloud section listing the Product FAQ Knowledge Base from the ai-services project."
     sources={{
         light: useBaseUrl('/img/genai/develop/components-v5.1/knowledge-bases/07-wso2-cloud-list-v1.0.png'),
         dark: useBaseUrl('/img/genai/develop/components-v5.1/knowledge-bases/07-wso2-cloud-list-v1.0.png'),
@@ -321,7 +321,7 @@ Selecting **Choreo Cloud Knowledge Base** lists the knowledge bases available in
 Choosing an existing knowledge base opens the create form with its service URL and credentials already filled in; the credentials are supplied by the environment when the integration runs, so no secrets are stored in your project:
 
 <ThemedImage
-    alt="Create Choreo Cloud Knowledge Base form with the Service URL and Knowledge Base Authentication Configuration fields already filled in from the selected knowledge base."
+    alt="Create Cloud Knowledge Base form with Service URL set to Product_FAQ_knowledge_base_ServiceURL and Knowledge Base Authentication Configuration set to {auth: {apiKey: Product_FAQ_knowledge_base_APIKey}}, both filled in from the selected knowledge base, followed by Minimum Similarity Threshold and the Cohere reranker fields."
     sources={{
         light: useBaseUrl('/img/genai/develop/components-v5.1/knowledge-bases/08-wso2-cloud-prefilled-form-v1.0.png'),
         dark: useBaseUrl('/img/genai/develop/components-v5.1/knowledge-bases/08-wso2-cloud-prefilled-form-v1.0.png'),
@@ -331,7 +331,7 @@ Choosing an existing knowledge base opens the create form with its service URL a
 The remaining retrieval and HTTP fields stay configurable. Scroll through the form to review **Minimum Similarity Threshold**, the Cohere reranker settings, and **HTTP Version**:
 
 <ThemedImage
-    alt="Create Choreo Cloud Knowledge Base form for an existing cloud knowledge base showing Minimum Similarity Threshold, Cohere reranker settings, and the start of HTTP Version."
+    alt="Create Cloud Knowledge Base form for an existing cloud knowledge base showing Cohere Reranker API Key, Cohere Reranker Model, Reranker Top N, HTTP Version, and HTTP1 Settings."
     sources={{
         light: useBaseUrl('/img/genai/develop/components-v5.1/knowledge-bases/12-wso2-cloud-advanced-3-v1.0.png'),
         dark: useBaseUrl('/img/genai/develop/components-v5.1/knowledge-bases/12-wso2-cloud-advanced-3-v1.0.png'),
@@ -341,7 +341,7 @@ The remaining retrieval and HTTP fields stay configurable. Scroll through the fo
 At the bottom, confirm the generated **Knowledge Base Name** and the `integration:CloudKnowledgeBase` result type:
 
 <ThemedImage
-    alt="Bottom of the Create Choreo Cloud Knowledge Base form for an existing cloud knowledge base showing Response Limit Configuration, Payload Validation, Advanced Configurations, the generated Knowledge Base Name, and Result Type."
+    alt="Bottom of the Create Cloud Knowledge Base form for an existing cloud knowledge base showing Response Limit Configuration, Payload Validation, the collapsed Advanced Configurations toggle, Knowledge Base Name set to Product_FAQ_knowledge_base, and Result Type locked to integration:CloudKnowledgeBase."
     sources={{
         light: useBaseUrl('/img/genai/develop/components-v5.1/knowledge-bases/12-wso2-cloud-advanced-4-v1.0.png'),
         dark: useBaseUrl('/img/genai/develop/components-v5.1/knowledge-bases/12-wso2-cloud-advanced-4-v1.0.png'),
