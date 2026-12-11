@@ -23,15 +23,49 @@ Access the Try-It tool from any of the following entry points:
 
 ## Try it with the UI
 
-The UI Try-It panel lists all resources defined in your service. Each resource appears as a collapsible section showing its HTTP method and path, with a request form you can fill in before sending.
+The UI Try-It tool opens a **TryIt.hurl** file that lists all resources defined in your service. Each resource appears under a heading showing its HTTP method and path, with a request you can edit before sending.
 
-<ThemedImage
-    alt="HTTP service Try-It panel showing request form and response"
-    sources={{
-        light: useBaseUrl('/img/develop/test/try-it/http-try-it.gif'),
-        dark: useBaseUrl('/img/develop/test/try-it/http-try-it.gif'),
-    }}
-/>
+1. In the Service Designer, select the dropdown arrow next to the **Configure** button in the service header toolbar, then select **Try It**.
+2. If the service isn't running, Choreo Agent Builder asks whether to run the integration. Select **Run Integration**. The service starts in the terminal.
+
+    <ThemedImage
+        alt="The Service Designer for HTTP Service - /bookstore with Try It highlighted in the header toolbar, and the prompt asking to run the integration with Run Integration highlighted."
+        sources={{
+            light: useBaseUrl('/img/develop/test/try-it/http-try-it-01-run-integration.png'),
+            dark: useBaseUrl('/img/develop/test/try-it/http-try-it-01-run-integration.png'),
+        }}
+    />
+
+3. The **TryIt.hurl** file opens beside the Service Designer, with one request for each resource, for example `GET /books` and `POST /books`.
+
+    <ThemedImage
+        alt="The TryIt.hurl file open beside the Service Designer, highlighted, listing requests for GET /books, POST /books, GET /books/{bookId}, and PUT /books/{bookId}, with the service running in the terminal below."
+        sources={{
+            light: useBaseUrl('/img/develop/test/try-it/http-try-it-02-tryit-file.png'),
+            dark: useBaseUrl('/img/develop/test/try-it/http-try-it-02-tryit-file.png'),
+        }}
+    />
+
+4. Edit the request if needed, for example to set a path parameter.
+5. Select the run icon to the left of the request.
+
+    <ThemedImage
+        alt="The TryIt.hurl file with the run icon to the left of the GET /books request highlighted."
+        sources={{
+            light: useBaseUrl('/img/develop/test/try-it/http-try-it-03-run-request.png'),
+            dark: useBaseUrl('/img/develop/test/try-it/http-try-it-03-run-request.png'),
+        }}
+    />
+
+6. The response appears under the request, with the status code (for example, `200 OK`), the response body, and the time the request took.
+
+    <ThemedImage
+        alt="The GET /books request in the TryIt.hurl file with its response highlighted: Status 200 OK, a JSON array of five books, and Request (71ms)."
+        sources={{
+            light: useBaseUrl('/img/develop/test/try-it/http-try-it-04-response.png'),
+            dark: useBaseUrl('/img/develop/test/try-it/http-try-it-04-response.png'),
+        }}
+    />
 
 ### Compose a request
 
@@ -63,7 +97,7 @@ Choreo Agent Builder Copilot can test your HTTP service for you. Open the Copilo
     }}
 />
 
-Copilot runs the service in the background as part of the test. To stop the running service after testing, select the **play** button in the input bar at the bottom of the Copilot chat panel.
+Copilot starts the service in the background for the test and stops it when the test is done.
 
 ## What's next
 

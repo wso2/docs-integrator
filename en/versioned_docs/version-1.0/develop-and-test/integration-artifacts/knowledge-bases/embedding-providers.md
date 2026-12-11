@@ -35,7 +35,7 @@ You rarely call these directly. Knowledge Base `ingest` and `retrieve` operation
 - The **Select Embedding Provider** picker opens, listing the available providers with a search bar at the top:
 
 <ThemedImage
-    alt="Select Embedding Provider picker with a search bar and six cards: Default Embedding Provider (Choreo), the Bedrock Embedding Providers group (2 options, available in ballerinax/ai.aws.bedrock), Azure Embedding Provider, Google Vertex Embedding Provider, OpenAI Embedding Provider, and OpenRouter Embedding Provider, each with a one-line description."
+    alt="Select Embedding Provider picker with a search bar and seven cards: Default Embedding Provider (Choreo), the Bedrock Embedding Providers group (2 options, available in ballerinax/ai.aws.bedrock), Azure Embedding Provider, Gemini Embedding Provider, Google Vertex Embedding Provider, OpenAI Embedding Provider, and OpenRouter Embedding Provider, each with a one-line description."
     sources={{
         light: useBaseUrl('/img/genai/develop/components/embedding-providers/01-select-embedding-provider-v1.0.png'),
         dark: useBaseUrl('/img/genai/develop/components/embedding-providers/01-select-embedding-provider-v1.0.png'),
@@ -217,10 +217,10 @@ Official website: [OpenAI embeddings documentation](https://platform.openai.com/
 
 ### Create form
 
-The form opens with **API Key**, **Embedding Model Type**, and **Service URL**, followed by **HTTP Version**, **Timeout**, and the start of **Forwarded**:
+The form opens with **Authentication**, **Embedding Model Type**, and **Service URL**, followed by **HTTP Version**, **Timeout**, and the start of **Forwarded**:
 
 <ThemedImage
-    alt="Create Embedding Provider form for OpenAI. Header reads 'Initializes the OpenAI embedding model with the given connection configuration.' Fields shown: API Key, Embedding Model Type (No Selection), Service URL (default https://api.openai.com/v1), HTTP Version (default HTTP_2_0), Timeout (default 60), and the start of Forwarded (default disable)."
+    alt="Create Embedding Provider form for OpenAI. Header reads 'Initializes the OpenAI embedding model with the given connection configuration.' Fields shown: Authentication (default {apiKey: &quot;&quot;}), Embedding Model Type (No Selection), Service URL (default https://api.openai.com/v1), HTTP Version (default HTTP_2_0), Timeout (default 60), and the start of Forwarded (default disable)."
     sources={{
         light: useBaseUrl('/img/genai/develop/components/embedding-providers/09-openai-basic-v1.0.png'),
         dark: useBaseUrl('/img/genai/develop/components/embedding-providers/09-openai-basic-v1.0.png'),
@@ -229,7 +229,7 @@ The form opens with **API Key**, **Embedding Model Type**, and **Service URL**, 
 
 | Field | Required | Default | Available values |
 |---|---|---|---|
-| **API Key** | Yes | N/A | The OpenAI API key. Get one from the [OpenAI API keys](https://platform.openai.com/api-keys) page. |
+| **Authentication** | Yes | `{apiKey: ""}` | How to authenticate with the OpenAI API, for example an API key, or an API key with an organization or project. Get a key from the [OpenAI API keys](https://platform.openai.com/api-keys) page. |
 | **Embedding Model Type** | Yes | N/A | `TEXT_EMBEDDING_3_SMALL` (`text-embedding-3-small`), `TEXT_EMBEDDING_3_LARGE` (`text-embedding-3-large`), `TEXT_EMBEDDING_ADA_002` (`text-embedding-ada-002`). The OpenAI embedding model name. |
 | **Service URL** | No | `https://api.openai.com/v1` | The base URL of the OpenAI API endpoint. |
 

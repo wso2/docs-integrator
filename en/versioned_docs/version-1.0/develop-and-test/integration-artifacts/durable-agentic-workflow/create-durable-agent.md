@@ -34,10 +34,10 @@ A durable agent flips the authoring model of a [durable workflow](product://inte
 The steps below follow one example: a `claimAgent` that validates expense claims and pays them out.
 
 1. On the agentic integration's overview, select **Add Agent**.
-2. In the **Add Agent** dialog, under **Create New**, select **Create Durable Agent**.
+2. In the **Add Agent** dialog, under **Create New Agent**, select **Durable Agent**.
 
     <ThemedImage
-        alt="The Add Agent dialog with Create Agent, Create Durable Agent, and Create Agent Definition under Create New, with Create Durable Agent highlighted."
+        alt="The Add Agent dialog with Agent and Durable Agent under Create New Agent, and Browse Agent Definitions under Start from a Definition, with Durable Agent highlighted."
         sources={{
             light: useBaseUrl('/img/genai/develop/durable-agentic-workflow/create-durable-agent/02-add-agent-dialog-v1.0.png'),
             dark: useBaseUrl('/img/genai/develop/durable-agentic-workflow/create-durable-agent/02-add-agent-dialog-v1.0.png'),

@@ -155,7 +155,7 @@ function IconTools(): ReactNode {
 /*  Step strip -- "New to this scaffold?" section                      */
 /* ------------------------------------------------------------------ */
 const steps = [
-  { title: 'Set up', sub: <Link to="/get-started">Download Choreo Agent Builder <span aria-hidden="true">→</span></Link> },
+  { title: 'Set up', sub: <Link href="https://github.com/wso2/product-agent-builder/releases">Download Choreo Agent Builder <span aria-hidden="true">→</span></Link> },
   { title: 'Pick a quickstart', sub: 'Choose a type below ↓', active: true },
   { title: 'Build with Copilot', sub: 'Generate, evaluate, and fix your agent' },
   { title: 'Deploy and run', sub: 'Ship your agent to Choreo Cloud' },
