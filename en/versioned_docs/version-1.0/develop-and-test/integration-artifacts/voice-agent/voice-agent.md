@@ -198,6 +198,8 @@ Once deployed, enable voice for the integration in Choreo Cloud. Choreo Cloud ru
 
 :::note
 The voice pipeline is available only on Choreo Cloud. Deploying as a Docker image or on a virtual machine runs the service, but callers can't reach it by voice.
+
+**Self-Hosted Agent Manager** doesn't support voice agents yet. Support is coming soon. Agent Manager needs an `asyncapi.yaml` to describe the Voice Chat trigger's WebSocket endpoint, but **Prepare Project** adds only an `openapi.yaml`. Until then, deploy voice agents to Choreo Cloud.
 :::
 
 ## Common pitfalls
@@ -207,6 +209,7 @@ The voice pipeline is available only on Choreo Cloud. Deploying as a Docker imag
 | Caller hears long or garbled replies. | The agent's instructions allow Markdown, lists, or long answers. | Ask for short, plain-text replies (one or two sentences, no Markdown) in the agent's **Instructions**. |
 | Agent forgets earlier turns in the same call. | No memory is attached to the agent, or the session ID isn't passed to `agent.run()`. | Attach a [memory store](../agents/memory.md) and keep **Session ID** bound to `message.sessionId`. |
 | Voice doesn't work for the agent. | The agent has a Voice Chat trigger but no Agent Chat trigger. | Add an **Agent Chat** trigger to the same agent and redeploy to Choreo Cloud. |
+| Callers can't reach an agent deployed to Self-Hosted Agent Manager. | Self-Hosted Agent Manager doesn't support voice agents yet (support is coming soon). **Prepare Project** adds only an `openapi.yaml`, and the Voice Chat trigger's WebSocket endpoint needs an `asyncapi.yaml`. | Deploy the agent to Choreo Cloud. |
 | Callers can't connect to the agent. | The integration isn't deployed to Choreo Cloud, or voice isn't enabled for it. | Deploy to Choreo Cloud and [enable voice for the integration](https://docs.choreolabs.com/documentation/integration/cloud/manage/managed-ai-services/voice-agents/). |
 
 ## What's next
