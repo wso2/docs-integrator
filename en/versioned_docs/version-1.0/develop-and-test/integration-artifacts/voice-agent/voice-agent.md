@@ -31,7 +31,11 @@ Both call the same [`ai:Agent`](../agents/agents.md#components-of-an-ai-agent). 
 
 ## Before you start
 
-Create the agent you want to expose over voice. See [Creating an Agent](../agents/create-an-agent.md) for configuring the system prompt, [tools](../agents/tools.md), and [memory](../agents/memory.md). You can add the Voice Chat trigger to an agent that already has an **Agent Chat** trigger, so the same agent answers both chat and voice.
+Create the agent you want to expose over voice, and add an **Agent Chat** trigger to it. See [Creating an Agent](../agents/create-an-agent.md) for configuring the system prompt, [tools](../agents/tools.md), and [memory](../agents/memory.md). You then add the Voice Chat trigger next to the Agent Chat trigger, so the same agent answers both chat and voice.
+
+:::warning Add an Agent Chat trigger first
+A Voice Chat trigger doesn't work on its own. The agent must also have an **Agent Chat** trigger, and voice works only after you deploy the agent to Choreo Cloud. If the agent has only a Voice Chat trigger, callers can't talk to it.
+:::
 
 This example uses `customerSupportAgent`, a customer support agent that checks order status, explains the return policy, and creates support tickets. It already has an **Agent Chat** trigger at `/customer-support-agent`.
 
@@ -202,6 +206,7 @@ The voice pipeline is available only on Choreo Cloud. Deploying as a Docker imag
 |---|---|---|
 | Caller hears long or garbled replies. | The agent's instructions allow Markdown, lists, or long answers. | Ask for short, plain-text replies (one or two sentences, no Markdown) in the agent's **Instructions**. |
 | Agent forgets earlier turns in the same call. | No memory is attached to the agent, or the session ID isn't passed to `agent.run()`. | Attach a [memory store](../agents/memory.md) and keep **Session ID** bound to `message.sessionId`. |
+| Voice doesn't work for the agent. | The agent has a Voice Chat trigger but no Agent Chat trigger. | Add an **Agent Chat** trigger to the same agent and redeploy to Choreo Cloud. |
 | Callers can't connect to the agent. | The integration isn't deployed to Choreo Cloud, or voice isn't enabled for it. | Deploy to Choreo Cloud and [enable voice for the integration](https://docs.choreolabs.com/documentation/integration/cloud/manage/managed-ai-services/voice-agents/). |
 
 ## What's next
