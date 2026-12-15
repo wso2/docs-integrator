@@ -28,7 +28,7 @@ This page then covers adding the voice pipeline to that agent in Choreo Cloud.
 
 :::info Prerequisites
 - An AI agent integration deployed in Choreo Cloud that exposes a **WebSocket** endpoint. Without one, **Enable voice agent** is disabled with the tooltip *Add a WebSocket endpoint to this AI agent to enable its voice agent.* See [Expose an AI agent over WebSocket](#expose-an-ai-agent-over-websocket).
-- For an agent built in Choreo Agent Builder, an **Agent Chat** trigger as well as the **Voice Chat** trigger. A Voice Chat trigger doesn't work on its own.
+- If the AI agent is built in Choreo Agent Builder, it must have an **Agent Chat** trigger in addition to the **Voice Chat** trigger. A Voice Chat trigger doesn't work on its own.
 - A LiveKit project: the LiveKit URL (for example, `wss://your-project.livekit.cloud`), an API key, and an API secret. See [LiveKit credentials](https://docs.livekit.io/deploy/agents/secrets/#livekit-credentials).
 - API keys for your speech-to-text and text-to-speech providers. For OpenAI, create a key on the [OpenAI API keys](https://platform.openai.com/api-keys) page.
 :::
