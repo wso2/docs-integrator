@@ -89,11 +89,11 @@ s3:Client s3Client = check new (config);
 
 - The certificates in `secureSocket.cert` are added to the default trusted certificates of the JVM; they do not replace them.
 - Unless `credentialProviderConfig` is set, the settings also apply to the STS and SSO calls the client makes to obtain credentials for the assume-role, web identity and IAM Identity Center (SSO) authentication options. They do not apply to credentials the AWS SDK resolves on its own, such as those from the default provider chain, environment variables, profile files, or the container and instance metadata endpoints.
-- Setting `secureSocket.enable` to `false` turns off all certificate checks, and setting `secureSocket.verifyHostName` to `false` skips only the host name check. Either logs a warning under the `ballerinax/aws.s3` module, and the same setting in `credentialProviderConfig.secureSocket` logs its own warning. Use these only for local development and testing.
+- Setting `secureSocket.enable` to `false` turns off all certificate checks, and setting `secureSocket.verifyHostName` to `false` skips only the host name check. Either logs a warning under the `ballerinax/aws.s3` module, and the same setting in `credentialProviderConfig.secureSocket` logs its own warning, whatever the authentication option, even one that makes no STS or SSO calls. Use these only for local development and testing.
 
 ### Using separate settings for the credential calls
 
-With the assume-role, web identity and IAM Identity Center (SSO) authentication options, the client calls STS or SSO to obtain credentials. To give those calls other settings than S3, for example when S3 is reached through a proxy but STS is reached through a VPC endpoint, set `credentialProviderConfig`:
+With the assume-role, web identity and IAM Identity Center (SSO) authentication options, the client calls STS or SSO to obtain credentials. To give those calls other settings than S3, set `credentialProviderConfig`. For example, S3 through a proxy and STS directly, with a shorter timeout:
 
 ```ballerina
 import ballerinax/aws.s3;

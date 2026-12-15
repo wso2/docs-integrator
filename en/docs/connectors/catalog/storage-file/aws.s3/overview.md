@@ -20,7 +20,7 @@ Amazon S3 (Simple Storage Service) is a highly scalable, durable, and secure obj
 - Manage multipart uploads: initiate, upload parts individually, complete, or abort large object uploads
 - Copy objects between buckets and retrieve object metadata without downloading content
 - Flexible authentication using any standard credential source supported by AWS
-- Connect through a forward proxy, trust a custom CA certificate, use mutual TLS, and tune timeouts, retries and the connection pool
+- Connect through a forward proxy, trust a custom CA certificate, use mutual TLS, and tune timeouts, retries and the connection pool, with separate settings for the STS and SSO calls made to obtain credentials if needed
 
 ## Actions
 
