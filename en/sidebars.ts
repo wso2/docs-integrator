@@ -16,7 +16,7 @@ const sidebars: SidebarsConfig = {
       type: 'category',
       label: 'Connector Catalog',
       className: 'catalog-pinned-row',
-      customProps: { badge: '264', collapseOwnPage: true },
+      customProps: { badge: '290', collapseOwnPage: true },
       collapsed: true,
       link: { type: 'doc', id: 'catalog/index' },
       items: [
@@ -128,6 +128,16 @@ const sidebars: SidebarsConfig = {
             'catalog/developer-tools/apple.appstore/setup-guide',
             'catalog/developer-tools/apple.appstore/action-reference',
             'catalog/developer-tools/apple.appstore/example',
+          ],
+        },
+        {
+          type: 'category',
+          label: 'Hugging Face TGI',
+          link: { type: 'doc', id: 'catalog/ai-ml/huggingface.tgi/overview' },
+          items: [
+            'catalog/ai-ml/huggingface.tgi/setup-guide',
+            'catalog/ai-ml/huggingface.tgi/action-reference',
+            'catalog/ai-ml/huggingface.tgi/example',
           ],
         },
         {
