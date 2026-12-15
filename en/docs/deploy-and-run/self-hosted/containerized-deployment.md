@@ -20,6 +20,7 @@ The Code to Cloud feature supports the following containerized deployment platfo
 - **[Amazon EKS](#amazon-eks-deployment)** — Deploy to AWS Elastic Kubernetes Service using ECR for image hosting and an internal NLB for service access
 - **[Amazon ECS](#amazon-ecs-deployment)** — Run on AWS Fargate without a Kubernetes cluster, using ECR for image hosting, IAM task roles for AWS credentials, and Secrets Manager for configuration
 - **[Amazon Bedrock AgentCore Runtime](#amazon-bedrock-agentcore-runtime-deployment)** — Deploy an AI agent to AWS's serverless agent runtime using ECR for image hosting, with each session in its own microVM
+- **[Microsoft Foundry](#microsoft-foundry-hosted-agent-deployment)** — Run an AI agent as a Microsoft Foundry hosted agent using ACR for image hosting, with each session in its own sandbox
 - **[Azure AKS](#azure-aks-deployment)** — Deploy to Azure Kubernetes Service using ACR for image hosting and an Azure Load Balancer for service access
 
 ## Prerequisites {#general-prerequisites}
@@ -935,7 +936,7 @@ If a task stops right after it starts, `aws ecs describe-tasks` shows the `stopp
 
 Amazon Bedrock AgentCore Runtime is AWS's serverless runtime for AI agents. It runs your container image and gives each session its own microVM. You don't manage a cluster, nodes, or a load balancer. Callers invoke the runtime through the AWS API with IAM (SigV4) authentication.
 
-The steps below deploy an AI agent built with `ballerina/ai`. Code to Cloud builds the image, and the agent reaches its model and tools through Amazon Bedrock AgentCore Gateway.
+The steps below deploy an agent built in Choreo Agent Builder. The agent reaches its model and tools through Amazon Bedrock AgentCore Gateway.
 
 ### Prerequisites
 
@@ -959,45 +960,15 @@ AgentCore Runtime starts your container and talks to it over a fixed contract. A
 - Answers `GET /ping` with the status your `get ping` resource returns. It reports a new `time_of_last_update` only when that status changes, so an idle session still stops after 15 minutes instead of running, and billing, until its 8 hour limit.
 - Reads the AgentCore request headers into an `agentcore:Context`, converts the JSON body to the type you declare, and returns your result as JSON.
 
-The following service exposes an agent over this contract. It uses the session id as the agent's memory key:
-
-```ballerina
-import ballerina/ai;
-import ballerina/http;
-import ballerina/uuid;
-import ballerinax/ai.aws.bedrock.agentcore;
-
-type InvocationRequest record {
-    string prompt;
-};
-
-listener agentcore:Listener agentCoreListener = new;
-
-service on agentCoreListener {
-
-    // AgentCore's health check. Keep it cheap; it never calls the model.
-    resource function get ping() returns agentcore:PingStatus => agentcore:HEALTHY;
-
-    resource function post invocations(@http:Payload InvocationRequest payload, agentcore:Context ctx)
-            returns json|error {
-        // A call without a session id gets a fresh UUID, never the caller-controlled request id, and the two kinds of
-        // key are prefixed, so no header can select another conversation's memory.
-        string? sessionId = ctx.sessionId;
-        string session = sessionId is string ? "session:" + sessionId : "oneoff:" + uuid:createType4AsString();
-        ai:Agent agent = check agentFor();
-        string response = check agent.run(payload.prompt, sessionId = session);
-        return {response, status: "success"};
-    }
-}
-```
-
-`agentFor()` returns the agent, which Step 2 builds. Each invocation carries the session id in the `X-Amzn-Bedrock-AgentCore-Runtime-Session-Id` header, which the listener puts in `ctx.sessionId`. A session id has at least 33 characters. Each session runs in its own microVM.
-
-The compiler checks the service: it must declare `get ping` and `post invocations`, no other resource or remote function, and it must be attached at the root path. The payload type must be one a JSON body can hold, so `xml`, `table`, and `string:RegExp` are rejected. A request body that doesn't match `InvocationRequest` is answered with `400` before the resource runs.
-
-To add the service from Choreo Agent Builder, select **Add Trigger** on the agent's canvas and choose **Amazon Bedrock AgentCore** under **AI Platforms**. Then make the generated `post invocations` resource use the memory key shown above.
+In Choreo Agent Builder, select **Add Trigger** on the agent's canvas, choose **Amazon Bedrock AgentCore** under **AI Platforms**, and select **Create**.
 
 ![The Add Trigger dialog in Choreo Agent Builder, with Amazon Bedrock AgentCore under AI Platforms highlighted](/img/deploy-and-run/self-hosted/03-agentcore-add-trigger-v1.0.png)
+
+Choreo Agent Builder generates a service on an `agentcore:Listener`, with a `get ping` resource that reports the agent as healthy and a `post invocations` resource that runs the agent. Each invocation carries the session id in the `X-Amzn-Bedrock-AgentCore-Runtime-Session-Id` header, which the listener puts in `ctx.sessionId`. A session id has at least 33 characters. Each session runs in its own microVM.
+
+The generated `post invocations` resource uses the session id as the agent's memory key, and falls back to `ctx.requestId` when a call has none. The caller controls the request id, so change that fallback to a new UUID for each call without a session id. The [source code](#source-code) at the end of this section shows the finished service.
+
+The compiler checks the service: it must declare `get ping` and `post invocations`, no other resource or remote function, and it must be attached at the root path. The payload type must be one a JSON body can hold, so `xml`, `table`, and `string:RegExp` are rejected. A request body that doesn't match the payload type is answered with `400` before the resource runs.
 
 :::caution Conversations last only as long as the microVM
 The agent keeps its conversation memory inside the container. By default, AgentCore Runtime stops a session's microVM after 15 minutes without an invocation or after 8 hours of compute lifetime, and it also stops one that fails its health check. A later call with the same session id starts a new microVM with a fresh lifetime, and the agent no longer remembers the conversation. It doesn't report an error.
@@ -1344,6 +1315,307 @@ If the runtime doesn't deploy or the invocation fails, the usual causes are:
 - `Failed to initialize the MCP client`: the Gateway is unreachable, or it refused the token.
 - Model calls return `400` with `Failed to fetch outbound api key`: the Gateway's service role can't read the model provider's key from AgentCore Identity. It needs `bedrock-agentcore:GetResourceApiKey` on the credential provider and `secretsmanager:GetSecretValue` on its secret.
 - Model calls fail partway through a long session: the Gateway token expired. Start a new session.
+
+### Source code
+
+<details>
+<summary>View the Ballerina code</summary>
+
+Step 1 produces the following service, after you change the memory key's fallback. `agentFor()` returns the agent that Step 2 builds.
+
+**`main.bal`**
+
+```ballerina
+import ballerina/ai;
+import ballerina/http;
+import ballerina/uuid;
+import ballerinax/ai.aws.bedrock.agentcore;
+
+type InvocationRequest record {
+    string prompt;
+};
+
+listener agentcore:Listener agentCoreListener = new;
+
+service on agentCoreListener {
+
+    // AgentCore's health check. Keep it cheap; it never calls the model.
+    resource function get ping() returns agentcore:PingStatus => agentcore:HEALTHY;
+
+    resource function post invocations(@http:Payload InvocationRequest payload, agentcore:Context ctx)
+            returns json|error {
+        // A call without a session id gets a fresh UUID, never the caller-controlled request id, and the two kinds of
+        // key are prefixed, so no header can select another conversation's memory.
+        string? sessionId = ctx.sessionId;
+        string session = sessionId is string ? "session:" + sessionId : "oneoff:" + uuid:createType4AsString();
+        ai:Agent agent = check agentFor();
+        string response = check agent.run(payload.prompt, sessionId = session);
+        return {response, status: "success"};
+    }
+}
+```
+
+</details>
+
+## Microsoft Foundry hosted agent deployment
+
+Microsoft Foundry Agent Service runs your container image as a hosted agent. Each session gets its own sandbox, which Foundry provisions on the first request and stops when the session goes idle. You don't manage a cluster, replicas, or a load balancer. Callers invoke the agent through the Foundry project endpoint with Microsoft Entra ID authentication.
+
+The steps below deploy an agent built in Choreo Agent Builder as a hosted agent that speaks the Foundry Invocations protocol. The agent calls an Azure OpenAI model deployment with its own Microsoft Entra ID identity, so it needs no API key.
+
+### Prerequisites
+
+In addition to the [general prerequisites](#general-prerequisites), you need:
+
+- [Azure CLI](https://learn.microsoft.com/en-us/cli/azure/install-azure-cli) installed and signed in (`az login`), and [`jq`](https://jqlang.org/)
+- Docker with `buildx`, able to build `linux/amd64` images
+- A [Microsoft Foundry project](https://learn.microsoft.com/en-us/azure/foundry/how-to/create-projects) and its endpoint, `https://<account>.services.ai.azure.com/api/projects/<project>`
+- A chat model deployment, such as `gpt-4.1`, in the project's Foundry resource
+- An [Azure Container Registry](https://learn.microsoft.com/en-us/azure/container-registry/) for the image, with the **Container Registry Repository Writer** or **AcrPush** role on it
+- The **Foundry Project Manager** role on the project, to create agents, and permission to assign roles on the registry and on the Foundry resource
+
+### Step 1: Write the service
+
+Foundry starts your container and talks to it over the Invocations protocol. It probes `GET /readiness` and sends each call to `POST /invocations`, on port 8088. The `azure:FoundryListener` in `ballerinax/ai.azure` 1.6.0 or later serves that contract, so the service holds only the agent logic. The listener:
+
+- Listens on the port in the `PORT` environment variable, which Foundry sets, or on 8088.
+- Reads the session id from the caller's `agent_session_id` query parameter, or from the `FOUNDRY_AGENT_SESSION_ID` variable Foundry sets in the session's sandbox, and returns it in the `x-agent-session-id` response header.
+- Reads Foundry's request headers into an `azure:FoundryContext`, and converts the JSON body to the type you declare.
+
+In Choreo Agent Builder, select **Add Trigger** on the agent's canvas, choose **Microsoft Foundry** under **AI Platforms**, and select **Create**.
+
+![The Add Trigger dialog in Choreo Agent Builder, with Microsoft Foundry under AI Platforms highlighted](/img/deploy-and-run/self-hosted/05-foundry-add-trigger-v1.0.png)
+
+Choreo Agent Builder generates a service on an `azure:FoundryListener`, with a `get readiness` resource that reports the agent as healthy and a `post invocations` resource that runs the agent. The `post invocations` resource reads the `message` field of the JSON body, uses the session id as the agent's memory key, and returns the reply with the session id and the invocation id. You don't need to change it. The [source code](#source-code-1) at the end of this section shows the generated service.
+
+The compiler checks the service: it must declare `post invocations` and `get readiness`, it can also declare `get invocations/[string invocationId]` and `post invocations/[string invocationId]/cancel`, and it must be attached at the root path. The listener doesn't stream responses.
+
+:::caution Conversations last only as long as the sandbox
+The agent keeps its conversation memory in the process. Foundry stops a session's sandbox after it's idle for the version's idle timeout, 15 minutes by default, and starts it again on the next call with the same session id. Files under `$HOME` and `/files` are restored, but the process starts fresh, and the agent no longer remembers the conversation. It doesn't report an error.
+
+To keep a conversation beyond that, store it outside the process in a durable [memory store](../../develop-and-test/integration-artifacts/agents/memory.md#add-memory-store). To change the idle timeout, see [Manage hosted agent sessions](https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/manage-hosted-sessions).
+:::
+
+:::note
+When the resource returns an error, the listener logs it on an `unhandled error in the Foundry listener` line and answers `500` with the `x-platform-error-source: upstream` header and the body `{"error":{"code":"internal_error","message":"Internal server error"}}`, so a JSON body without a `message` field also gets `500`. A body that isn't JSON is answered with `400` before the resource runs. The caller never sees the cause; it's in the session's log stream (Step 7).
+:::
+
+### Step 2: Connect the agent to its model
+
+In Foundry, the container runs as the agent's own Microsoft Entra ID identity. The agent uses that identity to call a model deployment in your Foundry resource, so no API key or secret goes into the image or the agent's configuration:
+
+```ballerina
+import ballerina/ai;
+import ballerinax/ai.azure;
+
+configurable string modelUrl = ?;      // https://<account>.services.ai.azure.com/openai/v1
+configurable string deploymentId = ?;  // the model deployment's name
+
+// The default credential uses your Azure CLI sign-in locally and the agent's identity in Foundry.
+final ai:Agent agent = check new (
+    systemPrompt = {
+        role: "Assistant",
+        instructions: "You are a helpful assistant. Answer concisely."
+    },
+    model = check new azure:OpenAiModelProvider(modelUrl, {'type: "default"}, deploymentId)
+);
+```
+
+`modelUrl` is the v1 URL of the Foundry resource's OpenAI endpoint. The provider derives the token scope from its host. The agent's identity needs the **Cognitive Services OpenAI User** role on the Foundry resource, which Step 6 assigns. To run the agent locally, your own account needs the same role.
+
+### Step 3: Build and test locally
+
+In Choreo Agent Builder, open the agentic integration's overview, select **Deploy**, expand **Microsoft Foundry**, and select **Build Image**. To send the agent's traces to the Application Insights resource connected to your project, keep **Export traces to Application Insights** selected. Choreo Agent Builder generates a `Dockerfile`, a `.dockerignore`, and a `start.sh` in the project, and the OpenTelemetry Collector configuration under `otel/` when tracing is selected. It then runs `bal build --observability-included` and `docker buildx build --platform linux/amd64 --provenance=false --load`. The image name defaults to the package name and version, such as `my-agent:0.1.0`.
+
+![The Deploy panel on an agentic integration's overview, with Microsoft Foundry expanded and the Build Image button highlighted](/img/deploy-and-run/self-hosted/06-foundry-build-image-v1.0.png)
+
+The generated files keep your `Config.toml` out of the image. `start.sh` makes the JVM trust the certificate of the proxy that Foundry routes the container's outbound traffic through, and starts the collector only when Foundry provides `APPLICATIONINSIGHTS_CONNECTION_STRING`. **Build Image** rewrites a generated file on each build while the file still starts with its `# Generated for Microsoft Foundry` line. Delete that line to keep your edits.
+
+To build from the terminal instead, select **Build Image** once to generate the files, then run the same commands. Use `bal build` without `--observability-included` if you turned tracing off:
+
+```bash
+bal build --observability-included
+docker buildx build --platform linux/amd64 --provenance=false --load -t my-agent:0.1.0 .
+```
+
+To test conversations, run the agent with `bal run`. It uses your Azure CLI sign-in. Put the configuration in `Config.toml`:
+
+```toml
+modelUrl = "https://<account>.services.ai.azure.com/openai/v1"
+deploymentId = "gpt-4.1"
+```
+
+Then call the contract endpoints from another terminal. Reuse the session id to continue the conversation:
+
+```bash
+curl localhost:8088/readiness
+
+curl -i -X POST "localhost:8088/invocations?agent_session_id=local-1" \
+  -H 'Content-Type: application/json' \
+  -d '{"message":"Add 2 and 3."}'
+```
+
+To check the image, run it and call `/readiness`. The container has no Azure sign-in, so its model calls fail with `500` until it runs in Foundry:
+
+```bash
+docker run --rm -p 8088:8088 \
+  -e BAL_CONFIG_VAR_MODELURL=https://<account>.services.ai.azure.com/openai/v1 \
+  -e BAL_CONFIG_VAR_DEPLOYMENTID=gpt-4.1 \
+  my-agent:0.1.0
+```
+
+### Step 4: Push the image to ACR
+
+Log in to the registry, then tag and push the image:
+
+```bash
+az acr login --name <registry>
+
+docker tag my-agent:0.1.0 <registry>.azurecr.io/my-agent:v1
+docker push <registry>.azurecr.io/my-agent:v1
+```
+
+### Step 5: Let the project pull the image
+
+Foundry pulls the image with the project's managed identity. Give that identity the **Container Registry Repository Reader** role on the registry (**AcrPull** also works), and let the registry accept Microsoft Entra ID tokens with the Azure Resource Manager audience. You can also find the identity's principal id in the Azure portal, on the project's **Identity** page, as **Object (principal) ID**:
+
+```bash
+PROJECT_ID=/subscriptions/<subscription-id>/resourceGroups/<resource-group>/providers/Microsoft.CognitiveServices/accounts/<account>/projects/<project>
+PROJECT_PRINCIPAL=$(az resource show --ids "$PROJECT_ID" --query identity.principalId -o tsv)
+
+az role assignment create --assignee-object-id "$PROJECT_PRINCIPAL" \
+  --assignee-principal-type ServicePrincipal \
+  --role "Container Registry Repository Reader" \
+  --scope "$(az acr show --name <registry> --query id -o tsv)"
+
+az acr config authentication-as-arm update --registry <registry> --status enabled
+```
+
+A project created before June 25, 2026 can pull only from a registry that's reachable over the public network.
+
+### Step 6: Create the hosted agent
+
+An agent name can contain letters, digits, and hyphens, and can be up to 63 characters long.
+
+Foundry passes the definition's `environment_variables` to the container. A configurable is read from `BAL_CONFIG_VAR_` followed by its name in **uppercase**: `modelUrl` becomes `BAL_CONFIG_VAR_MODELURL`. Any other spelling matches no configurable and stops the agent at startup with `unused environment variable`. Foundry reserves `PORT`, `HOME`, and names that start with `FOUNDRY_` or `AGENT_`, and rejects a version that sets them.
+
+Create the agent with the `invocations` protocol:
+
+```bash
+BASE_URL="https://<account>.services.ai.azure.com/api/projects/<project>"
+TOKEN=$(az account get-access-token --resource https://ai.azure.com --query accessToken -o tsv)
+
+curl -X POST "$BASE_URL/agents?api-version=v1" \
+  -H "Authorization: Bearer $TOKEN" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "name": "my-agent",
+    "definition": {
+      "kind": "hosted",
+      "container_configuration": {"image": "<registry>.azurecr.io/my-agent:v1"},
+      "cpu": "1",
+      "memory": "2Gi",
+      "protocol_versions": [{"protocol": "invocations", "version": "2.0.0"}],
+      "environment_variables": {
+        "BAL_CONFIG_VAR_MODELURL": "https://<account>.services.ai.azure.com/openai/v1",
+        "BAL_CONFIG_VAR_DEPLOYMENTID": "gpt-4.1"
+      }
+    }
+  }'
+```
+
+Creating the agent also creates version `1` and starts provisioning it. There's no separate start step. Check the version's status until it's `active`:
+
+```bash
+curl -s "$BASE_URL/agents/my-agent/versions/1?api-version=v1" \
+  -H "Authorization: Bearer $TOKEN" | jq -r .status
+```
+
+Then give the agent's identity access to the model. Foundry creates the identity with the agent, and its principal id is the agent's `instance_identity.principal_id`:
+
+```bash
+AGENT_PRINCIPAL=$(curl -s "$BASE_URL/agents/my-agent?api-version=v1" -H "Authorization: Bearer $TOKEN" \
+  | jq -r '[.. | .instance_identity?.principal_id? // empty][0]')
+
+az role assignment create --assignee-object-id "$AGENT_PRINCIPAL" \
+  --assignee-principal-type ServicePrincipal \
+  --role "Cognitive Services OpenAI User" \
+  --scope /subscriptions/<subscription-id>/resourceGroups/<resource-group>/providers/Microsoft.CognitiveServices/accounts/<account>
+```
+
+A new role assignment can take a few minutes to apply.
+
+:::warning Keep secrets out of environment variables
+Anyone who can read the agent version sees its environment variables in full. To pass a secret, store it in a project connection and set the variable to `${{connections.<connection>.credentials.<key>}}`. Foundry resolves the reference when the container starts, and a read of the version returns only the placeholder. See [Deploy a hosted agent](https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/deploy-hosted-agent).
+:::
+
+:::note
+To deploy new code later, push a new image tag and create a new version with a `POST` to `$BASE_URL/agents/my-agent/versions?api-version=v1`. Send the whole `definition` again, including all environment variables.
+:::
+
+### Step 7: Verify
+
+Invoke the agent. The caller needs the **Foundry Agent Consumer** or **Foundry User** role on the project:
+
+```bash
+curl -i -X POST "$BASE_URL/agents/my-agent/endpoint/protocols/invocations?api-version=v1" \
+  -H "Authorization: Bearer $TOKEN" \
+  -H "Content-Type: application/json" \
+  -d '{"message":"Add 2 and 3."}'
+```
+
+A call without `agent_session_id` starts a new session. Its id is in the `x-agent-session-id` response header and in the `sessionId` field. To continue the conversation, add `&agent_session_id=<session-id>` to the URL while the session is still running. See [Conversations last only as long as the sandbox](#step-1-write-the-service-1).
+
+Follow the session's logs. The container's output streams as server-sent events:
+
+```bash
+az rest --method GET \
+  --url "$BASE_URL/agents/my-agent/versions/1/sessions/<session-id>:logstream?api-version=v1" \
+  --resource https://ai.azure.com \
+  --headers "Accept=text/event-stream"
+```
+
+With tracing on, the agent's traces are in the Application Insights resource connected to the project.
+
+If the agent doesn't deploy or the invocation fails, the usual causes are:
+
+- The version's status is `failed`: the image isn't `linux/amd64`, the project's identity can't pull it (check the role and the registry's authentication setting from Step 5), or the definition sets a reserved environment variable.
+- The log shows `unused environment variable`: a `BAL_CONFIG_VAR_` name isn't the configurable's name in uppercase.
+- The caller gets `500` with `internal_error`: the agent's own error is in the session's log, on the `unhandled error in the Foundry listener` line.
+- That line shows `401` or `403` from the model: the agent's identity doesn't have **Cognitive Services OpenAI User** on the Foundry resource, or the role assignment hasn't applied yet.
+- The caller gets `401` or `403` from Foundry: the caller's token isn't for `https://ai.azure.com`, or the caller doesn't have **Foundry Agent Consumer** or **Foundry User** on the project. `403` with `AgentDisabled` means the agent is disabled.
+- The agent forgets the conversation after a pause: the session was idle for longer than the idle timeout. See the caution in Step 1.
+
+### Source code
+
+<details>
+<summary>View the generated Ballerina code</summary>
+
+Step 1 generates the following service. `agent` is the agent that Step 2 builds.
+
+**`main.bal`**
+
+```ballerina
+import ballerina/http;
+import ballerinax/ai.azure;
+
+listener azure:FoundryListener azureListener = new ();
+
+service azure:FoundryInvocationService on azureListener {
+    resource function get readiness() returns json {
+        return {status: "healthy"};
+    }
+
+    resource function post invocations(@http:Payload json payload, azure:FoundryContext ctx)
+            returns json|error {
+        string message = check payload.message;
+        string reply = check agent.run(message, sessionId = ctx.sessionId);
+        return {reply: reply, sessionId: ctx.sessionId, invocationId: ctx.invocationId};
+    }
+}
+```
+
+</details>
 
 ## Azure AKS deployment
 
