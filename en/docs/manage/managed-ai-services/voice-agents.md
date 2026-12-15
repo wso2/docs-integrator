@@ -28,6 +28,7 @@ This page then covers adding the voice pipeline to that agent in Choreo Cloud.
 
 :::info Prerequisites
 - An AI agent integration deployed in Choreo Cloud that exposes a **WebSocket** endpoint. Without one, **Enable voice agent** is disabled with the tooltip *Add a WebSocket endpoint to this AI agent to enable its voice agent.* See [Expose an AI agent over WebSocket](#expose-an-ai-agent-over-websocket).
+- If the AI agent is built in Choreo Agent Builder, it must have an **Agent Chat** trigger in addition to the **Voice Chat** trigger. A Voice Chat trigger doesn't work on its own.
 - A LiveKit project: the LiveKit URL (for example, `wss://your-project.livekit.cloud`), an API key, and an API secret. See [LiveKit credentials](https://docs.livekit.io/deploy/agents/secrets/#livekit-credentials).
 - API keys for your speech-to-text and text-to-speech providers. For OpenAI, create a key on the [OpenAI API keys](https://platform.openai.com/api-keys) page.
 :::
@@ -37,7 +38,7 @@ This page then covers adding the voice pipeline to that agent in Choreo Cloud.
 The voice pipeline sends each transcribed user utterance to the AI agent as a chat message and speaks the returned string. [Create the AI agent](../../develop-and-test/integration-artifacts/ai-integrations/agents/create-an-agent.md), then expose it over WebSocket. You can reuse an agent that you already expose as a [chat agent](../../develop-and-test/integration-artifacts/ai-integrations/agents/create-an-agent.md#create-a-chat-agent), so the same agent answers both chat and voice:
 
 - **Choreo Integrator**: add a **Voice Agent Service** and call your agent from its `onChatMessage` handler. See [Voice Agent in Choreo Integrator](https://wso2.com/integration-platform/docs/integrator/develop-and-test/integration-artifacts/ai-integrations/voice-agent).
-- **Choreo Agent Builder**: open the agent's canvas, click **Add Trigger**, and select **Voice Chat** under **Chat Channels**. Agent Builder wires the agent into the `onChatMessage` handler for you. See [Voice Agent in Choreo Agent Builder](https://wso2.com/integration-platform/docs/agent-builder/develop-and-test/integration-artifacts/ai-integrations/voice-agent).
+- **Choreo Agent Builder**: open the agent's canvas, click **Add Trigger**, and select **Voice Chat** under **Chat Channels**. Agent Builder wires the agent into the `onChatMessage` handler for you. The agent must also have an **Agent Chat** trigger: add Voice Chat next to it, not in place of it. See [Voice Agent in Choreo Agent Builder](https://choreolabs.com/documentation/agent-builder/latest/develop-and-test/integration-artifacts/voice-agent/).
 
 Both generate code similar to the following:
 
@@ -325,6 +326,10 @@ The environments and promotion order shown here depend on the [promotion pipelin
 />
 
 ## Troubleshooting
+
+### Voice doesn't work for an Agent Builder agent
+
+A Voice Chat trigger doesn't work on its own. If the AI agent was built in Choreo Agent Builder and has only a **Voice Chat** trigger, the voice agent can't talk to it. Add an **Agent Chat** trigger to the same agent, redeploy it to Choreo Cloud, and start a new session in the **Voice agent tester**. See [Voice Agent in Choreo Agent Builder](https://docs.choreolabs.com/documentation/agent-builder/latest/develop-and-test/integration-artifacts/voice-agent/).
 
 ### The first question gets no reply
 
