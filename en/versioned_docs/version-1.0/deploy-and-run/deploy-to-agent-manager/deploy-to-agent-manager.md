@@ -38,6 +38,10 @@ Once you're signed in, Choreo Agent Builder shows **Signed in to Agent Manager**
 
 Agent Manager needs an `openapi.yaml` that describes your agent's API, and the Agent Manager module that sends your agent's traces to it.
 
+:::note Voice agent support is coming soon
+Agent Manager doesn't support agents with a [Voice Chat trigger](../../develop-and-test/integration-artifacts/voice-agent/voice-agent.md) yet. Support is coming soon. Agent Manager needs an `asyncapi.yaml` to describe the Voice Chat trigger's WebSocket endpoint, but **Prepare Project** adds only an `openapi.yaml`. Until then, to expose an agent over voice, [deploy it to Choreo Cloud](../deploy-to-choreo-cloud/deploy-to-choreo-cloud.md).
+:::
+
 1. In the **Choreo Agent Manager** section, keep **Enable Auto-Instrumentation** selected to send traces to Agent Manager.
 2. Select **Prepare Project**.
 
