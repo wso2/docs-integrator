@@ -23,17 +23,11 @@ Forwards HTTP requests to downstream SaaS services through Apideck Unify, automa
 
 ### Configuration
 
-#### ApiKeysConfig
-
-| Field | Type | Default | Description |
-|-------|------|---------|-------------|
-| `authorization` | <code>string</code> | Required | Bearer API key used to authenticate requests. Set the `Authorization` header to `Bearer YOUR_API_KEY_HERE`. Obtain your key from the Apideck application settings page. |
-| `xApideckAppId` | <code>string</code> | Required | The ID of your Unify application. Set the `x-apideck-app-id` header. Available on the same Apideck settings page as the API key. |
-
 #### ConnectionConfig
 
 | Field | Type | Default | Description |
 |-------|------|---------|-------------|
+| `auth` | <code>http:BearerTokenConfig</code> | Required | Bearer token configuration used to authenticate requests. Set `token` to your Apideck API key. |
 | `httpVersion` | <code>http:HttpVersion</code> | <code>http:HTTP_2_0</code> | The HTTP version understood by the client. |
 | `http1Settings` | <code>http:ClientHttp1Settings</code> | <code>&#123;&#125;</code> | Configurations related to HTTP/1.x protocol. |
 | `http2Settings` | <code>http:ClientHttp2Settings</code> | <code>&#123;&#125;</code> | Configurations related to HTTP/2 protocol. |
@@ -59,11 +53,9 @@ Forwards HTTP requests to downstream SaaS services through Apideck Unify, automa
 import ballerinax/apideck.proxy;
 
 configurable string apiKey = ?;
-configurable string appId = ?;
 
 final proxy:Client apideck = check new ({
-    authorization: apiKey,
-    xApideckAppId: appId
+    auth: {token: apiKey}
 });
 ```
 
@@ -82,7 +74,7 @@ Forwards a GET request to the downstream service URL specified in the `x-apideck
 
 | Name | Type | Required | Description |
 |------|------|----------|-------------|
-| `headers` | <code>map\<string&#124;string[]\></code> | No | Headers forwarded with the request. Use `x-apideck-consumer-id`, `x-apideck-service-id`, and `x-apideck-downstream-url` to route the request; optionally set `x-apideck-downstream-authorization` and `x-apideck-follow-redirects` to control downstream behavior. |
+| `headers` | <code>map\<string&#124;string[]\></code> | No | Headers forwarded with the request. Use `x-apideck-app-id`, `x-apideck-consumer-id`, `x-apideck-service-id`, and `x-apideck-downstream-url` to route the request; optionally set `x-apideck-downstream-authorization` and `x-apideck-follow-redirects` to control downstream behavior. |
 
 **Returns:** `http:Response|error`
 
@@ -90,6 +82,7 @@ Forwards a GET request to the downstream service URL specified in the `x-apideck
 
 ```ballerina
 map<string|string[]> headers = {
+    "x-apideck-app-id": appId,
     "x-apideck-consumer-id": consumerId,
     "x-apideck-service-id": serviceId,
     "x-apideck-downstream-url": "https://api.crm.example.com/companies"
@@ -132,7 +125,7 @@ Forwards a POST request with a body to the downstream service URL specified in t
 | Name | Type | Required | Description |
 |------|------|----------|-------------|
 | `payload` | <code>ProxyRequestBody</code> | Yes | The request body forwarded to the downstream service. Accepts a JSON object (`ProxyRequestObject`), a plain string (`ProxyRequestString`), or an array of JSON objects (`ProxyRequestObjectArray`). |
-| `headers` | <code>map\<string&#124;string[]\></code> | No | Headers forwarded with the request. Use `x-apideck-consumer-id`, `x-apideck-service-id`, and `x-apideck-downstream-url` to route the request. |
+| `headers` | <code>map\<string&#124;string[]\></code> | No | Headers forwarded with the request. Use `x-apideck-app-id`, `x-apideck-consumer-id`, `x-apideck-service-id`, and `x-apideck-downstream-url` to route the request. |
 
 **Returns:** `http:Response|error`
 
@@ -141,6 +134,7 @@ Forwards a POST request with a body to the downstream service URL specified in t
 ```ballerina
 proxy:ProxyRequestBody company = {"name": "Acme Corp", "website": "https://acme.example.com"};
 map<string|string[]> headers = {
+    "x-apideck-app-id": appId,
     "x-apideck-consumer-id": consumerId,
     "x-apideck-service-id": serviceId,
     "x-apideck-downstream-url": "https://api.crm.example.com/companies"
@@ -174,7 +168,7 @@ Forwards a PUT request with a body to the downstream service URL specified in th
 | Name | Type | Required | Description |
 |------|------|----------|-------------|
 | `payload` | <code>ProxyRequestBody</code> | Yes | The request body forwarded to the downstream service. Accepts a JSON object (`ProxyRequestObject`), a plain string (`ProxyRequestString`), or an array of JSON objects (`ProxyRequestObjectArray`). |
-| `headers` | <code>map\<string&#124;string[]\></code> | No | Headers forwarded with the request. Use `x-apideck-consumer-id`, `x-apideck-service-id`, and `x-apideck-downstream-url` to route the request. |
+| `headers` | <code>map\<string&#124;string[]\></code> | No | Headers forwarded with the request. Use `x-apideck-app-id`, `x-apideck-consumer-id`, `x-apideck-service-id`, and `x-apideck-downstream-url` to route the request. |
 
 **Returns:** `http:Response|error`
 
@@ -183,6 +177,7 @@ Forwards a PUT request with a body to the downstream service URL specified in th
 ```ballerina
 proxy:ProxyRequestBody updated = {"name": "Acme Corp Renamed", "website": "https://acme-new.example.com"};
 map<string|string[]> headers = {
+    "x-apideck-app-id": appId,
     "x-apideck-consumer-id": consumerId,
     "x-apideck-service-id": serviceId,
     "x-apideck-downstream-url": "https://api.crm.example.com/companies/comp_03"
@@ -216,7 +211,7 @@ Forwards a PATCH request with a body to the downstream service URL specified in 
 | Name | Type | Required | Description |
 |------|------|----------|-------------|
 | `payload` | <code>ProxyRequestBody</code> | Yes | The request body forwarded to the downstream service. Accepts a JSON object (`ProxyRequestObject`), a plain string (`ProxyRequestString`), or an array of JSON objects (`ProxyRequestObjectArray`). |
-| `headers` | <code>map\<string&#124;string[]\></code> | No | Headers forwarded with the request. Use `x-apideck-consumer-id`, `x-apideck-service-id`, and `x-apideck-downstream-url` to route the request. |
+| `headers` | <code>map\<string&#124;string[]\></code> | No | Headers forwarded with the request. Use `x-apideck-app-id`, `x-apideck-consumer-id`, `x-apideck-service-id`, and `x-apideck-downstream-url` to route the request. |
 
 **Returns:** `http:Response|error`
 
@@ -225,6 +220,7 @@ Forwards a PATCH request with a body to the downstream service URL specified in 
 ```ballerina
 proxy:ProxyRequestBody update = {"name": "Globex Renamed"};
 map<string|string[]> headers = {
+    "x-apideck-app-id": appId,
     "x-apideck-consumer-id": consumerId,
     "x-apideck-service-id": serviceId,
     "x-apideck-downstream-url": "https://api.crm.example.com/companies/comp_02"
@@ -257,7 +253,7 @@ Forwards a DELETE request to the downstream service URL specified in the `x-apid
 
 | Name | Type | Required | Description |
 |------|------|----------|-------------|
-| `headers` | <code>map\<string&#124;string[]\></code> | No | Headers forwarded with the request. Use `x-apideck-consumer-id`, `x-apideck-service-id`, and `x-apideck-downstream-url` to route the request. |
+| `headers` | <code>map\<string&#124;string[]\></code> | No | Headers forwarded with the request. Use `x-apideck-app-id`, `x-apideck-consumer-id`, `x-apideck-service-id`, and `x-apideck-downstream-url` to route the request. |
 
 **Returns:** `http:Response|error`
 
@@ -265,6 +261,7 @@ Forwards a DELETE request to the downstream service URL specified in the `x-apid
 
 ```ballerina
 map<string|string[]> headers = {
+    "x-apideck-app-id": appId,
     "x-apideck-consumer-id": consumerId,
     "x-apideck-service-id": serviceId,
     "x-apideck-downstream-url": "https://api.crm.example.com/companies/comp_01"
@@ -297,7 +294,7 @@ Forwards an OPTIONS request to the downstream service URL specified in the `x-ap
 
 | Name | Type | Required | Description |
 |------|------|----------|-------------|
-| `headers` | <code>map\<string&#124;string[]\></code> | No | Headers forwarded with the request. Use `x-apideck-consumer-id`, `x-apideck-service-id`, and `x-apideck-downstream-url` to route the request. |
+| `headers` | <code>map\<string&#124;string[]\></code> | No | Headers forwarded with the request. Use `x-apideck-app-id`, `x-apideck-consumer-id`, `x-apideck-service-id`, and `x-apideck-downstream-url` to route the request. |
 
 **Returns:** `http:Response|error`
 
@@ -305,6 +302,7 @@ Forwards an OPTIONS request to the downstream service URL specified in the `x-ap
 
 ```ballerina
 map<string|string[]> headers = {
+    "x-apideck-app-id": appId,
     "x-apideck-consumer-id": consumerId,
     "x-apideck-service-id": serviceId,
     "x-apideck-downstream-url": "https://api.crm.example.com/companies/comp_01"

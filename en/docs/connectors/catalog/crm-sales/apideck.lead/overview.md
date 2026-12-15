@@ -7,7 +7,7 @@ description: "Overview of the ballerinax/apideck.lead connector for WSO2 Integra
 
 # Apideck Lead
 
-The Apideck Lead connector integrates with the [Apideck](https://www.apideck.com/) unified API platform to provide access to sales lead data across multiple CRM systems through a single consistent interface. Using Apideck Unify, you can create, read, update, delete, and list leads without writing separate integrations for each CRM your customers use. The connector targets version 10.63.0 of the Apideck Lead API and works with any CRM integration your consumers have activated in Apideck Vault.
+The Apideck Lead connector integrates with the [Apideck](https://www.apideck.com/) unified API platform to provide access to sales lead data across multiple CRM systems through a single consistent interface. Using Apideck Unify, you can create, read, update, delete, and list leads without writing separate integrations for each CRM your customers use. The connector works with any CRM integration your consumers have activated in Apideck Vault.
 
 ## Key Features
 
