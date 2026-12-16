@@ -28,7 +28,7 @@ To use the Apideck Lead connector, you need an Apideck account with a Unify appl
 
 1. Open the application's API keys page at [app.apideck.com/unify/api-keys](https://app.apideck.com/unify/api-keys).
 2. Copy your secret API key and your application ID.
-3. Pass both values as request headers when calling the Lead API.
+3. Use the API key to authenticate the connection, and pass the application ID as a request header when calling the Lead API.
 
 :::note
 Keep the secret API key out of client-side code and version control. Store it in a secure configuration file or secrets manager.

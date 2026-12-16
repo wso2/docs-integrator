@@ -7,7 +7,7 @@ description: "Overview of the ballerinax/graphhopper.directions connector for WS
 
 # GraphHopper Directions
 
-The GraphHopper Directions connector integrates with the GraphHopper Directions API to bring route planning, turn-by-turn navigation, travel time matrices, geocoding, map matching, route optimization, and location clustering into Ballerina applications. It authenticates with an API key and communicates with GraphHopper's [cloud service](https://graphhopper.com/api/1).
+The GraphHopper Directions connector integrates with the GraphHopper Directions API to bring route planning, turn-by-turn navigation, travel time matrices, geocoding, map matching, route optimization, and location clustering into Ballerina applications. It authenticates with an API key and communicates with GraphHopper's cloud service.
 
 ## Key Features
 
