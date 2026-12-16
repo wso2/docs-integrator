@@ -6,10 +6,10 @@ title: Example
 
 ## What you'll build
 
-You'll build an integration that forwards a GET request to a downstream SaaS service through Apideck Unify, using the consumer and service that Apideck Vault holds for that connection, and logs the status code of the response. The integration runs as an automation, so it starts when you run it and does not need an incoming request.
+This example builds an automation that connects to Apideck's Unify Proxy API and forwards a GET request to a downstream service through a configured connection. The integration logs the response status code after the call completes.
 
 **Operations used:**
-- **Proxy Get** : Forwards a GET request to the downstream service URL in the `x-apideck-downstream-url` header and returns the downstream response.
+- **Proxy Get** : Forwards a downstream GET request through Apideck's Unify Proxy.
 
 ## Architecture
 
@@ -17,12 +17,12 @@ You'll build an integration that forwards a GET request to a downstream SaaS ser
 flowchart LR
     A((User)) --> B[Proxy Get]
     B --> C[Apideck Proxy Connector]
-    C --> D[Apideck Unify API]
+    C --> D((Downstream service))
 ```
 
 ## Prerequisites
 
-- An Apideck account with a Unify application, an API key, an application ID, a consumer ID, and a service ID for a downstream service connected in Vault. See the [Apideck Proxy setup guide](../setup-guide.md).
+- An Apideck account with an API key and an application ID.
 
 ## Setting up the Apideck Proxy integration
 
@@ -34,7 +34,7 @@ flowchart LR
 
 Select **Add Connection** in the **Connections** section.
 
-![Apideck Proxy connector palette open before selection](/img/connectors/catalog/developer-tools/apideck.proxy/apideck_proxy_screenshot_01_palette.png)
+![Apideck Proxy connector palette open before selection](/img/connectors/catalog/developer-tools/apideck.proxy/ballerinax_apideck_proxy_screenshot_01_palette.png)
 
 ### Step 2: Select the Apideck Proxy connector
 
@@ -45,34 +45,29 @@ Select **Add Connection** in the **Connections** section.
 
 ### Step 3: Bind the connection parameters to configurable variables
 
-Bind the connection fields to configurable variables so that no secret is stored in the flow.
+Bind every required connection field to a configurable variable.
 
-- **Api Key Config** : The API keys for authorization. Set **Expression** to `{authorization: apiKey, xApideckAppId: appId}`, where `apiKey` is the Apideck API key and `appId` is the Unify application ID.
-- **Config** : The connector configuration. Leave it at its default, `{}`.
-- **Service Url** : The Apideck Unify service URL. Set it to the `serviceUrl` configurable.
-- **Connection Name** : The name of the connection, `apideck`.
+- **Config** : The authentication configuration for the connector, including the bearer token used to call Apideck Unify.
+- **Service Url** : The base URL of the Apideck Unify API.
 
-![Apideck Proxy connection form with all parameters bound before saving](/img/connectors/catalog/developer-tools/apideck.proxy/apideck_proxy_screenshot_02_connection_form.png)
+![Apideck Proxy connection form with all parameters bound before saving](/img/connectors/catalog/developer-tools/apideck.proxy/ballerinax_apideck_proxy_screenshot_02_connection_form.png)
 
 ### Step 4: Save the connection
 
-Select **Save Connection** and verify that the connection appears in the **Connections** section.
+Select **Save** and verify that the connection appears in the **Connections** section.
 
-![Apideck Proxy connection visible after saving](/img/connectors/catalog/developer-tools/apideck.proxy/apideck_proxy_screenshot_03_connections_list.png)
+![Apideck Proxy connection visible after saving](/img/connectors/catalog/developer-tools/apideck.proxy/ballerinax_apideck_proxy_screenshot_03_connections_list.png)
 
 ### Step 5: Set actual values for your configurables
 
 1. Select **Configurations** at the bottom of the project tree under **Data Mappers**.
 2. Enter a value for each configurable listed below before you run the integration.
 
-- **serviceUrl** (`string`) : The Apideck Unify service URL for your environment.
-- **apiKey** (`string`) : Your secret Apideck API key.
-- **appId** (`string`) : The ID of your Unify application.
-- **consumerId** (`string`) : The ID of the consumer whose downstream service you want to call.
-- **serviceId** (`string`) : The ID of the service connection for that consumer. Only needed when the consumer has more than one integration active.
-- **downstreamUrl** (`string`) : The full URL of the downstream endpoint to call, for example a list endpoint of the SaaS service.
+- **apiKey** (`string`) : The Apideck API key used as the bearer token for authentication.
+- **serviceUrl** (`string`) : The base URL of the Apideck Unify API.
+- **appId** (`string`) : The Apideck application ID sent as the `x-apideck-app-id` header on each request.
 
-## Configuring the Apideck Proxy Get operation
+## Configuring the Apideck Proxy Proxy Get operation
 
 ### Step 6: Add an automation entry point
 
@@ -83,29 +78,23 @@ Select **Save Connection** and verify that the connection appears in the **Conne
 ### Step 7: Expand the connection and configure the Proxy Get operation
 
 1. Select **Add Step** in the automation flow.
-2. Expand **apideck** to display its operations.
+2. Expand **proxyClient** to display its operations.
 
-![Apideck Proxy connection expanded to display operations before selection](/img/connectors/catalog/developer-tools/apideck.proxy/apideck_proxy_screenshot_04_operations_panel.png)
+![Apideck Proxy connection expanded to display operations before selection](/img/connectors/catalog/developer-tools/apideck.proxy/ballerinax_apideck_proxy_screenshot_04_operations_panel.png)
 
-3. Select **Proxy Get** and enter its values.
+3. Select **Proxy Get** and enter its required values.
 
-- **Headers** : The request headers, set through **Expression** to `{"x-apideck-consumer-id": consumerId, "x-apideck-service-id": serviceId, "x-apideck-downstream-url": downstreamUrl}`. These headers route the request to the consumer's downstream service.
-- **Result** : The name of the variable that holds the response, `response`.
+- **Headers** : Headers sent with the downstream request, including the `x-apideck-app-id` header bound to the `appId` configurable variable.
 
-![Apideck Proxy Get operation with all values entered before saving](/img/connectors/catalog/developer-tools/apideck.proxy/apideck_proxy_screenshot_05_operation_form.png)
+![Apideck Proxy Proxy Get operation with all values entered before saving](/img/connectors/catalog/developer-tools/apideck.proxy/ballerinax_apideck_proxy_screenshot_05_operation_form.png)
 
 4. Select **Save**.
 
-### Step 8: Log the response status
+### Step 8: Log the Proxy Get result
 
-Add a log step after the operation so that the status code is visible when the integration runs.
+Add a log action for the returned value, then return to the visual flow.
 
-1. Select the **+** after **Proxy Get** in the flow.
-2. Select **Logging**, then **Log Info**.
-3. Set **Msg** to the expression `"Status: " + response.statusCode.toString()`.
-4. Select **Save**.
-
-![Completed Apideck Proxy flow with the Proxy Get operation and the log step](/img/connectors/catalog/developer-tools/apideck.proxy/apideck_proxy_screenshot_06_completed_flow.png)
+![Completed Apideck Proxy flow with the configured operation](/img/connectors/catalog/developer-tools/apideck.proxy/ballerinax_apideck_proxy_screenshot_06_completed_flow.png)
 
 ## Try it yourself
 

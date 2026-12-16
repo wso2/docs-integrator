@@ -6,11 +6,9 @@ title: Actions
 
 The Apideck Lead connector exposes the following clients:
 
-Available clients:
-
 | Client | Purpose |
 |--------|---------|
-| [`Client`](#client) | Interact with lead records across connected CRM systems through the Apideck Unify API |
+| [`Client`](#client) | Interact with lead records across connected CRM systems via the Apideck unified API |
 
 ---
 
@@ -24,6 +22,7 @@ The `Client` connects to the Apideck Unify platform to create, read, update, del
 
 | Field | Type | Default | Description |
 |-------|------|---------|-------------|
+| `auth` | <code>http:BearerTokenConfig</code> | Required | Configurations related to client authentication |
 | `httpVersion` | <code>http:HttpVersion</code> | <code>http:HTTP_2_0</code> | The HTTP version understood by the client |
 | `http1Settings` | <code>http:ClientHttp1Settings</code> | <code>&#123;&#125;</code> | Configurations related to HTTP/1.x protocol |
 | `http2Settings` | <code>http:ClientHttp2Settings</code> | <code>&#123;&#125;</code> | Configurations related to HTTP/2 protocol |
@@ -48,7 +47,7 @@ The `Client` connects to the Apideck Unify platform to create, read, update, del
 ```ballerina
 import ballerinax/apideck.lead;
 
-final lead:Client leadClient = check new ();
+lead:Client leadClient = check new ({auth: {token: "YOUR_API_KEY"}});
 ```
 
 ### Operations
@@ -64,7 +63,6 @@ Retrieves a paginated list of leads from the connected CRM. Supports filtering b
 
 | Name | Type | Required | Description |
 |------|------|----------|-------------|
-| `headers.authorization` | <code>string</code> | Yes | Secret API key sent as a bearer token, e.g. `Bearer YOUR_API_KEY` |
 | `headers.xApideckConsumerId` | <code>string</code> | Yes | ID of the consumer which you want to get or push data from |
 | `headers.xApideckAppId` | <code>string</code> | Yes | The ID of your Unify application |
 | `headers.xApideckServiceId` | <code>string</code> | No | Provide the service id you want to call (e.g., pipedrive). Only needed when a consumer has activated multiple integrations for a Unified API |
@@ -81,7 +79,6 @@ Retrieves a paginated list of leads from the connected CRM. Supports filtering b
 
 ```ballerina
 lead:ListLeadsHeaders headers = {
-    authorization: "Bearer YOUR_API_KEY",
     xApideckAppId: "your-app-id",
     xApideckConsumerId: "your-consumer-id"
 };
@@ -140,7 +137,6 @@ Creates a new lead in the connected CRM with full contact and company details. R
 
 | Name | Type | Required | Description |
 |------|------|----------|-------------|
-| `headers.authorization` | <code>string</code> | Yes | Secret API key sent as a bearer token, e.g. `Bearer YOUR_API_KEY` |
 | `headers.xApideckConsumerId` | <code>string</code> | Yes | ID of the consumer which you want to get or push data from |
 | `headers.xApideckAppId` | <code>string</code> | Yes | The ID of your Unify application |
 | `headers.xApideckServiceId` | <code>string</code> | No | Provide the service id you want to call (e.g., pipedrive). Only needed when a consumer has activated multiple integrations for a Unified API |
@@ -153,7 +149,6 @@ Creates a new lead in the connected CRM with full contact and company details. R
 
 ```ballerina
 lead:CreateLeadHeaders headers = {
-    authorization: "Bearer YOUR_API_KEY",
     xApideckAppId: "your-app-id",
     xApideckConsumerId: "your-consumer-id"
 };
@@ -190,7 +185,6 @@ Retrieves a single lead by its unique ID, returning the full lead record includi
 | Name | Type | Required | Description |
 |------|------|----------|-------------|
 | `id` | <code>string</code> | Yes | ID of the record you are acting upon |
-| `headers.authorization` | <code>string</code> | Yes | Secret API key sent as a bearer token, e.g. `Bearer YOUR_API_KEY` |
 | `headers.xApideckConsumerId` | <code>string</code> | Yes | ID of the consumer which you want to get or push data from |
 | `headers.xApideckAppId` | <code>string</code> | Yes | The ID of your Unify application |
 | `headers.xApideckServiceId` | <code>string</code> | No | Provide the service id you want to call (e.g., pipedrive). Only needed when a consumer has activated multiple integrations for a Unified API |
@@ -203,7 +197,6 @@ Retrieves a single lead by its unique ID, returning the full lead record includi
 
 ```ballerina
 lead:GetLeadHeaders headers = {
-    authorization: "Bearer YOUR_API_KEY",
     xApideckAppId: "your-app-id",
     xApideckConsumerId: "your-consumer-id"
 };
@@ -260,7 +253,6 @@ Updates fields on an existing lead record identified by its ID. Only the fields 
 | Name | Type | Required | Description |
 |------|------|----------|-------------|
 | `id` | <code>string</code> | Yes | ID of the record you are acting upon |
-| `headers.authorization` | <code>string</code> | Yes | Secret API key sent as a bearer token, e.g. `Bearer YOUR_API_KEY` |
 | `headers.xApideckConsumerId` | <code>string</code> | Yes | ID of the consumer which you want to get or push data from |
 | `headers.xApideckAppId` | <code>string</code> | Yes | The ID of your Unify application |
 | `headers.xApideckServiceId` | <code>string</code> | No | Provide the service id you want to call (e.g., pipedrive). Only needed when a consumer has activated multiple integrations for a Unified API |
@@ -273,7 +265,6 @@ Updates fields on an existing lead record identified by its ID. Only the fields 
 
 ```ballerina
 lead:UpdateLeadHeaders headers = {
-    authorization: "Bearer YOUR_API_KEY",
     xApideckAppId: "your-app-id",
     xApideckConsumerId: "your-consumer-id"
 };
@@ -311,7 +302,6 @@ Permanently deletes a lead record by its ID from the connected CRM. Returns the 
 | Name | Type | Required | Description |
 |------|------|----------|-------------|
 | `id` | <code>string</code> | Yes | ID of the record you are acting upon |
-| `headers.authorization` | <code>string</code> | Yes | Secret API key sent as a bearer token, e.g. `Bearer YOUR_API_KEY` |
 | `headers.xApideckConsumerId` | <code>string</code> | Yes | ID of the consumer which you want to get or push data from |
 | `headers.xApideckAppId` | <code>string</code> | Yes | The ID of your Unify application |
 | `headers.xApideckServiceId` | <code>string</code> | No | Provide the service id you want to call (e.g., pipedrive). Only needed when a consumer has activated multiple integrations for a Unified API |
@@ -323,7 +313,6 @@ Permanently deletes a lead record by its ID from the connected CRM. Returns the 
 
 ```ballerina
 lead:DeleteLeadHeaders headers = {
-    authorization: "Bearer YOUR_API_KEY",
     xApideckAppId: "your-app-id",
     xApideckConsumerId: "your-consumer-id"
 };
