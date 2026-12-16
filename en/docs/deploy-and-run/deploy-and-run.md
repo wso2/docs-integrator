@@ -12,7 +12,7 @@ wide_layout: true
 
 Once your integration is ready, this section covers how to ship it to Choreo Cloud and secure it in production.
 
-Choreo Cloud runs your integrations on the shared Choreo Cloud data plane, operated by WSO2.
+Choreo Cloud runs your integrations on the shared Choreo Cloud data plane, operated by Choreo Labs.
 
 <PaletteGrid>
 
@@ -22,6 +22,14 @@ Choreo Cloud runs your integrations on the shared Choreo Cloud data plane, opera
     <li>Deploy from the editor or the cloud editor</li>
     <li>Connect a Git provider and build from your repository</li>
     <li>Troubleshoot deployment</li>
+  </ul>
+</PaletteCard>
+
+<PaletteCard icon="server" href="/deploy-and-run/private-data-plane">
+  <h3 class="palette-card-title">Private Data Plane</h3>
+  <ul class="palette-card-list">
+    <li>Run on customer-dedicated infrastructure instead of the shared cloud data plane</li>
+    <li>AWS, Azure, Google Cloud, or on-premises, with persistent storage for stateful components</li>
   </ul>
 </PaletteCard>
 
