@@ -71,7 +71,7 @@ const DEFAULT_CROSS_PRODUCT_BASE = '/integration-platform/docs/';
 
 /** Row order in the panel; connectors sits below a divider as a
  * supporting product, catalog rather than a product of its own. */
-const PRODUCT_ORDER: ProductKey[] = ['cloud', 'integrator', 'agentBuilder', 'connectors'];
+const PRODUCT_ORDER: ProductKey[] = ['cloud', 'integrator', 'connectors'];
 
 /** Products whose docs are versioned -- a non-current row for one of these
  * gets a static "Latest" version half instead of a plain link (see the
