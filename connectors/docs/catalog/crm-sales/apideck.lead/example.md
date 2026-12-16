@@ -45,8 +45,9 @@ Select **Add Connection** in the **Connections** section.
 
 ### Step 3: Bind the connection parameters to configurable variables
 
-Bind the optional connection field to a configurable variable.
+Bind the connection fields to configurable variables.
 
+- **Config** : Switch to **Expression** mode and enter `{auth: {token: apiKey}}`, referencing the `apiKey` configurable that holds your Apideck Unify application's secret API key.
 - **Service Url** : Bind to the configurable `serviceUrl`, which holds the URL of the target Apideck Unify service.
 
 ![Apideck Lead connection form with all parameters bound before saving](/img/connectors/catalog/crm-sales/apideck.lead/ballerinax_apideck_lead_screenshot_02_connection_form.png)
@@ -62,8 +63,8 @@ Select **Save** and verify that the connection appears in the **Connections** se
 1. Select **Configurations** at the bottom of the project tree under **Data Mappers**.
 2. Enter a value for each configurable listed below before you run the integration.
 
+- **apiKey** (`string`) : Your Apideck Unify application's secret API key, used to authenticate the connection.
 - **serviceUrl** (`string`) : The URL of the target Apideck Unify service. Leave empty to use the connector's default.
-- **apiKey** (`string`) : Your Apideck Unify application's secret API key.
 - **appId** (`string`) : Your Apideck Unify application ID.
 - **consumerId** (`string`) : The ID of the consumer whose CRM leads you want to list.
 
@@ -84,7 +85,7 @@ Select **Save** and verify that the connection appears in the **Connections** se
 
 3. Select **List Leads** and enter its required values.
 
-- **Headers** : Switch to **Expression** mode and enter `{authorization: "Bearer " + apiKey, xApideckConsumerId: consumerId, xApideckAppId: appId}`, referencing the `apiKey`, `consumerId`, and `appId` configurables.
+- **Headers** : Switch to **Expression** mode and enter `{xApideckConsumerId: consumerId, xApideckAppId: appId}`, referencing the `consumerId` and `appId` configurables.
 
 ![Apideck Lead List Leads operation with all values entered before saving](/img/connectors/catalog/crm-sales/apideck.lead/ballerinax_apideck_lead_screenshot_05_operation_form.png)
 

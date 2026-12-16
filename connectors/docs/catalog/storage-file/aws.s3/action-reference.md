@@ -27,6 +27,12 @@ The `Client` provides programmatic access to Amazon S3, supporting bucket manage
 | `auth` | <code>auth:AuthConfig</code> | Required | Authentication configuration: static credentials, AWS profile, STS assume-role, web identity (OIDC), IAM Identity Center (SSO), external credential process, or the default provider chain |
 | `region` | <code>aws:Region&#124;string</code> | `us-east-1` | AWS region: an `aws:Region` enum member or a plain region string (e.g., `"us-east-1"`) for regions not yet in the enum |
 | `endpoint` | <code>aws:EndpointConfig</code> | Optional | Optional endpoint options: FIPS/dualstack variants, or a custom endpoint override (e.g. VPC interface endpoints) |
+| `proxy` | <code>aws:ProxyConfig</code> | Optional | Forward HTTP proxy (`host`, `port`, and optional `userName` and `password`). When set, it takes precedence over the `HTTP_PROXY`, `HTTPS_PROXY` and `NO_PROXY` environment variables |
+| `secureSocket` | <code>aws:ClientSecureSocket</code> | Optional | TLS settings: additional trusted certificates (`cert`, a PEM file or a trust store), a client certificate and key for mutual TLS (`key`), host name verification (`verifyHostName`), and certificate validation (`enable`) |
+| `timeout` | <code>decimal</code> | AWS SDK default | Connection and read timeout, in seconds (at least `0.001`) |
+| `retryConfig` | <code>aws:RetryConfig</code> | AWS SDK default | Retry settings: number of retries (`count`, `0` to `100`), back-off (`interval`, `maxWaitInterval`, in seconds), and additional HTTP status codes to retry (`statusCodes`) |
+| `poolConfig` | <code>aws:PoolConfig</code> | AWS SDK default | Connection pool settings: `maxActiveConnections`, `waitTime` and `minEvictableIdleTime` (in seconds) |
+| `credentialProviderConfig` | <code>aws:ClientConfig</code> | Optional | Separate `proxy`, `secureSocket`, `timeout`, `retryConfig` and `poolConfig` settings for the STS and SSO calls made to obtain credentials. Used only for the assume-role, web identity and IAM Identity Center (SSO) authentication options. When not set, those calls use the settings above |
 
 ### Initializing the client
 
@@ -42,6 +48,76 @@ s3:ConnectionConfig config = {
 };
 s3:Client client = check new (config);
 ```
+
+### Connecting through a proxy or with a custom CA certificate
+
+From version 4.2.0, the client accepts the `proxy`, `secureSocket`, `timeout`, `retryConfig`, `poolConfig` and `credentialProviderConfig` settings. Use them when S3 is reached through a forward proxy, or when a proxy, gateway or private endpoint presents a certificate signed by your own certificate authority.
+
+```ballerina
+import ballerinax/aws.s3;
+
+s3:ConnectionConfig config = {
+    auth: {
+        accessKeyId: "<ACCESS_KEY_ID>",
+        secretAccessKey: "<SECRET_ACCESS_KEY>"
+    },
+    region: "us-east-1",
+    proxy: {
+        host: "proxy.example.com",
+        port: 3128,
+        userName: "<PROXY_USER>",
+        password: "<PROXY_PASSWORD>"
+    },
+    secureSocket: {
+        cert: "/path/to/ca.pem"
+    },
+    timeout: 30,
+    retryConfig: {
+        count: 3,
+        interval: 1,
+        maxWaitInterval: 10
+    },
+    poolConfig: {
+        maxActiveConnections: 50
+    }
+};
+s3:Client s3Client = check new (config);
+```
+
+- The certificates in `secureSocket.cert` are added to the default trusted certificates of the JVM; they do not replace them.
+- Unless `credentialProviderConfig` is set, the settings also apply to the STS and SSO calls the client makes to obtain credentials for the assume-role, web identity and IAM Identity Center (SSO) authentication options. They do not apply to credentials the AWS SDK resolves on its own, such as those from the default provider chain, environment variables, profile files, or the container and instance metadata endpoints.
+- Setting `secureSocket.enable` to `false` turns off all certificate checks, and setting `secureSocket.verifyHostName` to `false` skips only the host name check. Use these only for local development and testing.
+
+### Using separate settings for the credential calls
+
+With the assume-role, web identity and IAM Identity Center (SSO) authentication options, the client calls STS or SSO to obtain credentials. To give those calls other settings than S3, set `credentialProviderConfig`. For example, S3 through a proxy and STS directly, with a shorter timeout:
+
+```ballerina
+import ballerinax/aws.s3;
+
+s3:ConnectionConfig config = {
+    auth: {
+        roleArn: "<ROLE_ARN>",
+        sourceCredentials: {
+            accessKeyId: "<ACCESS_KEY_ID>",
+            secretAccessKey: "<SECRET_ACCESS_KEY>"
+        }
+    },
+    region: "us-east-1",
+    proxy: {
+        host: "proxy.example.com",
+        port: 3128
+    },
+    credentialProviderConfig: {
+        timeout: 10
+    }
+};
+s3:Client s3Client = check new (config);
+```
+
+- `credentialProviderConfig` is used as given, not merged with the settings above: a field left out gets the AWS SDK default.
+- When it sets no `proxy`, the STS and SSO calls go directly, or through the proxy in the `HTTP_PROXY` and `HTTPS_PROXY` environment variables or the `http.proxyHost` and `https.proxyHost` JVM system properties when those are set.
+- It has no effect with the other authentication options.
 
 ### Operations
 
