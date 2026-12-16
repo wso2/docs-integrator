@@ -36,7 +36,7 @@ The header shows the service type and a short tagline, together with the high-le
 | **Undo** / **Redo** | Reverses or reapplies recent changes to the service. |
 | **Configure** | Opens the service configuration panel so you can change the listener, base path, and other service-level settings. |
 | **Try It** | Sends sample requests to the service from inside the editor. Available for HTTP services only. |
-| **More** | Opens additional actions for the service. For HTTP services, this includes **Export OpenAPI** to download the generated OpenAPI specification. |
+| **More** (**⋮**) | Opens additional actions for the service. For HTTP services, this includes **Export OpenAPI Spec** to download the generated OpenAPI specification. |
 
 ## Read-only metadata
 
@@ -74,9 +74,9 @@ For HTTP services, **Try It** in the header opens an in-editor request console. 
 
 ## More menu
 
-The **More** menu groups actions that are specific to the service type. For HTTP services it currently includes:
+The **More** (**⋮**) menu groups actions that are specific to the service type. For HTTP services it currently includes:
 
-- **Export OpenAPI**: generates and downloads the OpenAPI specification for the service, derived from its resources, parameters, and types.
+- **Export OpenAPI Spec**: generates and downloads the OpenAPI specification for the service, derived from its resources, parameters, and types.
 
 ## What's next
 

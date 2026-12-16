@@ -33,7 +33,7 @@ The header runs along the top of the canvas and combines the breadcrumb, the ser
 
 | Control | Description |
 |---|---|
-| **Breadcrumb** | Shows the path from the parent artifact (for example, `FileTracker > GraphQL Diagram`). Select a segment to return to it. |
+| **Breadcrumb** | Shows the path to the diagram (for example, `GraphQL Diagram`). Select the home icon to return to the integration overview. |
 | **Back** | Returns to the previous view, typically the Integration view. |
 | **Title** | Displays **GraphQL** followed by the service base path (for example, `/graphql`). |
 | **Undo** / **Redo** | Reverses or reapplies recent changes to the service. |
@@ -45,9 +45,9 @@ The service node is the card on the canvas that represents the GraphQL service i
 
 | Section | What it contains |
 |---|---|
-| **Query** | Read operations the service exposes. Each row shows the operation name and the type it returns (for example, `Q1: commons:TaskSummary`). |
+| **Query** | Read operations the service exposes. Each row shows the operation name and the type it returns (for example, `Q1: TaskSummary!`). |
 | **Mutation** | Write operations that change server-side state. Rows follow the same name and return-type format. |
-| **Subscription** | Server-push operations that stream values to the client. Rows show the operation name and the type emitted on each event (for example, `S1: MyType`). |
+| **Subscription** | Server-push operations that stream values to the client. Rows show the operation name and the type emitted on each event (for example, `S1: MyType!`). |
 
 Select an operation row to open the [Flow Canvas](flow-canvas/flow-canvas.md) for that resolver and edit the logic that runs when the operation is invoked.
 

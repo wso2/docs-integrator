@@ -43,7 +43,7 @@ Apply only to the selected service and override or extend the integration-level 
 
 - **Base Path**: the path the service is exposed on.
 - **Service Configuration**: advanced service-level options such as service-level security.
-- **Configuration for `<listener>`**: the listener's own settings (for example, **Name**, **Port**, **Host**, **HTTP1 Settings**, **Secure Socket**, and **HTTP Version** for an HTTP listener), one block per attached listener.
+- **Attached Listeners**: one block per attached listener, headed by the listener name, with the listener's own settings (for example, **Name**, **Port**, **Host**, **HTTP1 Settings**, **Secure Socket**, and **HTTP Version** for an HTTP listener).
 
 The left pane of the panel lists the service and its **Attached Listeners** so you can jump straight to the block you want to edit.
 
