@@ -17,7 +17,7 @@ Customize Copilot beyond its built-in behavior: give it standing instructions fo
 
 Add an `AGENTS.md` file to your project root to give Copilot standing instructions for the workspace, such as preferred libraries, naming and style rules, or error-handling patterns. Copilot reads the file as project context and applies the relevant instructions on every request.
 
-To create or edit the file, open **Settings** in the Copilot panel and select the file icon on the **Agent instructions** row under **Customize Copilot**. If `AGENTS.md` does not exist yet, selecting the file icon creates it from a starter template; otherwise, it opens the existing file for editing.
+To create or edit the file, open **Settings** in the Copilot panel and select the **Agent instructions** row under **Customize Copilot**. If `AGENTS.md` does not exist yet, selecting the row creates it from a starter template; otherwise, it opens the existing file for editing.
 
 <ThemedImage
     alt="The Customize Copilot section in Settings with the Agent instructions row."
@@ -106,7 +106,7 @@ If a skill with the same name already exists, Copilot asks you to rename the ski
 
 ### How Copilot uses skills
 
-When a skill is enabled and your request matches its trigger, Copilot applies the skill automatically. If a matching skill is disabled, Copilot pauses and asks whether to enable it. Select **Enable** to turn it on, or **Skip** to continue without it for that message.
+When a skill is enabled and your request matches its trigger, Copilot applies the skill automatically. If a matching skill is disabled, Copilot pauses and asks whether to enable it. Select **Enable skill** to turn it on, or **Continue without it** to go on without it for that message.
 
 <ThemedImage
     alt="The prompt asking whether to enable a matching skill for the current request."
@@ -197,7 +197,7 @@ From the manager, you can:
 - **Edit raw JSON**: Select the file icon next to a scope to open its config file directly in the editor, for advanced changes such as custom headers or environment variables.
 
 <ThemedImage
-    alt="Edit MCP server form pre-filled with a stdio command and arguments."
+    alt="Edit MCP server form pre-filled with a Streamable HTTP server URL."
     sources={{
         light: useBaseUrl('/img/editor/copilot/mcp-edit-server.png'),
         dark: useBaseUrl('/img/editor/copilot/mcp-edit-server.png'),
@@ -238,7 +238,7 @@ Copilot prefers its built-in integration tools for core work and uses MCP tools 
 Servers live in a `mcpServers` object. The `type` field is optional and is inferred from `command` (stdio) or `url` (HTTP). Open the file directly from the manager with the file icon, or edit it in your own editor.
 
 <ThemedImage
-    alt="A project .mcp.json file open in the editor with a stdio server entry."
+    alt="A project .mcp.json file open in the editor with an HTTP server entry."
     sources={{
         light: useBaseUrl('/img/editor/copilot/mcp-config-json.png'),
         dark: useBaseUrl('/img/editor/copilot/mcp-config-json.png'),

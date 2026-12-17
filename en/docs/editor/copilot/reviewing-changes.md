@@ -24,10 +24,10 @@ The view opens on the **Diff** tab, which renders a single diagram of the change
 A legend above the diagram shows the three colors. Select **New** to see the resulting version on its own, or **Old** to see the version before the change. Type and design diagrams, which are compared as whole versions, offer only **New** and **Old**.
 
 <ThemedImage
-    alt="Toggling between Diff, New, and Old, then hovering a modified node to compare its old and new source."
+    alt="The Diff tab showing a resource with added nodes in green and a modified node in amber, with the Diff, New, and Old tabs and the legend."
     sources={{
-        light: useBaseUrl('/img/editor/copilot/review-diff-diagram.gif'),
-        dark: useBaseUrl('/img/editor/copilot/review-diff-diagram.gif'),
+        light: useBaseUrl('/img/editor/copilot/review-diff-diagram.png'),
+        dark: useBaseUrl('/img/editor/copilot/review-diff-diagram.png'),
     }}
 />
 
