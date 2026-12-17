@@ -19,10 +19,10 @@ If the editor shows **Choreo Integrator cannot start** or **Your project depende
 
 ### 1. Enable verbose logging
 
-1. Open **Settings** with `Cmd+,` on macOS, or `Ctrl+,` on Windows and Linux.
+1. Select the gear icon at the bottom of the activity bar, then select **Settings**.
 
     <ThemedImage
-        alt="Open Settings from the command menu"
+        alt="Open Settings from the gear menu"
         sources={{
             light: useBaseUrl('/img/editor/troubleshooting/ide-troubleshooting/open-settings-command-v5.1.png'),
             dark: useBaseUrl('/img/editor/troubleshooting/ide-troubleshooting/open-settings-command-v5.1.png'),
@@ -43,6 +43,7 @@ If the editor shows **Choreo Integrator cannot start** or **Your project depende
     - `ballerina.traceLog`: enabled (`true`).
     - `ballerina.debugLog`: enabled (`true`).
     - `ballerina-vscode.trace.server`: `verbose`.
+4. Reload the editor so the new settings take effect. Press `Cmd+Shift+P` on macOS, or `Ctrl+Shift+P` on Windows and Linux, then run **Developer: Reload Window**.
 
 ### 2. Open the output panel
 
