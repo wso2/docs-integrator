@@ -1,6 +1,6 @@
 # Doc space manifest (schemas/docspace.schema.json in the Platform).
-# The Other Clouds Doc space Integration Platform, formerly Devant (.scratch/new-cloud-model decisions 5, 14
-# and 25): the old Cloud of Integration, WSO2 Cloud's Integration Platform
+# The Other Clouds Doc space Integration Platform, formerly Devant: the old
+# Cloud of Integration, WSO2 Cloud's Integration Platform
 # (wso2/docs-integrator saas, live at wso2.com/integration-platform/docs/saas/),
 # as the Doc space integration held it until Choreo Integration replaced it.
 schemaVersion: 1
@@ -12,7 +12,7 @@ displayName: Integration Platform
 listed: false
 owners:
   team: integration-docs
-repo: hevayo/docs-integrator
+repo: wso2/docs-integrator
 editLinks: true
 issues:
   repo: wso2/docs-integrator

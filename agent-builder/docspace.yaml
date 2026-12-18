@@ -1,8 +1,7 @@
 # Doc space manifest (schemas/docspace.schema.json in wso2/docs-platform).
 # The recipe's (tools/rebuild/integration/tree/), for the Sub Doc space converted
-# from wso2/docs-integrator@choreo-agent-builder; model decisions 3, 5, 13
-# (.scratch/integration-platform-model/map.md). Its own Doc space, not a Sub Doc
-# space of integration, and named Agent Builder (user, 2026-11-16): its pages
+# from wso2/docs-integrator@choreo-agent-builder. Its own Doc space, not a Sub
+# Doc space of integration, and named Agent Builder: its pages
 # show its own sidebar, at /agent-builder/<version>/.
 schemaVersion: 1
 slug: agent-builder
@@ -10,7 +9,7 @@ displayName: Agent Builder
 home: integration
 owners:
   team: integration-docs
-repo: hevayo/docs-integrator
+repo: wso2/docs-integrator
 editLinks: true
 issues:
   repo: wso2/docs-integrator
