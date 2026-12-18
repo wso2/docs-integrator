@@ -24,6 +24,9 @@ WSO2 Integrator, powered by Ballerina, provides built-in support for a comprehen
 | [Avro](avro.md) | `ballerina/avro` | Yes | Yes | Yes | Apache Avro binary format |
 | [FHIR](fhir.md) | `ballerinax/health.fhir.r4` | Yes | Yes | No | HL7 FHIR R4 healthcare resources |
 | [HL7](hl7.md) | `ballerinax/health.hl7v2` | Yes | Yes | No | HL7 v2 pipe-delimited healthcare messages |
+| SWIFT MT | `ballerinax/financial.swift.mt` | Yes | Yes | No | SWIFT MT FIN messages for interbank payments, securities, and treasury |
+| ISO 20022 | `ballerinax/financial.iso20022` | Yes | Yes | No | ISO 20022 XML financial messages for payments and cash management |
+| ISO 8583 | `ballerinax/financial.iso8583` | Yes | Yes | No | Card transaction messages used by ATM, POS, and payment gateway systems |
 
 ## Format conversion matrix
 
@@ -38,6 +41,8 @@ Common format-to-format transformation patterns supported in WSO2 Integrator:
 | EDI | JSON | Generated EDI types then `.toJson()` |
 | JSON | EDI | JSON to record then `toEdiString()` |
 | HL7 | FHIR | `health.fhir.r4` transformation APIs |
+| SWIFT MT | ISO 20022 | `financial.swiftmtToIso20022` with `toIso20022Xml()` |
+| ISO 20022 | SWIFT MT | `financial.iso20022ToSwiftmt` with `toSwiftMtMessage()` |
 | JSON | Avro | `avroSchema.toAvro()` |
 | Avro | JSON | `avroSchema.fromAvro()` then `.toJson()` |
 
