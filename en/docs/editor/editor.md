@@ -13,7 +13,7 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 
 # Understand the Editor
 
-The **Choreo Integrator editor** brings together everything you need to develop, build, test, debug and deploy your integrations in one place. This tour works outward from the window you see when you open it, to the surfaces you build on, to the tools available throughout. The map below gives you the shape of it before you go deeper into any one piece.
+The **Choreo Cloud editor** brings together everything you need to develop, build, test, debug and deploy your integrations in one place. This tour works outward from the window you see when you open it, to the surfaces you build on, to the tools available throughout. The map below gives you the shape of it before you go deeper into any one piece.
 
 <ThemedImage
     alt="Choreo Integrator Editor components: the Editor Window contains Views (Project, Integration, Library) and the surfaces you work on inside a view (Canvases, Panels, Designers), alongside Choreo Integrator Copilot"
@@ -29,18 +29,16 @@ Explore each part of the editor below.
 
 <PaletteCard icon="editor-window" href="/editor/editor-window" standalone>
   <h3 class="palette-card-title">Editor Window</h3>
-  <p class="palette-card-desc">The frame that surrounds every view: a top menu bar, an activity bar, the project explorer, the editor tab area, and a status bar that all stay constant no matter which view is active.</p>
+  <p class="palette-card-desc">The frame that surrounds every view: an activity bar, the project explorer, the editor tab area, and a status bar that all stay constant no matter which view is active.</p>
 </PaletteCard>
 
 <PaletteGrid cols={4}>
 
 <PaletteCard icon="views">
   <h3 class="palette-card-title">Views</h3>
-  <p class="palette-card-desc">Views are the workspace shells that run inside the editor window. Switch between them depending on whether you are managing a multi-package project, building a single integration, or developing a reusable library.</p>
+  <p class="palette-card-desc">Views are the workspace shells that run inside the editor window. The Choreo Cloud editor opens one integration at a time in the Integration view.</p>
   <div class="palette-chip-row">
-    <PaletteChip href="/editor/views/project-view">Project View</PaletteChip>
     <PaletteChip href="/editor/views/integration-view">Integration View</PaletteChip>
-    <PaletteChip href="/editor/views/library-view">Library View</PaletteChip>
   </div>
 </PaletteCard>
 

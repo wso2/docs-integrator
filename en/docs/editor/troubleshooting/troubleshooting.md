@@ -13,16 +13,14 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 
 Use this page when something in the Choreo Integrator editor isn't behaving the way you expect: a feature doesn't respond, a diagram doesn't load, or an action errors out. Before you file an issue, capture verbose editor output so the team can act on the report.
 
-If the editor shows **Choreo Integrator cannot start** or **Your project dependencies need to be updated** after you move to Ballerina 2201.14.0, see [Moving to Ballerina 2201.14](moving-to-ballerina-2201-14.md).
-
 ## Steps : Capture verbose editor output
 
 ### 1. Enable verbose logging
 
-1. Open **Settings** with `Cmd+,` on macOS, or `Ctrl+,` on Windows and Linux.
+1. Select the gear icon at the bottom of the activity bar, then select **Settings**.
 
     <ThemedImage
-        alt="Open Settings from the command menu"
+        alt="Open Settings from the gear menu"
         sources={{
             light: useBaseUrl('/img/editor/troubleshooting/ide-troubleshooting/open-settings-command-v5.1.png'),
             dark: useBaseUrl('/img/editor/troubleshooting/ide-troubleshooting/open-settings-command-v5.1.png'),
@@ -43,6 +41,7 @@ If the editor shows **Choreo Integrator cannot start** or **Your project depende
     - `ballerina.traceLog`: enabled (`true`).
     - `ballerina.debugLog`: enabled (`true`).
     - `ballerina-vscode.trace.server`: `verbose`.
+4. Reload the editor so the new settings take effect. Press `Cmd+Shift+P` on macOS, or `Ctrl+Shift+P` on Windows and Linux, then run **Developer: Reload Window**.
 
 ### 2. Open the output panel
 
@@ -77,7 +76,6 @@ If the Ballerina channel doesn't show any error, still file the issue. Include t
 
 ## What's next
 
-- [Moving to Ballerina 2201.14](moving-to-ballerina-2201-14.md) - resolve the Ballerina version and dependency screens that appear after you move to Ballerina 2201.14.0.
 - [Errors and stack traces](../../develop-and-test/troubleshooting/errors-and-stack-traces.md) - interpret the error text you captured from the Ballerina output channel.
 - [Logging](../../develop-and-test/troubleshooting/logging.md) - add log statements once the editor is working again to trace what the integration does at runtime.
 - [Debug Your Integration](../../develop-and-test/debugging/debugging.md) - set breakpoints and step through the integration after the editor issue is resolved.

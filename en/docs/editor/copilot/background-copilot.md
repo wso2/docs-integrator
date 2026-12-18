@@ -71,10 +71,10 @@ The mini chat is a compact overlay anchored next to the orb. It mirrors the live
 - If you type a message and then open the full chat, your draft carries over and Copilot does not send it for you.
 
 <ThemedImage
-    alt="The floating orb with its live status label, then the mini chat opening and streaming a response."
+    alt="The floating orb with the mini chat open next to it, showing the steps and reply of a finished run."
     sources={{
-        light: useBaseUrl('/img/editor/copilot/copilot-ambient-flow.gif'),
-        dark: useBaseUrl('/img/editor/copilot/copilot-ambient-flow.gif'),
+        light: useBaseUrl('/img/editor/copilot/copilot-ambient-flow.png'),
+        dark: useBaseUrl('/img/editor/copilot/copilot-ambient-flow.png'),
     }}
 />
 

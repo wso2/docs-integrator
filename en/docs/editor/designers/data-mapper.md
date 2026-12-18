@@ -34,7 +34,7 @@ The header runs along the top of the data mapper and combines the breadcrumb, th
 
 | Control | Description |
 |---|---|
-| **Breadcrumb** | Shows the path from the parent artifact (for example, `Commons > transform`). Select a segment to return to it. |
+| **Breadcrumb** | Shows the path to the data mapper (for example, `transform`). Select the home icon to return to the integration overview. |
 | **Back** | Returns to the previous view. |
 | **Title** | Displays the `fx` icon followed by the data mapper name (for example, `transform`). |
 | **Undo** / **Redo** | Reverses or reapplies recent mapping changes. |

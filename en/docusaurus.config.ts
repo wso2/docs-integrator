@@ -166,7 +166,7 @@ const config: Config = {
           items: [
             { label: 'Flow Canvas', to: '/editor/canvases/flow-canvas' },
             { label: 'Copilot', to: '/editor/copilot' },
-            { label: 'Project View', to: '/editor/views/project-view' },
+            { label: 'Integration View', to: '/editor/views/integration-view' },
           ],
         },
         {

@@ -84,7 +84,8 @@ Select **+** next to **Fields** to add a new field. Each field row exposes the f
 
 | Option | Description |
 |---|---|
-| **Inline record** | Define the field's type inline instead of pointing at a named type. Use this when the nested shape is only used by this field and you don't want to create a separate type for it. |
+| **Inline record** (`{}`) | Define the field's type inline instead of pointing at a named type. Use this when the nested shape is only used by this field and you don't want to create a separate type for it. |
+| **List** (`[]`) | Make the field hold a list of values instead of a single one, for example `string[]`. |
 | **? (optional)** | Mark the field as optional. An optional field is allowed to be missing or `null` when a value of the record is constructed. |
 | **Delete** | Removes the field from the record. |
 
@@ -132,7 +133,7 @@ An array defines a list of values of the same type, with an optional fixed size.
 
 | Field | Description |
 |---|---|
-| **Type** | The type of each element in the array. Can be a primitive or a custom type defined in the integration. |
+| **Element Type** | The type of each element in the array. Can be a primitive or a custom type defined in the integration. |
 | **Size** | Optional fixed size for the array. Leave empty for a dynamically sized array. |
 
 ### Service class
@@ -157,7 +158,7 @@ For each resource method, configure:
 
 Select **+** under **Resource Methods** to add a new method, and the **delete** icon on a row to remove one.
 
-Once you save the service class, it appears as a card on the Type Canvas next to records and enums. Select the card to open the **Service Class Designer**, where you can edit resource methods, parameters, and the implementation of each method.
+Once you save the service class, it appears as a card on the Type Canvas next to records and enums. Select **Edit** from the card's three-dot menu to open the **Service Class Designer**, where you can edit resource methods, parameters, and the implementation of each method.
 
 <ThemedImage
     alt="Service Class Designer for the service class"
@@ -174,17 +175,17 @@ The **Advanced Options** section at the bottom of the form exposes type-level to
 | Option | Applies to | Description |
 |---|---|---|
 | **Allow Additional Fields** | Records | Generates an open record instead of a closed one. Open records accept extra fields at runtime; closed records reject them. Use this when the payload may carry keys you don't want to model explicitly. |
-| **Is Readonly Type** | All kinds | Marks the type as read-only. Values of a read-only type cannot be modified after construction. |
-| **Accessible by other integrations** | All kinds | Marks the type as public so other integrations and libraries can import and reuse it. The generated Ballerina source uses the `public` qualifier. |
+| **Readonly Type** | All kinds | Marks the type as read-only. Values of a read-only type cannot be modified after construction. |
+| **Accessible by Other Integrations** | All kinds | Marks the type as public so other integrations and libraries can import and reuse it. The generated Ballerina source uses the `public` qualifier. |
 
 ## Import a type from JSON or XML
 
 When you already have a sample payload, you can let the Type Panel generate the matching record types for you instead of defining each field by hand. The panel inspects the sample, infers a record for the top-level object, and adds nested records for any embedded objects or arrays. The generated records are added to the integration and appear on the [Type Canvas](../canvases/type-canvas.md) as soon as you save.
 
-In the new-type form, open the kind picker and select **Import from Json** or **Import from Xml**. You then provide the sample in one of two ways:
+In the new-type form, select the **Import** tab and pick **JSON** or **XML** in the **Format** field. You then provide the sample in one of two ways:
 
 - **Paste a sample.** Paste the JSON or XML into the field and the form previews the inferred records as you type.
-- **Import from a file.** Select **Import from file** to pick a `.json` or `.xml` file from disk. The panel reads the file and fills the sample area for you.
+- **Import from a file.** Select the import file option (for example, **Import JSON File**) to pick a `.json` or `.xml` file from disk. The panel reads the file and fills the sample area for you.
 
 Give the root record a name in the **Name** field. Nested objects are named automatically based on the parent field, and you can rename any of them before saving.
 
@@ -245,7 +246,7 @@ For an XML sample such as:
 The panel generates a `Library` record with a `book` array field and a nested record for each book element, with one field per child element.
 
 
-Once the records look right, save the form. The new types are added to the integration and become available everywhere a custom type can be used.
+Once the records look right, select **Import**. The new types are added to the integration and become available everywhere a custom type can be used.
 
 :::tip Common next steps after import
 - Use the generated record as a request or response payload in a [service](../../develop-and-test/integration-artifacts/integration-as-api/http.md).

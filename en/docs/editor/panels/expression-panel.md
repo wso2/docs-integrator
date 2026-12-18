@@ -34,7 +34,7 @@ The Expression Panel appears in every side panel and form that takes a value, in
 
 ## Helper pane
 
-The helper pane is a side menu that lists everything you can drop into the current expression. It opens automatically when you start typing in the Expression Panel, and you can also open or close it manually using the helper pane toggle next to the field. The pane groups available items into four categories: **Inputs**, **Variables**, **Configurables**, and **Functions**. This grouping helps you locate the right reference without leaving the panel.
+The helper pane is a side menu that lists everything you can drop into the current expression. It opens automatically when you start typing in the Expression Panel, and you can also open or close it manually using the helper pane toggle next to the field. The pane has a **Search Values and Functions** box and groups available items into **Inputs** (shown when the current scope has inputs), **Variables**, **Module Variables**, **Configurables**, and **Functions**. This grouping helps you locate the right reference without leaving the panel.
 
 <ThemedImage
     alt="Expression Panel helper pane"
@@ -79,7 +79,7 @@ The Expression Panel offers context-aware suggestions as you type. Typing `.` af
 Variables render as compact chips inside the expression, whether they are variables you declared, service inputs, configurables, or function parameters. Chips keep long expressions readable and let you click a reference to inspect or replace it without editing the surrounding text.
 
 <ThemedImage
-    alt="A variable rendered as a chip in the Score field"
+    alt="The currentId variable in the Score field"
     sources={{
         light: useBaseUrl('/img/editor/panels/expression-panel/chips.png'),
         dark: useBaseUrl('/img/editor/panels/expression-panel/chips.png'),
@@ -135,7 +135,7 @@ If you change the field's type after the expression has already been filled, the
 Most fields support more than one variation. The current variation is shown by the toggle at the top right of the field (for example, **Record / Expression** for a record-typed field, or **Text / Expression** for a `string`-typed field). Select the toggle to switch between the form-style variation and free-form expression entry. For instance, a record field can be filled through the Record Configuration form, or, after switching to **Expression**, written directly as a record literal.
 
 <ThemedImage
-    alt="Score field switched to the Expression variation"
+    alt="Score field with the Record and Expression variation toggle"
     sources={{
         light: useBaseUrl('/img/editor/panels/expression-panel/variation-toggle.png'),
         dark: useBaseUrl('/img/editor/panels/expression-panel/variation-toggle.png'),
@@ -160,7 +160,7 @@ Appears when the expected type is an array. You can add, reorder, and remove ele
 
 ### Record mode
 
-Appears when the expected type is a record. The panel opens a **Record Configuration** form that lists every field of the record on the left and shows a live preview of the resulting record literal on the right, so you can fill the record without writing braces or field names by hand. Each field uses the variation that matches its type, and any field can be excluded from the literal by clearing its checkbox.
+Appears when the expected type is a record. The panel opens a **Record Configuration** form that lists every field of the record on the left and shows an input for each field on the right (switch the right side from **Form** to **Code** to see the resulting record literal), so you can fill the record without writing braces or field names by hand. Each field uses the variation that matches its type, and any field can be excluded from the literal by clearing its checkbox.
 
 For example, the following record type:
 
@@ -176,7 +176,7 @@ type genValue record {
 Renders in the Record Configuration editor as:
 
 - `id` is a **union** of `int` and `string`. The panel shows a dropdown so you can pick which member type to supply, then accepts a value using that member's variation.
-- `scoreValues` is a `decimal[]` **array**. The panel shows an inline list with an **Add decimal** action so you can add elements one at a time, each using the Number variation.
+- `scoreValues` is a `decimal[]` **array**. The panel shows an inline list with an **Add decimal** action (**Add value** in the form on the right) so you can add elements one at a time, each using the Number variation.
 - `value` is a **nested record**. The panel expands the inner record's fields directly inside the parent form, so the `name` field of the inner record appears as a `string` input under `value`.
 - `isGenerated` is a **boolean**. The panel shows a dropdown you can toggle between `true` and `false`.
 
