@@ -1,0 +1,145 @@
+---
+title: The Context Problem
+description: Why an AI agent with tools for every data source can still give the wrong answer.
+type: concept
+sidebar_position: 1
+---
+
+An AI agent can have access to data via tools and still give the wrong answer. The problem isn't the model's reasoning but the context it reasons over: a paragraph without the facts that decide whether it applies, or records without the connections between them.
+
+Each tool returns one piece: a passage from a document search, a record from a lookup. The context an agent needs spans several systems, nothing returns the links between the pieces, and those gaps cost the business.
+
+```mermaid
+flowchart LR
+    subgraph Fetch["What the agent can fetch"]
+        direction LR
+        CRM["CRM<br/>a record<br/>via get_account"] -. "?" .- HR["HR system<br/>a record<br/>via get_person"]
+        HR -. "?" .- Docs["Document store<br/>a relevant passage<br/>via search_documents"]
+        Docs -. "?" .- ERP["ERP<br/>a record<br/>via get_invoice"]
+    end
+```
+
+What the agent can't fetch is the links between them: who a passage applies to, which agreement governs a deal, what changed since.
+
+## Agents reach enterprise data through tools
+
+To be useful at work, an agent has to answer from the organization's own data: the CRM, the HR system, the ERP, application databases, document stores, and operational services. Each holds records and documents in its own shape, with its own identifiers, and changes at its own pace.
+
+An agent reaches that data through **tools**: functions it can call to look something up or act, such as fetching a person's record, querying the CRM, or searching documents. Each **tool call** returns a result, and the model decides what to do next. Agents don't follow a fixed pipeline, and that is where their value comes from: they work autonomously, so they can handle questions nobody planned for.
+
+## Retrieval tools answer bounded questions
+
+For documents, the tool is usually a retrieval tool built on **RAG** (retrieval-augmented generation). Ahead of time, documents are cut into short passages called **chunks**. Each chunk is turned into an **embedding**, a list of numbers that captures its meaning, and stored in a vector index where passages with similar meaning sit close together. When the agent calls the tool with a question, the question is embedded the same way, the closest chunks are returned, and the model answers from them.
+
+```mermaid
+flowchart TB
+    subgraph Ahead["Ahead of time"]
+        direction LR
+        Documents -- chunk --> Chunks -- embed --> Index[("Vector index")]
+    end
+    subgraph Query["At query time"]
+        direction LR
+        Question -- "embed, search the index" --> Relevant["Relevant chunks"] --> Prompt["Question + chunks"] --> Model --> Answer
+    end
+    Ahead ~~~ Query
+```
+
+| Question | Retrieved: Equipment policy v3, §2 | Answer |
+| --- | --- | --- |
+| "What is the laptop allowance for a new joinee?" | "New employees may expense one laptop up to USD 1,500." | Correct: "Up to USD 1,500 for one laptop." |
+
+Ask about the laptop allowance for a new joinee, and the retrieval tool returns the right paragraph with the answer in it. For a bounded question whose answer sits inside the retrieved text, this is enough.
+
+## A chunk can't say whether it applies
+
+Now a contractor asks whether they can claim home-office equipment. The retrieval tool finds the equipment policy, and the passage is exactly on topic. But whether it covers this person depends on facts held somewhere else: who they are, and on what terms they work here.
+
+```mermaid
+flowchart LR
+    Asks["A contractor asks:<br/>Can I claim home-office equipment?"] --> Passage["Equipment policy v3, §4, Google Drive<br/>Staff may claim home-office equipment<br/>up to USD 800 per year.<br/>Relevant, and correctly retrieved"]
+    Passage -. "applies to?" .- Person["This person"]
+```
+
+The chunk doesn't say that the allowance may apply only to employees, or whether this person is one. Retrieval works as expected. What's missing is often a relationship, not another paragraph.
+
+## More tools reach the data, not the relationships
+
+So the agent calls another tool to look up the person. Both calls succeed. It now has the person and a policy, but not the record that links them: the engagement that says this person is an agency-supplied contractor.
+
+```mermaid
+flowchart LR
+    Agent["Agent<br/>tools: get_person, search_documents,<br/>get_approval, submit_claim"]
+    Agent -- "get_person(#quot;PER-3391#quot;)" --> Person["The person<br/>HR system"]
+    Agent -- "search_documents(#quot;home-office equipment#quot;)" --> Policy["Equipment policy v3, §4<br/>Google Drive"]
+    Person -. "?" .- Policy
+```
+
+Both calls succeeded, but neither found the engagement record that decides which policy applies. The tools work as intended. What's missing is what connects the results.
+
+## Context is a chain across systems
+
+The answer sits at the end of a chain. The person's record leads to their engagement, the engagement records the contract type, and the contract type points to the policy that governs it. Three of those links are in the HR system; the last is a document on Google Drive.
+
+```mermaid
+flowchart LR
+    Person["PER-3391<br/>Person, HR system"] --> Engagement["ENG-2208<br/>Engagement, HR system"]
+    Engagement --> Type["contractor, agency-supplied<br/>Contract type, HR system"]
+    Type --> Policy["Contractor engagement policy, §7<br/>Governing policy, Google Drive<br/>effective from 2026-03-01"]
+```
+
+No single source holds the answer:
+
+| Role | Source | What it says |
+| --- | --- | --- |
+| Governing policy | Contractor engagement policy, §7 | "Equipment entitlements do not extend to non-employees." |
+| What the retrieval tool returned | Equipment policy v3, §4 | Not the governing policy for this person. |
+
+That chain of records, documents, and the relationships between them, put together for one question, is context.
+
+Business questions work the same way. To decide whether Acme can get a 15% renewal discount, an agent has to go from the account to the renewal opportunity, to the agreement that governs it, to the amendment that changed the discount terms, to the discount policy, and finally to the approval record in the CRM. The question names only Acme.
+
+```mermaid
+flowchart TB
+    subgraph Deal["The deal"]
+        direction LR
+        Account["ACC-4471<br/>Account: Acme Ltd<br/>Salesforce"] --> Opportunity["OPP-5512<br/>Renewal opportunity<br/>Salesforce"] --> Agreement["MSA-2019<br/>Governing agreement<br/>Google Drive"]
+    end
+    subgraph Terms["The terms and their state"]
+        direction LR
+        Amendment["AMEND-2021<br/>Changed the discount terms<br/>Google Drive"] --> Discount["Discount Policy v5<br/>Above 10% requires regional<br/>finance approval, Google Drive"] --> Approval["APR-88<br/>Approval: pending<br/>Salesforce"]
+    end
+    Deal --> Terms
+```
+
+The answer: the discount can't be offered yet, because approval is pending. The question named only the first of these six records, and nothing tells the agent when it has found the rest.
+
+## Assembling it at run time is unreliable
+
+An agent left to find that chain by itself, one tool call at a time, won't always find all of it. Ask the Acme question twice, with the same tools and the same permissions, and you can get two different answers.
+
+Same question, two runs: "Can we offer Acme a 15% renewal discount?"
+
+| Step | Run A | Run B |
+| --- | --- | --- |
+| Entity resolution | Recognizes the CRM account ACC-4471 and the company named in the agreement as the same entity | Searches by account name |
+| References | ✓ Finds the agreement, then the amendment | ✕ Finds the agreement, misses the amendment |
+| Current state | ✓ Checks approval status | ✕ Assumes approval is not required |
+| **Outcome** | ✓ Don't offer: approval APR-88 is pending | ✕ Offer the discount |
+
+In Run A, the agent recognizes that the Acme account in the CRM and the company named in the agreement are the same, follows the agreement to its amendment, and checks the approval. In Run B, it searches by name, misses the amendment, and offers a discount that isn't approved yet. And even when a run gets it right, nothing keeps that work: the next question, or the next agent, starts again from scratch.
+
+## The cost
+
+Models reason well over what they are given, but that may be missing, wrong, or ungoverned.
+
+Detailed prompts, fine-grained tools, and skills (packaged instructions for a task) help because they write the missing context in by hand: which record to check first, which policy applies to whom. But that costs autonomy and assumes the questions are known up front, which is rarely true in natural language. The same knowledge is written again for each agent and kept up to date by hand as the systems change. Left to work it out at run time instead, agents can break down at scale:
+
+- **Missed.** Not every tool gets called, and not every relationship is found.
+- **Inconsistent.** Context differs across turns and across agents.
+- **Repeated.** The same discovery work, again and again, at run time or in hand-written prompts.
+- **Unrecorded.** Little record of what an agent relied on when it acted.
+- **Rebuilt.** Each team rewires data access and access control.
+
+**Agent failures are increasingly context failures, not model failures.**
+
+What agents need instead is a governed, maintained context layer over the organization's systems, and that is what [the Context Engine](./context-engine.mdx) provides.

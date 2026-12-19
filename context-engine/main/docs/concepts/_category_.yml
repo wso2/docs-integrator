@@ -1,0 +1,5 @@
+label: Choreo Context Engine
+position: 1
+customProps:
+  divider: true
+  icon: octicons/light-bulb-16

@@ -1,0 +1,159 @@
+---
+title: The Context Engine
+description: How the Context Engine builds a shared context graph from your systems and answers questions with the evidence behind each statement.
+type: concept
+sidebar_position: 2
+---
+
+The Context Engine is an **enterprise** context layer: one governed layer over the organization's systems, shared by many agents, applications, and people. It reads records and documents from those systems, connects them into one graph, and answers questions from that graph with the evidence behind every part of the answer.
+
+<Cards look="described" icons="octicons/git-merge-16 octicons/sync-16 octicons/shield-check-16 octicons/plug-16">
+
+- **One connected view**
+
+  Structured records and unstructured documents from siloed systems become one graph, where a customer or person with the same name and kind is one entity, whichever system it came from.
+
+- **Up to date as the business changes**
+
+  Integrations keep the engine in sync with each system. New records add entities and relationships to the graph, and changed records update what's already there.
+
+- **Provenance for every answer**
+
+  Every statement keeps the passage or row, source, and record it came from, and each query can keep a trace of how it ran.
+
+- **UI, MCP, and API**
+
+  Browse the graph in the UI. Agents ask questions over MCP, and applications use the REST API.
+
+</Cards>
+
+## From sources to agents
+
+**Integrations** sync records and changes from each source system to the engine as they happen: Salesforce, SAP SuccessFactors, Google Drive, Google Calendar, relational databases, and others. The engine builds and maintains a context graph from them. Agents, applications, and people ask it questions over MCP, the REST API, and the UI.
+
+```mermaid
+flowchart TB
+    subgraph Systems["Your systems"]
+        direction TB
+        SF["Salesforce"]
+        SAP["SAP SuccessFactors"]
+        Drive["Google Drive"]
+        Cal["Google Calendar"]
+        DB["Relational databases"]
+        More["and others"]
+    end
+    subgraph Engine["Context Engine: one shared context layer"]
+        direction TB
+        Graph["Context graph<br/>entities, relationships, and<br/>statements with their evidence"]
+        Search["Two search modes<br/>a fixed graph search, or an<br/>agent that explores the graph"]
+        Access["Access<br/>each query sees only what<br/>the caller may read"]
+    end
+    subgraph Users["Who uses it"]
+        direction TB
+        Agents["AI agents<br/>MCP: get_context"]
+        Apps["Applications<br/>REST API: POST /v1/context"]
+        People["People<br/>UI"]
+    end
+    Systems -- "Integrations keep the engine in sync" --> Engine
+    Engine -- "context with evidence" --> Users
+```
+
+The engine is one layer between your systems and everything that needs context. Agents, applications, and people all ask the same graph.
+
+## The context graph
+
+The engine keeps what it learns as a graph of **entities**, such as people, companies, engagements, and policies, and the **relationships** between them. Like the engine itself, the graph is shared across the organization, not built for one user or one agent.
+
+![The context graph for HHM Consulting, in the demo site](../../assets/img/demo/graph-overview.jpg)
+
+The graph returns what it knows as **statements**: a subject, a relation, and an object. Each statement keeps its **evidence**: the passage or row it came from, the source, the record, and the record's version. Here are two links from the contractor chain on [the previous page](./context-problem.mdx), as the engine would hold them:
+
+```mermaid
+flowchart TB
+    subgraph FromDocument["From a document"]
+        direction LR
+        Policy["Contractor engagement policy"] -- applies to --> Contractors["agency-supplied contractors"]
+    end
+    subgraph FromRecord["From a record"]
+        direction LR
+        Person["PER-3391"] -- has engagement --> Engagement["ENG-2208"]
+    end
+    FromDocument ~~~ FromRecord
+```
+
+| Statement | Evidence | Source | Record | Version |
+| --- | --- | --- | --- | --- |
+| Contractor engagement policy → applies to → agency-supplied contractors | Passage: "This policy applies to all agency-supplied contractors." | Google Drive | Contractor engagement policy, §7 | v4 |
+| PER-3391 → has engagement → ENG-2208 | Row: `engagement_id: ENG-2208`, `person_id: PER-3391`, `contract_type: contractor, agency-supplied` | HR system | engagements, row ENG-2208 | v2 |
+
+Every statement keeps what it was taken from, so you can follow any answer back to the passage or row, the source, the record, and its version.
+
+- **Records** from structured sources, such as database rows, become statements through a mapping. You can write the mapping yourself, or the engine generates one from the field names.
+- **Documents** are read by a language model when they arrive, and the statements it finds keep the passage they came from.
+- **The same entity across sources**, with the same name and kind, merges into one. If an agreement names a company exactly as the CRM does, the two become one entity, so a question can cross from one system to the other.
+
+:::note[For developers]
+
+Statements are subject–relation–object, similar to RDF triples.
+
+Mappings are written in RML (the RDF Mapping Language). A generated mapping is built from field names only, never from values.
+
+:::
+
+## How a question is answered
+
+The engine can search the graph in two ways, deterministic and agentic. Both return the same thing: the statements that answer the question, in rank order, each with its evidence. Callers choose per query with the `search` parameter, which takes `deterministic` or `agentic` over both MCP and the REST API. The default is agentic.
+
+- **Deterministic search** doesn't call a language model. The engine finds the entity names, passages, and statements closest in meaning to the question, then spreads weight from them along their relationships. The highest-scoring statements come back. It is the faster of the two, so it suits callers that need a quick reply.
+- **Agentic search** starts from the deterministic result and has a language model carry on from there. At each step the model picks a few tools, such as following relationships, searching again or reading a passage in full. It stops when it decides the question is covered. It calls the model at every step, so it is slower. Keep it for questions that join several records.
+
+```mermaid
+flowchart TB
+    Question --> Match
+    subgraph Deterministic["Deterministic"]
+        Match["Match by meaning<br/>entity names, passages and statements<br/>closest to the question"] --> Spread["Spread along relationships<br/>weight flows from those matches<br/>across the graph"] --> Rank["Rank the statements<br/>the highest-scoring come back,<br/>up to the limit"]
+    end
+    subgraph Agentic["Agentic"]
+        Tools["An agent picks tools, step by step:<br/>follow relationships, search again,<br/>find passages, filter records, read a passage"] --> Covered{"Question<br/>covered?"}
+        Covered -- "No: keep exploring" --> Tools
+    end
+    Rank -- "agentic: starts from the<br/>deterministic result" --> Tools
+    Rank -- deterministic --> Result["Statements with their evidence"]
+    Covered -- Yes --> Result
+```
+
+An engine can also be set up to write a short answer from the returned statements. That answer is extra: the statements and their evidence are the result either way, and each statement names the passages or rows it was taken from, so you can follow it back to its record.
+
+In the demo site, the **Agentic search** switch on the Ask page picks the mode, and the graph next to each answer highlights the statements it returned.
+
+![The statements behind one answer, highlighted in the graph](../../assets/img/demo/graph-answer-subgraph-close.jpg)
+
+:::note[For developers]
+
+Entity names, passages, and each statement's sentence are indexed as embeddings in a vector store alongside the graph. Deterministic search embeds only the question, takes the closest matches from those indexes, and ranks statements with personalized PageRank over the graph. The agent's tools read the same graph and indexes, and the agent is only shown evidence the caller may read.
+
+Provenance is kept at two levels. Per statement: the source, the record, the record's version, and the passage or row it was taken from. Per query, when the engine is set to store queries: a trace of which search ran, how many statements it found and kept, which passages it returned, and which models it used. For agentic search, the trace also records how many steps the agent took, whether it finished or ran out, and how often it called each tool.
+
+:::
+
+## Access
+
+Role-based access control is in progress. When it's in place, each query will only see what the caller is allowed to read. Until then, anyone with an API token can query the whole graph.
+
+## What the engine offers
+
+| Feature | What you can do |
+| --- | --- |
+| **Connect** | Sources such as Salesforce, SAP SuccessFactors, Google Drive, Google Calendar, and relational databases, kept up to date as they change |
+| **Query** | Ask a question with deterministic or agentic search, and get the statements that answer it, with their evidence. An engine can also write a short answer from them |
+| **Check** | Open the evidence behind any statement, and, when the engine stores queries, the trace of how a query ran |
+| **Explore** | Browse the graph and an entity's relationships |
+| **Use it from** | MCP (`get_context`), the REST API (`POST /v1/context`), and the UI |
+
+## Interfaces
+
+- **MCP:** agents call one tool, `get_context`, with their question and, optionally, the search to run.
+- **REST API:** applications send the question to `POST /v1/context`.
+- **UI:** people ask questions, check the evidence behind statements, and browse the graph.
+
+See it on a fictional firm's data in [the demo scenario](../get-started/scenario.mdx).
