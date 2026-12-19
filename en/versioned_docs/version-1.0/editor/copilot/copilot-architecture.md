@@ -65,10 +65,10 @@ The movement of data through Copilot is designed so that the intermediary layer 
 
 ### Where your requests go
 
-- **Choreo Cloud sign-in**: Requests go through Choreo Intelligence, which runs in the US and in the EU. Copilot uses the region of your Choreo Cloud account, so an account in the EU region is served from the EU. You don't need to set anything. The default deployment of the AI models is in the US, so the AI model calls for an account in the EU region are also processed in the US.
+- **Choreo Cloud sign-in**: Requests go through Choreo Intelligence, which runs in the US and in the EU. Copilot uses the region of your Choreo Cloud account, so an account in the EU region is served from the EU. You don't need to set anything. Your account's region does not decide where the AI models run, including for an account in the EU region: Anthropic processes Copilot's requests globally, and Azure OpenAI can process a request in any Azure region where the model runs, while the data it stores stays in the US.
 - **Your own AI provider**: Requests go directly from your machine to the provider you signed in with, and do not pass through Choreo Intelligence. The `/ask` command is the exception: it sends your question to Choreo Intelligence to look up the Ballerina documentation.
 
-If you don't want your data processed in the US, use your own model credentials in the region you prefer: [Anthropic](#anthropic-deployment), [Amazon Bedrock](#amazon-bedrock), or [Google Vertex AI](#google-vertex-ai). Copilot's requests then go from your machine to that provider, not through Choreo Intelligence, except for the `/ask` command.
+If you need your data processed in a specific region, use your own model credentials in the region you prefer: [Anthropic](#anthropic-deployment), [Amazon Bedrock](#amazon-bedrock), or [Google Vertex AI](#google-vertex-ai). Copilot's requests then go from your machine to that provider, not through Choreo Intelligence, except for the `/ask` command.
 
 ### How the AI providers handle your data
 
