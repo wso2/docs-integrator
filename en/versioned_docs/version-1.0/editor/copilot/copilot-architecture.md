@@ -65,7 +65,7 @@ The movement of data through Copilot is designed so that the intermediary layer 
 
 ### Where your requests go
 
-- **Choreo Cloud sign-in**: Requests go through Choreo Intelligence, which runs in the US and in the EU. Copilot uses the region of your Choreo Cloud account, so an account in the EU region is served from the EU. You don't need to set anything. Your account's region does not decide where the AI models run, including for an account in the EU region: Anthropic processes Copilot's requests globally, and Azure OpenAI can process a request in any Azure region where the model runs, while the data it stores stays in the US.
+- **Choreo Cloud sign-in**: Requests go through Choreo Intelligence, which runs in the US and in the EU. Copilot uses the region of your Choreo Cloud account, so an account in the EU region is served from the EU. You don't need to set anything. Your account's region does not decide where the AI models run, including for an account in the EU region: Anthropic processes Copilot's requests globally, and Azure OpenAI can process a request in any Azure region where the model runs.
 - **Your own AI provider**: Requests go directly from your machine to the provider you signed in with, and do not pass through Choreo Intelligence. The `/ask` command is the exception: it sends your question to Choreo Intelligence to look up the Ballerina documentation.
 
 If you need your data processed in a specific region, use your own model credentials in the region you prefer: [Anthropic](#anthropic-deployment), [Amazon Bedrock](#amazon-bedrock), or [Google Vertex AI](#google-vertex-ai). Copilot's requests then go from your machine to that provider, not through Choreo Intelligence, except for the `/ask` command.
@@ -75,7 +75,7 @@ If you need your data processed in a specific region, use your own model credent
 With the Choreo Cloud sign-in, Copilot's requests go to Anthropic. The default model provider and the documentation search behind the `/ask` command use Azure OpenAI.
 
 - **No training**: Neither provider uses your prompts or answers to train models. No training or data-sharing option is enabled on the Anthropic account that Copilot uses. Microsoft does not use Azure OpenAI prompts, answers, or embeddings for training, and does not share them with OpenAI.
-- **Retention**: Anthropic keeps inputs and outputs for up to 30 days, its default, and may review them for safety and security. Azure OpenAI does not store prompts or answers, except content that its abuse monitoring flags, which can be kept in the US for review by Microsoft staff. Zero data retention is not in place with either provider.
+- **Retention**: Anthropic keeps inputs and outputs for up to 30 days, its default, and may review them for safety and security. Azure OpenAI does not store prompts or answers, except content that its abuse monitoring flags, which can be kept for review by Microsoft staff. Zero data retention is not in place with either provider.
 
 ### What Copilot sends to the AI model
 
