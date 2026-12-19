@@ -8,17 +8,7 @@ sidebar_custom_props:
   icon: octicons/home-16
 ---
 
-```mermaid
-flowchart TB
-    Ask["An agent asks:<br/>Who do I call about late order 4521?"]
-    subgraph Engine["Choreo Context Engine"]
-        direction LR
-        Order["Order 4521<br/>SAP"] -- for --> Acme["Acme Corp<br/>one company in SAP and Salesforce"]
-        Acme -- account manager --> Jane["Jane Ortiz<br/>Salesforce"]
-    end
-    Answer["Answer: Jane Ortiz, Acme's account manager<br/>Source: the Acme account in Salesforce"]
-    Ask --> Engine --> Answer
-```
+![An agent asks who to call about late order 4521. Inside the Choreo Context Engine, a highlighted path runs through a graph of records from SAP and Salesforce: order 4521 is for Acme Corp, one company in both systems, and Acme's account manager is Jane Ortiz. The answer is Jane Ortiz, with the Acme account in Salesforce as its source.](../assets/img/diagrams/overview-hero.svg)
 
 The Choreo Context Engine is the context layer for your AI agents.
 

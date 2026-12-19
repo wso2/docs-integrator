@@ -69,15 +69,7 @@ Reuse the same `session_id` to continue a conversation. To ask from the terminal
 
 The platform builds the agent from the repository, runs it in a Development environment, and adds an API endpoint, tracing, and a chat window.
 
-```mermaid
-flowchart LR
-    GitHub["GitHub repo<br/>context-engine-demo<br/>agents/python/hhm_management_agent"] -- build --> Build["Python build<br/>python main.py"]
-    Build -- deploy --> Agent["Agent<br/>POST /chat on 8000"]
-    Env["Environment variables<br/>CONTEXT_ENGINE_*, model key"] -.-> Agent
-    Callers["Callers<br/>Try it or API key"] --> Agent
-    Agent -- get_context --> Engine["Context Engine"]
-    Agent --> Model["Model provider"]
-```
+![How Choreo Cloud builds and runs the Python Agent: the GitHub repository context-engine-demo, folder agents/python/hhm_management_agent, goes through a Python build that runs python main.py, then deploys as the agent, serving POST /chat on port 8000. Environment variables for CONTEXT_ENGINE_* and the model key feed the agent. Callers reach it through Try it or an API key. The agent calls the Context Engine with get_context and calls the model provider.](../../../assets/img/diagrams/python-agent-deploy.svg)
 
 Have the engine URL, the token, and a model key ready before you start.
 

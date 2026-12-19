@@ -77,15 +77,7 @@ timeout = 300.0
 
 The platform builds the agent from the repository, runs it in a Development environment, and adds an API endpoint, tracing, and a chat window.
 
-```mermaid
-flowchart LR
-    GitHub["GitHub repo<br/>context-engine-demo<br/>agents/choreo/hhm_hr_agent"] -- build --> Build["Ballerina build"]
-    Build -- deploy --> Agent["Agent<br/>POST /chat on 8000"]
-    Env["Environment variables<br/>BAL_CONFIG_VAR_*"] -.-> Agent
-    Callers["Callers<br/>Try it or API key"] --> Agent
-    Agent -- get_context --> Engine["Context Engine"]
-    Agent --> Model["Model provider"]
-```
+![How Choreo Cloud builds and runs the Choreo Labs Agent: the GitHub repository context-engine-demo, folder agents/choreo/hhm_hr_agent, goes through a Ballerina build, then deploys as the agent, serving POST /chat on port 8000. BAL_CONFIG_VAR_* environment variables feed the agent. Callers reach it through Try it or an API key. The agent calls the Context Engine with get_context and calls the model provider.](../../../assets/img/diagrams/choreo-labs-agent-deploy.svg)
 
 Have the engine URL, the token, and an OpenAI key ready before you start.
 

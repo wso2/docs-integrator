@@ -24,27 +24,7 @@ The demo uses this firm's records, which live in five sources. A [Context Engine
 
 Each source holds only part of the picture. A client, for example, is an account in Salesforce, a name in a statement of work, an entry in a consultant's client list in PostgreSQL, and a company named on a calendar event.
 
-```mermaid
-flowchart LR
-    Meeting["Meeting<br/>Google Calendar"]
-    Doc["SOW, notes, report<br/>Google Drive"]
-    Contact["Contact<br/>Salesforce"]
-    Employee["Employee<br/>SAP SuccessFactors"]
-    Account["Client account<br/>Salesforce"]
-    Opp["Engagement<br/>Salesforce"]
-    Consultant["Consultant<br/>PostgreSQL"]
-    Payment["Payment<br/>PostgreSQL"]
-    Meeting -- attended by --> Contact
-    Meeting -- attended by --> Employee
-    Contact -- signed --> Doc
-    Doc -- written by --> Employee
-    Doc -- signed by --> Account
-    Contact -- works at --> Account
-    Consultant -. same person .- Employee
-    Consultant -- handles --> Account
-    Opp -- for client --> Account
-    Payment -- for engagement --> Opp
-```
+![How records link across the five sources: a meeting in Google Calendar is attended by a contact in Salesforce and by an employee in SAP SuccessFactors. The contact signed a SOW, notes or report on Google Drive, which an employee wrote and which is signed by a client account in Salesforce. The contact works at the client account. An engagement in Salesforce is for the client account, and a payment in PostgreSQL is for the engagement. A consultant in PostgreSQL handles the client account and is the same person as an employee.](../../assets/img/diagrams/scenario-graph.svg)
 
 A person links across systems: the same email address appears in SAP, in the consultants table, on Salesforce contacts, and on calendar invitations.
 

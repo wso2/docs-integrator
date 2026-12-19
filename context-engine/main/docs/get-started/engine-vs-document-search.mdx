@@ -11,26 +11,17 @@ Plain document search returns the few passages that read most like the question.
 
 **Plain document search** cuts documents into chunks and keeps the few closest to the question:
 
-```mermaid
-flowchart LR
-    Documents -- chunked and embedded --> Index["Chunk index"] -- closest to the question --> Top["Top few chunks"]
-```
+![Plain document search: documents are chunked and embedded into a chunk index, and the chunks closest to the question come back as the top few chunks.](../../assets/img/diagrams/document-search-flow.svg)
 
 **The Context Engine** turns documents into statements when they arrive, and an agent explores those statements to answer the question:
 
-```mermaid
-flowchart LR
-    Documents -- statements extracted --> Graph["Context graph"] -- an agent explores the graph --> Statements["Statements with their evidence"]
-```
+![The Context Engine: statements are extracted from documents into a context graph, and an agent explores the graph to return statements with their evidence.](../../assets/img/diagrams/context-engine-flow.svg)
 
 Document search ranks passages by how close they are in meaning to the question and keeps the top few. If the answer needs more passages than that, or the right one ranks lower, it is left out, and nothing in the results says so.
 
 The engine has already turned each document into statements, such as this one:
 
-```mermaid
-flowchart LR
-    Subject["final presentation"] -- scheduled on --> Object["2026-12-21"]
-```
+![A statement: final presentation, scheduled on, 2026-12-21.](../../assets/img/diagrams/statement-example.svg)
 
 The agent searches by meaning over the graph's statements and entities as well as passages, follows relationships, and reads the evidence behind each statement until it has enough, so a question about a date or a person reaches the statements that hold it, not just the passages that read most like the question. See [how a question is answered](../concepts/context-engine.mdx#how-a-question-is-answered).
 

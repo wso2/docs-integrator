@@ -9,17 +9,7 @@ An AI agent can have access to data via tools and still give the wrong answer. T
 
 Each tool returns one piece: a passage from a document search, a record from a lookup. The context an agent needs spans several systems, nothing returns the links between the pieces, and those gaps cost the business.
 
-```mermaid
-flowchart LR
-    subgraph Fetch["What the agent can fetch"]
-        direction LR
-        CRM["CRM<br/>a record<br/>via get_account"] -. "?" .- HR["HR system<br/>a record<br/>via get_person"]
-        HR -. "?" .- Docs["Document store<br/>a relevant passage<br/>via search_documents"]
-        Docs -. "?" .- ERP["ERP<br/>a record<br/>via get_invoice"]
-    end
-```
-
-What the agent can't fetch is the links between them: who a passage applies to, which agreement governs a deal, what changed since.
+![The agent can fetch a record from the CRM with get_account, a record from the HR system with get_person, a relevant passage from the document store with search_documents, and a record from the ERP with get_invoice. A question mark sits between each pair. What it can't fetch is the links between them: who a passage applies to, which agreement governs a deal, and what changed since.](../../assets/img/diagrams/context-gap.svg)
 
 ## Agents reach enterprise data through tools
 
@@ -31,87 +21,31 @@ An agent reaches that data through **tools**: functions it can call to look some
 
 For documents, the tool is usually a retrieval tool built on **RAG** (retrieval-augmented generation). Ahead of time, documents are cut into short passages called **chunks**. Each chunk is turned into an **embedding**, a list of numbers that captures its meaning, and stored in a vector index where passages with similar meaning sit close together. When the agent calls the tool with a question, the question is embedded the same way, the closest chunks are returned, and the model answers from them.
 
-```mermaid
-flowchart TB
-    subgraph Ahead["Ahead of time"]
-        direction LR
-        Documents -- chunk --> Chunks -- embed --> Index[("Vector index")]
-    end
-    subgraph Query["At query time"]
-        direction LR
-        Question -- "embed, search the index" --> Relevant["Relevant chunks"] --> Prompt["Question + chunks"] --> Model --> Answer
-    end
-    Ahead ~~~ Query
-```
+![Ahead of time, documents are chunked, the chunks are embedded, and they go into a vector index. At query time, the question is embedded and searched against the index; the relevant chunks and the question go to the model, which writes the answer. Asked for the laptop allowance for a new joinee, the tool retrieves Equipment policy v3, section 2: new employees may expense one laptop up to USD 1,500. The answer, up to USD 1,500 for one laptop, is correct. For a bounded question whose answer is in the retrieved text, this is enough.](../../assets/img/diagrams/rag-baseline.svg)
 
-| Question | Retrieved: Equipment policy v3, §2 | Answer |
-| --- | --- | --- |
-| "What is the laptop allowance for a new joinee?" | "New employees may expense one laptop up to USD 1,500." | Correct: "Up to USD 1,500 for one laptop." |
-
-Ask about the laptop allowance for a new joinee, and the retrieval tool returns the right paragraph with the answer in it. For a bounded question whose answer sits inside the retrieved text, this is enough.
+Ask about the laptop allowance for a new joinee, and the retrieval tool returns the right paragraph with the answer in it.
 
 ## A chunk can't say whether it applies
 
 Now a contractor asks whether they can claim home-office equipment. The retrieval tool finds the equipment policy, and the passage is exactly on topic. But whether it covers this person depends on facts held somewhere else: who they are, and on what terms they work here.
 
-```mermaid
-flowchart LR
-    Asks["A contractor asks:<br/>Can I claim home-office equipment?"] --> Passage["Equipment policy v3, §4, Google Drive<br/>Staff may claim home-office equipment<br/>up to USD 800 per year.<br/>Relevant, and correctly retrieved"]
-    Passage -. "applies to?" .- Person["This person"]
-```
-
-The chunk doesn't say that the allowance may apply only to employees, or whether this person is one. Retrieval works as expected. What's missing is often a relationship, not another paragraph.
+![A contractor asks whether they can claim home-office equipment. The retrieved passage, Equipment policy v3, section 4, on Google Drive, says staff may claim home-office equipment up to USD 800 per year. It is relevant and correctly retrieved, but a question mark links it to this person: the chunk doesn't say that the allowance may apply only to employees, or whether this person is one. Retrieval works; what's missing is often a relationship, not another paragraph.](../../assets/img/diagrams/chunk-cannot-tell.svg)
 
 ## More tools reach the data, not the relationships
 
 So the agent calls another tool to look up the person. Both calls succeed. It now has the person and a policy, but not the record that links them: the engagement that says this person is an agency-supplied contractor.
 
-```mermaid
-flowchart LR
-    Agent["Agent<br/>tools: get_person, search_documents,<br/>get_approval, submit_claim"]
-    Agent -- "get_person(#quot;PER-3391#quot;)" --> Person["The person<br/>HR system"]
-    Agent -- "search_documents(#quot;home-office equipment#quot;)" --> Policy["Equipment policy v3, §4<br/>Google Drive"]
-    Person -. "?" .- Policy
-```
-
-Both calls succeeded, but neither found the engagement record that decides which policy applies. The tools work as intended. What's missing is what connects the results.
+![With the tools get_person, search_documents, get_approval and submit_claim, the agent answers a contractor's question about home-office equipment. get_person("PER-3391") returns the person from the HR system, and search_documents("home-office equipment") returns Equipment policy v3, section 4, from Google Drive. Both calls succeed, but neither finds the engagement record that decides which policy applies. The tools work as intended; what's missing is what connects the results.](../../assets/img/diagrams/tools-no-relationships.svg)
 
 ## Context is a chain across systems
 
 The answer sits at the end of a chain. The person's record leads to their engagement, the engagement records the contract type, and the contract type points to the policy that governs it. Three of those links are in the HR system; the last is a document on Google Drive.
 
-```mermaid
-flowchart LR
-    Person["PER-3391<br/>Person, HR system"] --> Engagement["ENG-2208<br/>Engagement, HR system"]
-    Engagement --> Type["contractor, agency-supplied<br/>Contract type, HR system"]
-    Type --> Policy["Contractor engagement policy, §7<br/>Governing policy, Google Drive<br/>effective from 2026-03-01"]
-```
-
-No single source holds the answer:
-
-| Role | Source | What it says |
-| --- | --- | --- |
-| Governing policy | Contractor engagement policy, §7 | "Equipment entitlements do not extend to non-employees." |
-| What the retrieval tool returned | Equipment policy v3, §4 | Not the governing policy for this person. |
-
-That chain of records, documents, and the relationships between them, put together for one question, is context.
+![The contractor's question follows a chain: person PER-3391 in the HR system, to engagement ENG-2208, to the contract type contractor, agency-supplied, to the governing policy, the Contractor engagement policy, section 7, on Google Drive, effective from 2026-03-01. That policy says equipment entitlements do not extend to non-employees. The retrieval tool returned Equipment policy v3, section 4, which is not the governing policy for this person. No single source holds the answer: records, documents and the links between them, put together for one question, are context.](../../assets/img/diagrams/context-chain-contractor.svg)
 
 Business questions work the same way. To decide whether Acme can get a 15% renewal discount, an agent has to go from the account to the renewal opportunity, to the agreement that governs it, to the amendment that changed the discount terms, to the discount policy, and finally to the approval record in the CRM. The question names only Acme.
 
-```mermaid
-flowchart TB
-    subgraph Deal["The deal"]
-        direction LR
-        Account["ACC-4471<br/>Account: Acme Ltd<br/>Salesforce"] --> Opportunity["OPP-5512<br/>Renewal opportunity<br/>Salesforce"] --> Agreement["MSA-2019<br/>Governing agreement<br/>Google Drive"]
-    end
-    subgraph Terms["The terms and their state"]
-        direction LR
-        Amendment["AMEND-2021<br/>Changed the discount terms<br/>Google Drive"] --> Discount["Discount Policy v5<br/>Above 10% requires regional<br/>finance approval, Google Drive"] --> Approval["APR-88<br/>Approval: pending<br/>Salesforce"]
-    end
-    Deal --> Terms
-```
-
-The answer: the discount can't be offered yet, because approval is pending. The question named only the first of these six records, and nothing tells the agent when it has found the rest.
+![Sales asks whether Acme can get a 15% renewal discount. The chain runs from account ACC-4471, Acme Ltd, in Salesforce, to renewal opportunity OPP-5512 in Salesforce, to the governing agreement MSA-2019 on Google Drive, to AMEND-2021, which changed the discount terms, to Discount Policy v5, where anything above 10% needs regional finance approval, to approval APR-88 in Salesforce, which is pending. So the discount can't be offered yet. The question named only one of these six records, and nothing says when you've found the rest.](../../assets/img/diagrams/context-chain-acme.svg)
 
 ## Assembling it at run time is unreliable
 
