@@ -29,8 +29,9 @@ Choreo Integrator Copilot is integrated into the Choreo Integrator developer exp
 
 - **Choreo Integrator Copilot**: Provides in-editor assistance such as code completion, explanations, and suggestions.
 - **Language Server**: Powers intelligent features inside the editor, including syntax awareness and integration with Copilot services.
-- **WSO2 Intelligence endpoint**: A lightweight intermediary service that connects the editor to Anthropic or Amazon Bedrock models. This service does not retain data.
+- **WSO2 Intelligence endpoint**: A lightweight intermediary service that connects the editor to Anthropic or Amazon Bedrock models. This service does not store your prompts or Copilot's answers.
 - **Anthropic or Amazon Bedrock integration**: The endpoint forwards user prompts and context to the selected large language model (LLM) provider for processing.
+- **Azure OpenAI**: Azure OpenAI from Microsoft serves the default model provider that the AI agents in your integrations can use, and the documentation search behind the `/ask` command. WSO2 Intelligence calls Anthropic and Azure OpenAI through the Choreo AI gateway.
 
 ## Authentication
 
@@ -48,7 +49,7 @@ Access through the Choreo Cloud sign-in is subject to a fair usage policy.
 
 ## Data flow
 
-The movement of data through Copilot is designed for zero retention at the intermediary layer:
+The movement of data through Copilot is designed so that the intermediary layer keeps no prompts or answers:
 
 <ThemedImage
     alt="Choreo Integrator Copilot data flow"
@@ -58,14 +59,23 @@ The movement of data through Copilot is designed for zero retention at the inter
     }}
 />
 
-- **Direct forwarding**: WSO2 Intelligence forwards user data directly to Anthropic for processing.
-- **No local storage**: WSO2 Intelligence does not store any user data locally.
-- **Real-time processing**: All data handling occurs in real time, without persistent storage at the WSO2 Intelligence layer.
+- **Forwarding**: WSO2 Intelligence forwards user data to Anthropic for processing.
+- **No prompts or answers stored**: WSO2 Intelligence does not store your prompts or Copilot's answers.
+- **Usage records**: For each call to the AI model, WSO2 Intelligence records a usage event with your user ID, the cost, the time, the type of usage, and metadata from your editor. When you [ask for more usage](usage-limits.md#ask-for-more-usage), it stores the request with your user ID, email address, and note. It also keeps a running count of your usage for your usage limit.
 
 ### Where your requests go
 
-- **Choreo Cloud sign-in**: Requests go through WSO2 Intelligence, which runs in the US and in the EU. Copilot uses the region of your Choreo Cloud account, so an account in the EU region is served from the EU. You don't need to set anything.
+- **Choreo Cloud sign-in**: Requests go through WSO2 Intelligence, which runs in the US and in the EU. Copilot uses the region of your Choreo Cloud account, so an account in the EU region is served from the EU. You don't need to set anything. The default deployment of the AI models is in the US, so the AI model calls for an account in the EU region are also processed in the US.
 - **Your own AI provider**: Requests go directly from your machine to the provider you signed in with, and do not pass through WSO2 Intelligence. The `/ask` command is the exception: it sends your question to WSO2 Intelligence to look up the Ballerina documentation.
+
+If you don't want your data processed in the US, use your own model credentials in the region you prefer: [Anthropic](#anthropic-deployment), [Amazon Bedrock](#amazon-bedrock), or [Google Vertex AI](#google-vertex-ai). Copilot's requests then go from your machine to that provider, not through WSO2 Intelligence, except for the `/ask` command.
+
+### How the AI providers handle your data
+
+With the Choreo Cloud sign-in, Copilot's requests go to Anthropic. The default model provider and the documentation search behind the `/ask` command use Azure OpenAI.
+
+- **No training**: Neither provider uses your prompts or answers to train models. No training or data-sharing option is enabled on the Anthropic account that Copilot uses. Microsoft does not use Azure OpenAI prompts, answers, or embeddings for training, and does not share them with OpenAI.
+- **Retention**: Anthropic keeps inputs and outputs for up to 30 days, its default, and may review them for safety and security. Azure OpenAI does not store prompts or answers, except content that its abuse monitoring flags, which can be kept in the US for review by Microsoft staff. Zero data retention is not in place with either provider.
 
 ### What Copilot sends to the AI model
 
@@ -86,7 +96,7 @@ Copilot writes its changes directly into your project files.
 
 ### Data stored on your machine
 
-Your chat sessions are saved on your machine. WSO2 does not store them.
+Your chat sessions are saved on your machine. WSO2 does not store them, unless you send a conversation with thumbs-down feedback (see [Feedback data](#feedback-data)).
 
 ## Bring your own key (BYOK)
 
@@ -132,7 +142,7 @@ To improve the Copilot experience, user feedback may be collected.
 **Collection scope**
 
 - Feedback is collected only when a user explicitly provides it.
-- Feedback includes your rating, any comment you add, and the current conversation, as the feedback dialog states.
+- Feedback includes your rating and any comment you add. A thumbs-down rating also includes the current conversation, as the feedback dialog states.
 - No hidden or passive data collection is performed.
 
 **Transparency**
@@ -153,11 +163,13 @@ When using AI features, organizations must apply standard security and complianc
 
 How long do we store your organization's data?
 
-WSO2 follows a zero-retention policy at the WSO2 Intelligence level. Your organizational data is not stored by the intermediary service.
+WSO2 Intelligence does not store your prompts or Copilot's answers. It stores the usage records described in [Data flow](#data-flow).
 
 ### Best practices
 
-To ensure maximum security and privacy, avoid sending organization-specific details such as:
+Do not put personal data in your prompts.
+
+To ensure maximum security and privacy, also avoid sending organization-specific details such as:
 
 - Customer personal information
 - Passwords or authentication credentials
@@ -175,11 +187,11 @@ General Copilot best practices:
 
 | Data type | Retention period | Notes |
 |---|---|---|
-| Code prompts and responses | Not stored by WSO2 Intelligence | Forwarded to your AI provider: through WSO2 Intelligence with the Choreo Cloud sign-in, or directly with your own provider. |
-| User feedback | One week | Retained only when explicitly provided by the user. Includes the current conversation. |
-| Chat sessions | Not stored by WSO2 | Saved on your machine. |
+| Code prompts and responses | Not stored by WSO2 Intelligence | Forwarded to your AI provider: through WSO2 Intelligence with the Choreo Cloud sign-in, or directly with your own provider. With the Choreo Cloud sign-in, the AI providers keep them as described in [How the AI providers handle your data](#how-the-ai-providers-handle-your-data). |
+| Usage events and requests for more usage | Kept as described in the [privacy policy](https://choreolabs.com/privacy-policy) | Stored by WSO2 Intelligence. A usage event holds your user ID, the cost, the time, the type of usage, and metadata from your editor. A request for more usage holds your user ID, email address, and note. |
+| User feedback | One week | Retained only when explicitly provided by the user. A thumbs-down rating includes the current conversation. |
+| Chat sessions | Not stored by WSO2 | Saved on your machine. A thumbs-down rating sends the current conversation with your feedback. |
 | Authentication tokens | Session-based | Managed securely by Asgardeo. |
-| Organizational data | Not stored | Zero-retention policy at WSO2 Intelligence. |
 
 ## See also
 
