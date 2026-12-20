@@ -57,6 +57,8 @@ Also required:
 
 ## Step 2: Add a durable agentic workflow
 
+Use the video controls in each step to pause, replay, or scrub through the walkthrough at your own pace.
+
 Creating the agent is also where you describe it: the model it thinks with, its role, and the instructions it plans from.
 
 1. In the design view, click **Add Artifact Manually**.
@@ -92,13 +94,16 @@ Creating the agent is also where you describe it: the model it thinks with, its 
 
 9. Click **Create Agent**.
 
-<ThemedImage
-    alt="Creating the claimAgent durable agentic workflow, filling in the model, role, instructions, and an ExpenseClaim input type"
-    sources={{
-        light: useBaseUrl('/img/workflows/getting-started/build-a-claim-workflow-agent/create-agent.gif'),
-        dark: useBaseUrl('/img/workflows/getting-started/build-a-claim-workflow-agent/create-agent.gif'),
-    }}
-/>
+<video
+    aria-label="Creating the claimAgent durable agentic workflow, filling in the model, role, instructions, and an ExpenseClaim input type"
+    controls
+    playsInline
+    preload="none"
+    poster={useBaseUrl('/video/workflows/build-claim-handling-agent/create-agent.jpg')}
+    style={{width: '100%'}}
+>
+    <source src={useBaseUrl('/video/workflows/build-claim-handling-agent/create-agent.mp4')} type="video/mp4" />
+</video>
 
 ## Step 3: Attach the agent activities
 
@@ -113,13 +118,16 @@ Activities are the units of work the agent can call. Each one runs durably — c
 5. Set **Return Type** to `boolean` and click **Save**.
 6. Click the `validateClaim` form under **Current Integration**. Leave **Retry Policy** on **No Retry** and click **Save**.
 
-<ThemedImage
-    alt="Creating the validateClaim activity and registering it on the claimAgent node"
-    sources={{
-        light: useBaseUrl('/img/workflows/getting-started/build-a-claim-workflow-agent/attach-validate-claim.gif'),
-        dark: useBaseUrl('/img/workflows/getting-started/build-a-claim-workflow-agent/attach-validate-claim.gif'),
-    }}
-/>
+<video
+    aria-label="Creating the validateClaim activity and registering it on the claimAgent node"
+    controls
+    playsInline
+    preload="none"
+    poster={useBaseUrl('/video/workflows/build-claim-handling-agent/attach-validate-claim.jpg')}
+    style={{width: '100%'}}
+>
+    <source src={useBaseUrl('/video/workflows/build-claim-handling-agent/attach-validate-claim.mp4')} type="video/mp4" />
+</video>
 
 `validateClaim` joins the agent node as a capability and appears under **Workflow Activities** in the left sidebar.
 
@@ -133,13 +141,16 @@ Creating the activity gives it a signature but an empty body. The activity is a 
 4. With the cursor after the inserted value, type `> 0d` to require a positive amount.
 5. Click **Save**, then select `claimAgent` in the left sidebar to return to the agent diagram.
 
-<ThemedImage
-    alt="Defining the validateClaim activity body with a Return step"
-    sources={{
-        light: useBaseUrl('/img/workflows/getting-started/build-a-claim-workflow-agent/validate-claim-body.gif'),
-        dark: useBaseUrl('/img/workflows/getting-started/build-a-claim-workflow-agent/validate-claim-body.gif'),
-    }}
-/>
+<video
+    aria-label="Defining the validateClaim activity body with a Return step"
+    controls
+    playsInline
+    preload="none"
+    poster={useBaseUrl('/video/workflows/build-claim-handling-agent/validate-claim-body.jpg')}
+    style={{width: '100%'}}
+>
+    <source src={useBaseUrl('/video/workflows/build-claim-handling-agent/validate-claim-body.mp4')} type="video/mp4" />
+</video>
 
 ### Add the payment activity
 
@@ -155,13 +166,16 @@ Paying out is the risky step, so gate it behind a person. The activity is create
 6. Set **Reviewer Roles** to `Finance`, the roles permitted to decide that approval.
 7. Click **Save**.
 
-<ThemedImage
-    alt="Creating the payClaim activity and registering it with Human Approval and the Finance reviewer role"
-    sources={{
-        light: useBaseUrl('/img/workflows/getting-started/build-a-claim-workflow-agent/attach-pay-claim.gif'),
-        dark: useBaseUrl('/img/workflows/getting-started/build-a-claim-workflow-agent/attach-pay-claim.gif'),
-    }}
-/>
+<video
+    aria-label="Creating the payClaim activity and registering it with Human Approval and the Finance reviewer role"
+    controls
+    playsInline
+    preload="none"
+    poster={useBaseUrl('/video/workflows/build-claim-handling-agent/attach-pay-claim.jpg')}
+    style={{width: '100%'}}
+>
+    <source src={useBaseUrl('/video/workflows/build-claim-handling-agent/attach-pay-claim.mp4')} type="video/mp4" />
+</video>
 
 `payClaim` joins the agent node beside `validateClaim`, drawn with a badge marking it as gated. The agent can now propose a payment, but it cannot release one on its own.
 
@@ -183,13 +197,16 @@ An agent does nothing until something starts it. Give the integration an HTTP re
 
 The resource now starts an agent run for every claim it receives and answers with that run's instance ID.
 
-<ThemedImage
-    alt="Adding an HTTP service with a POST claim resource that starts the claimAgent run and returns its instance ID"
-    sources={{
-        light: useBaseUrl('/img/workflows/getting-started/build-a-claim-workflow-agent/start-agent-from-service.gif'),
-        dark: useBaseUrl('/img/workflows/getting-started/build-a-claim-workflow-agent/start-agent-from-service.gif'),
-    }}
-/>
+<video
+    aria-label="Adding an HTTP service with a POST claim resource that starts the claimAgent run and returns its instance ID"
+    controls
+    playsInline
+    preload="none"
+    poster={useBaseUrl('/video/workflows/build-claim-handling-agent/start-agent-from-service.jpg')}
+    style={{width: '100%'}}
+>
+    <source src={useBaseUrl('/video/workflows/build-claim-handling-agent/start-agent-from-service.mp4')} type="video/mp4" />
+</video>
 
 :::info Hold on to the instance ID
 **Run Durable Agent** starts the agent and returns immediately with its instance ID. It does not wait for the claim to finish, which is the point: the run may sit on the `payClaim` approval for days. Return the ID to the caller, because it is what addresses this run later.
@@ -213,13 +230,16 @@ Starting ICP Server with configuration: /Users/<you>/.wso2-integrator/components
 
 The status bar at the bottom right switches from **ICP: Stopped** to **ICP: Running**.
 
-<ThemedImage
-    alt="Enabling ICP monitoring, expanding Publish to local ICP, and starting the local ICP server from the Deployment Options panel"
-    sources={{
-        light: useBaseUrl('/img/workflows/getting-started/build-a-claim-workflow-agent/start-icp-server-v5.1.gif'),
-        dark: useBaseUrl('/img/workflows/getting-started/build-a-claim-workflow-agent/start-icp-server-v5.1.gif'),
-    }}
-/>
+<video
+    aria-label="Enabling ICP monitoring, expanding Publish to local ICP, and starting the local ICP server from the Deployment Options panel"
+    controls
+    playsInline
+    preload="none"
+    poster={useBaseUrl('/video/workflows/build-claim-handling-agent/start-icp-server-v5.1.jpg')}
+    style={{width: '100%'}}
+>
+    <source src={useBaseUrl('/video/workflows/build-claim-handling-agent/start-icp-server-v5.1.mp4')} type="video/mp4" />
+</video>
 
 :::info Start ICP before the integration
 **Enable ICP monitoring** writes the runtime bridge configuration that points this integration at the local ICP server. Start ICP first so the integration registers with it as it boots; otherwise the run has no inbox to publish the `payClaim` approval to.
@@ -263,13 +283,16 @@ Once the service is up, a notification asks "1 service found in the integration.
 
 The generated request already carries the method, URL, and content type, along with the schema the resource expects:
 
-<ThemedImage
-    alt="Running the integration, with the Try It file opening automatically once the service is up"
-    sources={{
-        light: useBaseUrl('/img/workflows/getting-started/build-a-claim-workflow-agent/run-and-try-it.gif'),
-        dark: useBaseUrl('/img/workflows/getting-started/build-a-claim-workflow-agent/run-and-try-it.gif'),
-    }}
-/>
+<video
+    aria-label="Running the integration, with the Try It file opening automatically once the service is up"
+    controls
+    playsInline
+    preload="none"
+    poster={useBaseUrl('/video/workflows/build-claim-handling-agent/run-and-try-it.jpg')}
+    style={{width: '100%'}}
+>
+    <source src={useBaseUrl('/video/workflows/build-claim-handling-agent/run-and-try-it.mp4')} type="video/mp4" />
+</video>
 
 Fill in a real claim: replace the `{?}` placeholder for `claimId` and the `0` for `amount`, then click the run button in the request cell's left gutter to send it.
 
@@ -297,13 +320,16 @@ Status: 201 Created
 01a0b2bd-4405-7694-8b4d-4e3bfb1eeea0
 ```
 
-<ThemedImage
-    alt="Filling in the claim payload and sending it from the Try It file, returning 201 Created with the instance ID"
-    sources={{
-        light: useBaseUrl('/img/workflows/getting-started/build-a-claim-workflow-agent/submit-claim.gif'),
-        dark: useBaseUrl('/img/workflows/getting-started/build-a-claim-workflow-agent/submit-claim.gif'),
-    }}
-/>
+<video
+    aria-label="Filling in the claim payload and sending it from the Try It file, returning 201 Created with the instance ID"
+    controls
+    playsInline
+    preload="none"
+    poster={useBaseUrl('/video/workflows/build-claim-handling-agent/submit-claim.jpg')}
+    style={{width: '100%'}}
+>
+    <source src={useBaseUrl('/video/workflows/build-claim-handling-agent/submit-claim.mp4')} type="video/mp4" />
+</video>
 
 The agent validates the claim, decides to pay it, and **pauses**: the gated `payClaim` created an approval review for the `Finance` role. The workflow now waits durably; you can even restart the integration and nothing is lost.
 
@@ -329,13 +355,16 @@ The run is now sitting on the `payClaim` approval, and the ICP console is where 
    - The timeline below is the run so far: the agent thought, completed `validateClaim`, thought again.
    - At the end of the timeline, you will see that the agent opened **review-payClaim**, which is still running. That open review is the gate holding the payment.
 
-<ThemedImage
-    alt="Opening the ICP console on the auto-registered claimhandler integration and drilling into the running claimAgent execution waiting on review-payClaim"
-    sources={{
-        light: useBaseUrl('/img/workflows/getting-started/build-a-claim-workflow-agent/view-claim-in-icp.gif'),
-        dark: useBaseUrl('/img/workflows/getting-started/build-a-claim-workflow-agent/view-claim-in-icp.gif'),
-    }}
-/>
+<video
+    aria-label="Opening the ICP console on the auto-registered claimhandler integration and drilling into the running claimAgent execution waiting on review-payClaim"
+    controls
+    playsInline
+    preload="none"
+    poster={useBaseUrl('/video/workflows/build-claim-handling-agent/view-claim-in-icp.jpg')}
+    style={{width: '100%'}}
+>
+    <source src={useBaseUrl('/video/workflows/build-claim-handling-agent/view-claim-in-icp.mp4')} type="video/mp4" />
+</video>
 
 ## Step 10: Give your user the Finance role
 
@@ -347,13 +376,16 @@ The review is on the timeline, but it is not yet addressed to you. `payClaim` wa
 4. Click **Finance Reviewers**. On the **USERS** tab, click **+ Add Users**, select **System Administrator (admin)**, and click **Add**.
 5. On the **ROLES** tab, click **+ Add Roles**. Select `Finance` in the **Roles** dropdown, leave **Applicable Environments** on **All Environments**, and click **Add**.
 
-<ThemedImage
-    alt="Creating the Finance role with the workflow permissions, creating the Finance Reviewers group, and adding admin and the Finance role to it"
-    sources={{
-        light: useBaseUrl('/img/workflows/getting-started/build-a-claim-workflow-agent/assign-finance-role.gif'),
-        dark: useBaseUrl('/img/workflows/getting-started/build-a-claim-workflow-agent/assign-finance-role.gif'),
-    }}
-/>
+<video
+    aria-label="Creating the Finance role with the workflow permissions, creating the Finance Reviewers group, and adding admin and the Finance role to it"
+    controls
+    playsInline
+    preload="none"
+    poster={useBaseUrl('/video/workflows/build-claim-handling-agent/assign-finance-role.jpg')}
+    style={{width: '100%'}}
+>
+    <source src={useBaseUrl('/video/workflows/build-claim-handling-agent/assign-finance-role.mp4')} type="video/mp4" />
+</video>
 
 The console confirms **Role(s) added to group successfully**. `admin` now holds `Finance` through **Finance Reviewers**, so the approval reaches it. In a real deployment, add the accounts of the people who approve payments to this group; `admin` stands in for them here.
 
@@ -372,13 +404,16 @@ The console confirms **Role(s) added to group successfully**. `admin` now holds 
 
 The console reports **Activity proceeded**, and on the next refresh the list reads **No pending tasks**.
 
-<ThemedImage
-    alt="Opening the payClaim approval under Human Tasks and releasing the payment with Proceed"
-    sources={{
-        light: useBaseUrl('/img/workflows/getting-started/build-a-claim-workflow-agent/approve-pay-claim.gif'),
-        dark: useBaseUrl('/img/workflows/getting-started/build-a-claim-workflow-agent/approve-pay-claim.gif'),
-    }}
-/>
+<video
+    aria-label="Opening the payClaim approval under Human Tasks and releasing the payment with Proceed"
+    controls
+    playsInline
+    preload="none"
+    poster={useBaseUrl('/video/workflows/build-claim-handling-agent/approve-pay-claim.jpg')}
+    style={{width: '100%'}}
+>
+    <source src={useBaseUrl('/video/workflows/build-claim-handling-agent/approve-pay-claim.mp4')} type="video/mp4" />
+</video>
 
 Open the run again from **Workflows**. `payClaim` has now completed. The agent takes one closing turn, and the execution reads **Completed**, with a **Closed** time and a **Workflow Result** holding the agent's own summary of the claim. The model words it differently on each run, for example:
 
