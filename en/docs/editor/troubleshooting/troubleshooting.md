@@ -17,32 +17,23 @@ If the editor shows **WSO2 Integrator cannot start** or **Your project dependenc
 
 ## Steps : Capture verbose editor output
 
-### 1. Enable verbose logging
+### 1. Enable trace logs
 
-1. Open **Settings** with `Cmd+,` on macOS, or `Ctrl+,` on Windows and Linux.
+1. Open an integration project in WSO2 Integrator. The command is available only when a project is open.
+2. Press `Cmd+Shift+P` on macOS, or `Ctrl+Shift+P` on Windows and Linux.
+3. Run **WSO2 Integrator: Toggle Trace Logs**. A notification confirms that trace logs are enabled.
 
     <ThemedImage
-        alt="Open Settings from the command menu"
+        alt="Toggle Trace Logs command in the Command Palette"
         sources={{
-            light: useBaseUrl('/img/editor/troubleshooting/ide-troubleshooting/open-settings-command-v5.1.png'),
-            dark: useBaseUrl('/img/editor/troubleshooting/ide-troubleshooting/open-settings-command-v5.1.png'),
+            light: useBaseUrl('/img/editor/troubleshooting/ide-troubleshooting/toggle-trace-logs-command.png'),
+            dark: useBaseUrl('/img/editor/troubleshooting/ide-troubleshooting/toggle-trace-logs-command.png'),
         }}
     />
 
-2. In the search box, type `ballerina`.
+4. When the editor asks you to restart, select **Restart Now**. The new settings take effect after the restart.
 
-    <ThemedImage
-        alt="Settings page"
-        sources={{
-            light: useBaseUrl('/img/editor/troubleshooting/ide-troubleshooting/settings-page-v5.1.png'),
-            dark: useBaseUrl('/img/editor/troubleshooting/ide-troubleshooting/settings-page-v5.1.png'),
-        }}
-    />
-
-3. Set each of the following to the value shown:
-    - `ballerina.traceLog`: enabled (`true`).
-    - `ballerina.debugLog`: enabled (`true`).
-    - `ballerina-vscode.trace.server`: `verbose`.
+The command turns on debug logs, trace logs, and verbose language server output in your user settings. If the notification says that trace logs are disabled, they were already on, so run the command once more to turn them back on. After you capture the output, run the command again to turn them off.
 
 ### 2. Open the output panel
 
@@ -64,11 +55,40 @@ If the editor shows **WSO2 Integrator cannot start** or **Your project dependenc
 2. Scroll through the Ballerina channel and look for errors or stack traces.
 3. Copy any error text you find.
 
+## Find the version information
+
+Include the WSO2 Integrator version details in every issue report. Select **Help** > **Version Information**, or run **Help: Version Information** from the Command Palette. The dialog shows:
+
+- The WSO2 Integrator version and the operating system.
+- The version of each runtime: Ballerina, Ballerina JRE, and ICP. A runtime marked `not installed` is missing from the installation.
+- The version of each built-in WSO2 extension. An extension marked `(not running)` is disabled or failed to start, which can explain the issue.
+
+A version marked `(updated)` differs from the version that shipped with the installer. **WSO2 Integrator** > **About WSO2 Integrator** on macOS shows only the WSO2 Integrator version and the operating system.
+
+<ThemedImage
+    alt="Version Information in the Help menu"
+    sources={{
+        light: useBaseUrl('/img/editor/troubleshooting/ide-troubleshooting/help-menu-version-information.png'),
+        dark: useBaseUrl('/img/editor/troubleshooting/ide-troubleshooting/help-menu-version-information.png'),
+    }}
+/>
+
+To copy the details for an issue report, select **Copy** in the **Version Information** dialog.
+
+<ThemedImage
+    alt="Version Information dialog with the Copy button"
+    sources={{
+        light: useBaseUrl('/img/editor/troubleshooting/ide-troubleshooting/version-information-dialog.png'),
+        dark: useBaseUrl('/img/editor/troubleshooting/ide-troubleshooting/version-information-dialog.png'),
+    }}
+/>
+
 ## Report the issue
 
 Open a new issue in the [wso2/product-integrator](https://github.com/wso2/product-integrator/issues) repository and include:
 
 - A short title that describes the symptom.
+- The details copied from **Help** > **Version Information**.
 - The exact steps you followed to reproduce the issue.
 - The error text copied from the Ballerina output channel, in a fenced code block.
 - A screen recording of the reproduction, if you can capture one.
