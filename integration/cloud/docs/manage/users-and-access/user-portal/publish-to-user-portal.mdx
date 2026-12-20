@@ -32,7 +32,7 @@ For each automation, users can also see when it last ran and, if it is scheduled
 
 - The User Portal is enabled for the environment. See [Enable the User Portal](./user-portal.mdx#enable-the-user-portal). Until then, the integration's environment card shows **Share with your users** instead of the **Publish to User Portal** toggle. Clicking it opens a dialog explaining the User Portal, with an **Enable User Portal** button that takes you to the enable flow. If you do not have the permissions to enable the User Portal, ask an organization administrator to enable it.
 - The integration's project uses the organization's **default** deployment pipeline. Publishing fails with **Can't publish to the User Portal in Development yet** if the project uses a different pipeline.
-- The integration is deployed to an environment that has the User Portal enabled. The **Publish to User Portal** toggle is on the card of that environment. See [Promote an integration](../../environments/promotion.md).
+- The integration is deployed to an environment that has the User Portal enabled. The **Publish to User Portal** toggle is on the card of that environment. See [Promote an integration](../../integrations/operate/promotion.mdx).
 - Your role includes the **Manage Organization** permission. Without it, **Publish to User Portal** is disabled. You need the same permission to choose the chat endpoints of an AI agent and to unpublish an integration.
 - **For AI agents specifically:** the agent's endpoint needs OAuth2 security turned on, since the User Portal calls it with its users' tokens. Publishing fails with **Turn on OAuth security for the agent** otherwise.
 
