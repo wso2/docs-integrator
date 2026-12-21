@@ -9,6 +9,10 @@ description: "Overview of the Oracle NetSuite connector for Choreo Integrator."
 
 Oracle NetSuite is a cloud business management suite for ERP, financials, CRM, inventory and commerce. The Oracle NetSuite connector (v4.0.0) provides programmatic access to NetSuite through SuiteTalk REST web services, enabling you to read and write any standard or custom record, run SuiteQL queries and call RESTlets from your Choreo Integrator integrations.
 
+:::note
+Version 4.0.0 replaces the SOAP-based implementation of earlier versions. Oracle is removing SOAP web services from NetSuite (the 2020.2 endpoint that version 3.x uses is disabled with release 2027.2, and all SOAP endpoints with 2028.2), so version 4.0.0 is not backward compatible with 3.x. If you still need SOAP web services, use version 3.x of the connector ([3.3.0 on Ballerina Central](https://central.ballerina.io/ballerinax/netsuite/3.3.0)) until you move to version 4.0.0.
+:::
+
 ## Key features
 
 - Create, read, update, upsert and delete operations for every standard and custom record type, with the record type as a parameter

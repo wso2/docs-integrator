@@ -154,3 +154,11 @@ On the **Overview** page, select **+ Add Artifact**, then select **Automation** 
 />
 
 When the integration runs, it gets the subsidiary and logs it as JSON.
+
+## Try it yourself
+
+Try this sample in WSO2 Integration Platform.
+
+[![Deploy to Devant](https://openindevant.choreoapps.dev/images/DeployDevant-White.svg)](https://console.devant.dev/new?gh=wso2/integration-samples/tree/main/integrator-default-profile/connectors/netsuite.company_connector_sample)
+
+[View source on GitHub](https://github.com/wso2/integration-samples/tree/main/integrator-default-profile/connectors/netsuite.company_connector_sample)
