@@ -25,10 +25,10 @@ An automation runs your integration logic without requiring an external request,
 
 ## Prerequisites
 
-A working WSO2 Integrator environment.
+A working Choreo Integrator environment.
 
 <PrereqCard icon="local" title="Local setup" href="/get-started/setup">
-  Install and launch WSO2 Integrator on your machine.
+  Install and launch Choreo Integrator on your machine.
 </PrereqCard>
 <PrereqCard icon="cloud" title="WSO2 Cloud Account" href="/get-started/setup" cloud>
   For AI assisted development and WSO2 Cloud deployments.
@@ -45,12 +45,12 @@ A working WSO2 Integrator environment.
 If you're using the cloud editor, a project is already open, so you can skip this step and go directly to [Step 2: Add an automation artifact](#step-2-add-an-automation-artifact).
 :::
 
-1. Open WSO2 Integrator.
+1. Open Choreo Integrator.
 
 2. Click **Create** in the **Create a Project** card.
 
    <ThemedImage
-      alt="WSO2 Integrator home screen with the Create a Project card"
+      alt="Choreo Integrator home screen with the Create a Project card"
       sources={{
          light: useBaseUrl('/img/get-started/build-automation/wso2-integrator.png'),
          dark: useBaseUrl('/img/get-started/build-automation/wso2-integrator.png'),
@@ -173,7 +173,7 @@ If you're using the cloud editor, a project is already open, so you can skip thi
 Deploy your integration to WSO2 Cloud - Integration Platform in any of the following ways:
 
 - If you're using the cloud editor, see [Save and deploy](../../deploy-and-run/deploy-to-wso2-cloud/deploy-from-cloud-editor.md#save-and-deploy).
-- If you're using WSO2 Integrator on your machine, see [Deploy from WSO2 Integrator](../../deploy-and-run/deploy-to-wso2-cloud/deploy-to-wso2-cloud.md).
+- If you're using Choreo Integrator on your machine, see [Deploy from Choreo Integrator](../../deploy-and-run/deploy-to-wso2-cloud/deploy-to-wso2-cloud.md).
 
 <div class="skip-ahead-card">
 
@@ -222,7 +222,7 @@ Periodic invocation is configured in an external system once the automation is d
 - **Cron job**: schedule the automation from a `cron` entry on a Unix or Linux host.
 - **Kubernetes**: define a `CronJob` resource to run the automation on a recurring schedule.
 - **VM**: use a host scheduler such as Windows Task Scheduler or `systemd` timers.
-- **WSO2 Integration Platform**: configure the schedule in the WSO2 Integration Platform when the integration is pushed to the cloud.
+- **Choreo Integration**: configure the schedule in the Choreo Integration when the integration is pushed to the cloud.
 
 
 ## What's next

@@ -2,7 +2,7 @@
 sidebar_position: 7
 title: "Build a Claim Handling Durable Agent"
 sidebar_label: "Build a Durable Agent"
-description: Build your first durable agentic workflow in WSO2 Integrator — an AI agent that validates expense claims and pays them only after a Finance reviewer approves.
+description: Build your first durable agentic workflow in Choreo Integrator — an AI agent that validates expense claims and pays them only after a Finance reviewer approves.
 keywords: [wso2 integrator, durable workflow, agentic workflow, durable agent, claim workflow, human in the loop, approval]
 slug: /get-started/quickstarts/build-durable-agent
 ---
@@ -25,10 +25,10 @@ The durable AI agent receives expense claims, validates them, and pays them out 
 
 ## Prerequisites
 
-A working WSO2 Integrator environment.
+A working Choreo Integrator environment.
 
 <PrereqCard icon="local" title="Local setup" href="/get-started/setup">
-  Install and launch WSO2 Integrator on your machine.
+  Install and launch Choreo Integrator on your machine.
 </PrereqCard>
 <PrereqCard icon="cloud" title="WSO2 Cloud Account" href="/get-started/setup" cloud>
   For AI assisted development and WSO2 Cloud deployments.
@@ -36,8 +36,8 @@ A working WSO2 Integrator environment.
 
 Also required:
 
-<PrereqCard icon="ai" title="WSO2 Integrator Copilot" href="/get-started/setup" cloud>
-  Signed in to WSO2 Integrator Copilot (provides the default AI model — no API key needed)
+<PrereqCard icon="ai" title="Choreo Integrator Copilot" href="/get-started/setup" cloud>
+  Signed in to Choreo Integrator Copilot (provides the default AI model — no API key needed)
 </PrereqCard>
 <PrereqCard icon="cloud" title="Docker" href="https://docs.docker.com/engine/install/">
   Docker installed, including Docker Compose. It runs the Temporal server that keeps the workflow's durable record.
@@ -49,7 +49,7 @@ Also required:
 
 ## Step 1: Create the integration
 
-1. Open WSO2 Integrator.
+1. Open Choreo Integrator.
 2. Select **Create** in the **Create a Project** card.
 3. Set **Project Name** to `agent`.
 4. Set **Integration Name** to `ClaimHandler`.
@@ -319,7 +319,7 @@ The run is now sitting on the `payClaim` approval, and the ICP console is where 
     }}
 />
 
-1. In WSO2 Integrator, under **Publish to local ICP**, click **View in ICP**. The console opens in the browser, already signed in as the super admin, on the **All Projects** page.
+1. In Choreo Integrator, under **Publish to local ICP**, click **View in ICP**. The console opens in the browser, already signed in as the super admin, on the **All Projects** page.
 2. That page already lists `default-project`, and it holds an integration named `claimhandler`. Neither was created by hand: the integration registered both with ICP when it started, and because it carries a durable workflow it is registered as a workflow integration.
 3. Open `default-project`, then `claimhandler`. The **Dev** environment reports **1/1 Active** and lists **Workflow Definitions** with `claimAgent` selected.
 4. Click **View Workflows**. The **Workflow Executions** page lists one instance for `claimAgent`, whose **Workflow ID** is the instance ID the claim request returned, with status **Running** and the time it started.

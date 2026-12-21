@@ -2,7 +2,7 @@
 sidebar_position: 6
 title: "Build a Durable Workflow"
 sidebar_label: "Build a Durable Workflow"
-description: Build a crash-safe order processing workflow in WSO2 Integrator that reserves inventory, waits for a payment confirmation, and then confirms or cancels the order.
+description: Build a crash-safe order processing workflow in Choreo Integrator that reserves inventory, waits for a payment confirmation, and then confirms or cancels the order.
 keywords: [wso2 integrator, durable workflow, order processing, activity, data event, wait, crash recovery]
 slug: /get-started/quickstarts/build-durable-workflow
 ---
@@ -37,10 +37,10 @@ The finished flow has three steps:
 
 ## Prerequisites
 
-A working WSO2 Integrator environment.
+A working Choreo Integrator environment.
 
 <PrereqCard icon="local" title="Local setup" href="/get-started/setup">
-  Install and launch WSO2 Integrator on your machine.
+  Install and launch Choreo Integrator on your machine.
 </PrereqCard>
 <PrereqCard icon="cloud" title="WSO2 Cloud Account" href="/get-started/setup" cloud>
   For AI assisted development and WSO2 Cloud deployments.
@@ -52,14 +52,14 @@ A working WSO2 Integrator environment.
 
 ## Step 1: Create the integration
 
-1. Open WSO2 Integrator.
+1. Open Choreo Integrator.
 2. Click **Create** in the **Create a Project** card.
 3. Set **Project Name** to `OrderBlock`.
 4. Set **Integration Name** to `OrderProcessor`.
 5. Click **Create**.
 
 <ThemedImage
-    alt="WSO2 Integrator home page with the Create a Project card"
+    alt="Choreo Integrator home page with the Create a Project card"
     sources={{
         light: useBaseUrl('/img/workflows/getting-started/build-an-order-processing-workflow/wso2-integrator.png'),
         dark: useBaseUrl('/img/workflows/getting-started/build-an-order-processing-workflow/wso2-integrator.png'),

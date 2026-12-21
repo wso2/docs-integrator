@@ -1,7 +1,7 @@
 ---
 sidebar_position: 4
 title: "Build an Event-Driven Integration"
-description: Build an event-driven integration in WSO2 Integrator that consumes messages from a message broker.
+description: Build an event-driven integration in Choreo Integrator that consumes messages from a message broker.
 keywords: [wso2 integrator, rabbitmq service, event integration, quick start, ballerina, amqp]
 slug: /get-started/quickstarts/build-event-driven-integration
 ---
@@ -24,10 +24,10 @@ Event integrations are designed for reactive workflows triggered by messages fro
 
 ## Prerequisites
 
-A working WSO2 Integrator environment.
+A working Choreo Integrator environment.
 
 <PrereqCard icon="local" title="Local setup" href="/get-started/setup">
-  Install and launch WSO2 Integrator on your machine.
+  Install and launch Choreo Integrator on your machine.
 </PrereqCard>
 <PrereqCard icon="cloud" title="WSO2 Cloud Account" href="/get-started/setup" cloud>
   For AI assisted development and WSO2 Cloud deployments.
@@ -50,12 +50,12 @@ docker run -d -p 5672:5672 -p 15672:15672 rabbitmq:4.2-management
 If you're using the cloud editor, a project is already open, so you can skip this step and go directly to [Step 2: Add a RabbitMQ event listener](#step-2-add-a-rabbitmq-event-listener).
 :::
 
-1. Open WSO2 Integrator.
+1. Open Choreo Integrator.
 
 2. Click **Create** in the **Create a Project** card.
 
    <ThemedImage
-      alt="WSO2 Integrator home screen with the Create a Project card"
+      alt="Choreo Integrator home screen with the Create a Project card"
       sources={{
          light: useBaseUrl('/img/get-started/build-event-driven-integration/wso2-integrator.png'),
          dark: useBaseUrl('/img/get-started/build-event-driven-integration/wso2-integrator.png'),
@@ -197,7 +197,7 @@ Before you deploy, set **Host** and **Port** to a RabbitMQ broker that WSO2 Clou
 Deploy your integration to WSO2 Cloud - Integration Platform in any of the following ways:
 
 - If you're using the cloud editor, see [Save and deploy](../../deploy-and-run/deploy-to-wso2-cloud/deploy-from-cloud-editor.md#save-and-deploy).
-- If you're using WSO2 Integrator on your machine, see [Deploy from WSO2 Integrator](../../deploy-and-run/deploy-to-wso2-cloud/deploy-to-wso2-cloud.md).
+- If you're using Choreo Integrator on your machine, see [Deploy from Choreo Integrator](../../deploy-and-run/deploy-to-wso2-cloud/deploy-to-wso2-cloud.md).
 
 <div class="skip-ahead-card">
 

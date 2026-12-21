@@ -44,7 +44,7 @@ The platform separates how you develop an integration from where it runs and how
 
 ## What can you build?
 
-Choreo Integration Platform supports several integration styles using shared capabilities for connectivity, data transformation, orchestration, security, and error handling.
+Choreo Integration (formerly WSO2 Integration Platform) supports several integration styles using shared capabilities for connectivity, data transformation, orchestration, security, and error handling.
 
 | Integration Style | What you can do | 
 |---|---|
