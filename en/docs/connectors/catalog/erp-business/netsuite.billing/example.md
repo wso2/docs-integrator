@@ -42,18 +42,18 @@ flowchart LR
 
 On the integration's **Overview** page, select **+ Add Artifact** (on a new, empty integration, select **Add Artifact manually**), then select **Connection** under **Other Artifacts**. The **Add Connection** palette opens.
 
+### Step 2: Search for and select the Oracle NetSuite Billing connector
+
+1. In the search box, type `netsuite.billing`.
+2. Select the **Billing** card from the results.
+
 <ThemedImage
-    alt="Add Connection palette open with the search field before any selection"
+    alt="Add Connection palette with netsuite.billing in the search box and the Billing card in the results"
     sources={{
         light: useBaseUrl('/img/connectors/catalog/erp-business/netsuite.billing/netsuite_billing_screenshot_01_palette.png'),
         dark: useBaseUrl('/img/connectors/catalog/erp-business/netsuite.billing/netsuite_billing_screenshot_01_palette.png'),
     }}
 />
-
-### Step 2: Search for and select the Oracle NetSuite Billing connector
-
-1. In the search box, type `netsuite.billing`.
-2. Select the **Oracle NetSuite Billing** card from the results.
 
 ## Configuring the Oracle NetSuite Billing connection
 
