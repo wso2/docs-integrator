@@ -26,7 +26,7 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 
 # Overview
 
-## What is Choreo Integration (formerly WSO2 Integration)?
+## What is Choreo Integration (formerly WSO2 Integration Platform)?
 
 Choreo Integration is a platform for building, running, and managing integrations that connect applications, APIs, data, events, and AI agents across cloud, on-premises, and hybrid environments. It is built on open-source foundations and open standards, and is available both as a fully managed service and as a self-hosted deployment.
 
