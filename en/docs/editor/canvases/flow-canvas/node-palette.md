@@ -206,10 +206,10 @@ Calls a function defined in the project, an imported library, or the Ballerina s
     }}
 />
 
-The function picker lists functions in three sections: **Within Project**, **Imported Functions** (functions from imported libraries such as `log`), and **Standard Library**. Select **Create Function** under **Within Project** to define a new function inline.
+The function picker lists functions in three sections: **Current Integration**, **Imported Functions** (functions from imported libraries such as `log`), and **Standard Library**. Select **+** next to **Current Integration** to define a new function inline. 
 
 <ThemedImage
-    alt="Function picker showing Within Project, Imported Functions, and Standard Library entries"
+    alt="Function picker showing Current Integration, Imported Functions, and Standard Library entries"
     sources={{
         light: useBaseUrl('/img/editor/canvases/flow-canvas/call-function-options.png'),
         dark: useBaseUrl('/img/editor/canvases/flow-canvas/call-function-options.png'),
@@ -230,10 +230,10 @@ Adds a data mapper call that transforms data from one record shape to another. U
     }}
 />
 
-The picker lists every data mapper in the project under **Within Project**. Select an existing mapper to invoke it from the flow, or select **Create Data Mapper** to define a new one. New and existing mappers open in the [Data Mapper](../../designers/data-mapper.md), where you draw connections between source and target fields, write inline expressions, or use [**Auto Map**](/develop-and-test/integration-artifacts/supportive-artifacts/data-mapper/ai-mapping).
+The picker lists every data mapper in the integration under **Current Integration**. Select an existing mapper to invoke it from the flow, or select **+** next to **Current Integration** to define a new one. New and existing mappers open in the [Data Mapper](../../designers/data-mapper.md), where you draw connections between source and target fields, write inline expressions, or use [**Auto Map**](/develop-and-test/integration-artifacts/supportive-artifacts/data-mapper/ai-mapping).
 
 <ThemedImage
-    alt="Data Mappers picker with Create Data Mapper action and existing mappers"
+    alt="Data Mappers picker listing the existing data mappers in the current integration"
     sources={{
         light: useBaseUrl('/img/editor/canvases/flow-canvas/map-data-view.png'),
         dark: useBaseUrl('/img/editor/canvases/flow-canvas/map-data-view.png'),
@@ -400,10 +400,14 @@ When you add a Model Provider, the picker lists the supported provider implement
 
 | Provider | Description |
 |---|---|
-| **Default Model Provider (WSO2)** | WSO2-managed model provider that supports chat completion. Useful when you don't have your own provider account. |
+| **Choreo Agent Manager** | Models your organization added to Agent Manager, served through its AI Gateway with platform-issued keys. |
+| **Default Model Provider (Choreo)** | Choreo-managed model provider that supports chat completion. Useful when you don't have your own provider account. |
 | **Anthropic Model Provider** | Client for Anthropic Claude models. |
+| **Bedrock Model Providers** | Model providers available in the `ballerinax/ai.aws.bedrock` library. Expand the entry to choose one. |
 | **Azure OpenAI Model Provider** | Client for Azure-hosted OpenAI models. |
 | **Deepseek Model Provider** | Client for Deepseek models. |
+| **Generic Model Provider (OpenAI-compatible)** | Client for any LLM service that exposes an OpenAI-compatible Chat Completions API. |
+| **Gemini Model Provider** | Client for Google Gemini models. |
 | **Google Vertex Model Provider** | Client for models hosted on Google Vertex AI. |
 | **Mistral Model Provider** | Client for Mistral AI models. |
 | **Ollama Model Provider** | Client for Ollama models running locally or on-premises. |
@@ -411,7 +415,7 @@ When you add a Model Provider, the picker lists the supported provider implement
 | **OpenRouter Model Provider** | Client for interacting with LLMs via OpenRouter. |
 
 <ThemedImage
-    alt="Model providers list with Default, Anthropic, Azure OpenAI, Deepseek, Google Vertex, Mistral, Ollama, OpenAI, and OpenRouter providers"
+    alt="Model providers list with Choreo Agent Manager, Default, Anthropic, Bedrock, Azure OpenAI, Deepseek, Generic, Gemini, Google Vertex, and Mistral providers"
     sources={{
         light: useBaseUrl('/img/editor/canvases/flow-canvas/model-providers-offered.png'),
         dark: useBaseUrl('/img/editor/canvases/flow-canvas/model-providers-offered.png'),
@@ -432,16 +436,18 @@ An agent runs an autonomous workflow against a model and a set of tools. Given a
     }}
 />
 
+Selecting **Agent** opens the **Agents** list. Select **Add Agent**, then choose **Agent** under **Create New Agent** to define a new agent, or **Browse Agent Definitions** to reuse an agent published in the project or your organization. The **Create Agent** form has the following fields.
+
 | Field | Description |
 |---|---|
+| **Agent Name** | Name of the agent. |
+| **Model** | The model provider the agent uses. Select an existing provider, or select **Create New Model Provider**. |
 | **Role** | The agent's primary function. For example, *Customer Support Assistant*, *Sales Advisor*, or *Data Analyst*. |
 | **Instructions** | Detailed system instructions that govern the agent's behavior. |
-| **Query** | The natural language input provided to the agent. |
-| **Advanced Configurations** | Tools, model selection, max iterations, and memory settings. |
-| **Result** | Name of the result variable. |
+| **Advanced Configurations** | Tools, max iterations, and memory settings. |
 
 <ThemedImage
-    alt="Agent form with Role, Instructions, Query, Advanced Configurations, and Result fields"
+    alt="Create Agent form with Agent Name, Model, Role, Instructions, and Advanced Configurations fields"
     sources={{
         light: useBaseUrl('/img/editor/canvases/flow-canvas/agent-form.png'),
         dark: useBaseUrl('/img/editor/canvases/flow-canvas/agent-form.png'),
@@ -579,16 +585,16 @@ Joins one or more worker strands started by **Fork** and collects their return v
     }}
 />
 
-Each row in the form pairs a **Key** with the worker whose result should be bound to that key. Select **+ Add** to add more key/worker pairs.
+Under **Future**, select **+ Initialize Map** to add the first row. Each row pairs a **Key** with the worker whose result should be bound to that key. Select **+ Add New Item** to add more key/worker pairs.
 
 | Field | Description |
 |---|---|
 | **Key** | Name of the field in the joined result record. |
-| **Variable** | Worker whose result is bound to the key. |
+| **Value** | Worker whose result is bound to the key. |
 | **Variable Name** | Name of the variable that holds the joined result on the canvas. |
 
 <ThemedImage
-    alt="Wait form with Key and Variable pairs"
+    alt="Wait form with Key and Value pairs"
     sources={{
         light: useBaseUrl('/img/editor/canvases/flow-canvas/wait-form.png'),
         dark: useBaseUrl('/img/editor/canvases/flow-canvas/wait-form.png'),
@@ -631,7 +637,7 @@ For most integration flows, prefer immutable values to avoid the need for locks 
 
 The **Logging** section of the node panel emits a message to the integration's log output at a specific severity level. Use it to trace execution, surface errors, and aid debugging in development and production.
 
-The four logging nodes are shortcuts to the corresponding `log:print*` functions in the Ballerina `log` library. Each form takes a single required **Msg** field. Additional options (an attached error, a stack trace, structured key-value pairs) are available under **Advanced Configurations** in the form.
+The four logging nodes are shortcuts to the corresponding `log:print*` functions in the Ballerina `log` library. Each form takes a single required **Msg** field. The optional **Error**, **Stack Trace**, and **Additional Values** fields let you attach an error, a stack trace, and structured key-value pairs.
 
 ### Log Info
 
@@ -650,7 +656,7 @@ Prints info logs. Use **Log Info** for routine progress updates such as "request
 | **Msg** | The message to be logged. Supports Ballerina string templates with embedded expressions; author them in the [Expression Panel](../../panels/expression-panel.md). |
 
 <ThemedImage
-    alt="Log Info form with Msg field and Advanced Configurations"
+    alt="Log Info form with Msg, Error, Stack Trace, and Additional Values fields"
     sources={{
         light: useBaseUrl('/img/editor/canvases/flow-canvas/log-info-form.png'),
         dark: useBaseUrl('/img/editor/canvases/flow-canvas/log-info-form.png'),
@@ -751,12 +757,12 @@ The picker organizes functions in three sections.
 
 | Section | Contents |
 |---|---|
-| **Within Project** | Functions defined in the current integration project. Use **Create Function** to define a new one inline. |
+| **Current Integration** | Functions defined in the current integration. Select **+** to define a new one inline. |
 | **Imported Functions** | Functions exposed by libraries imported into the project, grouped by library (for example, `log`). |
 | **Standard Library** | Functions from the Ballerina standard library. |
 
 <ThemedImage
-    alt="Functions picker showing Within Project, Imported Functions, and Standard Library sections"
+    alt="Functions picker showing Current Integration, Imported Functions, and Standard Library sections"
     sources={{
         light: useBaseUrl('/img/editor/canvases/flow-canvas/show-more-functions-view.png'),
         dark: useBaseUrl('/img/editor/canvases/flow-canvas/show-more-functions-view.png'),

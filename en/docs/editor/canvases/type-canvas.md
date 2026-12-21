@@ -48,7 +48,7 @@ The header runs along the top of the canvas and combines the breadcrumb, the can
 
 | Control | Description |
 |---|---|
-| **Breadcrumb** | Shows the path from the project to the diagram (for example, `TimeTrackingToHRCore > Types`). Select a segment to return to it. |
+| **Breadcrumb** | Shows the path to the diagram (for example, `Types`). Select the home icon to return to the integration overview. |
 | **Back** | Returns to the previous view, typically the [Integration view](../views/integration-view.md). |
 | **Title** | Displays **Types** with the tagline `View and edit types in the project`. |
 | **Undo** / **Redo** | Reverses or reapplies recent changes to the types in the diagram. |
@@ -64,7 +64,7 @@ Every type in the integration appears as its own card on the canvas. The card sh
 
 When a field, member, or method type points to another type defined in the integration, the canvas draws a line from that row to the referenced card. Hover a line to highlight the source field and the target type.
 
-Select a type card to open the side panel for that type. The panel lists every field with its name and type, and lets you rename the type, add or remove fields, change a field's type, and configure advanced options. Any change you save in the side panel updates the card on the canvas and the underlying Ballerina source.
+Select **Edit** from a type card's three-dot menu to open the side panel for that type. The panel lists every field with its name and type, and lets you rename the type, add or remove fields, change a field's type, and configure advanced options. Any change you save in the side panel updates the card on the canvas and the underlying Ballerina source.
 
 <ThemedImage
     alt="Edit type side panel for a record"
@@ -111,10 +111,10 @@ The three-dot menu (**⋮**) on a type card opens the actions for that type.
 
 **Focused View** narrows the canvas to a single type and the types it references, so you can study one part of the data model without the rest of the diagram in the way. Open it from the three-dot menu on a type card, or select a type name in the project explorer.
 
-For example, opening **Focused View** on `LeaveRequest` shows the `LeaveRequest` record alongside the `LeaveType` and `TimeEntryStatus` enums it points to, with the lines between them. Other types in the integration are hidden until you return to the full diagram from the breadcrumb.
+For example, opening **Focused View** on `Books` shows the `Books` type alongside the `BooksItem` record it points to, with the line between them. Other types in the integration are hidden until you return to the full diagram with the back arrow (**←**).
 
 <ThemedImage
-    alt="Focused view for the LeaveRequest type"
+    alt="Focused view for the Books type"
     sources={{
         light: useBaseUrl('/img/editor/canvases/type-canvas/05-focused-view.png'),
         dark: useBaseUrl('/img/editor/canvases/type-canvas/05-focused-view.png'),
@@ -135,7 +135,7 @@ For example, opening **Focused View** on `LeaveRequest` shows the `LeaveRequest`
 
 ## Delete a type
 
-Select **Delete** from the three-dot menu on a type card. The canvas opens a confirmation prompt, for example `Are you sure you want to delete EmployeeTimeReport?`, with **Cancel** and **Delete** actions. Select **Delete** to remove the type from the integration and the diagram.
+Select **Delete** from the three-dot menu on a type card. The canvas opens a confirmation prompt with **Cancel** and **Delete** actions. If other types use the type, the prompt warns you, for example `Books has usages. Deleting it may cause errors. Are you sure you want to proceed?`. Select **Delete** to remove the type from the integration and the diagram.
 
 :::warning References are not cleaned up
 Fields, parameters, and return types in other types or flows that pointed at the deleted type are left in the source and will produce compile errors. Review every type, data mapper, and service that referenced the deleted type, and update or remove those references before running the integration.

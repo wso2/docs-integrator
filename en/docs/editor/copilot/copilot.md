@@ -71,4 +71,3 @@ By signing in, you agree to the Choreo Integrator Copilot Terms of Use shown on 
 - [Copilot Chat Interface](chat-interface.md) — Learn the chat input bar's controls, slash commands, and modes.
 - [Built-in Capabilities](capabilities.md) — Explore planning, review, testing, and more.
 - [Customize Copilot](customize-copilot.md) — Give Copilot project instructions, reusable skills, and your own tools through MCP servers.
-- [Usage Limits](usage-limits.md) — See how much of your Copilot usage remains, and how to ask for more.

@@ -107,11 +107,11 @@ The toolbar sits at the top of the Integration view and provides quick access to
 | **Configure** | Opens the configuration panel, equivalent to adding a configuration from the project explorer. |
 | **Run** | Builds and runs your integration locally. Choreo Integrator compiles the Ballerina code, starts the services, and displays the output in the terminal panel. |
 | **Debug** | Starts a debug session with the debugger attached. Set breakpoints, step through execution, inspect variables and payloads, and evaluate expressions at runtime. |
-| **Deployment** | Shows or hides the deployment options panel on the right side of the view. |
+| **Deploy** | Shows or hides the deployment options panel on the right side of the view. |
 
 ## Deployment options panel
 
-Select **Deployment** in the toolbar to open the deployment options panel on the right side of the view. The panel provides shortcuts to deploy the integration to different environments. Select **Deployment** again to close it.
+Select **Deploy** in the toolbar to open the deployment options panel on the right side of the view. The panel lets you deploy the integration to Choreo Cloud. Select **Deploy** again to close it.
 
 <ThemedImage
     alt="Deployment button in the toolbar"
@@ -129,13 +129,7 @@ Select **Deployment** in the toolbar to open the deployment options panel on the
     }}
 />
 
-| Option | Target |
-|---|---|
-| [**Deploy to Choreo Cloud**](../../deploy-and-run/deploy-to-wso2-cloud/deploy-to-wso2-cloud.md) | Fully managed cloud platform for hosting and running integrations. Select **Deploy** to start. |
-| [**Deploy with Docker**](../../deploy-and-run/self-hosted/containerized-deployment.md) | Build Docker images and deploy integrations to Docker, Kubernetes, or OpenShift. |
-| [**Deploy on a VM**](../../deploy-and-run/self-hosted/vm-deployment.md) | Deploy integrations as standalone JAR files on virtual machines. |
-
-The panel also includes an **Integration Control Plane** section for monitoring and managing running integrations from a centralized dashboard. Select **Enable ICP monitoring** to activate the [Integration Control Plane (ICP)](../integration-control-plane.md) for this integration, or expand **Publish to local ICP** to push the integration to a local ICP instance.
+Under **Deploy to Choreo Cloud**, select **Save and Deploy** to save the integration and deploy it in Choreo Cloud. For details, see [Deploy to Choreo Cloud](../../deploy-and-run/deploy-to-wso2-cloud/deploy-to-wso2-cloud.md).
 
 ## Readme tab
 

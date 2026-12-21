@@ -306,7 +306,7 @@ function Explore(): ReactNode {
               Explore the workspace, views, canvases, designers, panels, and Copilot.
             </span>
             <span className={styles.bannerPills}>
-              {['Flow Canvas', 'Copilot', 'Project View'].map((p) => (
+              {['Flow Canvas', 'Copilot', 'Integration View'].map((p) => (
                 <span key={p}>{p}</span>
               ))}
             </span>

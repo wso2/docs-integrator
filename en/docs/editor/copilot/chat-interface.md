@@ -18,7 +18,7 @@ Once you've [signed in](copilot.md), this is a reference for the chat input bar 
 The chat input bar is where you type prompts and control how Copilot responds. It groups the following controls:
 
 <ThemedImage
-    alt="Copilot chat controls: the slash palette listing commands and built-in skills, the Edit/Plan mode toggle, web access, attach context, and send."
+    alt="Copilot chat controls: the slash palette listing commands and built-in skills, the Edit/Plan mode toggle, attach context, and send."
     sources={{
         light: useBaseUrl('/img/editor/copilot/copilot-chat-controls.png'),
         dark: useBaseUrl('/img/editor/copilot/copilot-chat-controls.png'),
@@ -30,10 +30,9 @@ The chat input bar is where you type prompts and control how Copilot responds. I
 | 1 | **Commands** | Task-specific entry points shipped with Copilot: `/typecreator`, `/ask`, `/openapi`, `/doc`. Accessible by typing `/` in the chat or selecting the `/` icon. |
 | 2 | **Built-in skills** | Domain playbooks Copilot applies while it writes code: data mapping, AI agents, workflows. Invoke them explicitly or let Copilot pick. |
 | 3 | **Edit / Plan mode** | **Edit** applies changes to your project directly. **Plan** returns a proposed approach first, with no code written until you accept. |
-| 4 | **Web access** | Toggles whether Copilot may search the web for current documentation and references while answering. |
-| 5 | **Slash palette** | Selecting it opens the command and skill list, the same list you get by typing `/` in the message field. |
-| 6 | **Attach context** | Adds files, specs, or images to the request so Copilot works from your material rather than assumptions. |
-| 7 | **Send** | Submits the prompt with the mode, web setting, and attachments currently selected. |
+| 4 | **Slash palette** | Selecting it opens the command and skill list, the same list you get by typing `/` in the message field. |
+| 5 | **Attach context** | Adds files, specs, or images to the request so Copilot works from your material rather than assumptions. |
+| 6 | **Send** | Submits the prompt with the mode and attachments currently selected. |
 
 ## Slash commands
 
