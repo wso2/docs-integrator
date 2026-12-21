@@ -1720,6 +1720,116 @@ const sidebars: SidebarsConfig = {
         },
         {
           type: 'category',
+          label: 'Oracle NetSuite',
+          link: { type: 'doc', id: 'catalog/erp-business/netsuite/connector-overview' },
+          items: [
+            'catalog/erp-business/netsuite/setup-guide',
+            'catalog/erp-business/netsuite/actions',
+            'catalog/erp-business/netsuite/example',
+          ],
+        },
+        {
+          type: 'category',
+          label: 'Oracle NetSuite Billing',
+          link: { type: 'doc', id: 'catalog/erp-business/netsuite.billing/connector-overview' },
+          items: [
+            'catalog/erp-business/netsuite.billing/setup-guide',
+            'catalog/erp-business/netsuite.billing/actions',
+            'catalog/erp-business/netsuite.billing/example',
+          ],
+        },
+        {
+          type: 'category',
+          label: 'Oracle NetSuite CRM',
+          link: { type: 'doc', id: 'catalog/erp-business/netsuite.crm/connector-overview' },
+          items: [
+            'catalog/erp-business/netsuite.crm/setup-guide',
+            'catalog/erp-business/netsuite.crm/actions',
+            'catalog/erp-business/netsuite.crm/example',
+          ],
+        },
+        {
+          type: 'category',
+          label: 'Oracle NetSuite Company',
+          link: { type: 'doc', id: 'catalog/erp-business/netsuite.company/connector-overview' },
+          items: [
+            'catalog/erp-business/netsuite.company/setup-guide',
+            'catalog/erp-business/netsuite.company/actions',
+            'catalog/erp-business/netsuite.company/example',
+          ],
+        },
+        {
+          type: 'category',
+          label: 'Oracle NetSuite Finance',
+          link: { type: 'doc', id: 'catalog/erp-business/netsuite.finance/connector-overview' },
+          items: [
+            'catalog/erp-business/netsuite.finance/setup-guide',
+            'catalog/erp-business/netsuite.finance/actions',
+            'catalog/erp-business/netsuite.finance/example',
+          ],
+        },
+        {
+          type: 'category',
+          label: 'Oracle NetSuite HR',
+          link: { type: 'doc', id: 'catalog/erp-business/netsuite.hr/connector-overview' },
+          items: [
+            'catalog/erp-business/netsuite.hr/setup-guide',
+            'catalog/erp-business/netsuite.hr/actions',
+            'catalog/erp-business/netsuite.hr/example',
+          ],
+        },
+        {
+          type: 'category',
+          label: 'Oracle NetSuite Inventory',
+          link: { type: 'doc', id: 'catalog/erp-business/netsuite.inventory/connector-overview' },
+          items: [
+            'catalog/erp-business/netsuite.inventory/setup-guide',
+            'catalog/erp-business/netsuite.inventory/actions',
+            'catalog/erp-business/netsuite.inventory/example',
+          ],
+        },
+        {
+          type: 'category',
+          label: 'Oracle NetSuite Manufacturing',
+          link: { type: 'doc', id: 'catalog/erp-business/netsuite.manufacturing/connector-overview' },
+          items: [
+            'catalog/erp-business/netsuite.manufacturing/setup-guide',
+            'catalog/erp-business/netsuite.manufacturing/actions',
+            'catalog/erp-business/netsuite.manufacturing/example',
+          ],
+        },
+        {
+          type: 'category',
+          label: 'Oracle NetSuite Projects',
+          link: { type: 'doc', id: 'catalog/erp-business/netsuite.projects/connector-overview' },
+          items: [
+            'catalog/erp-business/netsuite.projects/setup-guide',
+            'catalog/erp-business/netsuite.projects/actions',
+            'catalog/erp-business/netsuite.projects/example',
+          ],
+        },
+        {
+          type: 'category',
+          label: 'Oracle NetSuite Purchasing',
+          link: { type: 'doc', id: 'catalog/erp-business/netsuite.purchasing/connector-overview' },
+          items: [
+            'catalog/erp-business/netsuite.purchasing/setup-guide',
+            'catalog/erp-business/netsuite.purchasing/actions',
+            'catalog/erp-business/netsuite.purchasing/example',
+          ],
+        },
+        {
+          type: 'category',
+          label: 'Oracle NetSuite Sales',
+          link: { type: 'doc', id: 'catalog/erp-business/netsuite.sales/connector-overview' },
+          items: [
+            'catalog/erp-business/netsuite.sales/setup-guide',
+            'catalog/erp-business/netsuite.sales/actions',
+            'catalog/erp-business/netsuite.sales/example',
+          ],
+        },
+        {
+          type: 'category',
           label: 'PandaDoc',
           link: { type: 'doc', id: 'catalog/productivity-collaboration/pandadoc/overview' },
           items: [
