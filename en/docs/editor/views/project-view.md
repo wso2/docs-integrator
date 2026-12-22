@@ -1,8 +1,8 @@
 ---
 sidebar_position: 1
 title: Project View
-description: Manage projects with multiple integrations and libraries in WSO2 Integrator.
-keywords: [wso2 integrator, editor, project view, integrations, libraries]
+description: Manage projects with multiple integrations and libraries in Choreo Integrator.
+keywords: [choreo integrator, editor, project view, integrations, libraries]
 slug: /editor/views/project-view
 ---
 
@@ -11,7 +11,7 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 
 # Project View
 
-The Project view is the top-level view in WSO2 Integrator. It appears when you open a project that contains multiple integrations or libraries, giving you an overview of everything in the project, deployment options, and project-level actions in one place.
+The Project view is the top-level view in Choreo Integrator. It appears when you open a project that contains multiple integrations or libraries, giving you an overview of everything in the project, deployment options, and project-level actions in one place.
 
 <ThemedImage
     alt="Project view overview"

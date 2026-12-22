@@ -2,7 +2,7 @@
 title: Integration Control Plane(ICP) Support in Editor
 sidebar_label: ICP Support
 description: Run a local Integration Control Plane (ICP) server from the editor to observe and manage your integrations while you develop them.
-keywords: [wso2 integrator, icp, integration control plane, observability, monitoring, local development]
+keywords: [choreo integrator, icp, integration control plane, observability, monitoring, local development]
 sidebar_position: 6
 slug: /editor/integration-control-plane
 ---
@@ -12,7 +12,7 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 
 # Integration Control Plane(ICP) Support in  Editor
 
-The WSO2 Integrator editor can start a local **Integration Control Plane (ICP)** server so you can observe and manage your integrations while you are still developing them. Enable ICP for an integration, run it as usual, and its runtime shows up in the ICP console.
+The Choreo Integrator can start a local **Integration Control Plane (ICP)** server so you can observe and manage your integrations while you are still developing them. Enable ICP for an integration, run it as usual, and its runtime shows up in the ICP console.
 
 :::info
 The local ICP server is meant for development and trying ICP out. To monitor and manage integrations that are deployed, see the [Integration Control Plane documentation](../icp/index.md).
@@ -127,7 +127,7 @@ When the server is up, the editor shows a notification with its address, `https:
       }}
    />
 
-5. Open the **default** project. Your integration is listed with the **WSO2 Integrator** technology tag.
+5. Open the **default** project. Your integration is listed with the **Choreo Integrator** technology tag.
 
    <ThemedImage
      alt="The ICP console listing the running integration in the default project."
