@@ -1,7 +1,7 @@
 ---
 sidebar_position: 3
 title: Moesif
-description: Observe metrics, traces, and logs from WSO2 Integrator using Moesif API analytics.
+description: Observe metrics, traces, and logs from Choreo Integrator using Moesif API analytics.
 slug: /observe/commercial/moesif
 ---
 

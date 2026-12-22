@@ -7,7 +7,7 @@ slug: /observe/open-source/opensearch
 
 # OpenSearch
 
-OpenSearch is an open-source search and analytics suite derived from Elasticsearch. It provides log aggregation, full-text search, and visualization through OpenSearch Dashboards. WSO2 Integrator logs can be shipped to OpenSearch using Fluent Bit or Data Prepper.
+OpenSearch is an open-source search and analytics suite derived from Elasticsearch. It provides log aggregation, full-text search, and visualization through OpenSearch Dashboards. Choreo Integrator logs can be shipped to OpenSearch using Fluent Bit or Data Prepper.
 
 ## Prerequisites
 

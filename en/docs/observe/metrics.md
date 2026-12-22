@@ -1,13 +1,13 @@
 ---
 sidebar_position: 2
 title: Metrics
-description: Enable and expose Prometheus metrics from WSO2 Integrator for monitoring health and performance.
+description: Enable and expose Prometheus metrics from Choreo Integrator for monitoring health and performance.
 slug: /observe/metrics
 ---
 
 # Metrics
 
-Monitor the health and performance of your WSO2 Integrator services using Prometheus metrics. WSO2 Integrator provides built-in support for exposing metrics in Prometheus format, enabling you to collect quantitative data on request counts, latency, error rates, and custom business metrics.
+Monitor the health and performance of your Choreo Integrator services using Prometheus metrics. Choreo Integrator provides built-in support for exposing metrics in Prometheus format, enabling you to collect quantitative data on request counts, latency, error rates, and custom business metrics.
 
 ## What are metrics?
 
@@ -31,7 +31,7 @@ Prometheus collects metrics using a **pull model** – your application exposes 
 
 ### Configure integration for Prometheus
 
-Navigate to the file explorer of the WSO2 Integrator and add the following to the `main.bal` file.
+Navigate to the file explorer of the Choreo Integrator and add the following to the `main.bal` file.
 
 ```ballerina
 import ballerinax/prometheus as _;

@@ -1,13 +1,13 @@
 ---
 sidebar_position: 2
 title: Jaeger
-description: Set up Jaeger for distributed tracing of WSO2 Integrator services.
+description: Set up Jaeger for distributed tracing of Choreo Integrator services.
 slug: /observe/open-source/jaeger
 ---
 
 # Jaeger
 
-Jaeger is an open-source distributed tracing platform that helps you monitor and troubleshoot request flows across your integration services. WSO2 Integrator provides built-in Jaeger support through the OpenTelemetry protocol.
+Jaeger is an open-source distributed tracing platform that helps you monitor and troubleshoot request flows across your integration services. Choreo Integrator provides built-in Jaeger support through the OpenTelemetry protocol.
 
 ## Prerequisites
 

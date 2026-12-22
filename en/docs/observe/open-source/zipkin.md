@@ -1,13 +1,13 @@
 ---
 sidebar_position: 3
 title: Zipkin
-description: Set up Zipkin for distributed tracing of WSO2 Integrator services.
+description: Set up Zipkin for distributed tracing of Choreo Integrator services.
 slug: /observe/open-source/zipkin
 ---
 
 # Zipkin
 
-Zipkin is an open-source distributed tracing platform that helps troubleshoot latency problems in service architectures. WSO2 Integrator provides built-in Zipkin support, publishing tracing data in Zipkin format.
+Zipkin is an open-source distributed tracing platform that helps troubleshoot latency problems in service architectures. Choreo Integrator provides built-in Zipkin support, publishing tracing data in Zipkin format.
 
 ## Prerequisites
 
