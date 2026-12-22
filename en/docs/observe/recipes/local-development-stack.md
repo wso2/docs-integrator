@@ -12,7 +12,7 @@ A complete observability setup for development using Docker Compose. Includes me
 ## Architecture
 
 ```bash
-WSO2 Integrator
+Choreo Integrator
 ├── Metrics (9797) ──▶ Prometheus
 │                          ▲
 │                          │
@@ -32,7 +32,7 @@ Create `docker-compose.yml`. The `integrator` service runs the executable JAR bu
 
 ```yaml
 services:
-  # WSO2 Integrator
+  # Choreo Integrator
   integrator:
     image: eclipse-temurin:21-jre
     working_dir: /app

@@ -1,1 +1,1 @@
-{ "label": "Deploy to WSO2 Cloud", "position": 1, "customProps": { "separatorBefore": "Deploy", "landOnFirst": true }, "link": null }
+{ "label": "Deploy to Choreo Cloud", "position": 1, "customProps": { "separatorBefore": "Deploy", "landOnFirst": true }, "link": null }

@@ -3,7 +3,7 @@ sidebar_position: 0
 sidebar_label: Using Prebuilt Activities
 title: "Prebuilt Activities"
 description: Ready-made durable wrappers for the calls every integration makes, so REST, SOAP, and email run as recorded workflow activities without writing a wrapper.
-keywords: [wso2 integrator, durable workflow, prebuilt activity, builtin activity, rest api, soap, smtp email, connection]
+keywords: [choreo integrator, durable workflow, prebuilt activity, builtin activity, rest api, soap, smtp email, connection]
 slug: /develop-and-test/integration-artifacts/workflow/durable-workflow/prebuilt-activities
 ---
 

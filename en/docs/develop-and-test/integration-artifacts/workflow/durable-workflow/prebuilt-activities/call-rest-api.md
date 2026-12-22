@@ -2,8 +2,8 @@
 sidebar_position: 1
 title: "Call a REST API"
 sidebar_label: "Call REST API"
-description: Invoke an HTTP endpoint from a WSO2 Integrator durable workflow as a recorded activity, with the response bound to the type you choose.
-keywords: [wso2 integrator, durable workflow, prebuilt activity, call rest api, http client, databinding, workflow activity]
+description: Invoke an HTTP endpoint from a Choreo Integrator durable workflow as a recorded activity, with the response bound to the type you choose.
+keywords: [choreo integrator, durable workflow, prebuilt activity, call rest api, http client, databinding, workflow activity]
 slug: /develop-and-test/integration-artifacts/workflow/durable-workflow/prebuilt-activities/call-rest-api
 ---
 

@@ -1,8 +1,8 @@
 ---
 sidebar_position: 6
 title: Chunkers
-description: Reference for every Chunker in WSO2 Integrator. Covers the AUTO and DISABLE constants, Generic Recursive Chunker, Markdown Chunker, HTML Chunker, and the Devant remote chunker, including strategies, defaults, and create form fields.
-keywords: [wso2 integrator, chunker, rag, text splitting, chunking strategy, knowledge base, embedding]
+description: Reference for every Chunker in Choreo Integrator. Covers the AUTO and DISABLE constants, Generic Recursive Chunker, Markdown Chunker, HTML Chunker, and the Devant remote chunker, including strategies, defaults, and create form fields.
+keywords: [choreo integrator, chunker, rag, text splitting, chunking strategy, knowledge base, embedding]
 slug: /develop-and-test/integration-artifacts/ai-integrations/ai-building-blocks/chunkers
 ---
 

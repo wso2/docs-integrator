@@ -1,7 +1,7 @@
 ---
 sidebar_position: 5
 title: "Datadog: End-to-End Setup"
-description: Observe metrics and distributed traces from WSO2 Integrator using Datadog.
+description: Observe metrics and distributed traces from Choreo Integrator using Datadog.
 slug: /observe/recipes/datadog-setup
 ---
 
@@ -125,7 +125,7 @@ Then follow the steps below to configure metrics and tracing data publishing to 
 ## Step 3: Import Prometheus and Jaeger Extensions
 
 To include the Prometheus and Jaeger extensions into the executable, the `ballerinax/prometheus` and `ballerinax/jaeger`
-modules need to be imported into your integration. Open the file explorer in WSO2 Integrator and add the following content to the `main.bal` file.
+modules need to be imported into your integration. Open the file explorer in Choreo Integrator and add the following content to the `main.bal` file.
 
 ```ballerina
 import ballerinax/prometheus as _;

@@ -7,7 +7,7 @@ slug: /reference/error-codes
 
 # Error Code Reference
 
-This page catalogs common error codes and error types encountered when developing and running integrations with WSO2 Integrator. Errors are organized by category to help you quickly identify the source and resolution.
+This page catalogs common error codes and error types encountered when developing and running integrations with Choreo Integrator. Errors are organized by category to help you quickly identify the source and resolution.
 
 ## HTTP Errors
 

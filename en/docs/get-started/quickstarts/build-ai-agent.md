@@ -25,10 +25,10 @@ An AI agent uses an LLM to understand user queries, reason about them, and call 
 
 ## Prerequisites
 
-A working WSO2 Integrator environment.
+A working Choreo Integrator environment.
 
 <PrereqCard icon="local" title="Local setup" href="/get-started/setup">
-  Install and launch WSO2 Integrator on your machine.
+  Install and launch Choreo Integrator on your machine.
 </PrereqCard>
 <PrereqCard icon="cloud" title="WSO2 Cloud Account" href="/get-started/setup" cloud>
   For AI assisted development and WSO2 Cloud deployments.
@@ -45,12 +45,12 @@ A working WSO2 Integrator environment.
 If you're using the cloud editor, a project is already open, so you can skip this step 1 and go directly to [Step 2: Add an AI chat agent](#step-2-add-an-ai-chat-agent).
 :::
 
-1. Open WSO2 Integrator.
+1. Open Choreo Integrator.
 
 2. Click **Create** in the **Create a Project** card.
 
    <ThemedImage
-      alt="WSO2 Integrator home screen with the Create a Project card"
+      alt="Choreo Integrator home screen with the Create a Project card"
       sources={{
          light: useBaseUrl('/img/get-started/build-ai-agent/wso2-integrator.png'),
          dark: useBaseUrl('/img/get-started/build-ai-agent/wso2-integrator.png'),
@@ -103,7 +103,7 @@ If you're using the cloud editor, a project is already open, so you can skip thi
 6. Set **Instructions** to:
 
    ```text
-   You are a highly skilled WSO2 Integration Architect. Your goal is to assist developers in building, debugging, and optimizing integration flows.
+   You are a highly skilled Choreo Integration Architect. Your goal is to assist developers in building, debugging, and optimizing integration flows.
    ```
 
    <ThemedImage
@@ -133,7 +133,7 @@ If you're using the cloud editor, a project is already open, so you can skip thi
 
 By default, the agent is configured to use the WSO2 model provider. If you want to use a different LLM, see [Model providers](../../develop-and-test/integration-artifacts/ai-integrations/ai-building-blocks/model-providers.md) for the full list of supported providers (OpenAI, Azure OpenAI, Anthropic, and others).
 
-If you are using the WSO2 model provider, the access token is obtained through [WSO2 Integrator Copilot](../../editor/copilot/copilot.md). If you have not already signed in, you will be prompted to do so.
+If you are using the WSO2 model provider, the access token is obtained through [Choreo Integrator Copilot](../../editor/copilot/copilot.md). If you have not already signed in, you will be prompted to do so.
 :::
 
 
@@ -158,13 +158,13 @@ If you are using the WSO2 model provider, the access token is obtained through [
 Deploy your integration to WSO2 Cloud - Integration Platform in any of the following ways:
 
 - If you're using the cloud editor, see [Save and deploy](../../deploy-and-run/deploy-to-wso2-cloud/deploy-from-cloud-editor.md#save-and-deploy).
-- If you're using WSO2 Integrator on your machine, see [Deploy from WSO2 Integrator](../../deploy-and-run/deploy-to-wso2-cloud/deploy-to-wso2-cloud.md).
+- If you're using Choreo Integrator on your machine, see [Deploy from Choreo Integrator](../../deploy-and-run/deploy-to-wso2-cloud/deploy-to-wso2-cloud.md).
 
 <div class="skip-ahead-card">
 
 <PaletteCard icon="ai" highlight>
   <h3 class="palette-card-title">Skip ahead: deploy a ready-made sample</h3>
-  <p class="palette-card-desc">Rather not build it yourself? One-click deploy the AIAgent sample straight to WSO2 Cloud.</p>
+  <p class="palette-card-desc">Rather not build it yourself? One-click deploy the AIAgent sample straight to Choreo Cloud.</p>
   <div class="palette-chip-row" style={{justifyContent: 'center'}}>
     <a href="https://console.devant.dev/new?gh=wso2/integration-samples/tree/main/integrator-default-profile/quickstart/aiagent" target="_blank" rel="noopener noreferrer">
       <img src="https://openindevant.choreoapps.dev/images/DeployDevant.svg" alt="Deploy to WSO2 Cloud" style={{display: 'block', margin: '0', border: 'none', boxShadow: 'none'}} />

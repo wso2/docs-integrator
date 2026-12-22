@@ -1,8 +1,8 @@
 ---
 sidebar_position: 4
 title: "Durable Timers"
-description: Pause a WSO2 Integrator durable workflow for hours, days, or months with a durable sleep that survives restarts and holds no threads or connections while it waits.
-keywords: [wso2 integrator, durable workflow, timer, sleep, delay, wait, cooling-off period, long running, crash recovery]
+description: Pause a Choreo Integrator durable workflow for hours, days, or months with a durable sleep that survives restarts and holds no threads or connections while it waits.
+keywords: [choreo integrator, durable workflow, timer, sleep, delay, wait, cooling-off period, long running, crash recovery]
 slug: /develop-and-test/integration-artifacts/workflow/durable-workflow/durable-timers
 ---
 

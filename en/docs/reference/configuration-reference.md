@@ -2,7 +2,7 @@
 sidebar_position: 1
 title: Configuration Reference
 description: Reference for configurable variables and their value sources, and for the Config.toml, Ballerina.toml, and Cloud.toml files.
-keywords: [wso2 integrator, configuration, config.toml, ballerina.toml, cloud.toml, configurable variables]
+keywords: [choreo integrator, configuration, config.toml, ballerina.toml, cloud.toml, configurable variables]
 slug: /reference/configuration-reference
 ---
 
@@ -24,7 +24,7 @@ import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';
 
 
-Integration projects typically run across multiple environments — development, staging, and production — each with different endpoints, credentials, and feature flags. WSO2 Integrator uses Ballerina's built-in configuration system to keep these settings out of source code and supply them at runtime.
+Integration projects typically run across multiple environments — development, staging, and production — each with different endpoints, credentials, and feature flags. Choreo Integrator uses Ballerina's built-in configuration system to keep these settings out of source code and supply them at runtime.
 
 :::note
 This guide is the deeper reference for the configuration model. For the fundamentals of using configurable variables, see [Configurations](../develop-and-test/integration-artifacts/supportive-artifacts/configurations.md).
@@ -40,7 +40,7 @@ A configurable variable is a module-level binding declared with Ballerina's `con
 In the Visual Designer, configurable variables appear under **Configurations** in the project sidebar. Use the **Add Configurable Variable** panel to declare a new variable — set the name and type, and either provide a default value (optional) or leave it empty (required).
 
 <ThemedImage
-    alt="Configurable Variables panel in WSO2 Integrator showing dbHost, dbPassword, dbPort, requestTimeoutSeconds, and enableCaching variables with their types and current values"
+    alt="Configurable Variables panel in Choreo Integrator showing dbHost, dbPassword, dbPort, requestTimeoutSeconds, and enableCaching variables with their types and current values"
     sources={{
         light: useBaseUrl('/img/develop/design-logic/configurations/configurable-variables-panel.png'),
         dark: useBaseUrl('/img/develop/design-logic/configurations/configurable-variables-panel.png'),
@@ -111,7 +111,7 @@ When you have many related settings — for example, the host, port, credentials
 Use the Visual Designer's type creator to define a new record type (or the type picker to select an existing one), then add a configurable variable of that record type the same way as any primitive.
 
 <ThemedImage
-    alt="Configurable Variables panel in WSO2 Integrator showing record-typed configurables orderDb (DatabaseConfig) and crmApi (ApiConfig) expanded into their nested fields"
+    alt="Configurable Variables panel in Choreo Integrator showing record-typed configurables orderDb (DatabaseConfig) and crmApi (ApiConfig) expanded into their nested fields"
     sources={{
         light: useBaseUrl('/img/develop/design-logic/configurations/structured-configurable-panel.png'),
         dark: useBaseUrl('/img/develop/design-logic/configurations/structured-configurable-panel.png'),
@@ -619,7 +619,7 @@ graalvmBuildOptions = "--no-fallback -H:+ReportExceptionStackTraces"
 | `skipTests` | boolean | `false` | Skip test execution during the build. |
 | `testReport` | boolean | `false` | Generate an HTML test report after running tests. |
 | `codeCoverage` | boolean | `false` | Enable code coverage analysis and generate a coverage report. |
-| `cloud` | string | `""` | Cloud deployment target. Use `"k8s"` for Kubernetes, `"docker"` for Docker, or `"choreo"` for WSO2 Integration Platform. |
+| `cloud` | string | `""` | Cloud deployment target. Use `"k8s"` for Kubernetes, `"docker"` for Docker, or `"choreo"` for Choreo Cloud. |
 | `graalvm` | boolean | `false` | Build a GraalVM native executable instead of a JAR file. |
 | `graalvmBuildOptions` | string | `""` | Additional arguments passed to the GraalVM `native-image` tool. |
 

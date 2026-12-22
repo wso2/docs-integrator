@@ -2,7 +2,7 @@
 sidebar_position: 0
 sidebar_label: How RAG Works
 title: RAG
-description: Overview of Retrieval-Augmented Generation support in WSO2 Integrator.
+description: Overview of Retrieval-Augmented Generation support in Choreo Integrator.
 slug: /develop-and-test/integration-artifacts/ai-integrations/rag
 ---
 
@@ -33,9 +33,9 @@ flowchart LR
 1. **Ingestion**: Documents are split into chunks, converted into vector embeddings, and stored in a vector store.
 2. **Query**: When a user asks a question, the most relevant chunks are retrieved by semantic similarity and injected into the prompt alongside the question. The model answers using only that retrieved context.
 
-## RAG in WSO2 Integrator
+## RAG in Choreo Integrator
 
-WSO2 Integrator provides both stages as built-in pipeline components:
+Choreo Integrator provides both stages as built-in pipeline components:
 
 - **[RAG ingestion](rag-ingestion.md)**: Load documents, chunk them, generate embeddings, and store vectors in a knowledge base.
 - **[RAG query](rag-query.md)**: Retrieve the most relevant chunks, augment the user query, and generate a grounded response.

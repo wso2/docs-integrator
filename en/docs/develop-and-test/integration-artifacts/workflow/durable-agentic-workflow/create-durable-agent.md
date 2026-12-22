@@ -1,8 +1,8 @@
 ---
 sidebar_position: 1
 title: "Create a Durable Agent"
-description: Build AI agents on the durable workflow runtime in WSO2 Integrator — with durable activities, data events, human tasks, and agent-to-agent collaboration.
-keywords: [wso2 integrator, durable agent, agentic workflow, ai agent, human in the loop, events, durable]
+description: Build AI agents on the durable workflow runtime in Choreo Integrator — with durable activities, data events, human tasks, and agent-to-agent collaboration.
+keywords: [choreo integrator, durable agent, agentic workflow, ai agent, human in the loop, events, durable]
 slug: /develop-and-test/integration-artifacts/workflow/durable-agentic-workflow/create-durable-agent
 ---
 

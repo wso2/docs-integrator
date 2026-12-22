@@ -1,9 +1,9 @@
 ---
 sidebar_position: 1
 sidebar_label: Amazon Web Services (AWS)
-title: "WSO2 Integrator on AWS"
+title: "Choreo Integrator on AWS"
 description: Connect to AWS services, build AI on Amazon Bedrock, deploy to ECS, EKS, EC2 or Lambda, and secure and observe it all with AWS-native tools.
-keywords: [wso2 integrator, aws, amazon web services, bedrock, ecs, eks, lambda, iam, cloudwatch]
+keywords: [choreo integrator, aws, amazon web services, bedrock, ecs, eks, lambda, iam, cloudwatch]
 slug: /cloud-providers/aws
 pagination_next: null
 pagination_prev: null
@@ -15,14 +15,14 @@ import { PaletteGrid, PaletteCard, PaletteChip } from '@site/src/components/Pale
 
 <div className="aws-page">
 
-# WSO2 Integrator on AWS
+# Choreo Integrator on AWS
 
-WSO2 Integrator provides support for building, deploying, securing, and observing integrations on Amazon Web Services ([AWS](https://aws.amazon.com/)). You can connect to AWS services, use Amazon Bedrock for AI capabilities, deploy integrations on AWS compute services, securely access AWS resources using IAM roles, and monitor integrations using AWS observability services.
-This page provides an overview of the capabilities and resources available for using WSO2 Integrator with AWS.
+Choreo Integrator provides support for building, deploying, securing, and observing integrations on Amazon Web Services ([AWS](https://aws.amazon.com/)). You can connect to AWS services, use Amazon Bedrock for AI capabilities, deploy integrations on AWS compute services, securely access AWS resources using IAM roles, and monitor integrations using AWS observability services.
+This page provides an overview of the capabilities and resources available for using Choreo Integrator with AWS.
 
 
 <ThemedImage
-    alt="Architecture diagram: an event in AWS (SQS or Lambda) triggers WSO2 Integrator, which runs on ECS, EKS, EC2 or Lambda, optionally calls Amazon Bedrock for AI, and talks to AWS services like S3, DynamoDB, SNS, SES and Redshift -- secured by IAM roles and watched with CloudWatch, X-Ray and Prometheus."
+    alt="Architecture diagram: an event in AWS (SQS or Lambda) triggers Choreo Integrator, which runs on ECS, EKS, EC2 or Lambda, optionally calls Amazon Bedrock for AI, and talks to AWS services like S3, DynamoDB, SNS, SES and Redshift -- secured by IAM roles and watched with CloudWatch, X-Ray and Prometheus."
     sources={{
         light: useBaseUrl('/img/aws/architecture-light-v5.1.png'),
         dark: useBaseUrl('/img/aws/architecture-dark-v5.1.png'),
@@ -62,10 +62,10 @@ Here are four AWS concepts you'll see throughout this guide
 
 <p className="palette-group-label" style={{color: 'var(--wso2-accent-text)'}}>Start here</p>
 
-## Four steps to unlock AWS Services with WSO2 Integrator
+## Four steps to unlock AWS Services with Choreo Integrator
 
 You need an [AWS account](https://portal.aws.amazon.com/billing/signup) and
-[WSO2 Integrator installed](https://wso2.com/products/downloads/?product=wso2integrator).
+[Choreo Integrator installed](https://wso2.com/products/downloads/?product=wso2integrator).
 
 <div className="step-cols">
   <div className="step-col">
@@ -203,12 +203,12 @@ Use AI models hosted on AWS, so your data stays in your AWS account.
 
 </div>
 
-Bedrock also powers AI features built into WSO2 Integrator itself.
+Bedrock also powers AI features built into Choreo Integrator itself.
 
 <PaletteGrid cols={2}>
   <PaletteCard icon="ai" highlight>
     <h3 class="palette-card-title">Copilot with Amazon Bedrock</h3>
-    <p class="palette-card-desc">Sign in to WSO2 Integrator Copilot with your own Amazon Bedrock credentials.</p>
+    <p class="palette-card-desc">Sign in to Choreo Integrator Copilot with your own Amazon Bedrock credentials.</p>
     <div class="palette-chip-row">
       <PaletteChip href="/editor/copilot#sign-in-from-the-copilot-welcome-screen">Sign in with Bedrock</PaletteChip>
       <PaletteChip href="/editor/copilot/copilot-architecture#amazon-bedrock">How Copilot uses Bedrock</PaletteChip>
@@ -216,7 +216,7 @@ Bedrock also powers AI features built into WSO2 Integrator itself.
   </PaletteCard>
   <PaletteCard icon="migrate">
     <h3 class="palette-card-title">AI-assisted migration</h3>
-    <p class="palette-card-desc">Use Bedrock models to help migrate existing integrations onto WSO2 Integrator.</p>
+    <p class="palette-card-desc">Use Bedrock models to help migrate existing integrations onto Choreo Integrator.</p>
     <div class="palette-chip-row">
       <PaletteChip href="/migrate/from-mulesoft#step-5-ai-enhancement">From MuleSoft</PaletteChip>
       <PaletteChip href="/migrate/from-tibco#step-5-ai-enhancement">From TIBCO</PaletteChip>
@@ -430,7 +430,7 @@ runs. See [Access AWS services securely](/deploy-and-run/secure/aws-access).
   */}
   <PaletteCard icon="connections" href="product://connectors/catalog?vendor=Amazon" highlight standalone>
     <h3 class="palette-card-title">Browse AWS connectors &rarr;</h3>
-    <p class="palette-card-desc">See every AWS connector available in WSO2 Integrator, from S3 and DynamoDB to SNS and SES.</p>
+    <p class="palette-card-desc">See every AWS connector available in Choreo Integrator, from S3 and DynamoDB to SNS and SES.</p>
   </PaletteCard>
 </div>
 

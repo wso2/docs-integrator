@@ -1,8 +1,8 @@
 ---
 sidebar_position: 3
 title: "Send an Agent Data Event"
-description: Deliver a turn to a running durable agent in WSO2 Integrator on one of its event channels, and take the correlation token that identifies the answer.
-keywords: [wso2 integrator, durable agent, send agent data event, data event, chat, instance id, correlation token, agentic workflow]
+description: Deliver a turn to a running durable agent in Choreo Integrator on one of its event channels, and take the correlation token that identifies the answer.
+keywords: [choreo integrator, durable agent, send agent data event, data event, chat, instance id, correlation token, agentic workflow]
 slug: /develop-and-test/integration-artifacts/workflow/durable-agentic-workflow/send-agent-data-event
 ---
 

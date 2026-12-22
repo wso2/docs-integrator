@@ -2,7 +2,7 @@
 sidebar_position: 4
 title: ICP Observability Setup
 description: View centralized logs and metrics for self-hosted integrations in the Integration Control Plane console using Moesif or OpenSearch.
-keywords: [wso2 integrator, observability, icp, integration control plane, fluent bit, opensearch, logs, metrics]
+keywords: [choreo integrator, observability, icp, integration control plane, fluent bit, opensearch, logs, metrics]
 slug: /observe/icp-observability
 ---
 

@@ -2,8 +2,8 @@
 sidebar_position: 0
 sidebar_label: Overview
 title: Deploy and Run
-description: Learn about the different deployment options for your WSO2 Integrator projects, and how to run them in production.
-keywords: [wso2 integrator, deployment, wso2 cloud, docker, kubernetes, vm-based deployment, integration control plane]
+description: Learn about the different deployment options for your Choreo Integrator projects, and how to run them in production.
+keywords: [choreo integrator, deployment, choreo cloud, docker, kubernetes, vm-based deployment, integration control plane]
 slug: /deploy-and-run
 hide_table_of_contents: true
 wide_layout: true
@@ -20,7 +20,7 @@ Choose where your integrations run. Where you deploy also decides how you [manag
 <PaletteGrid>
 
 <PaletteCard icon="cloud" href="/deploy-and-run/deploy-to-wso2-cloud">
-  <h3 class="palette-card-title">Deploy to WSO2 Cloud</h3>
+  <h3 class="palette-card-title">Deploy to Choreo Cloud</h3>
   <ul class="palette-card-list">
     <li>Deploy from the editor or the cloud editor</li>
     <li>Import a project or integration from Git</li>

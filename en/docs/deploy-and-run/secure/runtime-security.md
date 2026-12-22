@@ -1,17 +1,17 @@
 ---
 sidebar_position: 2
 title: Runtime Security
-description: Best practices for securing integrations in WSO2 Integrator at runtime, including JVM hardening, keystores, non-root execution, and network policies.
-keywords: [wso2 integrator, runtime security, jvm hardening, non-root, container security, network policy]
+description: Best practices for securing integrations in Choreo Integrator at runtime, including JVM hardening, keystores, non-root execution, and network policies.
+keywords: [choreo integrator, runtime security, jvm hardening, non-root, container security, network policy]
 slug: /deploy-and-run/secure/runtime-security
 ---
 
 # Runtime Security
 
-Securing integrations in WSO2 Integrator at runtime involves hardening the JVM, managing keystores and certificates, running as non-root, and applying network-level controls. This page covers production security best practices.
+Securing integrations in Choreo Integrator at runtime involves hardening the JVM, managing keystores and certificates, running as non-root, and applying network-level controls. This page covers production security best practices.
 
 :::info Prerequisites
-- WSO2 Integrator installed and a working integration ([Install guide](../../get-started/setup/setup.md))
+- Choreo Integrator installed and a working integration ([Install guide](../../get-started/setup/setup.md))
 - A target environment: Linux VM, Docker, or Kubernetes cluster
 :::
 

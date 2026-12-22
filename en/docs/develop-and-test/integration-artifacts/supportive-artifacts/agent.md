@@ -1,7 +1,7 @@
 ---
 title: Agent
 description: A reusable AI agent definition you can reference from a Chat Agent Service, an MCP Service, or a workflow, instead of defining the agent inline each time.
-keywords: [wso2 integrator, agent, ai agent, reusable, supporting artifact]
+keywords: [choreo integrator, agent, ai agent, reusable, supporting artifact]
 slug: /develop-and-test/integration-artifacts/supportive-artifacts/agent
 ---
 

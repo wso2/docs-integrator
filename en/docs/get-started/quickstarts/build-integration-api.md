@@ -1,7 +1,7 @@
 ---
 sidebar_position: 1
 title: "Build an Integration as API"
-description: Build an HTTP service in WSO2 Integrator that calls an external API and returns the response to the caller.
+description: Build an HTTP service in Choreo Integrator that calls an external API and returns the response to the caller.
 keywords: [wso2 integrator, http service, api integration, rest api, quick start, ballerina http]
 slug: /get-started/quickstarts/build-integration-api
 ---
@@ -18,17 +18,17 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 />
 
 <p style={{textAlign: 'justify'}}>
-An HTTP service exposes your integration logic as a REST endpoint. This quick start shows the full cycle: create a service, add a resource, connect to an external API, and test it using the Try-It/Test panel in WSO2 Integrator.
+An HTTP service exposes your integration logic as a REST endpoint. This quick start shows the full cycle: create a service, add a resource, connect to an external API, and test it using the Try-It/Test panel in Choreo Integrator.
 </p>
 
 <Prerequisites>
 
 ## Prerequisites
 
-A working WSO2 Integrator environment.
+A working Choreo Integrator environment.
 
 <PrereqCard icon="local" title="Local setup" href="/get-started/setup">
-  Install and launch WSO2 Integrator on your machine.
+  Install and launch Choreo Integrator on your machine.
 </PrereqCard>
 <PrereqCard icon="cloud" title="WSO2 Cloud Account" href="/get-started/setup" cloud>
   For AI assisted development and WSO2 Cloud deployments.
@@ -45,12 +45,12 @@ A working WSO2 Integrator environment.
 If you're using the cloud editor, a project is already open, so you can skip this step and go directly to [Step 2: Add an HTTP service](#step-2-add-an-http-service).
 :::
 
-1. Open WSO2 Integrator.
+1. Open Choreo Integrator.
 
 2. Click **Create** in the **Create a Project** card.
 
    <ThemedImage
-      alt="WSO2 Integrator home screen with the Create a Project card"
+      alt="Choreo Integrator home screen with the Create a Project card"
       sources={{
          light: useBaseUrl('/img/get-started/build-api-integration/wso2-integrator.png'),
          dark: useBaseUrl('/img/get-started/build-api-integration/wso2-integrator.png'),
@@ -294,7 +294,7 @@ If you're using the cloud editor, a project is already open, so you can skip thi
 Deploy your integration to WSO2 Cloud - Integration Platform in any of the following ways:
 
 - If you're using the cloud editor, see [Save and deploy](../../deploy-and-run/deploy-to-wso2-cloud/deploy-from-cloud-editor.md#save-and-deploy).
-- If you're using WSO2 Integrator on your machine, see [Deploy from WSO2 Integrator](../../deploy-and-run/deploy-to-wso2-cloud/deploy-to-wso2-cloud.md).
+- If you're using Choreo Integrator on your machine, see [Deploy from Choreo Integrator](../../deploy-and-run/deploy-to-wso2-cloud/deploy-to-wso2-cloud.md).
 
 <div class="skip-ahead-card">
 

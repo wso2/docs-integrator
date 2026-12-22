@@ -279,10 +279,10 @@ const wideTiles: WideTile[] = [
 function HomepageHeader(): ReactNode {
   return (
     <LandingHero
-      windowTitle="WSO2 Integrator"
-      imageAlt="WSO2 Integrator showing an AI agent automation flow alongside the Copilot panel"
+      windowTitle="Choreo Integrator"
+      imageAlt="Choreo Integrator showing an AI agent automation flow alongside the Copilot panel"
       eyebrow="WSO2 Integration Platform · Docs"
-      title="WSO2 Integrator"
+      title="Choreo Integrator"
       subtitle="Build, connect, and run integrations, long-running workflows, MCP servers, and AI agents with built-in governance, and architectural freedom."
       search={<HeroSearch quickLinks={quickLinks} />}
       cta={{ label: "Let's get started", to: '/get-started' }}
@@ -321,7 +321,7 @@ function GetStarted(): ReactNode {
       <div className={styles.getStartedHead}>
         <div className={styles.getStartedHeadText}>
           <Heading as="h2" className={styles.h2Large}>
-            New to WSO2 Integrator?
+            New to Choreo Integrator (formerly WSO2 Integrator)?
           </Heading>
           <p className={styles.lead}>Build your first integration in four steps, starting with a quickstart.</p>
         </div>
@@ -423,7 +423,7 @@ function AwsSpotlight(): ReactNode {
             </svg>
           </span>
           <span className={styles.awsBandText}>
-            <strong id="aws-title">WSO2 Integrator on AWS</strong>
+            <strong id="aws-title">Choreo Integrator on AWS</strong>
             <span>Connect to AWS services, build AI applications with Bedrock, deploy to ECS, EKS or Lambda, secure it all with IAM roles, and observe how it runs.</span>
           </span>
         </div>
@@ -469,7 +469,7 @@ function Explore(): ReactNode {
             </span>
             <strong className={styles.bannerTitle}>Platform Overview</strong>
             <span className={styles.bannerDesc}>
-              Understand WSO2 Integrator's architecture, core concepts, and key capabilities.
+              Understand Choreo Integrator's architecture, core concepts, and key capabilities.
             </span>
             <span className={styles.bannerCta}>
               Start here <span aria-hidden="true">→</span>
@@ -483,7 +483,7 @@ function Explore(): ReactNode {
             </span>
             <strong className={styles.bannerTitle}>Editor Tour</strong>
             <span className={styles.bannerDesc}>
-              Explore the WSO2 Integrator workspace, views, canvases, designers, panels, and Copilot.
+              Explore the Choreo Integrator workspace, views, canvases, designers, panels, and Copilot.
             </span>
             <span className={styles.bannerPills}>
               {['Flow Canvas', 'Copilot', 'Project View'].map((p) => (

@@ -1,7 +1,7 @@
 ---
 sidebar_position: 5
 title: "Build a File-Driven Integration"
-description: Build a Local Files listener in WSO2 Integrator to detect file modifications and log them.
+description: Build a Local Files listener in Choreo Integrator to detect file modifications and log them.
 keywords: [wso2 integrator, file integration, local files, onModify, quick start, ballerina file]
 slug: /get-started/quickstarts/build-file-driven-integration
 ---
@@ -26,10 +26,10 @@ File integrations are ideal for batch uploads, scheduled file processing, and ET
 
 ## Prerequisites
 
-A working WSO2 Integrator environment.
+A working Choreo Integrator environment.
 
 <PrereqCard icon="local" title="Local setup" href="/get-started/setup">
-  Install and launch WSO2 Integrator on your machine.
+  Install and launch Choreo Integrator on your machine.
 </PrereqCard>
 <PrereqCard icon="cloud" title="WSO2 Cloud Account" href="/get-started/setup" cloud>
   For AI assisted development and WSO2 Cloud deployments.
@@ -66,12 +66,12 @@ echo test > C:\tmp\testfile.txt
 If you're using the cloud editor, a project is already open, so you can skip this step and go directly to [Step 2: Add a file integration artifact](#step-2-add-a-file-integration-artifact).
 :::
 
-1. Open WSO2 Integrator.
+1. Open Choreo Integrator.
 
 2. Click **Create** in the **Create a Project** card.
 
    <ThemedImage
-      alt="WSO2 Integrator home screen with the Create a Project card"
+      alt="Choreo Integrator home screen with the Create a Project card"
       sources={{
          light: useBaseUrl('/img/get-started/build-file-driven-integration/wso2-integrator.png'),
          dark: useBaseUrl('/img/get-started/build-file-driven-integration/wso2-integrator.png'),

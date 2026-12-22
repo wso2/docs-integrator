@@ -1,8 +1,8 @@
 ---
 sidebar_position: 5
 title: "Await Data Events"
-description: Pause a WSO2 Integrator durable workflow until an external system or a person delivers data, then resume with that value as a typed, recorded result.
-keywords: [wso2 integrator, durable workflow, data event, send data, external data, wait, callback, long running]
+description: Pause a Choreo Integrator durable workflow until an external system or a person delivers data, then resume with that value as a typed, recorded result.
+keywords: [choreo integrator, durable workflow, data event, send data, external data, wait, callback, long running]
 slug: /develop-and-test/integration-artifacts/workflow/durable-workflow/data-events
 ---
 

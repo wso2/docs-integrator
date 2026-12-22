@@ -1,8 +1,8 @@
 ---
 sidebar_position: 3
 title: "Activities"
-description: Activities are the recorded units of work in a WSO2 Integrator durable workflow — exactly-once on replay, retryable on failure, and shared by workflows and durable agents alike.
-keywords: [wso2 integrator, durable workflow, activity, call activity, exactly once, replay, idempotency, retry]
+description: Activities are the recorded units of work in a Choreo Integrator durable workflow — exactly-once on replay, retryable on failure, and shared by workflows and durable agents alike.
+keywords: [choreo integrator, durable workflow, activity, call activity, exactly once, replay, idempotency, retry]
 slug: /develop-and-test/integration-artifacts/workflow/durable-workflow/activities
 ---
 

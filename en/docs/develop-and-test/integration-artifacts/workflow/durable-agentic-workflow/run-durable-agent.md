@@ -1,8 +1,8 @@
 ---
 sidebar_position: 2
 title: "Run a Durable Agent"
-description: Start a durable agent instance from an integration flow in WSO2 Integrator and bind its instance ID so later steps can send it turns and read its result.
-keywords: [wso2 integrator, durable agent, run durable agent, start agent, instance id, agentic workflow, http service]
+description: Start a durable agent instance from an integration flow in Choreo Integrator and bind its instance ID so later steps can send it turns and read its result.
+keywords: [choreo integrator, durable agent, run durable agent, start agent, instance id, agentic workflow, http service]
 slug: /develop-and-test/integration-artifacts/workflow/durable-agentic-workflow/run-durable-agent
 ---
 

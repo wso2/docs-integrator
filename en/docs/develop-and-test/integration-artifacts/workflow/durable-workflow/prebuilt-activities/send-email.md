@@ -2,8 +2,8 @@
 sidebar_position: 3
 title: "Send an Email"
 sidebar_label: "Send Email (SMTP)"
-description: Send an email from a WSO2 Integrator durable workflow as a recorded activity, through an SMTP connection.
-keywords: [wso2 integrator, durable workflow, prebuilt activity, send email, smtp, notification, workflow activity]
+description: Send an email from a Choreo Integrator durable workflow as a recorded activity, through an SMTP connection.
+keywords: [choreo integrator, durable workflow, prebuilt activity, send email, smtp, notification, workflow activity]
 slug: /develop-and-test/integration-artifacts/workflow/durable-workflow/prebuilt-activities/send-email
 ---
 

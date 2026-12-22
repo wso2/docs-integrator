@@ -1,8 +1,8 @@
 ---
 sidebar_position: 3
 title: Embedding Providers for Embedding Models
-description: Reference for every embedding provider in WSO2 Integrator, covering create form fields, advanced configurations, defaults, and supported embedding models for the Default WSO2 provider, AWS Bedrock, OpenAI, Azure OpenAI, Google Vertex, and OpenRouter.
-keywords: [wso2 integrator, embedding provider, embedding model, vector, knowledge base, aws bedrock, amazon titan, cohere, openai, azure openai, google vertex, openrouter]
+description: Reference for every embedding provider in Choreo Integrator, covering create form fields, advanced configurations, defaults, and supported embedding models for the Default WSO2 provider, AWS Bedrock, OpenAI, Azure OpenAI, Google Vertex, and OpenRouter.
+keywords: [choreo integrator, embedding provider, embedding model, vector, knowledge base, aws bedrock, amazon titan, cohere, openai, azure openai, google vertex, openrouter]
 slug: /develop-and-test/integration-artifacts/ai-integrations/ai-building-blocks/embedding-providers
 ---
 
@@ -11,7 +11,7 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 
 # Embedding Providers for Embedding Models
 
-An embedding model converts text into a dense numeric vector that captures semantic meaning. An **Embedding Provider** is WSO2 Integrator's abstraction over these models, giving every supported vendor a consistent interface.
+An embedding model converts text into a dense numeric vector that captures semantic meaning. An **Embedding Provider** is Choreo Integrator's abstraction over these models, giving every supported vendor a consistent interface.
 
 Knowledge Bases use the embedding provider on **ingest** to convert chunks into stored vectors, and again on **retrieve** to convert the user's query into a vector for similarity search.
 
@@ -324,4 +324,4 @@ The provider selected at ingest time must remain consistent for the lifetime of 
 - [Vector Stores](vector-stores.md) — Where the embeddings live.
 - [Knowledge Bases](knowledge-bases.md) — The object that ties an embedding provider, a vector store, and a chunker together.
 - [Chunkers](chunkers.md) — Split documents into chunks before embedding for ingestion into a vector store.
-- [RAG](../rag/rag.md) — WSO2 Integrator walkthrough for ingestion and query flows.
+- [RAG](../rag/rag.md) — Choreo Integrator walkthrough for ingestion and query flows.

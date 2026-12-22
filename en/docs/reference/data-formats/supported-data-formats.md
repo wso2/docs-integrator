@@ -1,13 +1,13 @@
 ---
 sidebar_position: 8
 title: Supported Data Formats
-description: Complete reference of all data formats supported by WSO2 Integrator with Ballerina modules and usage patterns.
+description: Complete reference of all data formats supported by Choreo Integrator with Ballerina modules and usage patterns.
 slug: /reference/data-formats/supported-data-formats
 ---
 
 # Supported Data Formats
 
-WSO2 Integrator, powered by Ballerina, provides built-in support for a comprehensive set of data formats used in integration scenarios. Ballerina's type system enables type-safe parsing, transformation, and serialization across all formats.
+Choreo Integrator, powered by Ballerina, provides built-in support for a comprehensive set of data formats used in integration scenarios. Ballerina's type system enables type-safe parsing, transformation, and serialization across all formats.
 
 ## Data format reference
 
@@ -27,7 +27,7 @@ WSO2 Integrator, powered by Ballerina, provides built-in support for a comprehen
 
 ## Format conversion matrix
 
-Common format-to-format transformation patterns supported in WSO2 Integrator:
+Common format-to-format transformation patterns supported in Choreo Integrator:
 
 | From | To | Approach |
 |------|-----|----------|

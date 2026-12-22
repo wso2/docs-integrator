@@ -1,7 +1,7 @@
 ---
 sidebar_position: 2
 title: New Relic
-description: Observe metrics and distributed traces from WSO2 Integrator using New Relic.
+description: Observe metrics and distributed traces from Choreo Integrator using New Relic.
 slug: /observe/commercial/new-relic
 ---
 
@@ -78,7 +78,7 @@ To configure the API key in New Relic:
 ## Step 2: Import the New Relic Extension
 
 To include the New Relic extension into the executable, the `ballerinax/newrelic` module needs to be imported into your
-integration `main.bal` file. Navigate to File explorer view in WSO2 Integrator to do so.
+integration `main.bal` file. Navigate to File explorer view in Choreo Integrator to do so.
 
 ```ballerina
 import ballerinax/newrelic as _;

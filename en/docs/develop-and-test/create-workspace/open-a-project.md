@@ -10,9 +10,9 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 
 # Open a Project
 
-If you already have a project, you can open it from the WSO2 Integrator home screen. You can open projects stored locally on your machine or clone cloud projects from your WSO2 Cloud organization.
+If you already have a project, you can open it from the Choreo Integrator home screen. You can open projects stored locally on your machine or clone cloud projects from your Choreo Cloud organization.
 
-On the WSO2 Integrator home screen, click **Open Existing** on the `Create a Project card`.
+On the Choreo Integrator home screen, click **Open Existing** on the `Create a Project card`.
 
    <ThemedImage
        alt="Home screen with More Actions expanded"
@@ -23,7 +23,7 @@ On the WSO2 Integrator home screen, click **Open Existing** on the `Create a Pro
    />
 
 :::note[Migrating from other vendors]
-To import integrations from other vendors and convert them to WSO2 Integrator format, check [Migrate Integrations from Other Vendors](../../migrate/index.md).
+To import integrations from other vendors and convert them to Choreo Integrator format, check [Migrate Integrations from Other Vendors](../../migrate/index.md).
 :::
 
 ## Choose a source
@@ -39,7 +39,7 @@ The form opens with the prompt `Choose how you'd like to open a project` and pre
       />
 
 - **Open Local Project** — *Browse your computer and open an existing integration project folder.*
-- **Open Cloud Project** — *Browse and clone a project from your WSO2 Cloud organization.*
+- **Open Cloud Project** — *Browse and clone a project from your Choreo Cloud organization.*
 
 ### Open a local project
 
@@ -47,7 +47,7 @@ The form opens with the prompt `Choose how you'd like to open a project` and pre
 2. A native file browser appears. Navigate to the directory that contains your project.
 3. Select the project folder and click **Open**.
 
-WSO2 Integrator detects the project structure and opens the [project view](../../editor/views/project-view.md).
+Choreo Integrator detects the project structure and opens the [project view](../../editor/views/project-view.md).
 
 ### Open a cloud project
 
@@ -72,11 +72,11 @@ WSO2 Integrator detects the project structure and opens the [project view](../..
        }}
    />
 
-4. Click a project to clone it to your local machine and open it in WSO2 Integrator.
+4. Click a project to clone it to your local machine and open it in Choreo Integrator.
 
 ## Troubleshooting
 
-If the editor shows **WSO2 Integrator cannot start** or **Your project dependencies need to be updated** instead of your project, your installed Ballerina version, or the version that resolved the project's dependencies, is earlier than 2201.14.0. See [Moving to Ballerina 2201.14](../../editor/troubleshooting/moving-to-ballerina-2201-14.md) to update, or to stay on your current version.
+If the editor shows **Choreo Integrator cannot start** or **Your project dependencies need to be updated** instead of your project, your installed Ballerina version, or the version that resolved the project's dependencies, is earlier than 2201.14.0. See [Moving to Ballerina 2201.14](../../editor/troubleshooting/moving-to-ballerina-2201-14.md) to update, or to stay on your current version.
 
 ## What's next
 

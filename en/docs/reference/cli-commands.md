@@ -1,14 +1,14 @@
 ---
 sidebar_position: 2
 title: CLI Commands
-description: Reference for the bal commands used to build, run, test, scan, generate code, and migrate WSO2 Integrator projects.
-keywords: [wso2 integrator, bal, cli, commands, ballerina]
+description: Reference for the bal commands used to build, run, test, scan, generate code, and migrate Choreo Integrator projects.
+keywords: [choreo integrator, bal, cli, commands, ballerina]
 slug: /reference/cli-commands
 ---
 
 # CLI Commands
 
-The `bal` command line tool builds, runs, tests, and generates code for integration projects. This page lists the commands used across the WSO2 Integrator documentation, with the flags shown in the guides. Run a command with `--help` for its full option list.
+The `bal` command line tool builds, runs, tests, and generates code for integration projects. This page lists the commands used across the Choreo Integrator documentation, with the flags shown in the guides. Run a command with `--help` for its full option list.
 
 ## Build and run
 

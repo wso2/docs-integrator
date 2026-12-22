@@ -1,16 +1,16 @@
 ---
 title: Jenkins
-description: CI/CD pipeline with Jenkins for WSO2 Integrator.
+description: CI/CD pipeline with Jenkins for Choreo Integrator.
 slug: /deploy-and-run/cicd/jenkins
 ---
 
 # Jenkins
 
-Automate build and test of your WSO2 Integrator projects using Jenkins declarative pipelines.
+Automate build and test of your Choreo Integrator projects using Jenkins declarative pipelines.
 
 ## Overview
 
-Jenkins provides a flexible CI/CD platform that can be self-hosted or run in the cloud. For WSO2 Integrator projects, a Jenkins pipeline runs tests and builds the Ballerina project using the official `ballerina/ballerina` Docker image as the build agent.
+Jenkins provides a flexible CI/CD platform that can be self-hosted or run in the cloud. For Choreo Integrator projects, a Jenkins pipeline runs tests and builds the Ballerina project using the official `ballerina/ballerina` Docker image as the build agent.
 
 ## Prerequisites
 
