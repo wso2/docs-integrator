@@ -1,7 +1,7 @@
 ---
 sidebar_position: 0
 title: Editor Window
-description: The shared window that surrounds every view in the Choreo Integrator editor.
+description: The shared window that surrounds every view in Choreo Integrator.
 keywords: [choreo integrator, editor window, activity bar, editor toolbar, status bar]
 slug: /editor/editor-window
 ---

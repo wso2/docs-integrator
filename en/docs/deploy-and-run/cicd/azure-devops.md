@@ -1,21 +1,21 @@
 ---
 title: Azure DevOps
-description: CI/CD pipeline with Azure DevOps for WSO2 Integrator.
+description: CI/CD pipeline with Azure DevOps for Choreo Integrator.
 slug: /deploy-and-run/cicd/azure-devops
 ---
 
 # Azure DevOps
 
-Automate build and test of your WSO2 Integrator projects using Azure DevOps Pipelines.
+Automate build and test of your Choreo Integrator projects using Azure DevOps Pipelines.
 
 ## Overview
 
-Azure DevOps Pipelines provides a fully managed CI/CD service that integrates with Git repositories. For WSO2 Integrator projects built on Ballerina, a pipeline installs Ballerina on the Microsoft-hosted Ubuntu agent, then runs tests and builds the package.
+Azure DevOps Pipelines provides a fully managed CI/CD service that integrates with Git repositories. For Choreo Integrator projects built on Ballerina, a pipeline installs Ballerina on the Microsoft-hosted Ubuntu agent, then runs tests and builds the package.
 
 ## Prerequisites
 
 - An Azure DevOps organization and project
-- A Git repository containing your WSO2 Integrator (Ballerina) project
+- A Git repository containing your Choreo Integrator (Ballerina) project
 
 ## Pipeline configuration
 

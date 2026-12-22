@@ -1,8 +1,8 @@
 ---
 sidebar_position: 6
 title: Capacity Planning
-description: Estimate CPU, memory, replica counts, and connection requirements for WSO2 Integrator deployments, based on measured performance data and benchmark results.
-keywords: [wso2 integrator, capacity planning, sizing, resource estimation, throughput, scaling, performance, benchmarks]
+description: Estimate CPU, memory, replica counts, and connection requirements for Choreo Integrator deployments, based on measured performance data and benchmark results.
+keywords: [choreo integrator, capacity planning, sizing, resource estimation, throughput, scaling, performance, benchmarks]
 slug: /deploy-and-run/capacity-planning
 ---
 
@@ -117,7 +117,7 @@ Ensure your client connection pools are sized to maintain at least the minimum c
 
 ## Performance benchmarks
 
-This page presents performance benchmark results for WSO2 Integrator deployments on WSO2 Integration Platform PDP. Use these results as a baseline for your capacity planning decisions.
+This page presents performance benchmark results for Choreo Integrator deployments on WSO2 Integration Platform PDP. Use these results as a baseline for your capacity planning decisions.
 
 :::note
 Benchmarks currently cover the **HTTP passthrough** scenario. Results for additional integration patterns will be published as testing is completed.
@@ -127,7 +127,7 @@ Benchmarks currently cover the **HTTP passthrough** scenario. Results for additi
 
 | Component | Specification |
 |-----------|--------------|
-| Product | WSO2 Integrator 5.0.0 |
+| Product | Choreo Integrator 5.0.0 |
 | Ballerina Version | Ballerina 2201.13.4 (Swan Lake Update 13) |
 | Passthrough service | WSO2 Integration Platform PDP (Azure) |
 | Load generator | AWS EC2 m6a.xlarge (4 vCPU, 16 GiB RAM, up to 12.5 Gbps) |

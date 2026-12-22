@@ -1,20 +1,20 @@
 ---
 title: GitHub Actions
-description: CI/CD pipeline with GitHub Actions for WSO2 Integrator.
+description: CI/CD pipeline with GitHub Actions for Choreo Integrator.
 slug: /deploy-and-run/cicd/github-actions
 ---
 
 # GitHub Actions
 
-Automate build and test of your WSO2 Integrator projects using GitHub Actions workflows.
+Automate build and test of your Choreo Integrator projects using GitHub Actions workflows.
 
 ## Overview
 
-GitHub Actions uses YAML workflow files stored in `.github/workflows/` to define CI/CD pipelines. For WSO2 Integrator projects, a workflow uses the [`setup-ballerina`](https://github.com/ballerina-platform/setup-ballerina/) action to install Ballerina, then runs tests and builds the project.
+GitHub Actions uses YAML workflow files stored in `.github/workflows/` to define CI/CD pipelines. For Choreo Integrator projects, a workflow uses the [`setup-ballerina`](https://github.com/ballerina-platform/setup-ballerina/) action to install Ballerina, then runs tests and builds the project.
 
 ## Prerequisites
 
-- A GitHub repository containing your WSO2 Integrator (Ballerina) project
+- A GitHub repository containing your Choreo Integrator (Ballerina) project
 - GitHub Actions enabled on the repository
 
 ## Workflow configuration

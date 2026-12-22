@@ -10,7 +10,7 @@ wide_layout: true
 
 # Build Your Integration
 
-This section covers the Develop and Test phase of the [integration lifecycle](../platform-overview/index.md#from-development-to-production): building integrations in the Choreo Integrator editor before anything ships. We assume you're already familiar with the editor's surfaces from the [Editor Tour](../editor/editor.md).
+This section covers the Develop and Test phase of the [integration lifecycle](../platform-overview/index.md#from-development-to-production): building integrations in Choreo Integrator before anything ships. We assume you're already familiar with the editor's surfaces from the [Editor Tour](../editor/editor.md).
 
 :::tip
 Start building your integration by prompting [Choreo Integrator Copilot](../editor/copilot/copilot.md) to generate a first working version of your integration flow, refine it on the visual designer, and drop into Ballerina pro-code only when you need more precise control; everything stays in sync throughout.

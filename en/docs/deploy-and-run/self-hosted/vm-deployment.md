@@ -1,24 +1,24 @@
 ---
 title: VM Deployment
-description: Deploy WSO2 Integrator projects as standalone JAR files on virtual machines for self-hosted production deployments.
-keywords: [wso2 integrator, bal run, vm deployment, jar deployment, ballerina cli]
+description: Deploy Choreo Integrator projects as standalone JAR files on virtual machines for self-hosted production deployments.
+keywords: [choreo integrator, bal run, vm deployment, jar deployment, ballerina cli]
 slug: /deploy-and-run/self-hosted/vm-deployment
 sidebar_position: 2
 ---
 
 # VM Deployment
 
-This page explains how to run WSO2 Integrator projects as standalone JAR files on virtual machines for self-hosted production deployments.
+This page explains how to run Choreo Integrator projects as standalone JAR files on virtual machines for self-hosted production deployments.
 
 :::info Prerequisites
 - [Ballerina installed](https://ballerina.io/downloads/) on any machine where you want to run the project
-- A WSO2 Integrator project based on Ballerina
+- A Choreo Integrator project based on Ballerina
 - For production VM deployments: Java Runtime (JDK 25 or later)
 :::
 
 ## Deploy with executable JAR
 
-For production VM deployments, WSO2 Integrator projects compile to executable JAR files that run on any JVM. This approach gives you full control over the runtime environment and is ideal for traditional VM-based infrastructure.
+For production VM deployments, Choreo Integrator projects compile to executable JAR files that run on any JVM. This approach gives you full control over the runtime environment and is ideal for traditional VM-based infrastructure.
 
 ### Prerequisites for JAR deployment
 

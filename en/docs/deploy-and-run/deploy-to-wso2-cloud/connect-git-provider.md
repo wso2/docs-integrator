@@ -1,14 +1,14 @@
 ---
 sidebar_position: 5
 title: Connect a Git Provider
-description: Learn how to connect a GitHub, Bitbucket, GitLab, or Azure DevOps repository to WSO2 Cloud - Integration Platform to enable Git-triggered deployments.
-keywords: [wso2 cloud, git, github, bitbucket, gitlab, azure devops, git-triggered deploy, repository, CI/CD]
+description: Learn how to connect a GitHub, Bitbucket, GitLab, or Azure DevOps repository to Choreo Cloud - Integration Platform to enable Git-triggered deployments.
+keywords: [choreo cloud, git, github, bitbucket, gitlab, azure devops, git-triggered deploy, repository, CI/CD]
 slug: /deploy-and-run/deploy-to-wso2-cloud/connect-git-provider
 ---
 
 # Connect a Git Provider
 
-WSO2 Cloud - Integration Platform lets you develop integrations by connecting your GitHub, Bitbucket, GitLab, or Azure DevOps repository. You can connect an existing repository or start with an empty repository and commit your source code later. Connecting a repository enables automatic deployments and workflow automation directly within WSO2 Cloud - Integration Platform: once connected, every commit to the configured branch automatically triggers a build and deployment, with no manual upload step.
+Choreo Cloud - Integration Platform lets you develop integrations by connecting your GitHub, Bitbucket, GitLab, or Azure DevOps repository. You can connect an existing repository or start with an empty repository and commit your source code later. Connecting a repository enables automatic deployments and workflow automation directly within Choreo Cloud - Integration Platform: once connected, every commit to the configured branch automatically triggers a build and deployment, with no manual upload step.
 
 The following authorization methods are supported for each Git provider:
 
@@ -20,28 +20,28 @@ The following authorization methods are supported for each Git provider:
 | Azure DevOps | Personal access token (PAT) |
 
 :::tip
-WSO2 Cloud - Integration Platform supports both Bitbucket Cloud and Bitbucket Server. The supported Bitbucket Server version is 8.9.2.
+Choreo Cloud - Integration Platform supports both Bitbucket Cloud and Bitbucket Server. The supported Bitbucket Server version is 8.9.2.
 :::
 
 ## Connect a GitHub repository
 
-1. Sign in to [WSO2 Cloud](https://console.devant.dev/).
+1. Sign in to [Choreo Cloud](https://console.devant.dev/).
 2. When creating a new project or integration, select **Authorize with GitHub**.
-3. Follow the on-screen prompts to authorize the [WSO2 Cloud App](https://github.com/marketplace/choreo-apps) with your GitHub account.
+3. Follow the on-screen prompts to authorize the [Choreo Cloud App](https://github.com/marketplace/choreo-apps) with your GitHub account.
 
-Authorizing the WSO2 Cloud App grants the following permissions to perform actions on your behalf within the repository:
+Authorizing the Choreo Cloud App grants the following permissions to perform actions on your behalf within the repository:
 
 | Permission | Read | Write | Description |
 |---|---|---|---|
 | Issues | Y | N | Read integration ID labels to filter pull requests |
 | Metadata | Y | N | List repositories |
 | Contents | Y | Y | List branches and create a branch to commit sample code |
-| Pull Request | Y | Y | Create a pull request when you start with a WSO2 Integrator sample |
+| Pull Request | Y | Y | Create a pull request when you start with a Choreo Integrator sample |
 | Webhooks | Y | Y | Trigger automatic deployments and configuration generation |
 
 ## Connect a Bitbucket repository
 
-1. Sign in to [WSO2 Cloud](https://console.devant.dev/).
+1. Sign in to [Choreo Cloud](https://console.devant.dev/).
 2. In the console header, click the **Organization** list and select your organization.
 3. In the left navigation menu under **Admin**, click **Settings**. This opens the organization-level settings page.
 4. Click the **Credentials** tab.
@@ -62,16 +62,16 @@ Authorizing with a Bitbucket app password grants the following permissions:
 |---|---|---|---|
 | Account | Y | N | Get user information and workspace details |
 | Repositories | Y | Y | List branches and create a branch to commit sample code |
-| Pull Requests | Y | Y | Create a pull request when you start with a WSO2 Integrator sample |
+| Pull Requests | Y | Y | Create a pull request when you start with a Choreo Integrator sample |
 | Webhooks | Y | Y | Trigger automatic deployments and configuration generation |
 
 ## Connect a GitLab repository
 
 :::note
-WSO2 Cloud supports only self-managed GitLab instances.
+Choreo Cloud supports only self-managed GitLab instances.
 :::
 
-1. Sign in to [WSO2 Cloud](https://console.devant.dev/).
+1. Sign in to [Choreo Cloud](https://console.devant.dev/).
 2. In the console header, click the **Organization** list and select your organization.
 3. In the left navigation menu under **Admin**, click **Settings**. This opens the organization-level settings page.
 4. Click the **Credentials** tab.
@@ -94,7 +94,7 @@ Authorizing with a GitLab personal access token grants the following permissions
 
 ## Connect an Azure DevOps repository
 
-1. Sign in to [WSO2 Cloud](https://console.devant.dev/).
+1. Sign in to [Choreo Cloud](https://console.devant.dev/).
 2. In the console header, click the **Organization** list and select your organization.
 3. In the left navigation menu under **Admin**, click **Settings**. This opens the organization-level settings page.
 4. Click the **Credentials** tab.
@@ -118,5 +118,5 @@ Authorizing with an Azure DevOps personal access token grants the following perm
 
 ## What's next
 
-- [Import a project](import-project.md) or [Import an integration](import-integration.md) — Bring the connected repository into WSO2 Cloud.
+- [Import a project](import-project.md) or [Import an integration](import-integration.md) — Bring the connected repository into Choreo Cloud.
 - [Managing configurations](../managing-configurations.md) — Manage runtime values and build settings for deployed integrations.

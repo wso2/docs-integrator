@@ -1,20 +1,20 @@
 ---
 title: GitLab CI/CD
-description: CI/CD pipeline with GitLab for WSO2 Integrator.
+description: CI/CD pipeline with GitLab for Choreo Integrator.
 slug: /deploy-and-run/cicd/gitlab
 ---
 
 # GitLab CI/CD
 
-Automate build and test of your WSO2 Integrator projects using GitLab CI/CD pipelines.
+Automate build and test of your Choreo Integrator projects using GitLab CI/CD pipelines.
 
 ## Overview
 
-GitLab CI/CD uses a `.gitlab-ci.yml` file at the root of your repository to define pipeline stages. For WSO2 Integrator projects, the pipeline runs tests and builds the Ballerina package using the official Ballerina Docker image.
+GitLab CI/CD uses a `.gitlab-ci.yml` file at the root of your repository to define pipeline stages. For Choreo Integrator projects, the pipeline runs tests and builds the Ballerina package using the official Ballerina Docker image.
 
 ## Prerequisites
 
-- A GitLab project with your WSO2 Integrator (Ballerina) source code
+- A GitLab project with your Choreo Integrator (Ballerina) source code
 - GitLab Runner available (shared or project-specific)
 
 ## Pipeline configuration

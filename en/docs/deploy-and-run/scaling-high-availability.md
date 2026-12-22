@@ -7,11 +7,11 @@ slug: /deploy-and-run/scaling-high-availability
 
 # Scaling & High Availability
 
-Design and configure your WSO2 Integrator deployments for horizontal scaling, high availability, and resilience in production environments.
+Design and configure your Choreo Integrator deployments for horizontal scaling, high availability, and resilience in production environments.
 
 ## Stateless design principles
 
-Ballerina services in WSO2 Integrator are designed to be stateless, making them straightforward to scale horizontally. Follow these principles to ensure your integrations scale correctly:
+Ballerina services in Choreo Integrator are designed to be stateless, making them straightforward to scale horizontally. Follow these principles to ensure your integrations scale correctly:
 
 - **Avoid in-memory state** -- Do not store session or request state in module-level variables. Use external stores (databases, Redis, or distributed caches) for shared state.
 - **Externalize configuration** -- Use `Config.toml` and environment variables rather than hardcoded values.
