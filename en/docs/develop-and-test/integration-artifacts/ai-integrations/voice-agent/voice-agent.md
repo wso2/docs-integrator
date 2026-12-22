@@ -10,7 +10,7 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 
 # Voice Agent
 
-A **Voice Agent Service** exposes an [AI agent](../agents/agents.md) over a voice channel instead of a chat endpoint. Choreo Integrator hosts the voice connection for you. Your service receives the caller's speech as transcribed text and returns a text reply. WSO2 Cloud converts that reply to speech and plays it back to the caller, so you never handle audio yourself.
+A **Voice Agent Service** exposes an [AI agent](../agents/agents.md) over a voice channel instead of a chat endpoint. Choreo Integrator hosts the voice connection for you. Your service receives the caller's speech as transcribed text and returns a text reply. Choreo Cloud converts that reply to speech and plays it back to the caller, so you never handle audio yourself.
 
 ## How it differs from a Chat Agent Service
 
@@ -129,24 +129,24 @@ isolated service integration:VoiceService on voiceListener {
 
 Pass `message.sessionId` as the session key so the agent's memory tracks each call separately. Without it, every caller shares the same conversation history.
 
-## Deploy to WSO2 Cloud
+## Deploy to Choreo Cloud
 
 The voice listener only accepts calls once it's deployed. From the project overview, under **Deployment Options**, the wired integration shows `voiceListener` connected to the Voice Service, which is connected to the agent's model provider:
 
 <ThemedImage
-    alt="Project overview canvas showing voiceListener connected to the Voice Service onChatMessage handler, which is connected to a supportModel model provider, with a Deployment Options panel on the right offering Deploy to WSO2 Cloud, Deploy with Docker, and Deploy on a VM."
+    alt="Project overview canvas showing voiceListener connected to the Voice Service onChatMessage handler, which is connected to a supportModel model provider, with a Deployment Options panel on the right offering Deploy to Choreo Cloud, Deploy with Docker, and Deploy on a VM."
     sources={{
         light: useBaseUrl('/img/genai/develop/voice-agent-v5.1/08-design-canvas-deploy-v5.1.png'),
         dark: useBaseUrl('/img/genai/develop/voice-agent-v5.1/08-design-canvas-deploy-v5.1.png'),
     }}
 />
 
-Click **Deploy** under **Deploy to WSO2 Cloud**, pick the organization and project, and connect a Git remote if the project doesn't have one yet. This flow is identical for every artifact type — see [Deploy to WSO2 Cloud from Choreo Integrator](../../../../deploy-and-run/deploy-to-wso2-cloud/deploy-to-wso2-cloud.md) for the full walkthrough.
+Click **Deploy** under **Deploy to Choreo Cloud**, pick the organization and project, and connect a Git remote if the project doesn't have one yet. This flow is identical for every artifact type — see [Deploy to Choreo Cloud from Choreo Integrator](../../../../deploy-and-run/deploy-to-wso2-cloud/deploy-to-wso2-cloud.md) for the full walkthrough.
 
-Once deployed, enable voice for the integration in WSO2 Cloud. WSO2 Cloud runs the voice pipeline for you: callers connect over WebRTC, their speech is transcribed and sent to `onChatMessage`, and the reply is converted back to speech. You choose the speech-to-text and text-to-speech providers when you set it up. See [Voice Agents](https://wso2.com/integration-platform/docs/saas/manage/voice-agents) in the WSO2 Cloud documentation to configure and test the voice pipeline.
+Once deployed, enable voice for the integration in Choreo Cloud. Choreo Cloud runs the voice pipeline for you: callers connect over WebRTC, their speech is transcribed and sent to `onChatMessage`, and the reply is converted back to speech. You choose the speech-to-text and text-to-speech providers when you set it up. See [Voice Agents](https://wso2.com/integration-platform/docs/saas/manage/voice-agents) in the Choreo Cloud documentation to configure and test the voice pipeline.
 
 :::note
-The voice pipeline is available only on WSO2 Cloud. Deploying with Docker or on a VM runs the service, but callers can't reach it by voice.
+The voice pipeline is available only on Choreo Cloud. Deploying with Docker or on a VM runs the service, but callers can't reach it by voice.
 :::
 
 ## Common pitfalls
@@ -155,11 +155,11 @@ The voice pipeline is available only on WSO2 Cloud. Deploying with Docker or on 
 |---|---|---|
 | Caller hears silence or a generic error. | `onChatMessage` still returns `error("Not Implemented")`. | Add the Agent node and return its result, as shown above. |
 | Agent forgets earlier turns in the same call. | `message.sessionId` isn't passed to `agent.run()`, or no memory is attached. | Pass the session ID as the session key and attach a [memory store](../agents/memory.md). |
-| Callers can't connect to the agent. | The integration isn't deployed to WSO2 Cloud, or voice isn't enabled for it. | Deploy to WSO2 Cloud and [enable voice for the integration](https://wso2.com/integration-platform/docs/saas/manage/voice-agents). |
+| Callers can't connect to the agent. | The integration isn't deployed to Choreo Cloud, or voice isn't enabled for it. | Deploy to Choreo Cloud and [enable voice for the integration](https://wso2.com/integration-platform/docs/saas/manage/voice-agents). |
 
 ## What's next
 
-- **[Voice Agents on WSO2 Cloud](https://wso2.com/integration-platform/docs/saas/manage/voice-agents)** — Configure the voice pipeline and test the agent with your voice.
+- **[Voice Agents on Choreo Cloud](https://wso2.com/integration-platform/docs/saas/manage/voice-agents)** — Configure the voice pipeline and test the agent with your voice.
 - **[Creating an Agent](../agents/create-an-agent.md)** — System prompt, tools, and memory shared by every agent type.
 - **[Build a Hotel Finder Agent](../../../../guides/how-to-guides/build-a-hotel-finder-agent.md)** — Build an agent with custom tools, step by step.
 - **[Build a Customer Care Agent with MCP](../../../../guides/business-use-cases/building-a-customer-care-agent-mcp.md)** — Build an agent that uses an MCP server as a tool.

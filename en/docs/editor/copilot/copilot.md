@@ -1,6 +1,6 @@
 ---
 title: "Choreo Integrator Copilot"
-description: Sign in to Choreo Integrator Copilot with your WSO2 Cloud account or your own AI provider credentials.
+description: Sign in to Choreo Integrator Copilot with your Choreo Cloud account or your own AI provider credentials.
 keywords: [choreo integrator, copilot, getting started, sign in]
 sidebar_position: 0
 sidebar_label: Choreo Integrator Copilot
@@ -12,7 +12,7 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 
 # Choreo Integrator Copilot
 
-If you are already signed in with your WSO2 Cloud account, Choreo Integrator Copilot uses the same account and is ready to use. Otherwise, sign in from the Copilot welcome screen.
+If you are already signed in with your Choreo Cloud account, Choreo Integrator Copilot uses the same account and is ready to use. Otherwise, sign in from the Copilot welcome screen.
 
 ## Sign in from the Copilot welcome screen
 
@@ -50,7 +50,7 @@ If you are already signed in with your WSO2 Cloud account, Choreo Integrator Cop
        }}
    />
 
-   - **Login using your WSO2 Cloud account** (recommended): Sign in with your WSO2 Cloud account. No API keys are required.
+   - **Login using your Choreo Cloud account** (recommended): Sign in with your Choreo Cloud account. No API keys are required.
    - Under **Use your own AI provider**:
      - **Anthropic API Key**: Use your own [Anthropic API key](https://platform.claude.com/settings/keys) to power Copilot.
      - **AWS Bedrock**: Use your [AWS Bedrock](https://docs.aws.amazon.com/bedrock/latest/userguide/getting-started.html) account.

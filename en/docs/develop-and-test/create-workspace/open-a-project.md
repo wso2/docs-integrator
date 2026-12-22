@@ -10,7 +10,7 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 
 # Open a Project
 
-If you already have a project, you can open it from the Choreo Integrator home screen. You can open projects stored locally on your machine or clone cloud projects from your WSO2 Cloud organization.
+If you already have a project, you can open it from the Choreo Integrator home screen. You can open projects stored locally on your machine or clone cloud projects from your Choreo Cloud organization.
 
 On the Choreo Integrator home screen, click **Open Existing** on the `Create a Project card`.
 
@@ -39,7 +39,7 @@ The form opens with the prompt `Choose how you'd like to open a project` and pre
       />
 
 - **Open Local Project** — *Browse your computer and open an existing integration project folder.*
-- **Open Cloud Project** — *Browse and clone a project from your WSO2 Cloud organization.*
+- **Open Cloud Project** — *Browse and clone a project from your Choreo Cloud organization.*
 
 ### Open a local project
 

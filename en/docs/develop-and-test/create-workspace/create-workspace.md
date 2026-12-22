@@ -34,7 +34,7 @@ A project can hold any number of integrations and libraries side by side. You ca
     - **[Create a new integration](create-a-project.md#add-an-integration)** — Add a new integration to your project.
     - **[Create a library](create-a-project.md#add-a-library)** — Add a library to your project to share common logic across its integrations.
 
-- **[Open a project](open-a-project.md)** — Open an existing project from your local filesystem, or clone one from WSO2 Cloud.
+- **[Open a project](open-a-project.md)** — Open an existing project from your local filesystem, or clone one from Choreo Cloud.
 
 - **[Explore sample integrations](explore-sample-integrations.md)** — Start from a curated, pre-built sample instead of a blank integration.
 

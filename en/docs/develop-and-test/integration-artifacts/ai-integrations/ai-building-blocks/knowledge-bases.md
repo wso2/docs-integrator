@@ -59,7 +59,7 @@ Either one opens the **Select Knowledge Base** picker, listing all supported typ
 | **Vector Knowledge Base** | `ballerina/ai` | Any [Vector Store](vector-stores.md) |
 | **AWS Bedrock** (Managed and Self-Managed) | [`ballerinax/ai.aws.bedrock`](https://central.ballerina.io/ballerinax/ai.aws.bedrock/latest) | An Amazon Bedrock knowledge base |
 | **Azure AI Search Knowledge Base** | [`ballerinax/ai.azure`](https://central.ballerina.io/ballerinax/ai.azure/latest) | Azure AI Search index |
-| **WSO2 Cloud Knowledge Base** | [`ballerinax/ai.wso2.integration`](https://central.ballerina.io/ballerinax/ai.wso2.integration/latest) | Knowledge base service in WSO2 Cloud |
+| **Choreo Cloud Knowledge Base** | [`ballerinax/ai.wso2.integration`](https://central.ballerina.io/ballerinax/ai.wso2.integration/latest) | Knowledge base service in Choreo Cloud |
 
 ---
 
@@ -262,11 +262,11 @@ Scrolling to the bottom shows **Knowledge Base Name** and **Result Type**:
 
 ## WSO2 Cloud Knowledge Base
 
-A Knowledge Base that's deployed in WSO2 Cloud. If you don't already have a WSO2 Cloud Knowledge Base deployed in your organization, [create the knowledge base in WSO2 Cloud](https://wso2.com/integration-platform/docs/manage/cloud/rag-ingestion/ingestion) first. It is provisioned and managed there.
+A Knowledge Base that's deployed in Choreo Cloud. If you don't already have a WSO2 Cloud Knowledge Base deployed in your organization, [create the knowledge base in Choreo Cloud](https://wso2.com/integration-platform/docs/manage/cloud/rag-ingestion/ingestion) first. It is provisioned and managed there.
 
 ### Connect to an existing knowledge base
 
-Selecting **WSO2 Cloud Knowledge Base** lists the knowledge bases available in your WSO2 Cloud organization, above a **Manually Config WSO2 Cloud Knowledge Base** card. You need to be signed in to WSO2 Cloud with a project selected for the list to appear; if none exist yet, only the manual-config card is shown:
+Selecting **WSO2 Cloud Knowledge Base** lists the knowledge bases available in your Choreo Cloud organization, above a **Manually Config WSO2 Cloud Knowledge Base** card. You need to be signed in to Choreo Cloud with a project selected for the list to appear; if none exist yet, only the manual-config card is shown:
 
 <ThemedImage
     alt="WSO2 Cloud Knowledge Bases picker with a search bar and a Manually Config WSO2 Cloud Knowledge Base card ('Add configurations for the Knowledge Base...'). No existing knowledge bases are listed in this organization."
@@ -300,8 +300,8 @@ Choose **Manually Config WSO2 Cloud Knowledge Base** to open a blank form and en
 
 | Field | Required | Default | Available values |
 |---|---|---|---|
-| **Service URL** | Yes | N/A | The endpoint of the knowledge base service in WSO2 Cloud. |
-| **Knowledge Base Authentication Configuration** | Yes | N/A | A bearer token, or OAuth2 client credentials (**Token URL**, **Client ID**, **Client Secret**). Knowledge bases connected from WSO2 Cloud use OAuth2 client credentials. |
+| **Service URL** | Yes | N/A | The endpoint of the knowledge base service in Choreo Cloud. |
+| **Knowledge Base Authentication Configuration** | Yes | N/A | A bearer token, or OAuth2 client credentials (**Token URL**, **Client ID**, **Client Secret**). Knowledge bases connected from Choreo Cloud use OAuth2 client credentials. |
 | **Minimum Similarity Threshold** | No | `0.7` | Decimal `0`–`1`. The lowest similarity score a chunk can have and still be returned by `Retrieve`. |
 | **Cohere Reranker API Key** | No | `()` | String or empty. API key for the Cohere reranker. Leave empty to skip reranking. |
 | **Cohere Reranker Model** | No | `()` | String or empty. The Cohere reranker model to use when reranking is enabled. |
@@ -347,7 +347,7 @@ Expanding **Advanced Configurations** shows **Pool Configuration**, **Circuit Br
 |---|---|
 | Most projects, especially new ones | **Vector Knowledge Base** with In-Memory (dev) or Pinecone / Pgvector / Weaviate / Milvus (prod). |
 | Already on AWS, or want AWS to handle chunking and embedding | **AWS Bedrock**: Managed if you don't want to run a vector store, Self-Managed if you already run one. |
-| Knowledge base provisioned and managed in WSO2 Cloud | **WSO2 Cloud Knowledge Base**. |
+| Knowledge base provisioned and managed in Choreo Cloud | **Choreo Cloud Knowledge Base**. |
 | Already running Azure AI Search; need keyword + vector + semantic ranker | **Azure AI Search Knowledge Base**. |
 | Need a custom retrieval source (search engine, graph DB, hand-rolled) | Implement the `ai:KnowledgeBase` contract yourself; the rest of the integration won't change. |
 

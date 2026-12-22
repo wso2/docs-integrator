@@ -47,7 +47,7 @@ Choreo Integrator lets you build AI-powered integrations, including direct LLM c
 
 <PaletteCard icon="agents" href="/develop-and-test/integration-artifacts/ai-integrations/voice-agent">
   <h3 class="palette-card-title">Voice Agent</h3>
-  <p class="palette-card-desc">Expose an AI agent over a voice channel. WSO2 Cloud handles speech-to-text and text-to-speech, so your service works only with text.</p>
+  <p class="palette-card-desc">Expose an AI agent over a voice channel. Choreo Cloud handles speech-to-text and text-to-speech, so your service works only with text.</p>
 </PaletteCard>
 
 </PaletteGrid>

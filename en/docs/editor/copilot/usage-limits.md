@@ -11,7 +11,7 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 
 # Usage Limits
 
-When you sign in to Choreo Integrator Copilot with your WSO2 Cloud account, your usage is subject to a limit. Copilot shows how much you have used, lets you know when you reach the limit, and gives you a way to ask for more.
+When you sign in to Choreo Integrator Copilot with your Choreo Cloud account, your usage is subject to a limit. Copilot shows how much you have used, lets you know when you reach the limit, and gives you a way to ask for more.
 
 :::note
 If you signed in with your own AI provider credentials, Copilot shows your provider instead of a usage figure, for example **Anthropic (own key)**. Your provider account handles usage and billing, so this page does not apply to you.
