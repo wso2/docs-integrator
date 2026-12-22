@@ -2,7 +2,7 @@
 sidebar_position: 0
 sidebar_label: Overview
 title: Reference
-description: Lookup material for WSO2 Integrator - configuration, CLI commands, APIs, error codes, supported protocols and data formats, and release notes.
+description: Lookup material for Choreo Integrator - configuration, CLI commands, APIs, error codes, supported protocols and data formats, and release notes.
 slug: /reference
 hide_table_of_contents: true
 wide_layout: true
@@ -53,7 +53,7 @@ wide_layout: true
 <PaletteCard icon="event" href="/reference/streaming-capabilities">
   <h3 class="palette-card-title">Streaming Capabilities</h3>
   <ul class="palette-card-list">
-    <li>Streaming support in WSO2 Integrator</li>
+    <li>Streaming support in Choreo Integrator</li>
   </ul>
 </PaletteCard>
 
@@ -75,7 +75,7 @@ wide_layout: true
 <PaletteCard icon="faq" href="/reference/faq">
   <h3 class="palette-card-title">FAQ</h3>
   <ul class="palette-card-list">
-    <li>Frequently asked questions about WSO2 Integrator</li>
+    <li>Frequently asked questions about Choreo Integrator</li>
   </ul>
 </PaletteCard>
 

@@ -2,7 +2,7 @@
 sidebar_position: 3
 title: API Reference
 description: Ballerina standard library and module API documentation, and the Integration Control Plane APIs.
-keywords: [wso2 integrator, api reference, ballerina api, icp api]
+keywords: [choreo integrator, api reference, ballerina api, icp api]
 slug: /reference/api-reference
 ---
 
@@ -145,7 +145,7 @@ Complete API documentation for all Ballerina standard library modules and extend
 
 ### In VS code
 
-The WSO2 Integrator VS Code extension provides inline API documentation:
+The Choreo Integrator VS Code extension provides inline API documentation:
 
 - Hover over a module import to see the module description
 - Use `Ctrl+Click` (or `Cmd+Click` on macOS) on a function or type to navigate to its definition

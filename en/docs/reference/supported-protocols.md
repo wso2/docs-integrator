@@ -1,13 +1,13 @@
 ---
 sidebar_position: 5
 title: Supported Protocols
-description: Complete reference of all communication protocols supported by WSO2 Integrator with Ballerina module names and versions.
+description: Complete reference of all communication protocols supported by Choreo Integrator with Ballerina module names and versions.
 slug: /reference/supported-protocols
 ---
 
 # Supported Protocols
 
-WSO2 Integrator, powered by Ballerina, provides native support for a wide range of communication protocols used in integration scenarios. Each protocol is implemented as a Ballerina module with type-safe clients, listeners, and services.
+Choreo Integrator, powered by Ballerina, provides native support for a wide range of communication protocols used in integration scenarios. Each protocol is implemented as a Ballerina module with type-safe clients, listeners, and services.
 
 ## HTTP and web protocols
 

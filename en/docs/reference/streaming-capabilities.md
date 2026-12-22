@@ -1,6 +1,6 @@
 ---
 title: Streaming Capabilities
-description: Reference of the streaming capabilities of WSO2 Integrator — language-level streams, database query streaming, CSV streaming, message brokers, CDC, file/object transfer streaming, and streaming network protocols.
+description: Reference of the streaming capabilities of Choreo Integrator — language-level streams, database query streaming, CSV streaming, message brokers, CDC, file/object transfer streaming, and streaming network protocols.
 keywords: [streaming, stream, event-driven, kafka, rabbitmq, mqtt, cdc, sql streaming, csv streaming, websocket, grpc, sse, server-sent events, graphql subscriptions, smb, ftp]
 sidebar_position: 6
 slug: /reference/streaming-capabilities
@@ -8,12 +8,12 @@ slug: /reference/streaming-capabilities
 
 # Streaming Capabilities
 
-WSO2 Integrator provides a range of streaming capabilities for building event-driven integrations, processing large datasets efficiently, and implementing real-time communication patterns. These capabilities enable integrations to continuously consume, process, transform, and deliver data as it becomes available, making them suitable for use cases such as event-driven architectures, change data capture (CDC), messaging systems, large-file processing, and streaming APIs.
+Choreo Integrator provides a range of streaming capabilities for building event-driven integrations, processing large datasets efficiently, and implementing real-time communication patterns. These capabilities enable integrations to continuously consume, process, transform, and deliver data as it becomes available, making them suitable for use cases such as event-driven architectures, change data capture (CDC), messaging systems, large-file processing, and streaming APIs.
 
-Unlike traditional request-response integrations that operate on complete datasets or messages, streaming integrations process data incrementally. This approach helps reduce memory consumption, improve responsiveness, and handle continuous or high-volume data flows more efficiently. Whether consuming events from a message broker, processing large database query results, transferring large files, or maintaining long-lived protocol connections, WSO2 Integrator provides a consistent programming model for building streaming-based integrations.
+Unlike traditional request-response integrations that operate on complete datasets or messages, streaming integrations process data incrementally. This approach helps reduce memory consumption, improve responsiveness, and handle continuous or high-volume data flows more efficiently. Whether consuming events from a message broker, processing large database query results, transferring large files, or maintaining long-lived protocol connections, Choreo Integrator provides a consistent programming model for building streaming-based integrations.
 
 :::note
-This guide covers the streaming capabilities of the **WSO2 Integrator: Default profile**. Advanced stream analytics features are provided by the [WSO2 Integrator: SI profile](https://si.docs.wso2.com/latest/).
+This guide covers the streaming capabilities of the **Choreo Integrator: Default profile**. Advanced stream analytics features are provided by the [WSO2 Integrator: SI profile](https://si.docs.wso2.com/latest/).
 :::
 
 ## When do you need the SI profile?
@@ -36,7 +36,7 @@ The default profile handles most streaming integration needs. You may need the [
 
 ## Building blocks of stream processing
 
-This section outlines the foundational components used to implement streaming integrations within the WSO2 Integrator: Default profile.
+This section outlines the foundational components used to implement streaming integrations within the Choreo Integrator: Default profile.
 
 ### Streams {#streams}
 
