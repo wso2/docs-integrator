@@ -1,8 +1,8 @@
 ---
 sidebar_position: 11
 title: "Management API"
-description: The REST API served by a WSO2 Integrator integration runtime over its own durable workflows — instances, execution graphs, human tasks, and review activities.
-keywords: [wso2 integrator, durable workflow, management api, rest, human task api, review activity api, workflow.management.rest]
+description: The REST API served by a Choreo Integrator integration runtime over its own durable workflows — instances, execution graphs, human tasks, and review activities.
+keywords: [choreo integrator, durable workflow, management api, rest, human task api, review activity api, workflow.management.rest]
 slug: /develop-and-test/integration-artifacts/workflow/durable-workflow/management-api
 ---
 

@@ -1,8 +1,8 @@
 ---
 sidebar_position: 8
 title: "Error Handling and Review Activities"
-description: Gate risky workflow steps behind human approval and turn failures into human-reviewed retries in WSO2 Integrator durable workflows.
-keywords: [wso2 integrator, durable workflow, review activity, retry, error handling, approval gate, human review, replay, crash safe, state management]
+description: Gate risky workflow steps behind human approval and turn failures into human-reviewed retries in Choreo Integrator durable workflows.
+keywords: [choreo integrator, durable workflow, review activity, retry, error handling, approval gate, human review, replay, crash safe, state management]
 slug: /develop-and-test/integration-artifacts/workflow/durable-workflow/review-activity-and-error-handling
 ---
 

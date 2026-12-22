@@ -10,14 +10,14 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 
 # Explore Sample Integrations
 
-WSO2 Integrator includes a curated collection of pre-built integration samples that you can download and open as ready-to-use projects. Use these samples to learn common integration patterns or as starting points for your own projects.
+Choreo Integrator includes a curated collection of pre-built integration samples that you can download and open as ready-to-use projects. Use these samples to learn common integration patterns or as starting points for your own projects.
 
 ## Open the sample gallery
 
-On the WSO2 Integrator home screen, click **Explore** on the **Explore Pre-built Integrations and Samples** card.
+On the Choreo Integrator home screen, click **Explore** on the **Explore Pre-built Integrations and Samples** card.
 
 <ThemedImage
-    alt="WSO2 Integrator home screen"
+    alt="Choreo Integrator home screen"
     sources={{
         light: useBaseUrl('/img/explore-samples/home-screen.png'),
         dark: useBaseUrl('/img/explore-samples/home-screen.png'),
@@ -59,7 +59,7 @@ Click **Use** on a sample card. A native file browser appears so you can choose 
     }}
 />
 
-Select a folder and click **Select Folder**. WSO2 Integrator downloads the sample and opens it as an integration.
+Select a folder and click **Select Folder**. Choreo Integrator downloads the sample and opens it as an integration.
 
 What you do next depends on where you saved the sample.
 

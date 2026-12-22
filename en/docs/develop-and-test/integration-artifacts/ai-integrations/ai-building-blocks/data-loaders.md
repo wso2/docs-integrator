@@ -1,8 +1,8 @@
 ---
 sidebar_position: 7
 title: Data Loaders
-description: Reference for the Data Loaders in WSO2 Integrator that read source documents into ai:Document values, including the Text Data Loader, the AWS S3 Text Data Loader, and the Microsoft SharePoint Text Data Loader with their create form fields and configuration reference.
-keywords: [wso2 integrator, data loader, rag, ai document, aws s3, amazon s3, sharepoint, microsoft graph, knowledge base, ingestion]
+description: Reference for the Data Loaders in Choreo Integrator that read source documents into ai:Document values, including the Text Data Loader, the AWS S3 Text Data Loader, and the Microsoft SharePoint Text Data Loader with their create form fields and configuration reference.
+keywords: [choreo integrator, data loader, rag, ai document, aws s3, amazon s3, sharepoint, microsoft graph, knowledge base, ingestion]
 slug: /develop-and-test/integration-artifacts/ai-integrations/ai-building-blocks/data-loaders
 ---
 

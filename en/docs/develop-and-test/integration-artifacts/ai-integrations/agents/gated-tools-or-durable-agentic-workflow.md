@@ -1,7 +1,7 @@
 ---
 title: Gated Tools or Durable Agentic Workflow
-description: A quick, tick-and-cross comparison of gated tools and durable agentic workflows in WSO2 Integrator, covering capabilities and what each costs to set up.
-keywords: [wso2 integrator, gated tools, durable agentic workflow, human task, approval gate, comparison, human in the loop]
+description: A quick, tick-and-cross comparison of gated tools and durable agentic workflows in Choreo Integrator, covering capabilities and what each costs to set up.
+keywords: [choreo integrator, gated tools, durable agentic workflow, human task, approval gate, comparison, human in the loop]
 sidebar_position: 2.6
 slug: /develop-and-test/integration-artifacts/ai-integrations/agents/gated-tools-or-durable-agentic-workflow
 ---

@@ -1,6 +1,6 @@
 ---
 title: The Integration Workspace
-description: Understand how WSO2 Integrator organizes your work into projects, integrations, and libraries, then create a workspace and the integrations and libraries that live inside it.
+description: Understand how Choreo Integrator organizes your work into projects, integrations, and libraries, then create a workspace and the integrations and libraries that live inside it.
 sidebar_label: Integration Workspace
 sidebar_position: 0
 slug: /develop-and-test/create-workspace
@@ -11,7 +11,7 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 
 # The Integration Workspace
 
-WSO2 Integrator organizes your work into three concepts that build on each other:
+Choreo Integrator organizes your work into three concepts that build on each other:
 
 - **Project** — a workspace that groups multiple integrations and libraries together, sharing a single repository and dependencies.
 - **Integration** — a deployable unit built from artifacts (services, automations, event handlers, and more) that can be built, tested, and deployed on its own.
@@ -20,7 +20,7 @@ WSO2 Integrator organizes your work into three concepts that build on each other
 A project can hold any number of integrations and libraries side by side. You can also skip the project wrapper and create a standalone integration or library, then convert it into a project later once you need to add more alongside it.
 
 <ThemedImage
-    alt="How WSO2 Integrator organizes a project, its integrations, and its libraries"
+    alt="How Choreo Integrator organizes a project, its integrations, and its libraries"
     sources={{
         light: useBaseUrl('/img/develop/organize/integartor-work-organization.png'),
         dark: useBaseUrl('/img/develop/organize/integartor-work-organization.png'),

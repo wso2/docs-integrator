@@ -1,8 +1,8 @@
 ---
 sidebar_position: 5
 title: Knowledge Bases
-description: Reference for every Knowledge Base in WSO2 Integrator. Covers the Vector Knowledge Base, the AWS Bedrock knowledge bases, and the Azure AI Search Knowledge Base, including create form fields, advanced configurations, and the ingest, retrieve, and delete actions.
-keywords: [wso2 integrator, knowledge base, rag, vector knowledge base, aws bedrock, bedrock knowledge base, azure ai search, embedding, chunker]
+description: Reference for every Knowledge Base in Choreo Integrator. Covers the Vector Knowledge Base, the AWS Bedrock knowledge bases, and the Azure AI Search Knowledge Base, including create form fields, advanced configurations, and the ingest, retrieve, and delete actions.
+keywords: [choreo integrator, knowledge base, rag, vector knowledge base, aws bedrock, bedrock knowledge base, azure ai search, embedding, chunker]
 slug: /develop-and-test/integration-artifacts/ai-integrations/ai-building-blocks/knowledge-bases
 ---
 
@@ -13,7 +13,7 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 
 A **Knowledge Base** is a managed store of documents that your integration can index and query. It provides a consistent interface for adding content, retrieving the most relevant chunks for a given query, and removing stale content, regardless of the underlying storage technology.
 
-In WSO2 Integrator, a Knowledge Base is the single object the RAG ingest, retrieve, and delete-by-filter nodes talk to. It uses three pluggable parts (a [Vector Store](vector-stores.md), an [Embedding Provider](embedding-providers.md), and a [Chunker](chunkers.md)) and exposes a small surface for indexing chunks and retrieving the most relevant ones.
+In Choreo Integrator, a Knowledge Base is the single object the RAG ingest, retrieve, and delete-by-filter nodes talk to. It uses three pluggable parts (a [Vector Store](vector-stores.md), an [Embedding Provider](embedding-providers.md), and a [Chunker](chunkers.md)) and exposes a small surface for indexing chunks and retrieving the most relevant ones.
 
 ## Available actions
 

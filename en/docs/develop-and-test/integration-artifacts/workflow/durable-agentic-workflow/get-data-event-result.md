@@ -1,8 +1,8 @@
 ---
 sidebar_position: 4
 title: "Get a Data Event Result"
-description: Read a durable agent's answer to a sent data event in WSO2 Integrator, using the correlation token, either blocking until the turn is answered or polling for it.
-keywords: [wso2 integrator, durable agent, get data event result, agent reply, correlation token, workflowinprogresserror, agentic workflow]
+description: Read a durable agent's answer to a sent data event in Choreo Integrator, using the correlation token, either blocking until the turn is answered or polling for it.
+keywords: [choreo integrator, durable agent, get data event result, agent reply, correlation token, workflowinprogresserror, agentic workflow]
 slug: /develop-and-test/integration-artifacts/workflow/durable-agentic-workflow/get-data-event-result
 ---
 

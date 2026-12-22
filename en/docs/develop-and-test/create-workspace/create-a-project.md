@@ -16,12 +16,12 @@ A project is a workspace that organizes multiple integrations and libraries in a
 
 To start creating a new project:
 
-1. Open the WSO2 Integrator.
+1. Open the Choreo Integrator (formerly WSO2 Integrator).
 2. Locate the **Create a Project** card on the main dashboard.
 3. Click **Create** to open the project creation form.
 
 <ThemedImage
-    alt="WSO2 Integrator"
+    alt="Choreo Integrator"
     sources={{
         light: useBaseUrl('/img/create-project/wso2-integrator.png'),
         dark: useBaseUrl('/img/create-project/wso2-integrator.png'),
@@ -33,7 +33,7 @@ If you have an existing project, click **Open Existing** on the **Create a Proje
 :::
 
 :::note[Migrating from other vendors]
-To import integrations from other vendors and convert them to WSO2 Integrator format, check [Migrate Integrations from Other Vendors](../../migrate/index.md).
+To import integrations from other vendors and convert them to Choreo Integrator format, check [Migrate Integrations from Other Vendors](../../migrate/index.md).
 :::
 
 ## Configure the project

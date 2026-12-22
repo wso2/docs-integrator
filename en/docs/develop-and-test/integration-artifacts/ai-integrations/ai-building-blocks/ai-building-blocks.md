@@ -1,7 +1,7 @@
 ---
 title: AI Building Blocks
-description: The shared connections and stores every AI feature in WSO2 Integrator is built from -- model providers, embedding providers, vector stores, knowledge bases, chunkers, and data loaders.
-keywords: [wso2 integrator, model provider, embedding provider, vector store, knowledge base, chunker, data loader, rag]
+description: The shared connections and stores every AI feature in Choreo Integrator is built from -- model providers, embedding providers, vector stores, knowledge bases, chunkers, and data loaders.
+keywords: [choreo integrator, model provider, embedding provider, vector store, knowledge base, chunker, data loader, rag]
 sidebar_label: Building Blocks
 sidebar_position: 0
 slug: /develop-and-test/integration-artifacts/ai-integrations/ai-building-blocks
@@ -11,7 +11,7 @@ wide_layout: true
 
 # AI Building Blocks
 
-Every AI feature in WSO2 Integrator, direct LLM calls, agents, RAG, and natural functions, is composed from the same small set of shared connections and stores. Configure one once, then reuse it wherever it's needed.
+Every AI feature in Choreo Integrator, direct LLM calls, agents, RAG, and natural functions, is composed from the same small set of shared connections and stores. Configure one once, then reuse it wherever it's needed.
 
 <PaletteGrid>
 

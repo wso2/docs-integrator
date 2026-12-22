@@ -1,8 +1,8 @@
 ---
 sidebar_position: 2
 title: RAG Ingestion
-description: How to build a RAG ingestion integration in WSO2 Integrator, load documents, chunk them, generate embeddings, and store vectors in a knowledge base.
-keywords: [wso2 integrator, rag, rag ingestion, knowledge base, vector store, embedding provider]
+description: How to build a RAG ingestion integration in Choreo Integrator, load documents, chunk them, generate embeddings, and store vectors in a knowledge base.
+keywords: [choreo integrator, rag, rag ingestion, knowledge base, vector store, embedding provider]
 slug: /develop-and-test/integration-artifacts/ai-integrations/rag/rag-ingestion
 ---
 
@@ -13,7 +13,7 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 
 The ingestion integration converts raw documents into vectors that the RAG query integration can retrieve. It runs once (or on a schedule) to populate your vector knowledge base. The query integration then searches that knowledge base at runtime.
 
-This page covers building the ingestion integration in WSO2 Integrator: creating an automation, wiring up a data loader, a knowledge base, and running the integration. For retrieval and query, see [RAG query](rag-query.md).
+This page covers building the ingestion integration in Choreo Integrator: creating an automation, wiring up a data loader, a knowledge base, and running the integration. For retrieval and query, see [RAG query](rag-query.md).
 
 ---
 
@@ -36,7 +36,7 @@ The `ingest` action on the Knowledge Base handles everything after document load
 :::info Prerequisites
 
 - A document to ingest (Markdown, plain text, or other supported format).
-- A configured embedding provider. The default WSO2 provider works out of the box. Run the WSO2 Integrator command `Ballerina: Configure default WSO2 model provider` if you haven't already.
+- A configured embedding provider. The default WSO2 provider works out of the box. Run the Choreo Integrator command `Ballerina: Configure default WSO2 model provider` if you haven't already.
 
 :::
 
@@ -46,7 +46,7 @@ The `ingest` action on the Knowledge Base handles everything after document load
 
 An **Automation** runs on integration startup. It is the right artifact type for a one-shot ingestion job.
 
-1. On the **Design** tab, select **Add Artifact manually** (below the WSO2 Integrator Copilot's quick-start cards). If the project already has other artifacts, this same button appears directly as **+ Add Artifact** instead.
+1. On the **Design** tab, select **Add Artifact manually** (below the Choreo Integrator Copilot's quick-start cards). If the project already has other artifacts, this same button appears directly as **+ Add Artifact** instead.
 2. On the Artifacts page, select **Automation** and click **Create**.
 
     <ThemedImage
@@ -248,7 +248,7 @@ This is optional but useful during development and when the automation runs on a
 
 ## Running the integration
 
-Click **Run** at the top right of the project view. WSO2 Integrator compiles and starts the integration. Because the artifact is an Automation, the ingestion function executes immediately on startup.
+Click **Run** at the top right of the project view. Choreo Integrator compiles and starts the integration. Because the artifact is an Automation, the ingestion function executes immediately on startup.
 
 Watch the terminal output for the log message. If the run fails with `File does not exist`, check:
 

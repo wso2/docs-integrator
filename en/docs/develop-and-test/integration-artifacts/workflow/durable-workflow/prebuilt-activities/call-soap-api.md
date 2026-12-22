@@ -2,8 +2,8 @@
 sidebar_position: 2
 title: "Call a SOAP API"
 sidebar_label: "Call SOAP API"
-description: Send a SOAP envelope from a WSO2 Integrator durable workflow as a recorded activity, over a SOAP 1.1 or SOAP 1.2 connection.
-keywords: [wso2 integrator, durable workflow, prebuilt activity, call soap api, soap11, soap12, soapaction, workflow activity]
+description: Send a SOAP envelope from a Choreo Integrator durable workflow as a recorded activity, over a SOAP 1.1 or SOAP 1.2 connection.
+keywords: [choreo integrator, durable workflow, prebuilt activity, call soap api, soap11, soap12, soapaction, workflow activity]
 slug: /develop-and-test/integration-artifacts/workflow/durable-workflow/prebuilt-activities/call-soap-api
 ---
 

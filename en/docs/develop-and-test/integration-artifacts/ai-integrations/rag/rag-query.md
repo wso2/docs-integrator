@@ -1,8 +1,8 @@
 ---
 sidebar_position: 3
 title: RAG Query
-description: How to build a RAG query integration in WSO2 Integrator. Retrieve relevant chunks from a knowledge base, augment the user query, and generate a grounded response.
-keywords: [wso2 integrator, rag, rag query, knowledge base, retrieve, augment, generate]
+description: How to build a RAG query integration in Choreo Integrator. Retrieve relevant chunks from a knowledge base, augment the user query, and generate a grounded response.
+keywords: [choreo integrator, rag, rag query, knowledge base, retrieve, augment, generate]
 slug: /develop-and-test/integration-artifacts/ai-integrations/rag/rag-query
 ---
 
@@ -13,7 +13,7 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 
 The query integration runs on every user request. It retrieves relevant chunks from the vector knowledge base populated during ingestion, combines them with the user's question, and calls the LLM to produce a grounded response.
 
-This page covers building the query integration in WSO2 Integrator: wiring up retrieve, augment, and generate nodes, and testing the endpoint.
+This page covers building the query integration in Choreo Integrator: wiring up retrieve, augment, and generate nodes, and testing the endpoint.
 
 :::info
 Complete [RAG ingestion](rag-ingestion.md) before starting this page. The query integration reads from the same Knowledge Base that ingestion writes to.
@@ -51,7 +51,7 @@ The four nodes, **Retrieve**, **Augment User Query**, **Generate**, and **Return
 
 ## Step 1: Create an HTTP service
 
-1. On the **Design** tab, select **Add Artifact manually** (below the WSO2 Integrator Copilot's quick-start cards). If the project already has other artifacts, this same button appears directly as **+ Add Artifact** instead.
+1. On the **Design** tab, select **Add Artifact manually** (below the Choreo Integrator Copilot's quick-start cards). If the project already has other artifacts, this same button appears directly as **+ Add Artifact** instead.
 
     <ThemedImage
         alt="Artifacts page listing artifact types including HTTP Service under Integration as API."

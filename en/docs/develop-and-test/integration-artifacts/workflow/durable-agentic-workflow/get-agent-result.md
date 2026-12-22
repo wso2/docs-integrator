@@ -1,8 +1,8 @@
 ---
 sidebar_position: 5
 title: "Get an Agent Result"
-description: Read a durable agent instance's final result in WSO2 Integrator, either blocking until the run finishes or checking back while it is still working.
-keywords: [wso2 integrator, durable agent, get agent result, final result, instance id, workflowinprogresserror, status endpoint, agentic workflow]
+description: Read a durable agent instance's final result in Choreo Integrator, either blocking until the run finishes or checking back while it is still working.
+keywords: [choreo integrator, durable agent, get agent result, final result, instance id, workflowinprogresserror, status endpoint, agentic workflow]
 slug: /develop-and-test/integration-artifacts/workflow/durable-agentic-workflow/get-agent-result
 ---
 

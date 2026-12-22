@@ -1,8 +1,8 @@
 ---
 sidebar_position: 10
 title: "Deployment Modes"
-description: Choose the workflow engine a WSO2 Integrator durable workflow records to, and configure its connection, authentication, and worker settings.
-keywords: [wso2 integrator, durable workflow, deployment mode, temporal, in memory, self hosted, task queue, configurable, config.toml]
+description: Choose the workflow engine a Choreo Integrator durable workflow records to, and configure its connection, authentication, and worker settings.
+keywords: [choreo integrator, durable workflow, deployment mode, temporal, in memory, self hosted, task queue, configurable, config.toml]
 slug: /develop-and-test/integration-artifacts/workflow/durable-workflow/deployment-modes
 ---
 

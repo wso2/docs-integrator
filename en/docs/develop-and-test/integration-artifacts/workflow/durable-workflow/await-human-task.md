@@ -1,8 +1,8 @@
 ---
 sidebar_position: 7
 title: "Await Human Task"
-description: Pause a WSO2 Integrator durable workflow until a person with the right role decides, with the decision returned as a typed value.
-keywords: [wso2 integrator, durable workflow, human task, await human task, approval, human in the loop, task inbox, icp]
+description: Pause a Choreo Integrator durable workflow until a person with the right role decides, with the decision returned as a typed value.
+keywords: [choreo integrator, durable workflow, human task, await human task, approval, human in the loop, task inbox, icp]
 slug: /develop-and-test/integration-artifacts/workflow/durable-workflow/await-human-task
 ---
 

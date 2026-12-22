@@ -1,7 +1,7 @@
 ---
 title: AI Integrations Overview
-description: Build AI-powered integrations with WSO2 Integrator using direct LLM calls, AI agents, RAG pipelines, MCP servers, natural functions, and voice agents.
-keywords: [wso2 integrator, genai, ai, llm, rag, agent, mcp, natural function, voice agent, model provider, embedding, vector store, knowledge base]
+description: Build AI-powered integrations with Choreo Integrator using direct LLM calls, AI agents, RAG pipelines, MCP servers, natural functions, and voice agents.
+keywords: [choreo integrator, genai, ai, llm, rag, agent, mcp, natural function, voice agent, model provider, embedding, vector store, knowledge base]
 sidebar_label: AI Integration Basics
 sidebar_position: 0
 slug: /develop-and-test/integration-artifacts/ai-integrations
@@ -11,7 +11,7 @@ wide_layout: true
 
 # AI Integrations
 
-WSO2 Integrator lets you build AI-powered integrations, including direct LLM calls, AI agents, RAG pipelines, MCP servers, natural functions, and voice agents.
+Choreo Integrator lets you build AI-powered integrations, including direct LLM calls, AI agents, RAG pipelines, MCP servers, natural functions, and voice agents.
 
 <PaletteGrid>
 

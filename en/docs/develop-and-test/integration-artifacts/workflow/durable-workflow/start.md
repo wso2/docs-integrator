@@ -2,7 +2,7 @@
 sidebar_position: 2
 title: "Start a Workflow"
 description: Launch a durable workflow run from a service or an automation with the Run Workflow step, keep its ID, and read the result when it finishes.
-keywords: [wso2 integrator, durable workflow, start workflow, run workflow, workflow id, workflow result, entry point]
+keywords: [choreo integrator, durable workflow, start workflow, run workflow, workflow id, workflow result, entry point]
 slug: /develop-and-test/integration-artifacts/workflow/durable-workflow/start
 ---
 

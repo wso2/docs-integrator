@@ -2,8 +2,8 @@
 sidebar_position: 0
 sidebar_label: Workflow Basics
 title: "Workflows"
-description: Build long-running, crash-safe business processes with WSO2 Integrator using durable workflows, human tasks, events, and durable AI agents.
-keywords: [wso2 integrator, durable workflow, workflow, human task, agentic workflow, durable agent, long running, crash recovery]
+description: Build long-running, crash-safe business processes with Choreo Integrator using durable workflows, human tasks, events, and durable AI agents.
+keywords: [choreo integrator, durable workflow, workflow, human task, agentic workflow, durable agent, long running, crash recovery]
 slug: /develop-and-test/integration-artifacts/workflow
 ---
 
@@ -22,7 +22,7 @@ Most integrations start simple and end up long-lived: an order needs a manager's
     }}
 />
 
-A workflow is a step-by-step process that completes a larger task. WSO2 Integrator lets you design workflows that:
+A workflow is a step-by-step process that completes a larger task. Choreo Integrator lets you design workflows that:
 
 - **Survive crashes and restarts** — every completed step is recorded, and the workflow resumes exactly where it left off. A finished step is never re-executed.
 - **Wait for as long as it takes** — pause for hours, days, or months for a human decision or an external event, consuming no threads or connections while suspended.

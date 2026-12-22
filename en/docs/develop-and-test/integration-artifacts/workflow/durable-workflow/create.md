@@ -1,8 +1,8 @@
 ---
 sidebar_position: 1
 title: "Create a Workflow"
-description: Add a durable workflow artifact in WSO2 Integrator, give it an input type, and design its steps on the workflow diagram.
-keywords: [wso2 integrator, durable workflow, create workflow, workflow artifact, workflow input type, workflow context]
+description: Add a durable workflow artifact in Choreo Integrator, give it an input type, and design its steps on the workflow diagram.
+keywords: [choreo integrator, durable workflow, create workflow, workflow artifact, workflow input type, workflow context]
 slug: /develop-and-test/integration-artifacts/workflow/durable-workflow/create
 ---
 
@@ -55,7 +55,7 @@ For a worked example that fills this in end to end, see [Build an order processi
 
 ## Design the steps
 
-The workflow diagram is the same flow diagram used everywhere else in WSO2 Integrator, with a group of durable steps added to the node panel:
+The workflow diagram is the same flow diagram used everywhere else in Choreo Integrator, with a group of durable steps added to the node panel:
 
 | Group | What it holds |
 |---|---|

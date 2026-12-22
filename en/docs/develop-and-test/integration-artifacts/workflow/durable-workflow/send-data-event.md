@@ -1,8 +1,8 @@
 ---
 sidebar_position: 6
 title: "Send a Data Event"
-description: Deliver a value into a running WSO2 Integrator durable workflow with the Send Data Event step, so a run waiting on a data event resumes.
-keywords: [wso2 integrator, durable workflow, send data event, senddata, resume workflow, workflow id, callback]
+description: Deliver a value into a running Choreo Integrator durable workflow with the Send Data Event step, so a run waiting on a data event resumes.
+keywords: [choreo integrator, durable workflow, send data event, senddata, resume workflow, workflow id, callback]
 slug: /develop-and-test/integration-artifacts/workflow/durable-workflow/send-data-event
 ---
 
