@@ -1,0 +1,6 @@
+# Context Engine: the unversioned Doc space's content.
+schemaVersion: 1
+docSpace: context-engine
+name: Context Engine
+variables:
+  productName: Choreo Context Engine

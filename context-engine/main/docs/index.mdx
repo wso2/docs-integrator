@@ -1,0 +1,35 @@
+---
+title: Choreo Context Engine
+description: The context layer for your AI agents, with one shared context graph over your systems and the evidence behind every answer.
+type: concept
+sidebar_label: Overview
+sidebar_position: 0
+sidebar_custom_props:
+  icon: octicons/home-16
+---
+
+![An agent asks who to call about late order 4521. Inside the Choreo Context Engine, a highlighted path runs through a graph of records from SAP and Salesforce: order 4521 is for Acme Corp, one company in both systems, and Acme's account manager is Jane Ortiz. The answer is Jane Ortiz, with the Acme account in Salesforce as its source.](../assets/img/diagrams/overview-hero.svg)
+
+The Choreo Context Engine is the context layer for your AI agents.
+
+With tools to access individual data sources, an agent can call the right tools and still answer wrong, because the facts it needs sit in several systems with nothing explicitly linking them.
+
+The engine reads records and documents from your systems and connects them into one context graph that the whole organization shares. Each statement in the graph keeps the passage or row, source, and record it came from, so you can trace every part of an answer. Agents ask the engine questions over MCP and applications use the REST API.
+
+## Where to start
+
+<Cards look="described">
+
+- [The context problem](./concepts/context-problem.mdx)
+
+  Why an agent with tools for every data source can still answer wrong.
+
+- [How the engine works](./concepts/context-engine.mdx)
+
+  The context graph, the evidence behind each statement, and how a question gets answered.
+
+- [See it on sample data](./get-started/scenario.mdx)
+
+  The engine running on data from HHM Consulting, a fictional firm.
+
+</Cards>

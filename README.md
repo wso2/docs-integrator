@@ -32,6 +32,7 @@ git log --oneline docs-v2-cutover/choreo-agent-builder..origin/choreo-agent-buil
 | Branch | Doc space folder | Edition folders |
 |---|---|---|
 | `docs-v2` | `agent-builder/` | `1.0.0/` (Agent Builder 1.0.0), `next/` (Agent Builder next) |
+| `docs-v2` | `context-engine/` | `main/` (Context Engine, unversioned) |
 | `docs-v2` | `devant/` (unlisted) | `cloud/` (Integration Platform Cloud) |
 | `docs-v2` | `integration/` | `5.0.0/` (Integrator 5.0.0), `5.1.0/` (Integrator 5.1.0), `cloud/` (Integration Cloud) |
 

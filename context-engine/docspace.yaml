@@ -1,0 +1,22 @@
+# Doc space manifest (schemas/docspace.schema.json in wso2/docs-platform).
+# Moved from the Context Engine demo site (wso2/context-engine-demo, website/).
+# Its own Doc space in the Integration section, next to Agent Builder.
+# Unversioned: a Cloud-only Doc space homed in the section would be drawn first
+# in the products menu as the section's own Cloud.
+schemaVersion: 1
+slug: context-engine
+displayName: Context Engine
+home: integration
+owners:
+  team: integration-docs
+repo: wso2/docs-integrator
+editLinks: true
+issues:
+  repo: wso2/docs-integrator
+model: unversioned
+# Its red Demo pill in the products menu has no Platform feature yet
+# (choreolabs-docs#131): a hand edit adds it to each run's built bundle, as
+# for Agent Builder's Beta pill.
+notices:
+  - text: Context Engine is a demo.
+    level: info

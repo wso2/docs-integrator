@@ -1,0 +1,120 @@
+---
+title: The Engine vs Document Search
+description: Two questions from the demo where plain document search misses part of the answer and the Context Engine gets it right.
+type: concept
+sidebar_position: 2
+---
+
+Plain document search returns the few passages that read most like the question. That works when one passage holds the answer, but it can miss answers that are spread over many documents, or that depend on one small detail, such as a date or a name, in a passage that is mostly about something else. The two examples below show both, and the engine answers each correctly.
+
+## Two ways to read the same documents
+
+**Plain document search** cuts documents into chunks and keeps the few closest to the question:
+
+![Plain document search: documents are chunked and embedded into a chunk index, and the chunks closest to the question come back as the top few chunks.](../../assets/img/diagrams/document-search-flow.svg)
+
+**The Context Engine** turns documents into statements when they arrive, and an agent explores those statements to answer the question:
+
+![The Context Engine: statements are extracted from documents into a context graph, and an agent explores the graph to return statements with their evidence.](../../assets/img/diagrams/context-engine-flow.svg)
+
+Document search ranks passages by how close they are in meaning to the question and keeps the top few. If the answer needs more passages than that, or the right one ranks lower, it is left out, and nothing in the results says so.
+
+The engine has already turned each document into statements, such as this one:
+
+![A statement: final presentation, scheduled on, 2026-12-21.](../../assets/img/diagrams/statement-example.svg)
+
+The agent searches by meaning over the graph's statements and entities as well as passages, follows relationships, and reads the evidence behind each statement until it has enough, so a question about a date or a person reaches the statements that hold it, not just the passages that read most like the question. See [how a question is answered](../concepts/context-engine.mdx#how-a-question-is-answered).
+
+## An answer spread over many look-alike documents
+
+> What engagements have their final presentation on December 21, 2026?
+
+The answer is six engagements: Burdock Garden Centres, Jasper Hardware, Lantern Home Stores, Mainsail Inns, Moorhen Solar, and Vetch Builders. Each date is in the engagement's statement of work.
+
+**Plain document search:** vector search over 965 Drive chunks, keeping the 6 most similar.
+
+| Rank | Passage | Right? |
+| --- | --- | --- |
+| 1 | Statement of work: Foxtail Metalworks supply chain review | ✕ final presentation Dec 23 |
+| 2 | Statement of work: Burdock Garden Centres roles and grades review | ✓ Dec 21 |
+| 3 | Statement of work: Lantern Home Stores scheduling review | ✓ Dec 21 |
+| 4 | Statement of work: Pennyroyal Marine quality programme | ✕ final presentation Jan 4, 2027 |
+| 5 | Statement of work: Millrace Clothing Co. rota review | ✕ final presentation Jan 5, 2027 |
+| 6 | Interim findings: Moorhen Solar new markets plan | ✓ Dec 21 |
+
+Found: Burdock Garden Centres, Lantern Home Stores, Moorhen Solar. Missed: Jasper Hardware, Mainsail Inns, Vetch Builders.
+
+Why it misses:
+
+- 20 statements of work share one template, so "statement of work … final presentation … December" matches them all about equally.
+- An embedding captures what a passage is about, not the exact day: Dec 21 is barely closer than Dec 23 or Jan 4.
+- 25 documents mention December 21, 2026, and 12 of them belong to the answer. Six slots can't hold them, and nothing in the results says that some are missing.
+- Final presentation dates are only in the Drive documents, so no other system can fill the gap.
+
+**Context Engine:** `get_context` returns statements the engine extracted when the documents arrived (subject → relation → object), each with its source document.
+
+| Subject | Relation | Object | Source |
+| --- | --- | --- | --- |
+| final presentation: burdock garden centres roles and grades review | scheduled on | 2026-12-21 | Statement of work |
+| final presentation: jasper hardware supply chain review | scheduled on | 2026-12-21 | Statement of work |
+| final presentation: lantern home stores scheduling review | scheduled on | 2026-12-21 | Statement of work |
+| final presentation: mainsail inns procurement review | scheduled on | 2026-12-21 | Statement of work |
+| final presentation: moorhen solar new markets plan | scheduled on | 2026-12-21 | Statement of work |
+| final presentation: vetch builders new markets plan | scheduled on | 2026-12-21 | Statement of work |
+
+Answer: all six engagements.
+
+- **What document search gets wrong.** Every statement of work is written from the same template, so they all look alike to the search. The Foxtail, Pennyroyal, and Millrace statements of work, with final presentations on other days, rank alongside the right ones and take half the slots.
+- **How the engine gets it right.** Each statement of work gave the engine a statement linking that engagement's final presentation to its date. The agent reaches all six through the date, each backed by its statement of work.
+
+## A person mentioned once, and someone else with the same first name
+
+> What interim findings reports did Xavier Vance review?
+
+The answer is two reports: Foxtail Metalworks supply chain review (prepared by Rosalind Zeller) and Quill Removals procurement review (prepared by Cormac Park).
+
+**Plain document search:** vector search over 965 Drive chunks, keeping the 6 most similar.
+
+| Rank | Passage | Right? |
+| --- | --- | --- |
+| 1 | Interim findings review: Capstan Grocers scheduling review | ✕ meeting notes by Xavier Pham |
+| 2 | Interim findings: Quill Removals procurement review | ✓ Reviewed by Xavier Vance |
+| 3 | Interim findings review: Quill Removals procurement review | ✕ meeting notes, not a report |
+| 4 | Steering call 1: Quill Removals procurement review | ✕ meeting notes |
+| 5 | Interim findings: Capstan Grocers scheduling review | ✕ prepared by Xavier Pham |
+| 6 | Interim findings: Vetch Builders new markets plan | ✕ reviewed by Kamal Zeller |
+
+Found: Quill Removals only. Missed: Foxtail Metalworks supply chain review.
+
+Why it misses:
+
+- "Reviewed by Xavier Vance" is one line at the top of each report. The rest of that passage is about the client, so the name adds little to its vector.
+- Xavier Pham, a different person, prepared the Capstan Grocers report and wrote its meeting notes. To an embedding, "Xavier" is "Xavier".
+- The Foxtail Metalworks report, which Xavier Vance reviewed, doesn't make the top 6 (it isn't in the top 8 either).
+- Whether it shows up depends on how the search is worded, so the result changes with the wording.
+
+**Context Engine:** `get_context` returns statements the engine extracted when the documents arrived (subject → relation → object), each with its source document.
+
+| Subject | Relation | Object | Source |
+| --- | --- | --- | --- |
+| interim findings | reviewed by | Xavier Vance | Interim findings report |
+| interim findings | reports on | Foxtail Metalworks: supply chain review | Interim findings report |
+| interim findings | prepared by | Rosalind Zeller | Interim findings report |
+| interim findings: quill removals procurement review | reviewed by | Xavier Vance | Interim findings report |
+| interim findings: quill removals procurement review | prepared by | Cormac Park | Interim findings report |
+| Xavier Vance | oversees | Foxtail Metalworks: supply chain review | Statement of work |
+
+Answer: Foxtail Metalworks and Quill Removals.
+
+- **What document search gets wrong.** "Reviewed by Xavier Vance" is one line at the top of each report, and the rest of the passage is about the client. Xavier Pham, a different person, prepared the Capstan Grocers report and wrote its meeting notes, and those passages outrank the Foxtail report. Whether Foxtail makes the cut depends on how the search is worded.
+- **How the engine gets it right.** Xavier Vance and Xavier Pham are separate entities in the graph. The engine returns a *reviewed by Xavier Vance* statement for each report, with who prepared each one.
+
+## Beyond these two questions
+
+Getting the right list once is only part of it:
+
+- **Consistent answers.** Every turn and every agent reads from the same graph and the same statements, so answers rest on the same evidence instead of whatever each run happens to find.
+- **No repeated discovery work.** Documents are turned into statements once, when they arrive. Nobody has to re-read and re-interpret the same files for each new question.
+- **A record of what each answer rested on.** Every statement links to its source document, so you can see which documents an answer came from.
+
+Ask these on the [demo site](https://demo-context-engine.wdt.choreoapps.dev/), or [connect your own agent](./connect-your-agent/index.mdx).

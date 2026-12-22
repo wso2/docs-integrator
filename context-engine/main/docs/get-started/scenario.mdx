@@ -1,0 +1,95 @@
+---
+title: "The Scenario: HHM Consulting"
+description: The fictional consulting firm behind the demo, its five data sources, how their records link, and questions to try.
+type: concept
+sidebar_label: The Scenario
+sidebar_position: 1
+---
+
+HHM Consulting is a fictional management consulting firm. Its consultants help small and mid-sized businesses, such as Brightline Couriers, Mosswood Hotels, and Pellow Outdoor Gear, with strategy, operations, and people and organization, mostly over online calls. All names are fictional.
+
+The demo uses this firm's records, which live in five sources. A [Context Engine](../concepts/context-engine.mdx) has read all five, so you can ask questions across them on the [demo site](https://demo-context-engine.wdt.choreoapps.dev/).
+
+## The five sources
+
+| Source | What it holds |
+| --- | --- |
+| **Salesforce** | Clients (accounts), their contacts, and engagements (opportunities) won, lost, and in the pipeline |
+| **SAP SuccessFactors** | The staff directory: employees, their roles, start dates, and contact details |
+| **PostgreSQL** | Client payments, and the consultants with the clients each one works with |
+| **Google Drive** | Proposals, statements of work, kick-off and other meeting notes, reports, and the firm's policies |
+| **Google Calendar** | The consultants' meetings: client calls and workshops |
+
+## How the records link
+
+Each source holds only part of the picture. A client, for example, is an account in Salesforce, a name in a statement of work, an entry in a consultant's client list in PostgreSQL, and a company named on a calendar event.
+
+![How records link across the five sources: a meeting in Google Calendar is attended by a contact in Salesforce and by an employee in SAP SuccessFactors. The contact signed a SOW, notes or report on Google Drive, which an employee wrote and which is signed by a client account in Salesforce. The contact works at the client account. An engagement in Salesforce is for the client account, and a payment in PostgreSQL is for the engagement. A consultant in PostgreSQL handles the client account and is the same person as an employee.](../../assets/img/diagrams/scenario-graph.svg)
+
+A person links across systems: the same email address appears in SAP, in the consultants table, on Salesforce contacts, and on calendar invitations.
+
+## Questions to try
+
+Try these on the demo site's [**Ask**](https://demo-context-engine.wdt.choreoapps.dev/#ask) page. Each answer is spread over several sources.
+
+| Question | Where the parts of the answer are |
+| --- | --- |
+| `What is Rosa Delgado's role, and which consultant works with her?` | **Salesforce:** Rosa Delgado is the HR Director at Pellow Outdoor Gear.<br/>**Google Calendar:** three meetings with both Rosa and Mateo Silva.<br/>**Google Drive:** the Pellow statement of work names Rosa as client contact and Mateo as consultant.<br/>**SAP SuccessFactors:** Mateo's employee record. |
+| `Who are our contacts at Mosswood Hotels, and who attended their kick-off meeting?` | **Salesforce:** two contacts, Lena Brooks (COO) and Tom Reyes (HR Manager).<br/>**Google Calendar:** the kick-off on November 25 with Daniel Okafor and Lena Brooks.<br/>**Google Drive:** the kick-off notes list the attendees and say Tom Reyes joins later for the rota rules. |
+| `Who at HHM handles the Ardent Logistics account?` | **Salesforce:** the opportunity's description says "Consultant: Daniel Okafor".<br/>**Google Calendar:** the intro call with Grace Liu lists Daniel Okafor.<br/>**PostgreSQL:** nothing. Ardent Logistics isn't in any consultant's client list, so the answer has to come from the other two. |
+
+To see why plain document search misses answers like these, read [the engine vs document search](./engine-vs-document-search.mdx). To ask the questions yourself, use the [demo site](https://demo-context-engine.wdt.choreoapps.dev/).
+
+## What the demo offers
+
+| Feature | What you can do |
+| --- | --- |
+| [**Ask**](#ask) | Ask a question and get the statements that answer it, each with its evidence, and an answer written from them |
+| [**Check**](#check) | See which entities and links an answer used, highlighted on the whole graph |
+| [**Graph**](#graph) | Browse the graph and an entity's relationships, and open the evidence and provenance behind any relationship |
+| [**Sources**](#sources) | Browse each source's records (demo only) |
+| [**MCP and API**](#mcp-and-api) | Use the engine from an agent over MCP with one tool, `get_context`, or from your own code over a REST API |
+
+### Ask
+
+Type a question, or pick one under **Try a question**. The answer comes first, written from the statements the engine found.
+
+![An answer on the Ask page](../../assets/img/demo/ask-answer.webp)
+
+**Statements** lists them, each with the sources it came from. **Sources** shows the passages and rows themselves, with the file or record they belong to.
+
+![The statements behind the answer](../../assets/img/demo/ask-statements.webp)
+
+![The sources behind the statements](../../assets/img/demo/ask-sources.webp)
+
+### Check
+
+The graph next to the answer highlights the entities and links its statements use. **Show in graph** on a statement picks out that statement, and **Open full page** shows the answer on the whole graph.
+
+![An answer's statements highlighted in the graph](../../assets/img/demo/graph-answer-subgraph-close.jpg)
+
+### Graph
+
+The **Graph** page shows every entity the engine has found, with filters by type and source.
+
+![The whole graph](../../assets/img/demo/graph-overview.jpg)
+
+Select an entity to see its neighbors and the passages that mention it.
+
+![Pellow Outdoor Gear and its relationships](../../assets/img/demo/graph-entity-pellow.jpg)
+
+Select a relationship to see where it came from: the source, the record, its version, and the passage.
+
+![The evidence and provenance behind a relationship](../../assets/img/demo/graph-evidence-provenance.jpg)
+
+### Sources
+
+**Sources** shows each connected system, how many records it holds, and when the engine last read it. **Browse** opens its records.
+
+This page is only in the demo, so you can see the sample data the answers come from. It isn't part of the engine.
+
+![The Sources page](../../assets/img/demo/sources-overview.png)
+
+### MCP and API
+
+The **MCP** and **API** pages create a token and show how to call the engine with it. See [Connect Your Agent](./connect-your-agent/index.mdx).
