@@ -60,6 +60,8 @@ Same question, two runs: "Can we offer Acme a 15% renewal discount?"
 | Current state | ✓ Checks approval status | ✕ Assumes approval is not required |
 | **Outcome** | ✓ Don't offer: approval APR-88 is pending | ✕ Offer the discount |
 
+**Same question. Same tools. Same permissions. Different answer.** Run A did the work correctly, then discarded it.
+
 In Run A, the agent recognizes that the Acme account in the CRM and the company named in the agreement are the same, follows the agreement to its amendment, and checks the approval. In Run B, it searches by name, misses the amendment, and offers a discount that isn't approved yet. And even when a run gets it right, nothing keeps that work: the next question, or the next agent, starts again from scratch.
 
 ## The cost
