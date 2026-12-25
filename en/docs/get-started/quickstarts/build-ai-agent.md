@@ -34,7 +34,9 @@ A working Choreo Integrator environment.
 
 ## Step 1: Create the integration
 
-1. On the project overview page, click **Open Cloud Editor**.
+1. On the project overview page, click **Create integration**. If the project already has integrations, click **New integration** instead.
+
+2. On the **How would you like to create your integration?** page, click **Open Cloud Editor**.
 
    <ThemedImage
        alt="How would you like to create your integration page with Open Cloud Editor highlighted under Create on Cloud"
@@ -44,7 +46,7 @@ A working Choreo Integrator environment.
        }}
    />
 
-2. The Choreo Integrator cloud editor opens in your browser.
+3. The Choreo Integrator cloud editor opens in your browser.
 
    <ThemedImage
     alt="Cloud editor landing page with Choreo Integrator Copilot, the Add Artifact manually button, and the Deploy to Choreo Cloud panel"
@@ -119,11 +121,13 @@ If you are using the Default Choreo Model Provider, the access token is obtained
 
 ## Step 3: Run and test
 
-1. Click **Run**.
+1. Click the home icon in the breadcrumb to go back to the integration overview.
 
-2. Click **Test** in the pop-up. The chat panel opens.
+2. Click **Run**.
 
-3. Type `Hello` to check that the agent replies.
+3. When the pop-up asks whether to test the service with the Try It client, click **Test**. The **Agent Chat** panel opens.
+
+4. Type `Hello` to check that the agent replies.
 
    <ThemedImage
        alt="Running the agent, clicking Test in the pop-up, and chatting with the agent in the chat panel"
@@ -169,13 +173,8 @@ The steps above generate two files: `agents.bal` for the agent definition and `m
 ```ballerina
 import ballerina/ai;
 
-final ai:Agent choreoIntegratorAssistantAgent = check new (
-    systemPrompt = {
-        role: string `ChoreoIntegratorAssistant`,
-        instructions: string `You are a highly skilled Choreo Integration Architect. Your goal is to assist developers in building, debugging, and optimizing integration flows.`
-    },
-    model = wso2ModelProvider,
-    tools = []
+final ai:Agent ChoreoIntegratorAssistant = check new (
+    systemPrompt = {role: string `ChoreoIntegratorAssistant`, instructions: string `You are a highly skilled Choreo Integration Architect. Your goal is to assist developers in building, debugging, and optimizing integration flows.`}, model = check ai:getDefaultModelProvider()
 );
 ```
 
@@ -187,9 +186,9 @@ import ballerina/http;
 
 listener ai:Listener chatAgentListener = new (listenOn = check http:getDefaultListener());
 
-service /choreoIntegratorAssistant on chatAgentListener {
+service /choreo\-integrator\-assistant on chatAgentListener {
     resource function post chat(@http:Payload ai:ChatReqMessage request) returns ai:ChatRespMessage|error {
-        string stringResult = check choreoIntegratorAssistantAgent.run(request.message, request.sessionId);
+        string stringResult = check ChoreoIntegratorAssistant.run(request.message, request.sessionId);
         return {message: stringResult};
     }
 }
