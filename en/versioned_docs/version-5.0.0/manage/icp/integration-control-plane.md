@@ -37,6 +37,11 @@ The MI profile in ICP 2.0.0 supports WSO2 Micro Integrator 4.6.0 and later. Earl
 |------|----------|-------------|
 | `9446` | HTTPS | All ICP Server endpoints: GraphQL, auth, and observability |
 | `9445` | HTTPS | Runtime communication. Integration runtimes connect here to register and send heartbeats. |
+| `9447` | HTTPS | Internal authentication backend for the built-in user store |
+| `9449` | HTTPS | Internal OpenSearch adapter used by the ICP server for observability queries |
+| `9450` | HTTPS | Internal authentication adapter for the LDAP user store |
+
+Only expose ports `9446` and `9445`. Ports `9447`, `9449`, and `9450` are used by the ICP server itself, so block incoming connections to them from other machines. These are the default ports. If you changed any of them in `deployment.toml`, use your configured ports instead. See [Secure the internal services](../../reference/icp/server-configuration.md#secure-the-internal-services).
 
 ## Endpoints
 

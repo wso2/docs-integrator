@@ -63,8 +63,14 @@ The table below covers the settings most commonly changed. All other settings ar
 | `logLevel` | `INFO` | Log verbosity: `DEBUG`, `INFO`, `WARN`, or `ERROR` |
 | `schedulerIntervalSeconds` | `60` | How often ICP checks for inactive runtimes and marks them as offline, in seconds. |
 | `frontendJwtHMACSecret` | (default key) | JWT signing secret for user sessions. Change this before going to production. |
+| `userServiceJwtHMACSecret` | (default key) | JWT signing secret for calls to the user store service. Not in the default file. Add it before going to production. |
+| `observabilityJwtHMACSecret` | (default key) | JWT signing secret for calls to the OpenSearch adapter. Not in the default file. Add it before going to production. |
 
 Full reference: [Server Configuration](../../reference/icp/server-configuration.md).
+
+:::caution Before going to production
+Set your own JWT secrets, and block incoming connections to the internal ports (`9447`, `9449`, and `9450` by default) from other machines. See [Secure the internal services](../../reference/icp/server-configuration.md#secure-the-internal-services).
+:::
 
 ### Database
 

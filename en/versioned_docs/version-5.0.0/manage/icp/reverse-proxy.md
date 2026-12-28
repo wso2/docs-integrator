@@ -22,6 +22,8 @@ If not set, these values default to the values shown above under `https://localh
 
 When ICP starts, it reads these settings from `conf/deployment.toml` and propagates them into the console frontend automatically (you do not need to edit `www/config.json` directly). Restart ICP for the changes to take effect.
 
+Don't forward the internal ports (`9447`, `9449`, and `9450` by default) through the proxy. See [Secure the internal services](../../reference/icp/server-configuration.md#secure-the-internal-services).
+
 ## Update runtime connections
 
 WSO2 Integrator runtimes send heartbeats to ICP over a dedicated registration port. If runtimes connect to ICP through the proxy, update `serverUrl` in the runtime's `Config.toml`:
