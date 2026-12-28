@@ -13,8 +13,8 @@ All values are set in `<ICP_HOME>/conf/deployment.toml`. Commented-out keys show
 | ------------------------------------ | --------- | ----------- | --------------------------------------------------------------------- |
 | `serverPort`                         | `int`     | `9446`      | HTTPS port for all ICP endpoints                                      |
 | `serverHost`                         | `string`  | `"0.0.0.0"` | Bind address of the console, runtime, and OpenSearch adapter ports    |
-| `authServiceHost`                    | `string`  | `"0.0.0.0"` | Bind address of the built-in user store authentication service (port `9447`). See [Restrict access to the internal ports](#restrict-access-to-the-internal-ports) |
-| `ldapAuthServiceHost`                | `string`  | `"0.0.0.0"` | Bind address of the LDAP authentication adapter (port `9450`). See [Restrict access to the internal ports](#restrict-access-to-the-internal-ports) |
+| `authServiceHost`                    | `string`  | `"0.0.0.0"` | Bind address of the built-in user store authentication service (default port `9447`). See [Restrict access to the internal ports](#restrict-access-to-the-internal-ports) |
+| `ldapAuthServiceHost`                | `string`  | `"0.0.0.0"` | Bind address of the LDAP authentication adapter (default port `9450`). See [Restrict access to the internal ports](#restrict-access-to-the-internal-ports) |
 | `logLevel`                           | `string`  | `"INFO"`    | Log verbosity — `DEBUG`, `INFO`, `WARN`, `ERROR`                      |
 | `enableAuditLogging`                 | `boolean` | `true`      | Enable audit log for authentication and management events             |
 | `enableMetrics`                      | `boolean` | `true`      | Expose Prometheus metrics endpoint                                    |
@@ -46,7 +46,7 @@ These values default to `localhost:9446` and must be updated when ICP is accesse
 
 ## Secure the internal services
 
-ICP runs its user store and OpenSearch adapter as internal services on ports `9447`, `9449`, and `9450`. Only the ICP server calls them. Browsers and integration runtimes use ports `9446` and `9445`.
+ICP runs its user store and OpenSearch adapter as internal services, by default on ports `9447`, `9449`, and `9450`. Only the ICP server calls them. Browsers and integration runtimes use ports `9446` and `9445` by default.
 
 Before going to production, set your own secrets and close the internal ports to other machines.
 
@@ -72,7 +72,7 @@ If `authBackendUrl` points to a custom backend that validates the token ICP send
 
 ### Restrict access to the internal ports
 
-Ports `9447`, `9449`, and `9450` only need to be reachable from the ICP server itself. Block incoming connections to them from other machines with a firewall or security group, and don't forward them through a reverse proxy or load balancer. Outgoing connections from ICP, for example to the MI management API, are not affected.
+The internal ports (`9447`, `9449`, and `9450` by default) only need to be reachable from the ICP server itself. Block incoming connections to them from other machines with a firewall or security group, and don't forward them through a reverse proxy or load balancer. If you changed any of them in `deployment.toml`, restrict your configured ports instead. Outgoing connections from ICP, for example to the MI management API, are not affected.
 
 If `authBackendUrl`, `ldapAuthBackendUrl`, or `observabilityBackendURL` points to a load balancer or another ICP node, also allow connections from your load balancer and ICP nodes.
 
@@ -85,4 +85,4 @@ ldapAuthServiceHost = "localhost"
 
 Use this only if `authBackendUrl` and `ldapAuthBackendUrl` use `localhost`, which is the default. If they use another host name, for example because of your TLS certificate, use a firewall instead, or ICP may not be able to reach these services and sign-in fails.
 
-Port `9449` uses `serverHost`, which also applies to the console and runtime ports, so restrict it with a firewall.
+The OpenSearch adapter port (`9449` by default) uses `serverHost`, which also applies to the console and runtime ports, so restrict it with a firewall.
