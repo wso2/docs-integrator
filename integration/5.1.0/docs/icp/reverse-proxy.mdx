@@ -62,6 +62,8 @@ server {
 }
 ```
 
+Don't forward the internal ports `9447`, `9449`, and `9450`. See [Secure the internal services](./server-configuration.mdx#secure-the-internal-services).
+
 ## Update runtime connections
 
 WSO2 Integrator runtimes send heartbeats to ICP on the runtime port `9445`, not the console port `9446`. If runtimes connect to ICP through a proxy, the proxy must forward their traffic to port `9445` (for example, on a separate hostname), and `serverUrl` in the runtime's `Config.toml` must point to that address:
