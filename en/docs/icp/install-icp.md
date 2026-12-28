@@ -72,7 +72,7 @@ The table below covers the settings most commonly changed. All other settings ar
 Full reference: [Server Configuration](server-configuration.md).
 
 :::caution Before going to production
-Set your own JWT secrets, and block incoming connections to ports `9447`, `9449`, and `9450` from other machines. See [Secure the internal services](server-configuration.md#secure-the-internal-services).
+Set your own JWT secrets, and block incoming connections to the internal ports (`9447`, `9449`, and `9450` by default) from other machines. See [Secure the internal services](server-configuration.md#secure-the-internal-services).
 :::
 
 ### Database

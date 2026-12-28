@@ -58,7 +58,7 @@ server {
 }
 ```
 
-Don't forward the internal ports `9447`, `9449`, and `9450`. See [Secure the internal services](server-configuration.md#secure-the-internal-services).
+Don't forward the internal ports (`9447`, `9449`, and `9450` by default). See [Secure the internal services](server-configuration.md#secure-the-internal-services).
 
 ## Update runtime connections
 
